@@ -51,3 +51,5 @@ dist/
 .env
 .env.local
 screenshots/
+
+.vercel
