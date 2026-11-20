@@ -1,0 +1,6 @@
+{
+  "rewrites": [{ "source": "/(.*)", "destination": "/index.html" }],
+  "buildCommand": "npm run build -- --configuration production",
+  "outputDirectory": "dist/praticas-d-felix/browser",
+  "installCommand": "npm install"
+}
