@@ -1,8 +1,11 @@
-import { AfterViewInit, Component, ElementRef, OnDestroy, ViewChild } from '@angular/core';
-import { GsapAnimationService } from '../../shared/animations/gsap-animation.service';
-import { ParticleHandle, createParticles } from '../../shared/particles/particles';
+import { AfterViewInit, Component, ElementRef, OnDestroy, QueryList, ViewChild, ViewChildren } from '@angular/core';
+import gsap from 'gsap';
+import { ScrollTrigger } from 'gsap/ScrollTrigger';
+import { SwarmService } from '../../shared/swarm/swarm.service';
 
-interface Servicio {
+gsap.registerPlugin(ScrollTrigger);
+
+interface Service {
   num: string;
   name: string;
   desc: string;
@@ -16,48 +19,68 @@ interface Servicio {
   templateUrl: './seccion2.html',
 })
 export class Seccion2 implements AfterViewInit, OnDestroy {
-  @ViewChild('scroller') scrollerRef!: ElementRef<HTMLElement>;
-  @ViewChild('particles') particlesRef!: ElementRef<HTMLCanvasElement>;
+  @ViewChild('sectionLabel') sectionLabel!: ElementRef<HTMLElement>;
+  @ViewChild('sectionTitle') sectionTitle!: ElementRef<HTMLElement>;
+  @ViewChildren('serviceRow') serviceRows!: QueryList<ElementRef<HTMLElement>>;
 
-  private particles?: ParticleHandle;
+  built = false;
 
-  readonly servicios: Servicio[] = [
-    {
-      num: '01',
-      name: 'Reparación de equipos',
-      desc: 'Diagnóstico y reparación de laptops, PC y móviles. Cambio de piezas originales con garantía de 90 días.',
-      tag: 'Disponible',
-    },
-    {
-      num: '02',
-      name: 'Redes y conectividad',
-      desc: 'Instalación de redes cableadas e inalámbricas, configuración de routers y puntos de acceso.',
-      tag: 'Disponible',
-    },
-    {
-      num: '03',
-      name: 'Desarrollo web',
-      desc: 'Sitios y aplicaciones a medida: catálogos, tiendas en línea y sistemas de gestión interna.',
-      tag: 'Disponible',
-    },
-    {
-      num: '04',
-      name: 'Soporte remoto',
-      desc: 'Asistencia a distancia en menos de 24 horas para software, correo corporativo y respaldos.',
-      tag: 'Disponible',
-    },
+  services: Service[] = [
+    { num: '01', name: 'Reparación & Diagnóstico', desc: 'Reparación profesional de laptops, PCs, smartphones. Diagnóstico sin costo con garantía de 90 días.', tag: 'Disponible' },
+    { num: '02', name: 'Instalación de Redes', desc: 'Diseño e instalación de redes corporativas y domésticas. WiFi empresarial y cableado estructurado.', tag: 'Disponible' },
+    { num: '03', name: 'Desarrollo Web & Apps', desc: 'Sitios web, tiendas en línea y aplicaciones móviles con diseño moderno y SEO optimizado.', tag: 'Disponible' },
+    { num: '04', name: 'Soporte Técnico Remoto', desc: 'Asistencia en tiempo real. Mantenimiento preventivo y backup automatizado en la nube.', tag: 'Disponible' },
   ];
 
-  constructor(private readonly animations: GsapAnimationService) {}
+  constructor(private swarm: SwarmService) {}
 
   ngAfterViewInit(): void {
-    const root = this.scrollerRef.nativeElement;
-    this.animations.animateHero(root);
-    this.animations.animateCards(root, root);
-    this.particles = createParticles(this.particlesRef.nativeElement, '82, 183, 136');
+    const sec = document.getElementById('sec2');
+    if (sec) {
+      ScrollTrigger.create({
+        trigger: sec,
+        start: 'top 70%',
+        once: true,
+        onEnter: () => this.buildSection(),
+      });
+    }
+  }
+
+  buildSection(): void {
+    if (this.built) return;
+    this.built = true;
+
+    // PASO A — label inmediato
+    this.sectionLabel.nativeElement.classList.add('built');
+
+    // PASO B — typewrite del título (delay 300ms)
+    setTimeout(() => {
+      this.swarm.typewriteElement(this.sectionTitle.nativeElement, 2, () => {
+        // PASO C — cada service-row con ScrollTrigger
+        this.serviceRows.forEach((row) => {
+          ScrollTrigger.create({
+            trigger: row.nativeElement,
+            start: 'top 88%',
+            once: true,
+            onEnter: () => {
+              const sw = this.swarm.getFreeCursors(3);
+              this.swarm.sendToWork(sw, row.nativeElement, 40);
+              const r = row.nativeElement.getBoundingClientRect();
+              this.swarm.showSelBox(r.left, r.top, r.width, r.height, 0.3);
+              setTimeout(() => {
+                gsap.to(row.nativeElement, { opacity: 1, x: 0, duration: 0.5, ease: 'power3.out' });
+                row.nativeElement.classList.add('built');
+                this.swarm.hideSelBox(0.1);
+                this.swarm.disperseCursors(sw, 0.2);
+              }, 350);
+            },
+          });
+        });
+      });
+    }, 300);
   }
 
   ngOnDestroy(): void {
-    this.particles?.destroy();
+    ScrollTrigger.getAll().forEach((t) => t.kill());
   }
 }

@@ -1,22 +1,27 @@
-<app-swarm-intro *ngIf="showIntro" (introComplete)="onIntroComplete()"></app-swarm-intro>
+<div id="user-cursor"></div>
+<div id="user-ring"></div>
+<div class="grid-deco"></div>
+<div #cursorLayer id="cursor-layer"></div>
 
-<ng-container *ngIf="!showIntro">
-  <div id="cursor"></div>
-  <div id="cursor-ring"></div>
+<nav #mainNav id="main-nav" [class.visible]="navVisible">
+  <div class="nav-logo">PD<span>.</span>Félix</div>
+  <ul class="nav-links">
+    <li><a routerLink="/seccion1" routerLinkActive="active">Liceo Sancha</a></li>
+    <li><a routerLink="/seccion2" routerLinkActive="active">TecnoDigital</a></li>
+    <li><a routerLink="/seccion3" routerLinkActive="active">Explora RD</a></li>
+  </ul>
+</nav>
 
-  <div class="t-panels" aria-hidden="true">
-    <div class="t-panel"></div>
-    <div class="t-panel"></div>
-    <div class="t-panel"></div>
-  </div>
+<div class="page-dots">
+  <div class="pdot"
+       *ngFor="let s of [1,2,3]; let i = index"
+       [class.active]="activeSection === i"
+       (click)="goTo(i)"></div>
+</div>
 
-  <app-navbar></app-navbar>
-  <div class="page-indicator">
-    <div class="page-dot" *ngFor="let p of [1,2,3]"
-         [class.active]="currentPage===p"
-         (click)="goTo(p)"></div>
-  </div>
-  <main [@routeAnimations]="getRoute(outlet)">
-    <router-outlet #outlet="outlet"></router-outlet>
-  </main>
-</ng-container>
+<div class="scroll-indicator" [class.visible]="showScrollHint">
+  <span>scroll</span>
+  <div class="scroll-line"></div>
+</div>
+
+<router-outlet></router-outlet>

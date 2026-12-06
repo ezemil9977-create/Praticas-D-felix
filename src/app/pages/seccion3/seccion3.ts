@@ -1,11 +1,14 @@
-import { AfterViewInit, Component, ElementRef, OnDestroy, ViewChild } from '@angular/core';
-import { GsapAnimationService } from '../../shared/animations/gsap-animation.service';
-import { ParticleHandle, createParticles } from '../../shared/particles/particles';
+import { AfterViewInit, Component, ElementRef, OnDestroy, QueryList, ViewChild, ViewChildren } from '@angular/core';
+import gsap from 'gsap';
+import { ScrollTrigger } from 'gsap/ScrollTrigger';
+import { SwarmService } from '../../shared/swarm/swarm.service';
+
+gsap.registerPlugin(ScrollTrigger);
 
 interface Destino {
   name: string;
-  desc: string;
-  region: string;
+  sub: string;
+  pill: string;
   img: string;
 }
 
@@ -16,48 +19,68 @@ interface Destino {
   templateUrl: './seccion3.html',
 })
 export class Seccion3 implements AfterViewInit, OnDestroy {
-  @ViewChild('scroller') scrollerRef!: ElementRef<HTMLElement>;
-  @ViewChild('particles') particlesRef!: ElementRef<HTMLCanvasElement>;
+  @ViewChild('sectionLabel') sectionLabel!: ElementRef<HTMLElement>;
+  @ViewChild('sectionTitle') sectionTitle!: ElementRef<HTMLElement>;
+  @ViewChildren('destinoCard') destinoCards!: QueryList<ElementRef<HTMLElement>>;
 
-  private particles?: ParticleHandle;
+  built = false;
 
-  readonly destinos: Destino[] = [
-    {
-      name: 'Punta Cana',
-      region: 'La Altagracia',
-      desc: 'Playas de arena blanca y agua turquesa en el extremo este del país.',
-      img: 'https://images.unsplash.com/photo-1584132967334-10e028bd69f7?w=800&q=80',
-    },
-    {
-      name: 'Samaná',
-      region: 'Samaná',
-      desc: 'Bahías escondidas, cascadas y avistamiento de ballenas jorobadas.',
-      img: 'https://images.unsplash.com/photo-1562832135-14a35d25edef?w=800&q=80',
-    },
-    {
-      name: 'Santo Domingo',
-      region: 'Distrito Nacional',
-      desc: 'La Ciudad Colonial, primera de América, entre murallas y plazas.',
-      img: 'https://images.unsplash.com/photo-1570197571499-166b36435e9f?w=800&q=80',
-    },
-    {
-      name: 'Puerto Plata',
-      region: 'Puerto Plata',
-      desc: 'Costa atlántica, teleférico y el malecón de la novia del Atlántico.',
-      img: 'https://images.unsplash.com/photo-1517760444937-f6397edcbbcd?w=800&q=80',
-    },
+  destinos: Destino[] = [
+    { name: 'Punta Cana', sub: 'Playa Bávaro · La Altagracia', pill: 'Popular', img: 'https://images.unsplash.com/photo-1584132967334-10e028bd69f7?w=800&q=80' },
+    { name: 'Samaná', sub: 'Los Haitises · El Limón', pill: 'Natural', img: 'https://images.unsplash.com/photo-1562832135-14a35d25edef?w=800&q=80' },
+    { name: 'Santo Domingo', sub: 'Zona Colonial · Malecón', pill: 'Cultural', img: 'https://images.unsplash.com/photo-1570197571499-166b36435e9f?w=800&q=80' },
+    { name: 'Puerto Plata', sub: 'Teleférico · Playa Dorada', pill: 'Aventura', img: 'https://images.unsplash.com/photo-1517760444937-f6397edcbbcd?w=800&q=80' },
   ];
 
-  constructor(private readonly animations: GsapAnimationService) {}
+  constructor(private swarm: SwarmService) {}
 
   ngAfterViewInit(): void {
-    const root = this.scrollerRef.nativeElement;
-    this.animations.animateHero(root);
-    this.animations.animateCards(root, root);
-    this.particles = createParticles(this.particlesRef.nativeElement, '244, 99, 30');
+    const sec = document.getElementById('sec3');
+    if (sec) {
+      ScrollTrigger.create({
+        trigger: sec,
+        start: 'top 70%',
+        once: true,
+        onEnter: () => this.buildSection(),
+      });
+    }
+  }
+
+  buildSection(): void {
+    if (this.built) return;
+    this.built = true;
+
+    // PASO A — label inmediato
+    this.sectionLabel.nativeElement.classList.add('built');
+
+    // PASO B — typewrite del título (delay 300ms)
+    setTimeout(() => {
+      this.swarm.typewriteElement(this.sectionTitle.nativeElement, 4, () => {
+        // PASO C — cada destino-card con ScrollTrigger
+        this.destinoCards.forEach((card) => {
+          ScrollTrigger.create({
+            trigger: card.nativeElement,
+            start: 'top 88%',
+            once: true,
+            onEnter: () => {
+              const cw = this.swarm.getFreeCursors(2);
+              this.swarm.sendToWork(cw, card.nativeElement, 30);
+              const r = card.nativeElement.getBoundingClientRect();
+              this.swarm.showSelBox(r.left, r.top, r.width, r.height, 0.3);
+              setTimeout(() => {
+                gsap.to(card.nativeElement, { opacity: 1, duration: 0.5, ease: 'power3.out' });
+                card.nativeElement.classList.add('built');
+                this.swarm.hideSelBox(0.1);
+                this.swarm.disperseCursors(cw, 0.2);
+              }, 300);
+            },
+          });
+        });
+      });
+    }, 300);
   }
 
   ngOnDestroy(): void {
-    this.particles?.destroy();
+    ScrollTrigger.getAll().forEach((t) => t.kill());
   }
 }
