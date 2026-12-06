@@ -1,0 +1,47 @@
+<div class="seccion-page" #scroller>
+  <canvas #particles class="particles-canvas" aria-hidden="true"></canvas>
+  <div class="grid-deco" aria-hidden="true"></div>
+
+  <div class="page-content">
+    <section class="hero">
+      <p class="hero-eyebrow">03 — Turismo</p>
+      <h1 class="hero-title">Explora República <em>Dominicana</em></h1>
+      <p class="hero-body">
+        Mil kilómetros de costa, montañas en el centro y una capital con cinco siglos de historia.
+        Cuatro destinos para empezar a recorrer el país de punta a punta.
+      </p>
+      <div class="hero-cta">
+        <a class="btn btn-solid" href="#destinos">Ver destinos</a>
+        <a class="btn" routerLink="/seccion1">Volver al Liceo</a>
+      </div>
+    </section>
+
+    <section class="destinos" id="destinos">
+      <div class="section-head">
+        <span class="section-label">Destinos</span>
+        <h2 class="section-title">Cuatro paradas imprescindibles</h2>
+        <p class="section-body">
+          Del Caribe al Atlántico: playas, selva, arquitectura colonial y gastronomía de raíz.
+        </p>
+      </div>
+
+      <div class="destinos-grid">
+        <article class="destino-card" *ngFor="let destino of destinos">
+          <div class="destino-media">
+            <img [src]="destino.img" [alt]="destino.name" loading="lazy" />
+          </div>
+          <div class="destino-info">
+            <span class="destino-region">{{ destino.region }}</span>
+            <h3 class="destino-name">{{ destino.name }}</h3>
+            <p class="destino-desc">{{ destino.desc }}</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <footer class="page-footer">
+      <span>Explora RD — Turismo local</span>
+      <span>Del Caribe al Atlántico</span>
+    </footer>
+  </div>
+</div>

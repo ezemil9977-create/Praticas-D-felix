@@ -1,0 +1,102 @@
+.seccion-page {
+  background:
+    radial-gradient(circle at 18% 12%, rgba(33, 150, 243, 0.16), transparent 55%),
+    radial-gradient(circle at 85% 80%, rgba(33, 150, 243, 0.08), transparent 50%),
+    #050505;
+}
+
+.particles-canvas {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0.35;
+  z-index: 0;
+}
+
+.areas-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1px;
+  background: rgba(255, 255, 255, 0.07);
+  border: 1px solid rgba(255, 255, 255, 0.07);
+  margin-top: 3rem;
+}
+
+.area-card {
+  position: relative;
+  overflow: hidden;
+  padding: 2.25rem 2rem 2.5rem;
+  background: #070707;
+  transition: background 0.45s ease;
+}
+
+.area-card::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(160deg, rgba(33, 150, 243, 0.14), transparent 60%);
+  opacity: 0;
+  transition: opacity 0.45s ease;
+  pointer-events: none;
+}
+
+.area-card:hover {
+  background: #0b0f14;
+}
+
+.area-card:hover::before {
+  opacity: 1;
+}
+
+.area-num {
+  display: block;
+  font-family: 'Playfair Display', serif;
+  font-size: 2.4rem;
+  font-style: italic;
+  line-height: 1;
+  color: rgba(255, 255, 255, 0.12);
+  transition: color 0.45s ease;
+}
+
+.area-card:hover .area-num {
+  color: rgba(33, 150, 243, 0.75);
+}
+
+.area-name {
+  margin: 1.1rem 0 0.75rem;
+  font-size: 1.12rem;
+  font-weight: 500;
+  letter-spacing: -0.01em;
+}
+
+.area-desc {
+  font-size: 0.88rem;
+  line-height: 1.7;
+  color: rgba(255, 255, 255, 0.5);
+  font-weight: 300;
+}
+
+.area-line {
+  display: block;
+  width: 0;
+  height: 1px;
+  margin-top: 1.5rem;
+  background: #2196f3;
+  transition: width 0.55s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.area-card:hover .area-line {
+  width: 100%;
+}
+
+@media (max-width: 900px) {
+  .areas-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .areas-grid {
+    grid-template-columns: 1fr;
+  }
+}

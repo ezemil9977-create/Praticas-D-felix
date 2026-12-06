@@ -1,0 +1,45 @@
+<div class="seccion-page" #scroller>
+  <canvas #particles class="particles-canvas" aria-hidden="true"></canvas>
+  <div class="grid-deco" aria-hidden="true"></div>
+
+  <div class="page-content">
+    <section class="hero">
+      <p class="hero-eyebrow">01 — Educación técnica</p>
+      <h1 class="hero-title">Liceo Técnico<br />Profesional <em>Cardenal Sancha</em></h1>
+      <p class="hero-body">
+        Una institución educativa de Santo Domingo dedicada a la formación técnica y
+        humana de jóvenes que construyen el futuro de la República Dominicana. Seis especialidades,
+        talleres equipados y una comunidad docente que acompaña cada proyecto.
+      </p>
+      <div class="hero-cta">
+        <a class="btn btn-solid" href="#areas">Explorar áreas</a>
+        <a class="btn" routerLink="/seccion2">Conocer TecnoDigital</a>
+      </div>
+    </section>
+
+    <section class="areas" id="areas">
+      <div class="section-head">
+        <span class="section-label">Áreas de formación</span>
+        <h2 class="section-title">Seis especialidades, un mismo propósito</h2>
+        <p class="section-body">
+          Cada área combina formación académica con práctica en talleres, pasantías y proyectos
+          vinculados al sector productivo.
+        </p>
+      </div>
+
+      <div class="areas-grid">
+        <article class="area-card" *ngFor="let area of areas">
+          <span class="area-num">{{ area.num }}</span>
+          <h3 class="area-name">{{ area.name }}</h3>
+          <p class="area-desc">{{ area.desc }}</p>
+          <span class="area-line"></span>
+        </article>
+      </div>
+    </section>
+
+    <footer class="page-footer">
+      <span>Liceo Cardenal Sancha — Santo Domingo, RD</span>
+      <span>Formación técnica · 2026</span>
+    </footer>
+  </div>
+</div>

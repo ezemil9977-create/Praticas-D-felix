@@ -1,0 +1,45 @@
+<div class="seccion-page" #scroller>
+  <canvas #particles class="particles-canvas" aria-hidden="true"></canvas>
+  <div class="grid-deco" aria-hidden="true"></div>
+
+  <div class="page-content">
+    <section class="hero">
+      <p class="hero-eyebrow">02 — Servicios técnicos</p>
+      <h1 class="hero-title">TecnoDigital —<br />Tu universo <em>tecnológico</em></h1>
+      <p class="hero-body">
+        Reparación, redes, desarrollo y soporte para hogares y pequeñas empresas. Un equipo técnico
+        con respuesta rápida, presupuestos claros y acompañamiento después de cada entrega.
+      </p>
+      <div class="hero-cta">
+        <a class="btn btn-solid" href="#servicios">Ver servicios</a>
+        <a class="btn" routerLink="/seccion3">Explora RD</a>
+      </div>
+    </section>
+
+    <section class="services" id="servicios">
+      <div class="section-head">
+        <span class="section-label">Lo que hacemos</span>
+        <h2 class="section-title">Servicios a la medida de tu equipo</h2>
+        <p class="section-body">
+          Atención en taller y a domicilio, con diagnóstico sin costo y garantía escrita.
+        </p>
+      </div>
+
+      <div class="services-list">
+        <article class="service-row" *ngFor="let servicio of servicios">
+          <span class="service-num">{{ servicio.num }}</span>
+          <div class="service-info">
+            <h3 class="service-name">{{ servicio.name }}</h3>
+            <p class="service-desc">{{ servicio.desc }}</p>
+          </div>
+          <span class="service-tag">{{ servicio.tag }}</span>
+        </article>
+      </div>
+    </section>
+
+    <footer class="page-footer">
+      <span>TecnoDigital — Santiago, RD</span>
+      <span>Respuesta en 24 h</span>
+    </footer>
+  </div>
+</div>

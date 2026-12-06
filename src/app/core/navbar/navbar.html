@@ -1,0 +1,18 @@
+<header class="navbar" #nav>
+  <a class="logo" routerLink="/seccion1" (click)="go($event, '/seccion1')" aria-label="Praticas D. Félix — inicio">
+    PD<span class="logo-dot">.</span>Félix
+  </a>
+
+  <nav class="nav-links">
+    <a
+      *ngFor="let link of links"
+      class="nav-link"
+      [routerLink]="link.path"
+      routerLinkActive="active"
+      (click)="go($event, link.path)"
+    >
+      <span class="nav-num">{{ link.num }}</span>
+      {{ link.label }}
+    </a>
+  </nav>
+</header>
