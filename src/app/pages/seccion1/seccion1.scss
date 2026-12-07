@@ -12,7 +12,7 @@ section {
 .hero-eyebrow::before {
   content:''; display:block; width:2.5rem; height:1px; background:currentColor;
 }
-.hero-eyebrow.built { color:rgba(255,255,255,.4); }
+.hero-eyebrow.built { color:rgba(255,255,255,.6); }
 .hero-title {
   font-family:'Playfair Display',serif;
   font-size:clamp(3rem,8vw,7.5rem); line-height:1.04;
@@ -22,7 +22,7 @@ section {
   font-size:1rem; line-height:1.8; color:rgba(255,255,255,0);
   max-width:50ch; margin-top:2rem; transition:color .5s;
 }
-.hero-body.built { color:rgba(255,255,255,.55); }
+.hero-body.built { color:rgba(255,255,255,.7); }
 .hero-cta {
   display:inline-flex; align-items:center; gap:.75rem;
   padding:.85rem 2rem; border:1px solid rgba(255,255,255,0);
@@ -31,7 +31,7 @@ section {
   transition:all .4s; text-decoration:none; cursor:none;
 }
 .hero-cta.built { border-color:rgba(255,255,255,.2); color:#fff; }
-.hero-cta.built:hover { background:#2196f3; border-color:#2196f3; }
+.hero-cta.built:hover { background:#1565c0; border-color:#1565c0; }
 .areas-grid {
   display:grid; grid-template-columns:repeat(auto-fill,minmax(240px,1fr));
   gap:1.5px; background:rgba(255,255,255,.05); margin-top:5rem;
@@ -45,7 +45,7 @@ section {
   color:rgba(255,255,255,.04); line-height:1; margin-bottom:.8rem;
 }
 .area-name { font-size:1rem; font-weight:600; margin-bottom:.4rem; }
-.area-desc { font-size:.82rem; color:rgba(255,255,255,.4); line-height:1.6; }
+.area-desc { font-size:.82rem; color:rgba(255,255,255,.6); line-height:1.6; }
 .area-bar {
   position:absolute; bottom:0; left:0; width:0; height:2px;
   background:#2196f3; transition:width .5s;
@@ -57,3 +57,9 @@ section {
   opacity:0; transition:opacity .4s;
 }
 .area-card:hover::before { opacity:1; }
+
+
+@media (max-width: 768px) {
+  section { padding: 5rem 1.25rem 4rem; }
+  .areas-grid { grid-template-columns: 1fr; }
+}

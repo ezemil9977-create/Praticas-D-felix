@@ -1,15 +1,31 @@
 import { Injectable } from '@angular/core';
 import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
+import { MotionPreferenceService } from '../motion/motion-preference.service';
 
 @Injectable({ providedIn: 'root' })
 export class GsapAnimationService {
-  constructor() {
+  constructor(private motion: MotionPreferenceService) {
     gsap.registerPlugin(ScrollTrigger);
+  }
+
+  private isReduced(): boolean {
+    return this.motion.reduced();
   }
 
   /** Entrada del hero de cada sección. */
   animateHero(container: HTMLElement): void {
+    if (this.isReduced()) {
+      const eyebrow = container.querySelectorAll<HTMLElement>('.hero-eyebrow');
+      const title = container.querySelectorAll<HTMLElement>('.hero-title');
+      const body = container.querySelectorAll<HTMLElement>('.hero-body');
+      const cta = container.querySelectorAll<HTMLElement>('.hero-cta');
+      gsap.set(eyebrow, { opacity: 1, x: 0 });
+      gsap.set(title, { opacity: 1, y: 0 });
+      gsap.set(body, { opacity: 1, y: 0 });
+      gsap.set(cta, { opacity: 1, y: 0 });
+      return;
+    }
     const eyebrow = container.querySelectorAll<HTMLElement>('.hero-eyebrow');
     const title = container.querySelectorAll<HTMLElement>('.hero-title');
     const body = container.querySelectorAll<HTMLElement>('.hero-body');
@@ -38,6 +54,14 @@ export class GsapAnimationService {
 
   /** Cards / filas que aparecen al hacer scroll dentro del contenedor de la página. */
   animateCards(container: HTMLElement, scroller: HTMLElement): void {
+    if (this.isReduced()) {
+      const selectors = ['.area-card', '.service-row', '.destino-card'];
+      selectors.forEach((selector) => {
+        const items = gsap.utils.toArray<HTMLElement>(container.querySelectorAll(selector));
+        gsap.set(items, { opacity: 1, y: 0, x: 0 });
+      });
+      return;
+    }
     const selectors = ['.area-card', '.service-row', '.destino-card'];
 
     selectors.forEach((selector) => {
@@ -78,6 +102,11 @@ export class GsapAnimationService {
       return;
     }
 
+    if (this.isReduced()) {
+      onComplete();
+      return;
+    }
+
     gsap.killTweensOf(panels);
     gsap.set(panels, { display: 'block' });
     gsap.to(panels, {
@@ -97,6 +126,11 @@ export class GsapAnimationService {
       return;
     }
 
+    if (this.isReduced()) {
+      gsap.set(panels, { display: 'none', width: '0%' });
+      return;
+    }
+
     gsap.killTweensOf(panels);
     gsap.to(panels, {
       width: '0%',
@@ -105,11 +139,17 @@ export class GsapAnimationService {
       stagger: 0.08,
       delay: 0.1,
       overwrite: true,
+      onComplete: () => gsap.set(panels, { display: 'none' }),
     });
   }
 
   /** Navega con la cortina: cierra, cambia de ruta y abre. */
   navigateWithTransition(navigate: () => void): void {
+    if (this.isReduced()) {
+      navigate();
+      this.transitionIn();
+      return;
+    }
     this.transitionOut(() => {
       navigate();
       window.setTimeout(() => this.transitionIn(), 140);

@@ -25,9 +25,16 @@ section {
 }
 .destino-card.built .destino-overlay { opacity:1; }
 .destino-name { font-size:1.3rem; font-weight:700; }
-.destino-sub { font-size:.78rem; color:rgba(255,255,255,.45); margin-top:.2rem; }
+.destino-sub { font-size:.78rem; color:rgba(255,255,255,.6); margin-top:.2rem; }
 .destino-pill {
   position:absolute; top:1rem; right:1rem; padding:.3rem .8rem;
-  background:rgba(244,99,30,.85); font-size:.7rem;
+  background:rgba(244,99,30,.95); color:#111; font-size:.7rem;
   font-weight:600; letter-spacing:.08em;
+}
+
+
+@media (max-width: 768px) {
+  section { padding: 5rem 1.25rem 4rem; }
+  .destinos-grid { grid-template-columns: 1fr; }
+  .destino-name { font-size: 1.1rem; }
 }

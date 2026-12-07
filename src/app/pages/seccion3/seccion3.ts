@@ -2,6 +2,7 @@ import { AfterViewInit, Component, ElementRef, OnDestroy, QueryList, ViewChild, 
 import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import { SwarmService } from '../../shared/swarm/swarm.service';
+import { MotionPreferenceService } from '../../shared/motion/motion-preference.service';
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -32,7 +33,7 @@ export class Seccion3 implements AfterViewInit, OnDestroy {
     { name: 'Puerto Plata', sub: 'Teleférico · Playa Dorada', pill: 'Aventura', img: 'https://images.unsplash.com/photo-1517760444937-f6397edcbbcd?w=800&q=80' },
   ];
 
-  constructor(private swarm: SwarmService) {}
+  constructor(private swarm: SwarmService, private motion: MotionPreferenceService) {}
 
   ngAfterViewInit(): void {
     const sec = document.getElementById('sec3');
@@ -68,7 +69,11 @@ export class Seccion3 implements AfterViewInit, OnDestroy {
               const r = card.nativeElement.getBoundingClientRect();
               this.swarm.showSelBox(r.left, r.top, r.width, r.height, 0.3);
               setTimeout(() => {
-                gsap.to(card.nativeElement, { opacity: 1, duration: 0.5, ease: 'power3.out' });
+                if (this.motion.reduced()) {
+                  gsap.set(card.nativeElement, { opacity: 1 });
+                } else {
+                  gsap.to(card.nativeElement, { opacity: 1, duration: 0.5, ease: 'power3.out' });
+                }
                 card.nativeElement.classList.add('built');
                 this.swarm.hideSelBox(0.1);
                 this.swarm.disperseCursors(cw, 0.2);

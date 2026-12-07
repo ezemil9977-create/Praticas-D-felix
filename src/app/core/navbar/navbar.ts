@@ -10,6 +10,7 @@ import { NavigationEnd, Router } from '@angular/router';
 import { Subscription, filter } from 'rxjs';
 import gsap from 'gsap';
 import { GsapAnimationService } from '../../shared/animations/gsap-animation.service';
+import { MotionPreferenceService } from '../../shared/motion/motion-preference.service';
 
 interface NavLink {
   num: string;
@@ -43,7 +44,8 @@ export class Navbar implements OnInit, AfterViewInit, OnDestroy {
 
   constructor(
     private readonly router: Router,
-    private readonly animations: GsapAnimationService
+    private readonly animations: GsapAnimationService,
+    private readonly motion: MotionPreferenceService
   ) {}
 
   ngOnInit(): void {
@@ -57,6 +59,10 @@ export class Navbar implements OnInit, AfterViewInit, OnDestroy {
   }
 
   ngAfterViewInit(): void {
+    if (this.motion.reduced()) {
+      gsap.set(this.navRef.nativeElement, { y: 0, opacity: 1 });
+      return;
+    }
     gsap.fromTo(
       this.navRef.nativeElement,
       { y: -80, opacity: 0 },

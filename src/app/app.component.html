@@ -1,3 +1,4 @@
+<a class="skip-link" href="#app-main">Saltar al contenido principal</a>
 <div id="user-cursor"></div>
 <div id="user-ring"></div>
 <div class="grid-deco"></div>
@@ -6,17 +7,20 @@
 <nav #mainNav id="main-nav" [class.visible]="navVisible">
   <div class="nav-logo">PD<span>.</span>Félix</div>
   <ul class="nav-links">
-    <li><a routerLink="/seccion1" routerLinkActive="active">Liceo Sancha</a></li>
-    <li><a routerLink="/seccion2" routerLinkActive="active">TecnoDigital</a></li>
-    <li><a routerLink="/seccion3" routerLinkActive="active">Explora RD</a></li>
+    <li><a routerLink="/seccion1" routerLinkActive="active" (click)="navigateTo($event, '/seccion1')">Liceo Sancha</a></li>
+    <li><a routerLink="/seccion2" routerLinkActive="active" (click)="navigateTo($event, '/seccion2')">TecnoDigital</a></li>
+    <li><a routerLink="/seccion3" routerLinkActive="active" (click)="navigateTo($event, '/seccion3')">Explora RD</a></li>
   </ul>
 </nav>
 
-<div class="page-dots">
-  <div class="pdot"
-       *ngFor="let s of [1,2,3]; let i = index"
-       [class.active]="activeSection === i"
-       (click)="goTo(i)"></div>
+<div class="page-dots" role="navigation" aria-label="Secciones">
+  <button class="pdot"
+          *ngFor="let s of [1,2,3]; let i = index"
+          type="button"
+          [class.active]="activeSection === i"
+          [attr.aria-current]="activeSection === i ? 'true' : null"
+          [attr.aria-label]="'Ir a sección ' + (i + 1)"
+          (click)="goTo(i)"></button>
 </div>
 
 <div class="scroll-indicator" [class.visible]="showScrollHint">
@@ -24,4 +28,10 @@
   <div class="scroll-line"></div>
 </div>
 
-<router-outlet></router-outlet>
+<div class="t-panel t-panel--1"></div>
+<div class="t-panel t-panel--2"></div>
+<div class="t-panel t-panel--3"></div>
+
+<main id="app-main" tabindex="-1">
+  <router-outlet></router-outlet>
+</main>

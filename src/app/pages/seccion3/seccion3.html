@@ -10,7 +10,7 @@
   <div class="destinos-grid">
     <div #destinoCard *ngFor="let d of destinos; let i=index"
          class="destino-card">
-      <img [src]="d.img" [alt]="d.name" class="destino-img" loading="lazy">
+      <img [src]="d.img" [alt]="d.name" class="destino-img" width="800" height="600" loading="lazy" decoding="async">
       <div class="destino-overlay">
         <div class="destino-name">{{d.name}}</div>
         <div class="destino-sub">{{d.sub}}</div>

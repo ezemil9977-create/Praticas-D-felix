@@ -8,7 +8,7 @@ section {
   font-size:.7rem; letter-spacing:.35em; color:rgba(255,255,255,0);
   margin-bottom:1rem; transition:color .4s;
 }
-.section-label.built { color:rgba(255,255,255,.3); }
+.section-label.built { color:rgba(255,255,255,.5); }
 .section-title {
   font-family:'Playfair Display',serif;
   font-size:clamp(2.2rem,5vw,4.5rem); line-height:1.1;
@@ -29,12 +29,19 @@ section {
 .service-row:hover::after { width:100%; }
 .service-num {
   font-family:'Playfair Display',serif; font-size:.95rem;
-  color:rgba(255,255,255,.2); min-width:3rem; padding-top:.15rem;
+  color:rgba(255,255,255,.5); min-width:3rem; padding-top:.15rem;
 }
 .service-name { font-size:1.2rem; font-weight:600; margin-bottom:.4rem; }
-.service-desc { font-size:.85rem; color:rgba(255,255,255,.45); line-height:1.65; max-width:52ch; }
+.service-desc { font-size:.85rem; color:rgba(255,255,255,.6); line-height:1.65; max-width:52ch; }
 .service-tag {
   margin-left:auto; padding:.35rem .9rem;
   border:1px solid rgba(82,183,136,.35); font-size:.72rem;
   color:#52b788; white-space:nowrap; align-self:flex-start; border-radius:1px;
+}
+
+
+@media (max-width: 768px) {
+  section { padding: 5rem 1.25rem 4rem; }
+  .service-row { flex-direction: column; gap: 0.75rem; }
+  .service-tag { margin-left: 0; }
 }

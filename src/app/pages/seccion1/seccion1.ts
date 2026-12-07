@@ -2,6 +2,7 @@ import { AfterViewInit, Component, ElementRef, OnDestroy, QueryList, ViewChild, 
 import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import { SwarmService } from '../../shared/swarm/swarm.service';
+import { MotionPreferenceService } from '../../shared/motion/motion-preference.service';
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -34,7 +35,7 @@ export class Seccion1 implements AfterViewInit, OnDestroy {
     { name: 'Salud', desc: 'Auxiliar de enfermería, primeros auxilios y promoción de la salud.' },
   ];
 
-  constructor(private swarm: SwarmService) {}
+  constructor(private swarm: SwarmService, private motion: MotionPreferenceService) {}
 
   ngAfterViewInit(): void {
     const sec = document.getElementById('sec1');
@@ -92,7 +93,11 @@ export class Seccion1 implements AfterViewInit, OnDestroy {
           const r = cardRef.nativeElement.getBoundingClientRect();
           this.swarm.showSelBox(r.left, r.top, r.width, r.height, 0.25);
           setTimeout(() => {
-            gsap.to(cardRef.nativeElement, { opacity: 1, y: 0, duration: 0.5, ease: 'power3.out' });
+            if (this.motion.reduced()) {
+              gsap.set(cardRef.nativeElement, { opacity: 1, y: 0 });
+            } else {
+              gsap.to(cardRef.nativeElement, { opacity: 1, y: 0, duration: 0.5, ease: 'power3.out' });
+            }
             this.swarm.hideSelBox(0.1);
             this.swarm.disperseCursors(cw, 0.2);
           }, 300);

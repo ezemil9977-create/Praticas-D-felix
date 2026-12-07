@@ -15,8 +15,8 @@
     y el desarrollo integral de sus estudiantes desde el
     corazón de la comunidad.
   </p>
-  <a #heroCta class="hero-cta">Explorar áreas →</a>
-  <div #areasGrid class="areas-grid">
+  <a #heroCta class="hero-cta" href="#areas">Explorar áreas →</a>
+  <div #areasGrid id="areas" class="areas-grid" tabindex="-1">
     <div #areaCard *ngFor="let area of areas; let i=index"
          class="area-card">
       <div class="area-num">0{{i+1}}</div>

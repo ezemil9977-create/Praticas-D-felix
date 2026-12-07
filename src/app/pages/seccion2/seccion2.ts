@@ -2,6 +2,7 @@ import { AfterViewInit, Component, ElementRef, OnDestroy, QueryList, ViewChild, 
 import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import { SwarmService } from '../../shared/swarm/swarm.service';
+import { MotionPreferenceService } from '../../shared/motion/motion-preference.service';
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -32,7 +33,7 @@ export class Seccion2 implements AfterViewInit, OnDestroy {
     { num: '04', name: 'Soporte Técnico Remoto', desc: 'Asistencia en tiempo real. Mantenimiento preventivo y backup automatizado en la nube.', tag: 'Disponible' },
   ];
 
-  constructor(private swarm: SwarmService) {}
+  constructor(private swarm: SwarmService, private motion: MotionPreferenceService) {}
 
   ngAfterViewInit(): void {
     const sec = document.getElementById('sec2');
@@ -68,7 +69,11 @@ export class Seccion2 implements AfterViewInit, OnDestroy {
               const r = row.nativeElement.getBoundingClientRect();
               this.swarm.showSelBox(r.left, r.top, r.width, r.height, 0.3);
               setTimeout(() => {
-                gsap.to(row.nativeElement, { opacity: 1, x: 0, duration: 0.5, ease: 'power3.out' });
+                if (this.motion.reduced()) {
+                  gsap.set(row.nativeElement, { opacity: 1, x: 0 });
+                } else {
+                  gsap.to(row.nativeElement, { opacity: 1, x: 0, duration: 0.5, ease: 'power3.out' });
+                }
                 row.nativeElement.classList.add('built');
                 this.swarm.hideSelBox(0.1);
                 this.swarm.disperseCursors(sw, 0.2);

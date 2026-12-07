@@ -11,6 +11,7 @@ import {
 } from '@angular/core';
 import gsap from 'gsap';
 import { MotionPathPlugin } from 'gsap/MotionPathPlugin';
+import { MotionPreferenceService } from '../../shared/motion/motion-preference.service';
 
 const COLORS = [
   '#4fc3f7',
@@ -54,10 +55,17 @@ export class SwarmIntroComponent implements AfterViewInit, OnDestroy {
 
   private finished = false;
 
-  constructor(private readonly cdr: ChangeDetectorRef) {}
+  constructor(private readonly cdr: ChangeDetectorRef, private readonly motion: MotionPreferenceService) {}
 
   ngAfterViewInit(): void {
     this.stage = this.stageRef.nativeElement;
+    const reduced = this.motion.reduced();
+    if (reduced) {
+      this.finished = true;
+      this.introComplete.emit();
+      this.cdr.detectChanges();
+      return;
+    }
     gsap.registerPlugin(MotionPathPlugin);
     void this.runIntro();
   }
