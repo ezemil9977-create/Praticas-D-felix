@@ -13,8 +13,8 @@ describe('SwarmService', () => {
 
     service.initCursors(layer);
 
-    expect(layer.querySelectorAll('.sc').length).toBe(22);
-    expect(service['cursors'].length).toBe(22);
+    expect(layer.querySelectorAll('.sc').length).toBe(28);
+    expect(service['cursors'].length).toBe(28);
   });
 
   it('returns free cursors up to the requested count', () => {
@@ -24,7 +24,7 @@ describe('SwarmService', () => {
     service.initCursors(layer);
 
     expect(service.getFreeCursors(5).length).toBe(5);
-    expect(service.getFreeCursors(100).length).toBe(22);
+    expect(service.getFreeCursors(100).length).toBe(28);
   });
 });
 
@@ -46,8 +46,8 @@ describe('SwarmService stabilization (FASE 4.2)', () => {
     document.body.appendChild(layer);
     service.initCursors(layer);
     service.initCursors(layer);
-    expect(layer.querySelectorAll('.sc').length).toBe(22);
-    expect(service['cursors'].length).toBe(22);
+    expect(layer.querySelectorAll('.sc').length).toBe(28);
+    expect(service['cursors'].length).toBe(28);
     expect(service['driftTimers'].length).toBeLessThanOrEqual(2);
   });
 
@@ -158,7 +158,7 @@ describe('SwarmService reduced motion (FASE 5.1)', () => {
     const layer = document.createElement('div');
     document.body.appendChild(layer);
     service.initCursors(layer);
-    expect(layer.querySelectorAll('.sc').length).toBe(22);
+    expect(layer.querySelectorAll('.sc').length).toBe(28);
     expect(service['driftTimers'].length).toBe(0);
     service.destroy();
     (window as any).matchMedia = original;

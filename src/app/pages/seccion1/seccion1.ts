@@ -26,6 +26,8 @@ export class Seccion1 implements AfterViewInit, OnDestroy {
   @ViewChild('heroBody') heroBody!: ElementRef<HTMLElement>;
   @ViewChild('heroCta') heroCta!: ElementRef<HTMLElement>;
   @ViewChildren('areaCard') areaCards!: QueryList<ElementRef<HTMLElement>>;
+  @ViewChild('videoCard') videoCard?: ElementRef<HTMLElement>;
+  @ViewChild('mapContainer') mapContainer?: ElementRef<HTMLElement>;
 
   built = false;
 
@@ -92,6 +94,23 @@ export class Seccion1 implements AfterViewInit, OnDestroy {
       if (sec.getBoundingClientRect().top < window.innerHeight * 0.7) {
         setTimeout(() => this.buildSection(), 0);
       }
+    }
+
+    if (this.videoCard) {
+      ScrollTrigger.create({
+        trigger: this.videoCard.nativeElement,
+        start: 'top 85%',
+        once: true,
+        onEnter: () => this.swarm.buildElement(this.videoCard!.nativeElement, 'media', '#2196f3'),
+      });
+    }
+    if (this.mapContainer) {
+      ScrollTrigger.create({
+        trigger: this.mapContainer.nativeElement,
+        start: 'top 85%',
+        once: true,
+        onEnter: () => this.swarm.buildElement(this.mapContainer!.nativeElement, 'map', '#2196f3'),
+      });
     }
 
     // En movimiento reducido las tarjetas deben verse desde el inicio.

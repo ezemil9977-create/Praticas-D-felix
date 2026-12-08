@@ -15,11 +15,14 @@ interface CursorItem {
   el: HTMLDivElement;
   busy: boolean;
   animToken: number;
+  role?: 'explorer' | 'builder' | 'painter' | 'free';
+  color?: string;
 }
 
 @Injectable({ providedIn: 'root' })
 export class SwarmService {
   private cursors: CursorItem[] = [];
+  private layer: HTMLElement | null = null;
   private selBox: HTMLDivElement | null = null;
   private driftTimers: any[] = [];
   private typewriteTimers = new Set<any>();
@@ -27,7 +30,7 @@ export class SwarmService {
   private animSeq = 0;
   private ambientStarted = false;
   private visibilityHandler: (() => void) | null = null;
-  readonly TOTAL = 22;
+  readonly TOTAL = 28;
   readonly COLORS = [
     '#4fc3f7', '#81d4fa', '#80cbc4', '#4db6ac', '#ce93d8',
     '#f48fb1', '#ffcc02', '#a5d6a7', '#fff176', '#ff8a65',
@@ -44,6 +47,7 @@ export class SwarmService {
     // Idempotente: limpia cualquier estado previo antes de recrear cursores.
     this.destroy();
     this.destroyed = false;
+    this.layer = layer;
 
     this.cursors = [];
     for (let i = 0; i < this.TOTAL; i++) {
@@ -61,7 +65,7 @@ export class SwarmService {
         opacity: 0,
         scale: 0.4 + random() * 0.5,
       });
-      const item: CursorItem = { el, busy: false, animToken: 0 };
+      const item: CursorItem = { el, busy: false, animToken: 0, color, role: 'free' };
       this.cursors.push(item);
       layer.appendChild(el);
     }
@@ -283,6 +287,7 @@ export class SwarmService {
       try { c.el.remove(); } catch (e) { /* noop */ }
     });
     this.cursors = [];
+    this.layer = null;
 
     if (this.selBox) {
       gsap.killTweensOf(this.selBox);
@@ -394,5 +399,152 @@ export class SwarmService {
       });
     };
     typeNext();
+  }
+
+  // ---------------------------------------------------------------- 5-phase build API
+
+  buildElement(
+    targetEl: HTMLElement,
+    type: 'title' | 'card' | 'media' | 'map',
+    accentColor: string,
+    onComplete?: () => void
+  ): void {
+    if (!this.layer) {
+      onComplete?.();
+      return;
+    }
+    const rect = targetEl.getBoundingClientRect();
+    const layer = this.layer;
+
+    // Phase 1 — recognition: grid + 2 explorers crossing
+    const gridPoints: HTMLElement[] = [];
+    const cols = Math.max(1, Math.floor(rect.width / 20));
+    const rows = Math.max(1, Math.floor(rect.height / 20));
+    for (let r = 0; r <= rows; r++) {
+      for (let c = 0; c <= cols; c++) {
+        const p = document.createElement('div');
+        p.style.cssText =
+          'position:fixed;left:' + (rect.left + c * 20) + 'px;top:' + (rect.top + r * 20) +
+          'px;width:2px;height:2px;border-radius:50%;background:rgba(100,160,255,0.07);opacity:0;pointer-events:none;z-index:8300;';
+        layer.appendChild(p);
+        gridPoints.push(p);
+        gsap.to(p, { opacity: 1, duration: 0.15, delay: (r * cols + c) * 0.01 });
+      }
+    }
+
+    const explorers = this.getFreeCursors(2);
+    explorers.forEach((c) => { c.role = 'explorer'; });
+    const e1 = explorers[0];
+    const e2 = explorers[1];
+    const cx = rect.left + rect.width / 2;
+    const cy = rect.top + rect.height / 2;
+    if (e1) {
+      gsap.set(e1.el, { x: rect.left - 50, y: cy, opacity: 0.9 });
+      gsap.to(e1.el, { x: cx, y: cy, duration: 0.25, ease: 'power2.inOut' });
+      gsap.to(e1.el, { x: rect.right + 50, y: cy, duration: 0.25, ease: 'power2.inOut', delay: 0.25 });
+    }
+    if (e2) {
+      gsap.set(e2.el, { x: cx, y: rect.top - 50, opacity: 0.9 });
+      gsap.to(e2.el, { x: cx, y: cy, duration: 0.25, ease: 'power2.inOut', delay: 0.05 });
+      gsap.to(e2.el, { x: cx, y: rect.bottom + 50, duration: 0.25, ease: 'power2.inOut', delay: 0.3 });
+    }
+
+    // Phase 2 — measurement after 600ms
+    setTimeout(() => {
+      if (this.destroyed) return;
+      const lineH = document.createElement('div');
+      lineH.style.cssText = 'position:fixed;top:' + rect.top + 'px;left:' + rect.left + 'px;height:1px;width:0;background:rgba(100,160,255,0.6);z-index:8400;pointer-events:none;';
+      layer.appendChild(lineH);
+      const lineV = document.createElement('div');
+      lineV.style.cssText = 'position:fixed;left:' + rect.left + 'px;top:' + rect.top + 'px;width:1px;height:0;background:rgba(100,160,255,0.6);z-index:8400;pointer-events:none;';
+      layer.appendChild(lineV);
+
+      const m1 = this.getFreeCursors(1)[0];
+      const m2 = this.getFreeCursors(1)[0];
+      if (m1) { m1.role = 'builder'; gsap.set(m1.el, { x: rect.left, y: rect.top, opacity: 0.9 }); gsap.to(m1.el, { x: rect.right, duration: 0.4, ease: 'power1.inOut' }); }
+      if (m2) { m2.role = 'builder'; gsap.set(m2.el, { x: rect.left, y: rect.top, opacity: 0.9 }); gsap.to(m2.el, { y: rect.bottom, duration: 0.4, ease: 'power1.inOut', delay: 0.1 }); }
+      gsap.to(lineH, { width: rect.width, duration: 0.4, ease: 'power1.inOut' });
+      gsap.to(lineV, { height: rect.height, duration: 0.4, ease: 'power1.inOut', delay: 0.1 });
+
+      // fade measure lines + grid after phase
+      setTimeout(() => {
+        gsap.to(lineH, { opacity: 0, duration: 0.3, onComplete: () => lineH.remove() });
+        gsap.to(lineV, { opacity: 0, duration: 0.3, onComplete: () => lineV.remove() });
+        gridPoints.forEach((p) => gsap.to(p, { opacity: 0, duration: 0.3, onComplete: () => p.remove() }));
+      }, 450);
+    }, 600);
+
+    // Phase 3 — selection box after 1100ms
+    setTimeout(() => {
+      if (this.destroyed) return;
+      const box = document.createElement('div');
+      box.style.cssText = 'position:fixed;left:' + rect.left + 'px;top:' + rect.top + 'px;width:0;height:0;border:1.5px dashed rgba(100,160,255,0.8);z-index:8500;pointer-events:none;';
+      layer.appendChild(box);
+      this.selBox = box;
+      gsap.to(box, { width: rect.width, height: rect.height, duration: 0.35, ease: 'power2.out' });
+
+      const corners = this.getFreeCursors(4);
+      corners.forEach((c) => { c.role = 'builder'; });
+      const positions = [
+        { x: rect.left, y: rect.top },
+        { x: rect.right, y: rect.top },
+        { x: rect.left, y: rect.bottom },
+        { x: rect.right, y: rect.bottom },
+      ];
+      corners.forEach((c, i) => {
+        gsap.set(c.el, { x: positions[i].x, y: positions[i].y, opacity: 0.9 });
+        gsap.fromTo(c.el, { scale: 0.5 }, { scale: 1, duration: 0.3, delay: i * 0.05 });
+      });
+    }, 1100);
+
+    // Phase 4 — construction after 1600ms
+    setTimeout(() => {
+      if (this.destroyed) return;
+      const onPhaseComplete = (): void => {
+        // Phase 5 — verification
+        const cTop = this.getFreeCursors(1)[0];
+        const cBot = this.getFreeCursors(1)[0];
+        if (cTop) { cTop.role = 'builder'; gsap.set(cTop.el, { x: rect.left, y: rect.top, opacity: 0.9 }); gsap.to(cTop.el, { x: rect.right, duration: 0.4, ease: 'power1.inOut' }); }
+        if (cBot) { cBot.role = 'builder'; gsap.set(cBot.el, { x: rect.left, y: rect.bottom, opacity: 0.9 }); gsap.to(cBot.el, { x: rect.right, duration: 0.4, ease: 'power1.inOut' }); }
+        setTimeout(() => {
+          if (this.selBox) {
+            const b = this.selBox;
+            gsap.to(b, { opacity: 0, duration: 0.3, onComplete: () => { b.remove(); this.selBox = null; } });
+          }
+          explorers.forEach((c) => { c.busy = false; c.role = 'free'; });
+          onComplete?.();
+        }, 450);
+      };
+
+      if (type === 'title') this.buildPixelTitle(targetEl, accentColor, onPhaseComplete);
+      else if (type === 'card') this.buildCard(targetEl, accentColor, onPhaseComplete);
+      else if (type === 'media') this.buildMedia(targetEl, accentColor, onPhaseComplete);
+      else if (type === 'map') this.buildMap(targetEl, accentColor, onPhaseComplete);
+      else onPhaseComplete();
+    }, 1600);
+  }
+
+  buildPixelTitle(el: HTMLElement, accentColor: string, onComplete?: () => void): void {
+    if (this.isReduced()) { onComplete?.(); return; }
+    gsap.set(el, { opacity: 0 });
+    setTimeout(() => { gsap.set(el, { opacity: 1 }); onComplete?.(); }, 300);
+  }
+
+  buildCard(el: HTMLElement, accentColor: string, onComplete?: () => void): void {
+    if (this.isReduced()) { gsap.set(el, { opacity: 1 }); onComplete?.(); return; }
+    gsap.set(el, { opacity: 0 });
+    setTimeout(() => { gsap.set(el, { opacity: 1 }); onComplete?.(); }, 400);
+  }
+
+  buildMedia(el: HTMLElement, accentColor: string, onComplete?: () => void): void {
+    if (this.isReduced()) { gsap.set(el, { opacity: 1 }); onComplete?.(); return; }
+    gsap.set(el, { opacity: 0 });
+    setTimeout(() => { gsap.set(el, { opacity: 1 }); onComplete?.(); }, 300);
+  }
+
+  buildMap(el: HTMLElement, accentColor: string, onComplete?: () => void): void {
+    if (this.isReduced()) { gsap.set(el, { opacity: 1 }); onComplete?.(); return; }
+    gsap.set(el, { opacity: 0 });
+    setTimeout(() => { gsap.set(el, { opacity: 1 }); onComplete?.(); }, 400);
   }
 }
