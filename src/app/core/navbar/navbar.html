@@ -1,18 +1,20 @@
 <header class="navbar" #nav>
-  <a class="logo" routerLink="/seccion1" (click)="go($event, '/seccion1')" aria-label="Praticas D. Félix — inicio">
+  <a class="logo" href="/seccion1" (click)="go($event, '/seccion1')" aria-label="Prácticas D. Félix — inicio">
     PD<span class="logo-dot">.</span>Félix
   </a>
 
-  <nav class="nav-links">
+  <nav class="nav-links" aria-label="Secciones del sitio">
     <a
       *ngFor="let link of links"
       class="nav-link"
-      [routerLink]="link.path"
-      routerLinkActive="active"
+      [href]="link.path"
+      [class.active]="activePath() === link.path"
+      [attr.aria-current]="activePath() === link.path ? 'page' : null"
       (click)="go($event, link.path)"
     >
-      <span class="nav-num">{{ link.num }}</span>
-      {{ link.label }}
+      <span class="nav-num" aria-hidden="true">{{ link.num }}</span>
+      <span class="nav-label nav-label--full">{{ link.label }}</span>
+      <span class="nav-label nav-label--short">{{ link.shortLabel }}</span>
     </a>
   </nav>
 </header>

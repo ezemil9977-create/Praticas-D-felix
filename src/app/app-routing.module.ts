@@ -6,9 +6,24 @@ import { Seccion3Component } from './pages/seccion3/seccion3.component';
 
 const routes: Routes = [
   { path: '', redirectTo: 'seccion1', pathMatch: 'full' },
-  { path: 'seccion1', component: Seccion1Component, data: { page: 1 } },
-  { path: 'seccion2', component: Seccion2Component, data: { page: 2 } },
-  { path: 'seccion3', component: Seccion3Component, data: { page: 3 } },
+  {
+    path: 'seccion1',
+    component: Seccion1Component,
+    data: { page: 1 },
+    title: 'Politécnico Cardenal Sancha Fe y Alegría — Prácticas D. Félix',
+  },
+  {
+    path: 'seccion2',
+    component: Seccion2Component,
+    data: { page: 2 },
+    title: 'TecnoDigital · Tienda tecnológica — Prácticas D. Félix',
+  },
+  {
+    path: 'seccion3',
+    component: Seccion3Component,
+    data: { page: 3 },
+    title: 'Explora República Dominicana · Agencia de viajes — Prácticas D. Félix',
+  },
   { path: '**', redirectTo: 'seccion1' }
 ];
 

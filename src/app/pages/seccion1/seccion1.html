@@ -5,10 +5,11 @@
   <h1 #heroTitle class="hero-title">
     <span class="word">Liceo</span>
     <span class="word">Técnico</span><br>
-    <span class="word">Profesional</span>
-    <span class="word"><em>Cardenal</em></span><br>
+    <span class="word">Profesional</span><br>
+    <span class="word"><em>Cardenal</em></span>
     <span class="word"><em>Sancha</em></span>
   </h1>
+  <div class="hero-subtitle">Fe y Alegría</div>
   <p #heroBody class="hero-body">
     Formando los profesionales técnicos del mañana.
     Una institución comprometida con la excelencia académica
@@ -17,12 +18,21 @@
   </p>
   <a #heroCta class="hero-cta" href="#areas">Explorar áreas →</a>
   <div #areasGrid id="areas" class="areas-grid" tabindex="-1">
-    <div #areaCard *ngFor="let area of areas; let i=index"
-         class="area-card">
-      <div class="area-num">0{{i+1}}</div>
-      <div class="area-name">{{area.name}}</div>
-      <div class="area-desc">{{area.desc}}</div>
+    <article #areaCard *ngFor="let area of areas; let i=index"
+             class="area-card">
+      <div class="area-media">
+        <img [src]="area.img"
+             [alt]="area.alt"
+             [style.object-position]="area.position"
+             width="800" height="600"
+             loading="lazy" decoding="async">
+        <span class="area-num" aria-hidden="true">0{{i+1}}</span>
+      </div>
+      <div class="area-body">
+        <h2 class="area-name">{{area.name}}</h2>
+        <p class="area-desc">{{area.desc}}</p>
+      </div>
       <div class="area-bar"></div>
-    </div>
+    </article>
   </div>
 </section>

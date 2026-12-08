@@ -5,6 +5,7 @@ import {
   OnDestroy,
   OnInit,
   ViewChild,
+  signal,
 } from '@angular/core';
 import { NavigationEnd, Router } from '@angular/router';
 import { Subscription, filter } from 'rxjs';
@@ -15,6 +16,7 @@ import { MotionPreferenceService } from '../../shared/motion/motion-preference.s
 interface NavLink {
   num: string;
   label: string;
+  shortLabel: string;
   path: string;
   accent: string;
 }
@@ -35,12 +37,34 @@ export class Navbar implements OnInit, AfterViewInit, OnDestroy {
   @ViewChild('nav') navRef!: ElementRef<HTMLElement>;
 
   readonly links: NavLink[] = [
-    { num: '01', label: 'Liceo', path: '/seccion1', accent: ACCENTS['seccion1'] },
-    { num: '02', label: 'TecnoDigital', path: '/seccion2', accent: ACCENTS['seccion2'] },
-    { num: '03', label: 'Explora RD', path: '/seccion3', accent: ACCENTS['seccion3'] },
+    {
+      num: '01',
+      label: 'Liceo Sancha',
+      shortLabel: 'Liceo',
+      path: '/seccion1',
+      accent: ACCENTS['seccion1'],
+    },
+    {
+      num: '02',
+      label: 'TecnoDigital',
+      shortLabel: 'Tecno',
+      path: '/seccion2',
+      accent: ACCENTS['seccion2'],
+    },
+    {
+      num: '03',
+      label: 'Explora RD',
+      shortLabel: 'Explora',
+      path: '/seccion3',
+      accent: ACCENTS['seccion3'],
+    },
   ];
 
+  /** Signal: la app es zoneless, así que el enlace activo debe notificar a la vista. */
+  readonly activePath = signal('/seccion1');
+
   private readonly subscription = new Subscription();
+  private navigating = false;
 
   constructor(
     private readonly router: Router,
@@ -49,13 +73,18 @@ export class Navbar implements OnInit, AfterViewInit, OnDestroy {
   ) {}
 
   ngOnInit(): void {
+    this.activePath.set(this.normalize(this.router.url));
+    this.applyAccent(this.router.url);
+
     this.subscription.add(
       this.router.events
         .pipe(filter((event) => event instanceof NavigationEnd))
-        .subscribe((event) => this.applyAccent((event as NavigationEnd).urlAfterRedirects))
+        .subscribe((event) => {
+          const url = (event as NavigationEnd).urlAfterRedirects;
+          this.activePath.set(this.normalize(url));
+          this.applyAccent(url);
+        })
     );
-
-    this.applyAccent(this.router.url);
   }
 
   ngAfterViewInit(): void {
@@ -74,14 +103,32 @@ export class Navbar implements OnInit, AfterViewInit, OnDestroy {
     this.subscription.unsubscribe();
   }
 
-  /** Navega cerrando la cortina de paneles. */
+  /** Navega cerrando la cortina de paneles. Un solo mecanismo para todos los enlaces. */
   go(event: Event, path: string): void {
-    if (this.router.url === path) {
+    const mouse = event as MouseEvent;
+
+    // Respeta abrir en pestaña nueva, descargas y clics secundarios.
+    if (mouse.metaKey || mouse.ctrlKey || mouse.shiftKey || mouse.altKey || mouse.button > 0) {
       return;
     }
 
     event.preventDefault();
-    this.animations.navigateWithTransition(() => this.router.navigate([path]));
+
+    if (this.navigating || this.normalize(this.router.url) === path) {
+      return;
+    }
+
+    this.navigating = true;
+    this.animations.navigateWithTransition(() => {
+      this.router.navigate([path]).finally(() => {
+        this.navigating = false;
+      });
+    });
+  }
+
+  private normalize(url: string): string {
+    const path = (url || '').split('?')[0].split('#')[0];
+    return path.startsWith('/') ? path : `/${path}`;
   }
 
   private applyAccent(url: string): void {

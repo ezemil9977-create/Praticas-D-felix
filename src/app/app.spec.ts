@@ -1,20 +1,16 @@
 import '../test-setup';
 
 import { TestBed } from '@angular/core/testing';
-import { Router } from '@angular/router';
 import { RouterModule } from '@angular/router';
 import { App } from './app';
+import { Navbar } from './core/navbar/navbar';
 
 describe('App', () => {
-  let router: Router;
-
   beforeEach(async () => {
     await TestBed.configureTestingModule({
       imports: [RouterModule.forRoot([])],
-      declarations: [App],
+      declarations: [App, Navbar],
     }).compileComponents();
-
-    router = TestBed.inject(Router);
   });
 
   it('should create the app', () => {
@@ -26,34 +22,32 @@ describe('App', () => {
   it('renders the navigation links for the three sections', () => {
     const fixture = TestBed.createComponent(App);
     fixture.detectChanges();
-    const links = fixture.nativeElement.querySelectorAll('.nav-links a');
+    const links = fixture.nativeElement.querySelectorAll('app-navbar .nav-link');
     expect(links.length).toBe(3);
-    expect(Array.from(links).map((a: any) => a.textContent.trim())).toEqual([
+    const labels = fixture.nativeElement.querySelectorAll('app-navbar .nav-label--full');
+    expect(Array.from(labels).map((a: any) => a.textContent.trim())).toEqual([
       'Liceo Sancha',
       'TecnoDigital',
       'Explora RD',
     ]);
   });
 
-  it('renders three section page dots', () => {
+  it('shows three accessible page dots', () => {
     const fixture = TestBed.createComponent(App);
     fixture.detectChanges();
-    expect(fixture.nativeElement.querySelectorAll('.pdot').length).toBe(3);
+    const dots = fixture.nativeElement.querySelectorAll('.page-dot') as NodeListOf<HTMLButtonElement>;
+    expect(dots.length).toBe(3);
+    expect(Array.from(dots).map((d) => d.getAttribute('aria-label'))).toEqual([
+      'Ir a la sección 1',
+      'Ir a la sección 2',
+      'Ir a la sección 3',
+    ]);
+    expect(dots[0].classList.contains('active')).toBe(true);
   });
 
   it('shows the scroll hint initially', () => {
     const fixture = TestBed.createComponent(App);
     fixture.detectChanges();
-    expect(fixture.componentInstance.showScrollHint).toBe(true);
-  });
-
-  it('navigates to the selected section route', () => {
-    const fixture = TestBed.createComponent(App);
-    const component = fixture.componentInstance;
-    const navigateSpy = vi.spyOn(router, 'navigate');
-
-    component.goTo(2);
-
-    expect(navigateSpy).toHaveBeenCalledWith(['/seccion3']);
+    expect(fixture.componentInstance.showScrollHint()).toBe(true);
   });
 });

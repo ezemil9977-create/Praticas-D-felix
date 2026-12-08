@@ -4,6 +4,16 @@ section {
   padding:8rem 5vw 6rem;
   background:radial-gradient(ellipse 70% 60% at 75% 40%,rgba(244,99,30,.07),transparent);
 }
+.section-label {
+  font-size:.7rem; letter-spacing:.35em; color:rgba(255,255,255,0);
+  margin-bottom:1rem; transition:color .4s;
+}
+.section-label.built { color:rgba(255,255,255,.5); }
+.section-title {
+  font-family:'Playfair Display',serif;
+  font-size:clamp(2.2rem,5vw,4.5rem); line-height:1.1;
+}
+.section-title em { font-style:italic; color:#f4631e; }
 .destinos-grid {
   display:grid; grid-template-columns:repeat(2,1fr);
   gap:1.5px; background:rgba(255,255,255,.05); margin-top:4rem;
@@ -37,4 +47,12 @@ section {
   section { padding: 5rem 1.25rem 4rem; }
   .destinos-grid { grid-template-columns: 1fr; }
   .destino-name { font-size: 1.1rem; }
+}
+
+/* Con movimiento reducido el contenido no puede depender de la animación. */
+@media (prefers-reduced-motion: reduce) {
+  .section-label { color: rgba(255,255,255,.5); }
+  .destino-card { opacity: 1; }
+  .destino-overlay { opacity: 1; }
+  .destino-img { transition: none; transform: none; }
 }

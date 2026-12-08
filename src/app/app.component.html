@@ -4,26 +4,21 @@
 <div class="grid-deco"></div>
 <div #cursorLayer id="cursor-layer"></div>
 
-<nav #mainNav id="main-nav" [class.visible]="navVisible">
-  <div class="nav-logo">PD<span>.</span>Félix</div>
-  <ul class="nav-links">
-    <li><a routerLink="/seccion1" routerLinkActive="active" (click)="navigateTo($event, '/seccion1')">Liceo Sancha</a></li>
-    <li><a routerLink="/seccion2" routerLinkActive="active" (click)="navigateTo($event, '/seccion2')">TecnoDigital</a></li>
-    <li><a routerLink="/seccion3" routerLinkActive="active" (click)="navigateTo($event, '/seccion3')">Explora RD</a></li>
-  </ul>
-</nav>
+<app-navbar></app-navbar>
 
-<div class="page-dots" role="navigation" aria-label="Secciones">
-  <button class="pdot"
-          *ngFor="let s of [1,2,3]; let i = index"
-          type="button"
-          [class.active]="activeSection === i"
-          [attr.aria-current]="activeSection === i ? 'true' : null"
-          [attr.aria-label]="'Ir a sección ' + (i + 1)"
-          (click)="goTo(i)"></button>
+<div class="page-dots" role="navigation" aria-label="Secciones del sitio">
+  <button
+    class="page-dot"
+    type="button"
+    *ngFor="let s of [1,2,3]; let i = index"
+    [class.active]="activeSection() === i"
+    [attr.aria-current]="activeSection() === i ? 'true' : null"
+    [attr.aria-label]="'Ir a la sección ' + s"
+    (click)="goTo(i)"
+  ></button>
 </div>
 
-<div class="scroll-indicator" [class.visible]="showScrollHint">
+<div class="scroll-indicator" [class.visible]="showScrollHint()">
   <span>scroll</span>
   <div class="scroll-line"></div>
 </div>

@@ -1,9 +1,8 @@
-import { AfterViewInit, Component, ElementRef, OnDestroy, ViewChild } from '@angular/core';
+import { AfterViewInit, Component, ElementRef, OnDestroy, ViewChild, signal } from '@angular/core';
 import { NavigationEnd, Router } from '@angular/router';
-import { filter, Subject, takeUntil } from 'rxjs';
+import { Subscription, filter } from 'rxjs';
 import gsap from 'gsap';
 import { SwarmService } from './shared/swarm/swarm.service';
-import { GsapAnimationService } from './shared/animations/gsap-animation.service';
 import { MotionPreferenceService } from './shared/motion/motion-preference.service';
 
 @Component({
@@ -13,25 +12,36 @@ import { MotionPreferenceService } from './shared/motion/motion-preference.servi
   templateUrl: './app.component.html',
 })
 export class App implements AfterViewInit, OnDestroy {
-  navVisible = false;
-  activeSection = 0;
-  showScrollHint = true;
+  /** Signal: la app es zoneless y un campo mutable no refresca la vista. */
+  readonly showScrollHint = signal(true);
+
+  /** Índice (0-2) de la sección activa para los indicadores laterales. */
+  readonly activeSection = signal(0);
 
   @ViewChild('cursorLayer') cursorLayer!: ElementRef<HTMLElement>;
-  @ViewChild('mainNav') mainNav!: ElementRef<HTMLElement>;
 
-  private destroy$ = new Subject<void>();
   private rafId = 0;
-  private navTimers: any[] = [];
   private onMove!: (e: MouseEvent) => void;
   private onScroll!: () => void;
+  private readonly subscription = new Subscription();
 
-  constructor(private swarm: SwarmService, private router: Router, private animations: GsapAnimationService, private motion: MotionPreferenceService) {}
+  constructor(
+    private swarm: SwarmService,
+    private motion: MotionPreferenceService,
+    private router: Router
+  ) {
+    this.syncSection(this.router.url);
+    this.subscription.add(
+      this.router.events
+        .pipe(filter((event) => event instanceof NavigationEnd))
+        .subscribe((event) => this.syncSection((event as NavigationEnd).urlAfterRedirects))
+    );
+  }
 
   ngAfterViewInit(): void {
     this.swarm.initCursors(this.cursorLayer.nativeElement);
 
-    // user cursor
+    // Cursor propio del sitio.
     let mx = window.innerWidth / 2;
     let my = window.innerHeight / 2;
     let rx = mx;
@@ -59,71 +69,31 @@ export class App implements AfterViewInit, OnDestroy {
       this.rafId = 0;
     }
 
-    // navbar build
-    if (this.motion.reduced()) {
-      this.navVisible = true;
-    } else {
-      const t1 = setTimeout(() => {
-        const workers = this.swarm.getFreeCursors(4);
-        this.swarm.sendToWork(workers, this.mainNav.nativeElement, 60);
-        const t2 = setTimeout(() => {
-          this.navVisible = true;
-        }, 400);
-        const t3 = setTimeout(() => {
-          this.swarm.disperseCursors(workers, 0);
-        }, 900);
-        this.navTimers.push(t2, t3);
-      }, 400);
-      this.navTimers.push(t1);
-    }
-
-    // scroll hint
+    // Pista de scroll: solo visible al inicio de cada sección.
     this.onScroll = () => {
-      this.showScrollHint = window.scrollY < 100;
+      this.showScrollHint.set(window.scrollY < 100);
     };
-    window.addEventListener('scroll', this.onScroll);
-
-    // router events
-    this.router.events
-      .pipe(filter((e) => e instanceof NavigationEnd), takeUntil(this.destroy$))
-      .subscribe((e) => {
-        const url = (e as NavigationEnd).urlAfterRedirects;
-        if (url.includes('seccion1')) {
-          this.activeSection = 0;
-          document.documentElement.style.setProperty('--accent', '#2196f3');
-        } else if (url.includes('seccion2')) {
-          this.activeSection = 1;
-          document.documentElement.style.setProperty('--accent', '#52b788');
-        } else if (url.includes('seccion3')) {
-          this.activeSection = 2;
-          document.documentElement.style.setProperty('--accent', '#f4631e');
-        }
-      });
-  }
-
-  goTo(i: number): void {
-    const routes = ['/seccion1', '/seccion2', '/seccion3'];
-    this.router.navigate([routes[i]]);
-  }
-
-  navigateTo(event: Event, path: string): void {
-    if (this.router.url === path) {
-      return;
-    }
-    event.preventDefault();
-    this.animations.navigateWithTransition(() => this.router.navigate([path]));
+    window.addEventListener('scroll', this.onScroll, { passive: true });
+    this.onScroll();
   }
 
   ngOnDestroy(): void {
-    this.destroy$.next();
-    this.destroy$.complete();
+    this.subscription.unsubscribe();
     document.removeEventListener('mousemove', this.onMove);
     window.removeEventListener('scroll', this.onScroll);
     cancelAnimationFrame(this.rafId);
-    this.navTimers.forEach((id) => {
-      try { clearTimeout(id); } catch (e) { /* noop */ }
-    });
-    this.navTimers = [];
     this.swarm.destroy();
+  }
+
+  goTo(index: number): void {
+    if (index === this.activeSection()) {
+      return;
+    }
+    void this.router.navigate([`/seccion${index + 1}`]);
+  }
+
+  private syncSection(url: string): void {
+    const match = (url || '').match(/seccion([123])/);
+    this.activeSection.set(match ? Number(match[1]) - 1 : 0);
   }
 }

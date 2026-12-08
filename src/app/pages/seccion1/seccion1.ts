@@ -9,6 +9,9 @@ gsap.registerPlugin(ScrollTrigger);
 interface Area {
   name: string;
   desc: string;
+  img: string;
+  alt: string;
+  position: string;
 }
 
 @Component({
@@ -27,12 +30,48 @@ export class Seccion1 implements AfterViewInit, OnDestroy {
   built = false;
 
   areas: Area[] = [
-    { name: 'Administración', desc: 'Gestión empresarial, contabilidad y procesos organizacionales modernos.' },
-    { name: 'Informática', desc: 'Desarrollo de software, redes y sistemas de información tecnológica.' },
-    { name: 'Electrónica', desc: 'Automatización, robótica y mantenimiento de equipos electrónicos.' },
-    { name: 'Construcción', desc: 'Diseño civil, lectura de planos y técnicas de edificación modernas.' },
-    { name: 'Hotelería', desc: 'Gestión turística, gastronomía y atención al cliente de excelencia.' },
-    { name: 'Salud', desc: 'Auxiliar de enfermería, primeros auxilios y promoción de la salud.' },
+    {
+      name: 'Informática',
+      desc: 'Desarrollo de software, redes y manejo de sistemas informáticos.',
+      img: '/media/areas/informatica.jpg',
+      alt: 'Estudiantes trabajando con computadoras en una sala de informática',
+      position: 'center 45%',
+    },
+    {
+      name: 'Enfermería',
+      desc: 'Cuidados básicos de enfermería, primeros auxilios y promoción de la salud.',
+      img: '/media/areas/enfermeria.jpg',
+      alt: 'Estudiantes de enfermería durante una práctica de atención al paciente',
+      position: 'center 40%',
+    },
+    {
+      name: 'Gestión',
+      desc: 'Organización administrativa, procesos empresariales y atención al cliente.',
+      img: '/media/areas/gestion.jpg',
+      alt: 'Personas trabajando en una reunión de gestión administrativa',
+      position: 'center 50%',
+    },
+    {
+      name: 'Mercadeo',
+      desc: 'Estrategias comerciales, comunicación y promoción de productos y servicios.',
+      img: '/media/areas/mercadeo.jpg',
+      alt: 'Equipo de mercadeo durante una reunión de trabajo con computadoras',
+      position: 'center 45%',
+    },
+    {
+      name: 'Muebles',
+      desc: 'Diseño, elaboración y acabado de mobiliario en el taller.',
+      img: '/media/areas/muebles.jpg',
+      alt: 'Carpintero trabajando la madera en un taller de muebles',
+      position: 'center 55%',
+    },
+    {
+      name: 'Moda',
+      desc: 'Diseño y confección de prendas, patronaje y manejo de máquinas de coser.',
+      img: '/media/areas/moda.jpg',
+      alt: 'Persona confeccionando una prenda con máquina de coser en un taller',
+      position: 'center 40%',
+    },
   ];
 
   constructor(private swarm: SwarmService, private motion: MotionPreferenceService) {}
@@ -45,6 +84,20 @@ export class Seccion1 implements AfterViewInit, OnDestroy {
         start: 'top 70%',
         once: true,
         onEnter: () => this.buildSection(),
+      });
+
+      // Si la sección ya está en pantalla (carga directa o vuelta desde otra
+      // ruta), ScrollTrigger puede no emitir onEnter y el hero quedaría oculto.
+      // Se aplaza para que App haya inicializado los cursores del enjambre.
+      if (sec.getBoundingClientRect().top < window.innerHeight * 0.7) {
+        setTimeout(() => this.buildSection(), 0);
+      }
+    }
+
+    // En movimiento reducido las tarjetas deben verse desde el inicio.
+    if (this.motion.reduced()) {
+      this.areaCards.forEach((card) => {
+        gsap.set(card.nativeElement, { opacity: 1, y: 0 });
       });
     }
   }
@@ -81,6 +134,10 @@ export class Seccion1 implements AfterViewInit, OnDestroy {
       });
     }, 500);
 
+    // Red de seguridad: si el typewrite se interrumpe (cursor ocupado), el
+    // titular quedaría invisible; se completa en cuanto deja de avanzar.
+    this.ensureHeroVisible();
+
     // PASO E — cards
     this.areaCards.forEach((cardRef) => {
       ScrollTrigger.create({
@@ -104,6 +161,36 @@ export class Seccion1 implements AfterViewInit, OnDestroy {
         },
       });
     });
+  }
+
+  /** Vigila el typewrite y lo completa si deja de avanzar. */
+  private ensureHeroVisible(): void {
+    const chars = Array.from(
+      this.heroTitle.nativeElement.querySelectorAll<HTMLElement>('.char')
+    );
+    const start = Date.now();
+    let lastVisible = -1;
+    let stalled = 0;
+
+    const tick = window.setInterval(() => {
+      const visible = chars.filter((ch) => getComputedStyle(ch).opacity !== '0').length;
+      stalled = visible === lastVisible ? stalled + 1 : 0;
+      lastVisible = visible;
+
+      const done = visible === chars.length && stalled > 0;
+      const aborted = Date.now() - start > 2000 && stalled >= 3;
+
+      if (!done && !aborted) {
+        return;
+      }
+
+      window.clearInterval(tick);
+      if (!done) {
+        chars.forEach((ch) => gsap.set(ch, { yPercent: 0, opacity: 1 }));
+      }
+      this.heroBody.nativeElement.classList.add('built');
+      this.heroCta.nativeElement.classList.add('built');
+    }, 400);
   }
 
   ngOnDestroy(): void {

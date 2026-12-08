@@ -27,24 +27,31 @@ export class Seccion3 implements AfterViewInit, OnDestroy {
   built = false;
 
   destinos: Destino[] = [
-    { name: 'Punta Cana', sub: 'Playa Bávaro · La Altagracia', pill: 'Popular', img: 'https://images.unsplash.com/photo-1584132967334-10e028bd69f7?w=800&q=80' },
-    { name: 'Samaná', sub: 'Los Haitises · El Limón', pill: 'Natural', img: 'https://images.unsplash.com/photo-1562832135-14a35d25edef?w=800&q=80' },
-    { name: 'Santo Domingo', sub: 'Zona Colonial · Malecón', pill: 'Cultural', img: 'https://images.unsplash.com/photo-1570197571499-166b36435e9f?w=800&q=80' },
-    { name: 'Puerto Plata', sub: 'Teleférico · Playa Dorada', pill: 'Aventura', img: 'https://images.unsplash.com/photo-1517760444937-f6397edcbbcd?w=800&q=80' },
+    { name: 'Punta Cana', sub: 'Playa Bávaro · La Altagracia', pill: 'Popular', img: 'media/destinos/puntacana.jpg' },
+    { name: 'Samaná', sub: 'Los Haitises · El Limón', pill: 'Natural', img: 'media/destinos/samana.jpg' },
+    { name: 'Santo Domingo', sub: 'Zona Colonial · Malecón', pill: 'Cultural', img: 'media/destinos/santodomingo.jpg' },
+    { name: 'Puerto Plata', sub: 'Teleférico · Playa Dorada', pill: 'Aventura', img: 'media/destinos/puertoplata.jpg' },
   ];
 
   constructor(private swarm: SwarmService, private motion: MotionPreferenceService) {}
 
   ngAfterViewInit(): void {
     const sec = document.getElementById('sec3');
-    if (sec) {
-      ScrollTrigger.create({
-        trigger: sec,
-        start: 'top 70%',
-        once: true,
-        onEnter: () => this.buildSection(),
-      });
+    if (!sec) return;
+
+    // Si la sección ya está en pantalla (ruta directa), el trigger nunca cruzaría
+    // su punto de entrada y el contenido quedaría oculto: se construye al instante.
+    if (sec.getBoundingClientRect().top < window.innerHeight * 0.7) {
+      this.buildSection();
+      return;
     }
+
+    ScrollTrigger.create({
+      trigger: sec,
+      start: 'top 70%',
+      once: true,
+      onEnter: () => this.buildSection(),
+    });
   }
 
   buildSection(): void {
@@ -57,31 +64,42 @@ export class Seccion3 implements AfterViewInit, OnDestroy {
     // PASO B — typewrite del título (delay 300ms)
     setTimeout(() => {
       this.swarm.typewriteElement(this.sectionTitle.nativeElement, 4, () => {
-        // PASO C — cada destino-card con ScrollTrigger
+        // PASO C — cada destino-card: trigger si está por debajo, reveal inmediato si ya se ve.
         this.destinoCards.forEach((card) => {
+          const el = card.nativeElement;
+          if (el.getBoundingClientRect().top < window.innerHeight * 0.88) {
+            this.revealCard(el);
+            return;
+          }
           ScrollTrigger.create({
-            trigger: card.nativeElement,
+            trigger: el,
             start: 'top 88%',
             once: true,
-            onEnter: () => {
-              const cw = this.swarm.getFreeCursors(2);
-              this.swarm.sendToWork(cw, card.nativeElement, 30);
-              const r = card.nativeElement.getBoundingClientRect();
-              this.swarm.showSelBox(r.left, r.top, r.width, r.height, 0.3);
-              setTimeout(() => {
-                if (this.motion.reduced()) {
-                  gsap.set(card.nativeElement, { opacity: 1 });
-                } else {
-                  gsap.to(card.nativeElement, { opacity: 1, duration: 0.5, ease: 'power3.out' });
-                }
-                card.nativeElement.classList.add('built');
-                this.swarm.hideSelBox(0.1);
-                this.swarm.disperseCursors(cw, 0.2);
-              }, 300);
-            },
+            onEnter: () => this.revealCard(el),
           });
         });
       });
+    }, 300);
+  }
+
+  /** Revela una tarjeta una sola vez, sin duplicar animaciones. */
+  private revealCard(el: HTMLElement): void {
+    if (el.dataset['revealed'] === '1') return;
+    el.dataset['revealed'] = '1';
+
+    const cw = this.swarm.getFreeCursors(2);
+    this.swarm.sendToWork(cw, el, 30);
+    const r = el.getBoundingClientRect();
+    this.swarm.showSelBox(r.left, r.top, r.width, r.height, 0.3);
+    setTimeout(() => {
+      if (this.motion.reduced()) {
+        gsap.set(el, { opacity: 1 });
+      } else {
+        gsap.to(el, { opacity: 1, duration: 0.5, ease: 'power3.out' });
+      }
+      el.classList.add('built');
+      this.swarm.hideSelBox(0.1);
+      this.swarm.disperseCursors(cw, 0.2);
     }, 300);
   }
 
