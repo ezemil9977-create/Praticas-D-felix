@@ -57,3 +57,5 @@ screenshots/
 # Large media files
 src/assets/media/*.mp4
 src/assets/media/*.webm
+public/assets/media/*.mp4
+public/assets/media/*.webm
