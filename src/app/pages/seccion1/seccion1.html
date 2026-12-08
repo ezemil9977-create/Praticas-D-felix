@@ -42,7 +42,15 @@
   <div class="video-label">Conoce el liceo · Multimedia</div>
   <div class="video-grid">
     <div class="video-card video-card-main" #videoCard>
-      <iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ" title="Liceo Cardenal Sancha" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen style="width:100%;height:100%;border:none;display:block"></iframe>
+      <video
+        class="video-embed"
+        controls
+        preload="metadata"
+        poster=""
+        style="width:100%;height:100%;object-fit:cover;display:block;background:#050505">
+        <source src="assets/media/liceo-video.mp4" type="video/mp4">
+        Tu navegador no soporta video HTML5.
+      </video>
       <div class="video-overlay"></div>
       <div class="video-info">
         <div class="video-title">Tour por el liceo</div>
@@ -62,11 +70,21 @@
       </div>
       <span class="map-badge">Santo Domingo, RD</span>
     </div>
-    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d241.0!2d-69.9312!3d18.4861!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8eaf89f4b6a14e95%3A0xf7b5b4e6e3b9a8c2!2sPolitecnico%20Cardenal%20Sancha!5e0!3m2!1ses!2sdo!4v1234567890" style="width:100%;height:380px;border:none;display:block;filter:grayscale(80%) brightness(.8)" allowfullscreen loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3784.123!2d-69.9312!3d18.4792!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8eaf86b8f9a3c5d7%3A0x2b4c6e8f1a3d5e7c!2sVillas%20Agr%C3%ADcolas%2C%20Santo%20Domingo!5e0!3m2!1ses!2sdo!4v1702000000000!5m2!1ses!2sdo" style="width:100%;height:380px;border:none;display:block;filter:grayscale(80%) brightness(.8)" allowfullscreen loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
     <div class="map-footer">
-      <div><strong>Dirección</strong>Santo Domingo, RD</div>
-      <div><strong>Horario</strong>Lun–Vie 7:30am–5:00pm</div>
-      <div><strong>Teléfono</strong>(809) 000-0000</div>
+      <div>
+        <strong>Dirección</strong>
+        C/ Máximo Gómez 145 esq. Los Mártires,
+        Villas Agrícolas, Santo Domingo D.N.
+      </div>
+      <div>
+        <strong>Horario</strong>
+        Lun–Vie: 7:30am – 5:00pm
+      </div>
+      <div>
+        <strong>Desde 1989</strong>
+        Educación técnica para la comunidad
+      </div>
     </div>
   </div>
 </div>
