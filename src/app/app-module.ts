@@ -9,10 +9,11 @@ import { Seccion3 } from './pages/seccion3/seccion3';
 import { Navbar } from './core/navbar/navbar';
 import { Loader } from './core/loader/loader';
 import { SwarmIntroComponent } from './core/swarm-intro/swarm-intro';
+import { SectionDecorComponent } from './shared/decor/section-decor.component';
 
 @NgModule({
   declarations: [App, Seccion1, Seccion2, Seccion3, Navbar, Loader, SwarmIntroComponent],
-  imports: [BrowserModule, AppRoutingModule],
+  imports: [BrowserModule, AppRoutingModule, SectionDecorComponent],
   providers: [provideBrowserGlobalErrorListeners(), provideAnimations()],
   bootstrap: [App],
 })

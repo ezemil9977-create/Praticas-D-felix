@@ -54,8 +54,7 @@ screenshots/
 
 .vercel
 
-# Large media files
-src/assets/media/*.mp4
-src/assets/media/*.webm
-public/assets/media/*.mp4
-public/assets/media/*.webm
+# Raw source videos (not deployed)
+raw-videos/
+# Large media files tracked for deploy
+# (none ignored)

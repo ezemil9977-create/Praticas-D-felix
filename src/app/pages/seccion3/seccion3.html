@@ -1,4 +1,5 @@
-<section id="sec3">
+<section id="sec3" style="position:relative;">
+  <app-section-decor accent="#f4631e" variant="travel"></app-section-decor>
   <div #sectionLabel class="section-label">
     Sección 3 · Agencia de Viajes
   </div>
@@ -10,12 +11,20 @@
   <div class="destinos-grid">
     <div #destinoCard *ngFor="let d of destinos; let i=index"
          class="destino-card">
-      <img [src]="d.img" [alt]="d.name" class="destino-img" width="800" height="600" loading="lazy" decoding="async">
+      <video class="destino-video" muted loop playsinline preload="none"
+             [poster]="d.poster" [src]="d.video"
+             (mouseenter)="playVideo($event)" (mouseleave)="pauseVideo($event)"></video>
       <div class="destino-overlay">
         <div class="destino-name">{{d.name}}</div>
         <div class="destino-sub">{{d.sub}}</div>
       </div>
       <div class="destino-pill">{{d.pill}}</div>
     </div>
+  </div>
+
+  <div class="reel-card" #reelCard>
+    <video #reelVideo class="reel-video" muted loop playsinline preload="metadata"
+           [poster]="reelPoster" [src]="reelVideoSrc" autoplay></video>
+    <button *ngIf="hasAudio" type="button" class="reel-sound" (click)="toggleSound()">{{ soundOn ? '🔊' : '🔇' }}</button>
   </div>
 </section>

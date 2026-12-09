@@ -413,7 +413,23 @@ export class SwarmService {
       onComplete?.();
       return;
     }
+    // Fail-safe: si la pestana esta oculta, mostrar directo.
+    if (typeof document !== 'undefined' && document.hidden) {
+      gsap.set(targetEl, { opacity: 1, y: 0, x: 0, clearProps: 'transform' });
+      targetEl.classList.add('built');
+      onComplete?.();
+      return;
+    }
     const rect = targetEl.getBoundingClientRect();
+    // Temporizador de seguridad de 6 s.
+    const safetyTimer = setTimeout(() => {
+      if (targetEl.classList.contains('built')) return;
+      try {
+        gsap.set(targetEl, { opacity: 1, y: 0, x: 0, clearProps: 'transform' });
+        targetEl.classList.add('built');
+      } catch (e) { /* noop */ }
+      onComplete?.();
+    }, 6000);
     const layer = this.layer;
 
     // Phase 1 — recognition: grid + 2 explorers crossing
@@ -512,6 +528,7 @@ export class SwarmService {
             gsap.to(b, { opacity: 0, duration: 0.3, onComplete: () => { b.remove(); this.selBox = null; } });
           }
           explorers.forEach((c) => { c.busy = false; c.role = 'free'; });
+          targetEl.classList.add('built');
           onComplete?.();
         }, 450);
       };

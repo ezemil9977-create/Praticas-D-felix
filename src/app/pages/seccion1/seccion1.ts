@@ -26,7 +26,6 @@ export class Seccion1 implements AfterViewInit, OnDestroy {
   @ViewChild('heroBody') heroBody!: ElementRef<HTMLElement>;
   @ViewChild('heroCta') heroCta!: ElementRef<HTMLElement>;
   @ViewChildren('areaCard') areaCards!: QueryList<ElementRef<HTMLElement>>;
-  @ViewChild('videoCard') videoCard?: ElementRef<HTMLElement>;
   @ViewChild('mapContainer') mapContainer?: ElementRef<HTMLElement>;
 
   built = false;
@@ -96,14 +95,6 @@ export class Seccion1 implements AfterViewInit, OnDestroy {
       }
     }
 
-    if (this.videoCard) {
-      ScrollTrigger.create({
-        trigger: this.videoCard.nativeElement,
-        start: 'top 85%',
-        once: true,
-        onEnter: () => this.swarm.buildElement(this.videoCard!.nativeElement, 'media', '#2196f3'),
-      });
-    }
     if (this.mapContainer) {
       ScrollTrigger.create({
         trigger: this.mapContainer.nativeElement,
