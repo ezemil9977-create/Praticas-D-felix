@@ -1,0 +1,36 @@
+{
+  "antes": {
+    "found": true,
+    "title": "Samaná · República Dominicana",
+    "paused": false,
+    "muted": true,
+    "ab": 66257,
+    "t": 3.8,
+    "btn": "🔇 Activar sonido",
+    "aviso": "Reproduciendo…"
+  },
+  "rect": {
+    "x": 1172,
+    "y": 868
+  },
+  "despues": {
+    "found": true,
+    "title": "Samaná · República Dominicana",
+    "paused": false,
+    "muted": false,
+    "ab": 108428,
+    "t": 6.3,
+    "btn": "🔊 Silenciar",
+    "aviso": "Reproduciendo…"
+  },
+  "masTarde": {
+    "found": true,
+    "title": "Samaná · República Dominicana",
+    "paused": false,
+    "muted": false,
+    "ab": 140816,
+    "t": 8.3,
+    "btn": "🔊 Silenciar",
+    "aviso": "Reproduciendo…"
+  }
+}

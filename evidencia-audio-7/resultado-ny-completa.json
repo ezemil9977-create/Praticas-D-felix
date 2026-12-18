@@ -1,0 +1,32 @@
+{
+  "antes": {
+    "title": "Nueva York · Estados Unidos",
+    "muted": true,
+    "paused": false,
+    "t": 2.8,
+    "d": 60.3,
+    "ab": 49620,
+    "btn": "🔇 Activar sonido",
+    "state": "Reproduciendo…"
+  },
+  "desbloqueado": {
+    "title": "Nueva York · Estados Unidos",
+    "muted": false,
+    "paused": false,
+    "t": 4.4,
+    "d": 60.3,
+    "ab": 74979,
+    "btn": "🔊 Silenciar",
+    "state": "Reproduciendo…"
+  },
+  "final": {
+    "title": "Nueva York · Estados Unidos",
+    "muted": false,
+    "paused": true,
+    "t": 60.3,
+    "d": 60.3,
+    "ab": 983474,
+    "btn": "🔊 Silenciar",
+    "state": "Vídeo terminado. Pulsa reproducir para verlo de nuevo."
+  }
+}

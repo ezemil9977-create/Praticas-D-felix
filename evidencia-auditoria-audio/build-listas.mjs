@@ -1,0 +1,16 @@
+import { readFileSync, writeFileSync } from 'node:fs';
+const d = JSON.parse(readFileSync('evidencia-auditoria-audio/audio-clasificado.json', 'utf8').replace(/^\uFEFF/, ''));
+const por = (c) => d.filas.filter((f) => f.categoria === c);
+const lista = (filas, con) => filas.map((f) => `| ${f.destinoId} | ${f.destino} | \`${f.archivo}\` | ${con(f)} |`).join('\n');
+let md = '## Anexo — Listas de destinos por estado de audio\n\n';
+md += `### Destinos sin pista de audio (${por('AUDIO AUSENTE').length})\n\n| ID | Destino | Archivo | Comprobación |\n|---:|---|---|---|\n`;
+md += lista(por('AUDIO AUSENTE'), () => 'ffprobe no encuentra ningún flujo de audio');
+md += `\n\n### Destinos con pista de audio pero silencio digital (${por('SILENCIO O AUDIO DEFECTUOSO').length})\n\n| ID | Destino | Archivo | Comprobación |\n|---:|---|---|---|\n`;
+md += lista(por('SILENCIO O AUDIO DEFECTUOSO'), () => 'AAC 48 kHz estéreo, RMS y pico −∞ dB');
+md += `\n\n### Destinos con audio aprovechable (${por('AUDIO APROVECHABLE').length})\n\n| ID | Destino | Archivo | RMS / Pico |\n|---:|---|---|---|\n`;
+md += lista(por('AUDIO APROVECHABLE'), (f) => `${Number(String(f.rmsDb).split('/')[0]).toFixed(1)} / ${Number(String(f.peakDb).split('/')[0]).toFixed(1)} dB`);
+md += `\n\n### Destinos con audio y observaciones (${por('AUDIO CON OBSERVACIONES').length})\n\n| ID | Destino | Archivo | Observación |\n|---:|---|---|---|\n`;
+md += lista(por('AUDIO CON OBSERVACIONES'), (f) => f.motivo);
+md += '\n';
+writeFileSync('evidencia-auditoria-audio/anexo-listas.md', md);
+console.log('listas listas:', d.filas.length);

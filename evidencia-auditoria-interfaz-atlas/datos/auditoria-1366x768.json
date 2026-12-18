@@ -1,0 +1,836 @@
+{
+  "viewport": "1366x768",
+  "fecha": "2026-12-17T05:12:08.004Z",
+  "estados": [
+    {
+      "estado": "Mundo",
+      "medicion": {
+        "hScroll": false,
+        "scrollW": 1350,
+        "innerW": 1350,
+        "overflow": [],
+        "smallText": [
+          {
+            "tag": "SPAN",
+            "cls": "nav-num",
+            "text": "01",
+            "fontSize": "9.28px"
+          },
+          {
+            "tag": "SPAN",
+            "cls": "nav-label nav-label--full",
+            "text": "Liceo Sancha",
+            "fontSize": "11.52px"
+          },
+          {
+            "tag": "SPAN",
+            "cls": "nav-num",
+            "text": "02",
+            "fontSize": "9.28px"
+          },
+          {
+            "tag": "SPAN",
+            "cls": "nav-label nav-label--full",
+            "text": "TecnoDigital",
+            "fontSize": "11.52px"
+          },
+          {
+            "tag": "SPAN",
+            "cls": "nav-num",
+            "text": "03",
+            "fontSize": "9.28px"
+          },
+          {
+            "tag": "SPAN",
+            "cls": "nav-label nav-label--full",
+            "text": "Atlas de Luz",
+            "fontSize": "11.52px"
+          },
+          {
+            "tag": "SPAN",
+            "cls": "brand-sub",
+            "text": "Siempre es hora dorada en algú",
+            "fontSize": "11.2px"
+          },
+          {
+            "tag": "SPAN",
+            "cls": "state",
+            "text": "En vivo",
+            "fontSize": "10.24px"
+          },
+          {
+            "tag": "SPAN",
+            "cls": "info-k",
+            "text": "Zona horaria",
+            "fontSize": "10.56px"
+          },
+          {
+            "tag": "SPAN",
+            "cls": "info-k",
+            "text": "Posición solar (informativa)",
+            "fontSize": "10.56px"
+          }
+        ],
+        "noAria": [],
+        "touch": [],
+        "brokenImg": []
+      }
+    },
+    {
+      "estado": "Tiempo",
+      "medicion": {
+        "hScroll": false,
+        "scrollW": 1350,
+        "innerW": 1350,
+        "overflow": [],
+        "smallText": [
+          {
+            "tag": "SPAN",
+            "cls": "nav-num",
+            "text": "01",
+            "fontSize": "9.28px"
+          },
+          {
+            "tag": "SPAN",
+            "cls": "nav-label nav-label--full",
+            "text": "Liceo Sancha",
+            "fontSize": "11.52px"
+          },
+          {
+            "tag": "SPAN",
+            "cls": "nav-num",
+            "text": "02",
+            "fontSize": "9.28px"
+          },
+          {
+            "tag": "SPAN",
+            "cls": "nav-label nav-label--full",
+            "text": "TecnoDigital",
+            "fontSize": "11.52px"
+          },
+          {
+            "tag": "SPAN",
+            "cls": "nav-num",
+            "text": "03",
+            "fontSize": "9.28px"
+          },
+          {
+            "tag": "SPAN",
+            "cls": "nav-label nav-label--full",
+            "text": "Atlas de Luz",
+            "fontSize": "11.52px"
+          },
+          {
+            "tag": "SPAN",
+            "cls": "brand-sub",
+            "text": "Siempre es hora dorada en algú",
+            "fontSize": "11.2px"
+          }
+        ],
+        "noAria": [],
+        "touch": [],
+        "brokenImg": []
+      }
+    },
+    {
+      "estado": "Lugares",
+      "medicion": {
+        "hScroll": false,
+        "scrollW": 1350,
+        "innerW": 1350,
+        "overflow": [],
+        "smallText": [
+          {
+            "tag": "SPAN",
+            "cls": "nav-num",
+            "text": "01",
+            "fontSize": "9.28px"
+          },
+          {
+            "tag": "SPAN",
+            "cls": "nav-label nav-label--full",
+            "text": "Liceo Sancha",
+            "fontSize": "11.52px"
+          },
+          {
+            "tag": "SPAN",
+            "cls": "nav-num",
+            "text": "02",
+            "fontSize": "9.28px"
+          },
+          {
+            "tag": "SPAN",
+            "cls": "nav-label nav-label--full",
+            "text": "TecnoDigital",
+            "fontSize": "11.52px"
+          },
+          {
+            "tag": "SPAN",
+            "cls": "nav-num",
+            "text": "03",
+            "fontSize": "9.28px"
+          },
+          {
+            "tag": "SPAN",
+            "cls": "nav-label nav-label--full",
+            "text": "Atlas de Luz",
+            "fontSize": "11.52px"
+          },
+          {
+            "tag": "SPAN",
+            "cls": "brand-sub",
+            "text": "Siempre es hora dorada en algú",
+            "fontSize": "11.2px"
+          }
+        ],
+        "noAria": [],
+        "touch": [],
+        "brokenImg": []
+      }
+    },
+    {
+      "estado": "Mapa",
+      "medicion": {
+        "hScroll": false,
+        "scrollW": 1350,
+        "innerW": 1350,
+        "overflow": [],
+        "smallText": [
+          {
+            "tag": "SPAN",
+            "cls": "nav-num",
+            "text": "01",
+            "fontSize": "9.28px"
+          },
+          {
+            "tag": "SPAN",
+            "cls": "nav-label nav-label--full",
+            "text": "Liceo Sancha",
+            "fontSize": "11.52px"
+          },
+          {
+            "tag": "SPAN",
+            "cls": "nav-num",
+            "text": "02",
+            "fontSize": "9.28px"
+          },
+          {
+            "tag": "SPAN",
+            "cls": "nav-label nav-label--full",
+            "text": "TecnoDigital",
+            "fontSize": "11.52px"
+          },
+          {
+            "tag": "SPAN",
+            "cls": "nav-num",
+            "text": "03",
+            "fontSize": "9.28px"
+          },
+          {
+            "tag": "SPAN",
+            "cls": "nav-label nav-label--full",
+            "text": "Atlas de Luz",
+            "fontSize": "11.52px"
+          },
+          {
+            "tag": "SPAN",
+            "cls": "brand-sub",
+            "text": "Siempre es hora dorada en algú",
+            "fontSize": "11.2px"
+          }
+        ],
+        "noAria": [],
+        "touch": [],
+        "brokenImg": []
+      }
+    },
+    {
+      "estado": "Busqueda con texto",
+      "medicion": {
+        "hScroll": false,
+        "scrollW": 1350,
+        "innerW": 1350,
+        "overflow": [],
+        "smallText": [
+          {
+            "tag": "SPAN",
+            "cls": "nav-num",
+            "text": "01",
+            "fontSize": "9.28px"
+          },
+          {
+            "tag": "SPAN",
+            "cls": "nav-label nav-label--full",
+            "text": "Liceo Sancha",
+            "fontSize": "11.52px"
+          },
+          {
+            "tag": "SPAN",
+            "cls": "nav-num",
+            "text": "02",
+            "fontSize": "9.28px"
+          },
+          {
+            "tag": "SPAN",
+            "cls": "nav-label nav-label--full",
+            "text": "TecnoDigital",
+            "fontSize": "11.52px"
+          },
+          {
+            "tag": "SPAN",
+            "cls": "nav-num",
+            "text": "03",
+            "fontSize": "9.28px"
+          },
+          {
+            "tag": "SPAN",
+            "cls": "nav-label nav-label--full",
+            "text": "Atlas de Luz",
+            "fontSize": "11.52px"
+          },
+          {
+            "tag": "SPAN",
+            "cls": "brand-sub",
+            "text": "Siempre es hora dorada en algú",
+            "fontSize": "11.2px"
+          }
+        ],
+        "noAria": [],
+        "touch": [],
+        "brokenImg": []
+      }
+    },
+    {
+      "estado": "Busqueda sin resultados",
+      "medicion": {
+        "hScroll": false,
+        "scrollW": 1350,
+        "innerW": 1350,
+        "overflow": [],
+        "smallText": [
+          {
+            "tag": "SPAN",
+            "cls": "nav-num",
+            "text": "01",
+            "fontSize": "9.28px"
+          },
+          {
+            "tag": "SPAN",
+            "cls": "nav-label nav-label--full",
+            "text": "Liceo Sancha",
+            "fontSize": "11.52px"
+          },
+          {
+            "tag": "SPAN",
+            "cls": "nav-num",
+            "text": "02",
+            "fontSize": "9.28px"
+          },
+          {
+            "tag": "SPAN",
+            "cls": "nav-label nav-label--full",
+            "text": "TecnoDigital",
+            "fontSize": "11.52px"
+          },
+          {
+            "tag": "SPAN",
+            "cls": "nav-num",
+            "text": "03",
+            "fontSize": "9.28px"
+          },
+          {
+            "tag": "SPAN",
+            "cls": "nav-label nav-label--full",
+            "text": "Atlas de Luz",
+            "fontSize": "11.52px"
+          },
+          {
+            "tag": "SPAN",
+            "cls": "brand-sub",
+            "text": "Siempre es hora dorada en algú",
+            "fontSize": "11.2px"
+          }
+        ],
+        "noAria": [],
+        "touch": [],
+        "brokenImg": []
+      }
+    },
+    {
+      "estado": "Pais Chile",
+      "medicion": {
+        "hScroll": false,
+        "scrollW": 1350,
+        "innerW": 1350,
+        "overflow": [],
+        "smallText": [
+          {
+            "tag": "SPAN",
+            "cls": "nav-num",
+            "text": "01",
+            "fontSize": "9.28px"
+          },
+          {
+            "tag": "SPAN",
+            "cls": "nav-label nav-label--full",
+            "text": "Liceo Sancha",
+            "fontSize": "11.52px"
+          },
+          {
+            "tag": "SPAN",
+            "cls": "nav-num",
+            "text": "02",
+            "fontSize": "9.28px"
+          },
+          {
+            "tag": "SPAN",
+            "cls": "nav-label nav-label--full",
+            "text": "TecnoDigital",
+            "fontSize": "11.52px"
+          },
+          {
+            "tag": "SPAN",
+            "cls": "nav-num",
+            "text": "03",
+            "fontSize": "9.28px"
+          },
+          {
+            "tag": "SPAN",
+            "cls": "nav-label nav-label--full",
+            "text": "Atlas de Luz",
+            "fontSize": "11.52px"
+          },
+          {
+            "tag": "SPAN",
+            "cls": "atlas-video-label",
+            "text": "Desierto de Atacama · Chile",
+            "fontSize": "11px"
+          },
+          {
+            "tag": "SPAN",
+            "cls": "atlas-video-label",
+            "text": "Torres del Paine · Chile",
+            "fontSize": "11px"
+          },
+          {
+            "tag": "SPAN",
+            "cls": "brand-sub",
+            "text": "Siempre es hora dorada en algú",
+            "fontSize": "11.2px"
+          },
+          {
+            "tag": "BUTTON",
+            "cls": "navdest-back",
+            "text": "← Volver al mundo",
+            "fontSize": "11.2px"
+          },
+          {
+            "tag": "BUTTON",
+            "cls": "navdest-play",
+            "text": "Ver vídeo",
+            "fontSize": "11.2px"
+          },
+          {
+            "tag": "BUTTON",
+            "cls": "navdest-play",
+            "text": "Ver vídeo",
+            "fontSize": "11.2px"
+          }
+        ],
+        "noAria": [],
+        "touch": [],
+        "brokenImg": []
+      }
+    },
+    {
+      "estado": "Destino seleccionado",
+      "medicion": {
+        "hScroll": false,
+        "scrollW": 1350,
+        "innerW": 1350,
+        "overflow": [],
+        "smallText": [
+          {
+            "tag": "SPAN",
+            "cls": "nav-num",
+            "text": "01",
+            "fontSize": "9.28px"
+          },
+          {
+            "tag": "SPAN",
+            "cls": "nav-label nav-label--full",
+            "text": "Liceo Sancha",
+            "fontSize": "11.52px"
+          },
+          {
+            "tag": "SPAN",
+            "cls": "nav-num",
+            "text": "02",
+            "fontSize": "9.28px"
+          },
+          {
+            "tag": "SPAN",
+            "cls": "nav-label nav-label--full",
+            "text": "TecnoDigital",
+            "fontSize": "11.52px"
+          },
+          {
+            "tag": "SPAN",
+            "cls": "nav-num",
+            "text": "03",
+            "fontSize": "9.28px"
+          },
+          {
+            "tag": "SPAN",
+            "cls": "nav-label nav-label--full",
+            "text": "Atlas de Luz",
+            "fontSize": "11.52px"
+          },
+          {
+            "tag": "SPAN",
+            "cls": "atlas-video-label",
+            "text": "Desierto de Atacama · Chile",
+            "fontSize": "11px"
+          },
+          {
+            "tag": "SPAN",
+            "cls": "atlas-video-label",
+            "text": "Torres del Paine · Chile",
+            "fontSize": "11px"
+          },
+          {
+            "tag": "SPAN",
+            "cls": "brand-sub",
+            "text": "Siempre es hora dorada en algú",
+            "fontSize": "11.2px"
+          },
+          {
+            "tag": "BUTTON",
+            "cls": "navdest-back",
+            "text": "← Volver al mundo",
+            "fontSize": "11.2px"
+          },
+          {
+            "tag": "BUTTON",
+            "cls": "navdest-play",
+            "text": "Ver vídeo",
+            "fontSize": "11.2px"
+          },
+          {
+            "tag": "BUTTON",
+            "cls": "navdest-play",
+            "text": "Ver vídeo",
+            "fontSize": "11.2px"
+          },
+          {
+            "tag": "P",
+            "cls": "selecteddest-kicker",
+            "text": "Destino seleccionado",
+            "fontSize": "10.56px"
+          },
+          {
+            "tag": "BUTTON",
+            "cls": "selecteddest-btn",
+            "text": "Ver en el globo",
+            "fontSize": "11.2px"
+          },
+          {
+            "tag": "BUTTON",
+            "cls": "selecteddest-btn selecteddest-btn--play",
+            "text": "Ver vídeo",
+            "fontSize": "11.2px"
+          },
+          {
+            "tag": "BUTTON",
+            "cls": "selecteddest-btn",
+            "text": "Quitar selección",
+            "fontSize": "11.2px"
+          }
+        ],
+        "noAria": [],
+        "touch": [],
+        "brokenImg": []
+      }
+    },
+    {
+      "estado": "Inmersion",
+      "medicion": {
+        "hScroll": false,
+        "scrollW": 1350,
+        "innerW": 1350,
+        "overflow": [],
+        "smallText": [
+          {
+            "tag": "SPAN",
+            "cls": "nav-num",
+            "text": "01",
+            "fontSize": "9.28px"
+          },
+          {
+            "tag": "SPAN",
+            "cls": "nav-label nav-label--full",
+            "text": "Liceo Sancha",
+            "fontSize": "11.52px"
+          },
+          {
+            "tag": "SPAN",
+            "cls": "nav-num",
+            "text": "02",
+            "fontSize": "9.28px"
+          },
+          {
+            "tag": "SPAN",
+            "cls": "nav-label nav-label--full",
+            "text": "TecnoDigital",
+            "fontSize": "11.52px"
+          },
+          {
+            "tag": "SPAN",
+            "cls": "nav-num",
+            "text": "03",
+            "fontSize": "9.28px"
+          },
+          {
+            "tag": "SPAN",
+            "cls": "nav-label nav-label--full",
+            "text": "Atlas de Luz",
+            "fontSize": "11.52px"
+          },
+          {
+            "tag": "SPAN",
+            "cls": "brand-sub",
+            "text": "Siempre es hora dorada en algú",
+            "fontSize": "11.2px"
+          },
+          {
+            "tag": "BUTTON",
+            "cls": "navdest-back",
+            "text": "← Volver al mundo",
+            "fontSize": "11.2px"
+          },
+          {
+            "tag": "BUTTON",
+            "cls": "navdest-play",
+            "text": "Ver vídeo",
+            "fontSize": "11.2px"
+          },
+          {
+            "tag": "BUTTON",
+            "cls": "navdest-play",
+            "text": "Ver vídeo",
+            "fontSize": "11.2px"
+          },
+          {
+            "tag": "P",
+            "cls": "selecteddest-kicker",
+            "text": "Destino seleccionado",
+            "fontSize": "10.56px"
+          },
+          {
+            "tag": "BUTTON",
+            "cls": "selecteddest-btn",
+            "text": "Ver en el globo",
+            "fontSize": "11.2px"
+          },
+          {
+            "tag": "BUTTON",
+            "cls": "selecteddest-btn selecteddest-btn--play",
+            "text": "Ver vídeo",
+            "fontSize": "11.2px"
+          },
+          {
+            "tag": "BUTTON",
+            "cls": "selecteddest-btn",
+            "text": "Quitar selección",
+            "fontSize": "11.2px"
+          },
+          {
+            "tag": "BUTTON",
+            "cls": "immersive-close",
+            "text": "Volver al globo",
+            "fontSize": "11.2px"
+          },
+          {
+            "tag": "BUTTON",
+            "cls": "immersive-btn immersive-play",
+            "text": "Pausa",
+            "fontSize": "11.2px"
+          },
+          {
+            "tag": "BUTTON",
+            "cls": "immersive-btn immersive-sound",
+            "text": "Activar sonido",
+            "fontSize": "11.2px"
+          },
+          {
+            "tag": "BUTTON",
+            "cls": "immersive-btn immersive-ambient-toggle",
+            "text": "Ambiente",
+            "fontSize": "11.2px"
+          }
+        ],
+        "noAria": [],
+        "touch": [],
+        "brokenImg": []
+      }
+    },
+    {
+      "estado": "Panel accesibilidad",
+      "medicion": {
+        "hScroll": false,
+        "scrollW": 1350,
+        "innerW": 1350,
+        "overflow": [],
+        "smallText": [
+          {
+            "tag": "SPAN",
+            "cls": "nav-num",
+            "text": "01",
+            "fontSize": "9.28px"
+          },
+          {
+            "tag": "SPAN",
+            "cls": "nav-label nav-label--full",
+            "text": "Liceo Sancha",
+            "fontSize": "11.52px"
+          },
+          {
+            "tag": "SPAN",
+            "cls": "nav-num",
+            "text": "02",
+            "fontSize": "9.28px"
+          },
+          {
+            "tag": "SPAN",
+            "cls": "nav-label nav-label--full",
+            "text": "TecnoDigital",
+            "fontSize": "11.52px"
+          },
+          {
+            "tag": "SPAN",
+            "cls": "nav-num",
+            "text": "03",
+            "fontSize": "9.28px"
+          },
+          {
+            "tag": "SPAN",
+            "cls": "nav-label nav-label--full",
+            "text": "Atlas de Luz",
+            "fontSize": "11.52px"
+          },
+          {
+            "tag": "SPAN",
+            "cls": "brand-sub",
+            "text": "Siempre es hora dorada en algú",
+            "fontSize": "11.2px"
+          },
+          {
+            "tag": "P",
+            "cls": "a11y-note",
+            "text": "Quita las animaciones de Atlas",
+            "fontSize": "11.2px"
+          },
+          {
+            "tag": "SPAN",
+            "cls": "audio-val",
+            "text": "80 %",
+            "fontSize": "11.2px"
+          },
+          {
+            "tag": "SPAN",
+            "cls": "audio-val",
+            "text": "60 %",
+            "fontSize": "11.2px"
+          },
+          {
+            "tag": "P",
+            "cls": "a11y-note",
+            "text": "Ambiente discreto. Los vídeos ",
+            "fontSize": "11.2px"
+          },
+          {
+            "tag": "SUMMARY",
+            "cls": "",
+            "text": "Créditos de audio",
+            "fontSize": "11.2px"
+          },
+          {
+            "tag": "P",
+            "cls": "",
+            "text": "Mixkit Sound Effects Free Lice",
+            "fontSize": "11.2px"
+          },
+          {
+            "tag": "BUTTON",
+            "cls": "navdest-back",
+            "text": "← Volver al mundo",
+            "fontSize": "11.2px"
+          },
+          {
+            "tag": "BUTTON",
+            "cls": "navdest-play",
+            "text": "Ver vídeo",
+            "fontSize": "11.2px"
+          },
+          {
+            "tag": "BUTTON",
+            "cls": "navdest-play",
+            "text": "Ver vídeo",
+            "fontSize": "11.2px"
+          },
+          {
+            "tag": "P",
+            "cls": "selecteddest-kicker",
+            "text": "Destino seleccionado",
+            "fontSize": "10.56px"
+          },
+          {
+            "tag": "BUTTON",
+            "cls": "selecteddest-btn",
+            "text": "Ver en el globo",
+            "fontSize": "11.2px"
+          },
+          {
+            "tag": "BUTTON",
+            "cls": "selecteddest-btn selecteddest-btn--play",
+            "text": "Ver vídeo",
+            "fontSize": "11.2px"
+          },
+          {
+            "tag": "BUTTON",
+            "cls": "selecteddest-btn",
+            "text": "Quitar selección",
+            "fontSize": "11.2px"
+          },
+          {
+            "tag": "BUTTON",
+            "cls": "immersive-close",
+            "text": "Volver al globo",
+            "fontSize": "11.2px"
+          },
+          {
+            "tag": "BUTTON",
+            "cls": "immersive-btn immersive-play",
+            "text": "Reproducir",
+            "fontSize": "11.2px"
+          },
+          {
+            "tag": "BUTTON",
+            "cls": "immersive-btn immersive-sound",
+            "text": "Silenciar",
+            "fontSize": "11.2px"
+          },
+          {
+            "tag": "BUTTON",
+            "cls": "immersive-btn immersive-ambient-toggle",
+            "text": "Ambiente",
+            "fontSize": "11.2px"
+          }
+        ],
+        "noAria": [],
+        "touch": [],
+        "brokenImg": []
+      }
+    }
+  ]
+}

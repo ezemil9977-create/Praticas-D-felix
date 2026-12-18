@@ -1,0 +1,1474 @@
+{
+  "fecha": "2026-12-17T04:30:54.006Z",
+  "app": "http://127.0.0.1:4200/seccion3",
+  "navegador": "Chrome headless con audio silenciado (--mute-audio), política de autoplay real",
+  "resultados": {
+    "sin-gesto-no-suena": {
+      "ok": true,
+      "datos": {
+        "path": "/seccion3",
+        "diag": {
+          "context": {
+            "scope": "world",
+            "country": null,
+            "destinoId": null
+          },
+          "enabled": true,
+          "playing": false,
+          "loading": false,
+          "blocked": false,
+          "unavailable": false,
+          "stopped": false,
+          "currentTrackId": null,
+          "activeInstances": 0,
+          "totalElements": 0,
+          "masterVolume": 0.8,
+          "ambientVolume": 0.6
+        },
+        "status": "Sin reproducción. Pulsa en la página para activar el sonido.",
+        "error": null,
+        "created": 0,
+        "active": [],
+        "els": [],
+        "maxSimultaneous": 0,
+        "maxOverlapAmbienteVideo": 0
+      }
+    },
+    "activacion-manual-primer-gesto": {
+      "ok": true,
+      "datos": {
+        "activado": {
+          "path": "/seccion3",
+          "diag": {
+            "context": {
+              "scope": "world",
+              "country": null,
+              "destinoId": null
+            },
+            "enabled": true,
+            "playing": true,
+            "loading": false,
+            "blocked": false,
+            "unavailable": false,
+            "stopped": false,
+            "currentTrackId": "mundo-brisa",
+            "activeInstances": 1,
+            "totalElements": 1,
+            "masterVolume": 0.8,
+            "ambientVolume": 0.6
+          },
+          "status": "Reproduciendo: Brisa del mundo",
+          "error": null,
+          "created": 1,
+          "active": [
+            {
+              "i": 0,
+              "createdSrc": "media/atlas/audio/mundo-brisa.mp3",
+              "src": "http://127.0.0.1:4200/media/atlas/audio/mundo-brisa.mp3",
+              "paused": false,
+              "ended": false,
+              "muted": false,
+              "volume": 0.216,
+              "currentTime": 1.22,
+              "readyState": 4,
+              "networkState": 1,
+              "loop": true,
+              "error": null,
+              "decoded": 21577
+            }
+          ],
+          "els": [
+            {
+              "i": 0,
+              "createdSrc": "media/atlas/audio/mundo-brisa.mp3",
+              "src": "http://127.0.0.1:4200/media/atlas/audio/mundo-brisa.mp3",
+              "paused": false,
+              "ended": false,
+              "muted": false,
+              "volume": 0.216,
+              "currentTime": 1.22,
+              "readyState": 4,
+              "networkState": 1,
+              "loop": true,
+              "error": null,
+              "decoded": 21577
+            }
+          ],
+          "maxSimultaneous": 1,
+          "maxOverlapAmbienteVideo": 0
+        },
+        "medicionMundo": {
+          "active": true,
+          "ctxState": "running",
+          "rms": 0.009967,
+          "peak": 0.029854,
+          "before": {
+            "src": "http://127.0.0.1:4200/media/atlas/audio/mundo-brisa.mp3",
+            "volume": 0.216,
+            "paused": false,
+            "currentTime": 1.22,
+            "decoded": 21577,
+            "readyState": 4
+          },
+          "after": {
+            "currentTime": 1.77,
+            "decoded": 28525,
+            "paused": false
+          }
+        }
+      }
+    },
+    "panel-controles-y-accesibilidad": {
+      "ok": true,
+      "datos": {
+        "panelAbierto": {
+          "abierto": true,
+          "titulo": "Accesibilidad",
+          "texto": "SonidoSonido ambientalActivadoVolumen general80 %Volumen ambiental60 %Reproduciendo: Brisa del mundoDetener sonidoAmbiente discreto. Los vídeos inmersivos usan su propio sonido.",
+          "switchRole": "switch",
+          "switchChecked": "true",
+          "switchLabelledby": "audio-enable-label",
+          "masterLabel": "Volumen general",
+          "ambientLabel": "Volumen ambiental",
+          "stopText": "Detener sonido"
+        },
+        "axPanel": [
+          {
+            "role": "switch",
+            "name": "Movimiento reducido",
+            "props": {
+              "invalid": "false",
+              "focusable": true,
+              "checked": "false"
+            },
+            "ignored": false
+          },
+          {
+            "role": "switch",
+            "name": "Sonido ambiental",
+            "props": {
+              "invalid": "false",
+              "focusable": true,
+              "checked": "true"
+            },
+            "ignored": false
+          },
+          {
+            "role": "slider",
+            "name": "Volumen general",
+            "props": {
+              "invalid": "false",
+              "focusable": true,
+              "settable": true,
+              "orientation": "horizontal",
+              "valuemin": 0,
+              "valuemax": 100,
+              "valuetext": "80"
+            },
+            "ignored": false
+          },
+          {
+            "role": "slider",
+            "name": "Volumen ambiental",
+            "props": {
+              "invalid": "false",
+              "focusable": true,
+              "settable": true,
+              "orientation": "horizontal",
+              "valuemin": 0,
+              "valuemax": 100,
+              "valuetext": "60"
+            },
+            "ignored": false
+          },
+          {
+            "role": "button",
+            "name": "Detener sonido",
+            "props": {
+              "invalid": "false",
+              "focusable": true
+            },
+            "ignored": false
+          }
+        ],
+        "uiEscritorio": {
+          "vw": 1440,
+          "vh": 900,
+          "scrollW": 1440,
+          "topbar": {
+            "l": 0,
+            "t": 68,
+            "r": 1440,
+            "b": 131,
+            "w": 1440,
+            "h": 63
+          },
+          "panel": {
+            "l": 1154,
+            "t": 135,
+            "r": 1426,
+            "b": 653,
+            "w": 272,
+            "h": 518
+          },
+          "panelFits": true,
+          "panelControlsOverflow": [],
+          "botonesBarra": [
+            {
+              "label": "Reducir tamaño de texto",
+              "w": 44,
+              "h": 44,
+              "l": 1286,
+              "r": 1330,
+              "t": 77,
+              "b": 121
+            },
+            {
+              "label": "Aumentar tamaño de texto",
+              "w": 44,
+              "h": 44,
+              "l": 1333,
+              "r": 1377,
+              "t": 77,
+              "b": 121
+            },
+            {
+              "label": "Accesibilidad",
+              "w": 44,
+              "h": 44,
+              "l": 1382,
+              "r": 1426,
+              "t": 77,
+              "b": 121
+            },
+            {
+              "label": "Desactivado",
+              "w": 98,
+              "h": 44,
+              "l": 1314,
+              "r": 1412,
+              "t": 169,
+              "b": 213
+            },
+            {
+              "label": "Activado",
+              "w": 78,
+              "h": 44,
+              "l": 1334,
+              "r": 1412,
+              "t": 312,
+              "b": 356
+            },
+            {
+              "label": "Detener sonido",
+              "w": 244,
+              "h": 44,
+              "l": 1167,
+              "r": 1412,
+              "t": 529,
+              "b": 573
+            }
+          ],
+          "barraSolapa": false,
+          "controlesSonido": [
+            {
+              "tag": "BUTTON",
+              "name": "Desactivado",
+              "w": 98,
+              "h": 44,
+              "l": 1314,
+              "t": 169,
+              "r": 1412,
+              "b": 213
+            },
+            {
+              "tag": "BUTTON",
+              "name": "Activado",
+              "w": 78,
+              "h": 44,
+              "l": 1334,
+              "t": 312,
+              "r": 1412,
+              "b": 356
+            },
+            {
+              "tag": "INPUT",
+              "name": "Volumen general",
+              "w": 244,
+              "h": 44,
+              "l": 1167,
+              "t": 383,
+              "r": 1412,
+              "b": 427
+            },
+            {
+              "tag": "INPUT",
+              "name": "Volumen ambiental",
+              "w": 244,
+              "h": 44,
+              "l": 1167,
+              "t": 453,
+              "r": 1412,
+              "b": 497
+            },
+            {
+              "tag": "BUTTON",
+              "name": "Detener sonido",
+              "w": 244,
+              "h": 44,
+              "l": 1167,
+              "t": 529,
+              "r": 1412,
+              "b": 573
+            }
+          ],
+          "menores44": [],
+          "panelSolapaBarra": false,
+          "brandVisible": true
+        }
+      }
+    },
+    "ajuste-volumen-sin-reiniciar": {
+      "ok": true,
+      "datos": {
+        "antes": {
+          "context": {
+            "scope": "world",
+            "country": null,
+            "destinoId": null
+          },
+          "enabled": true,
+          "playing": true,
+          "loading": false,
+          "blocked": false,
+          "unavailable": false,
+          "stopped": false,
+          "currentTrackId": "mundo-brisa",
+          "activeInstances": 1,
+          "totalElements": 1,
+          "masterVolume": 0.8,
+          "ambientVolume": 0.6
+        },
+        "despues": {
+          "context": {
+            "scope": "world",
+            "country": null,
+            "destinoId": null
+          },
+          "enabled": true,
+          "playing": true,
+          "loading": false,
+          "blocked": false,
+          "unavailable": false,
+          "stopped": false,
+          "currentTrackId": "mundo-brisa",
+          "activeInstances": 1,
+          "totalElements": 1,
+          "masterVolume": 0.5,
+          "ambientVolume": 0.4
+        },
+        "volumenElemento": 0.09,
+        "guardadoVol": {
+          "master": "0.5",
+          "ambient": "0.4",
+          "masterVal": "50",
+          "ambientVal": "40"
+        }
+      }
+    },
+    "silencio-global": {
+      "ok": true,
+      "datos": {
+        "silencio": {
+          "path": "/seccion3",
+          "diag": {
+            "context": {
+              "scope": "world",
+              "country": null,
+              "destinoId": null
+            },
+            "enabled": false,
+            "playing": false,
+            "loading": false,
+            "blocked": false,
+            "unavailable": false,
+            "stopped": false,
+            "currentTrackId": null,
+            "activeInstances": 0,
+            "totalElements": 0,
+            "masterVolume": 0.5,
+            "ambientVolume": 0.4
+          },
+          "status": "Sonido desactivado.",
+          "error": null,
+          "created": 1,
+          "active": [],
+          "els": [
+            {
+              "i": 0,
+              "createdSrc": "media/atlas/audio/mundo-brisa.mp3",
+              "src": "",
+              "paused": true,
+              "ended": false,
+              "muted": false,
+              "volume": 0,
+              "currentTime": 0,
+              "readyState": 0,
+              "networkState": 0,
+              "loop": true,
+              "error": null,
+              "decoded": 0
+            }
+          ],
+          "maxSimultaneous": 1,
+          "maxOverlapAmbienteVideo": 0
+        },
+        "estadoSilencio": {
+          "checked": "false",
+          "texto": "Desactivado",
+          "sesion": "0",
+          "status": "Sonido desactivado."
+        }
+      }
+    },
+    "reactivacion-manual": {
+      "ok": true,
+      "datos": {
+        "reactivado": {
+          "path": "/seccion3",
+          "diag": {
+            "context": {
+              "scope": "world",
+              "country": null,
+              "destinoId": null
+            },
+            "enabled": true,
+            "playing": true,
+            "loading": false,
+            "blocked": false,
+            "unavailable": false,
+            "stopped": false,
+            "currentTrackId": "mundo-brisa",
+            "activeInstances": 1,
+            "totalElements": 1,
+            "masterVolume": 0.5,
+            "ambientVolume": 0.4
+          },
+          "status": "Reproduciendo: Brisa del mundo",
+          "error": null,
+          "created": 2,
+          "active": [
+            {
+              "i": 1,
+              "createdSrc": "media/atlas/audio/mundo-brisa.mp3",
+              "src": "http://127.0.0.1:4200/media/atlas/audio/mundo-brisa.mp3",
+              "paused": false,
+              "ended": false,
+              "muted": false,
+              "volume": 0.09,
+              "currentTime": 1.36,
+              "readyState": 4,
+              "networkState": 1,
+              "loop": true,
+              "error": null,
+              "decoded": 23771
+            }
+          ],
+          "els": [
+            {
+              "i": 0,
+              "createdSrc": "media/atlas/audio/mundo-brisa.mp3",
+              "src": "",
+              "paused": true,
+              "ended": false,
+              "muted": false,
+              "volume": 0,
+              "currentTime": 0,
+              "readyState": 0,
+              "networkState": 0,
+              "loop": true,
+              "error": null,
+              "decoded": 0
+            },
+            {
+              "i": 1,
+              "createdSrc": "media/atlas/audio/mundo-brisa.mp3",
+              "src": "http://127.0.0.1:4200/media/atlas/audio/mundo-brisa.mp3",
+              "paused": false,
+              "ended": false,
+              "muted": false,
+              "volume": 0.09,
+              "currentTime": 1.36,
+              "readyState": 4,
+              "networkState": 1,
+              "loop": true,
+              "error": null,
+              "decoded": 23771
+            }
+          ],
+          "maxSimultaneous": 1,
+          "maxOverlapAmbienteVideo": 0
+        }
+      }
+    },
+    "cambio-ambiente-mundo-chile": {
+      "ok": true,
+      "datos": {
+        "antes": {
+          "context": {
+            "scope": "world",
+            "country": null,
+            "destinoId": null
+          },
+          "enabled": true,
+          "playing": true,
+          "loading": false,
+          "blocked": false,
+          "unavailable": false,
+          "stopped": false,
+          "currentTrackId": "mundo-brisa",
+          "activeInstances": 1,
+          "totalElements": 1,
+          "masterVolume": 0.5,
+          "ambientVolume": 0.4
+        },
+        "chile": {
+          "context": {
+            "scope": "country",
+            "country": "Chile",
+            "destinoId": null
+          },
+          "enabled": true,
+          "playing": true,
+          "loading": false,
+          "blocked": false,
+          "unavailable": false,
+          "stopped": false,
+          "currentTrackId": "chile-desierto-viento",
+          "activeInstances": 1,
+          "totalElements": 1,
+          "masterVolume": 0.5,
+          "ambientVolume": 0.4
+        },
+        "creados": 3,
+        "oldChile": {
+          "i": 1,
+          "createdSrc": "media/atlas/audio/mundo-brisa.mp3",
+          "src": "",
+          "paused": true,
+          "ended": false,
+          "muted": false,
+          "volume": 0,
+          "currentTime": 0,
+          "readyState": 0,
+          "networkState": 0,
+          "loop": true,
+          "error": null,
+          "decoded": 0
+        },
+        "activos": [
+          {
+            "i": 2,
+            "createdSrc": "media/atlas/audio/chile-desierto-viento.mp3",
+            "src": "http://127.0.0.1:4200/media/atlas/audio/chile-desierto-viento.mp3",
+            "paused": false,
+            "ended": false,
+            "muted": false,
+            "volume": 0.1,
+            "currentTime": 1.49,
+            "readyState": 4,
+            "networkState": 1,
+            "loop": true,
+            "error": null,
+            "decoded": 25600
+          }
+        ],
+        "maxSimultaneo": 1,
+        "medicionChile": {
+          "active": true,
+          "ctxState": "running",
+          "rms": 0.004187,
+          "peak": 0.012256,
+          "before": {
+            "src": "http://127.0.0.1:4200/media/atlas/audio/chile-desierto-viento.mp3",
+            "volume": 0.1,
+            "paused": false,
+            "currentTime": 1.49,
+            "decoded": 25600,
+            "readyState": 4
+          },
+          "after": {
+            "currentTime": 2.08,
+            "decoded": 32914,
+            "paused": false
+          }
+        }
+      }
+    },
+    "cambio-destino-y-pais-sin-pista": {
+      "ok": true,
+      "datos": {
+        "destino": {
+          "context": {
+            "scope": "country",
+            "country": "Chile",
+            "destinoId": 10
+          },
+          "enabled": true,
+          "playing": true,
+          "loading": false,
+          "blocked": false,
+          "unavailable": false,
+          "stopped": false,
+          "currentTrackId": "desierto-viento-generico",
+          "activeInstances": 1,
+          "totalElements": 1,
+          "masterVolume": 0.5,
+          "ambientVolume": 0.4
+        },
+        "creadoTrasDestino": 4,
+        "australia": {
+          "context": {
+            "scope": "country",
+            "country": "Australia",
+            "destinoId": null
+          },
+          "enabled": true,
+          "playing": true,
+          "loading": false,
+          "blocked": false,
+          "unavailable": false,
+          "stopped": false,
+          "currentTrackId": "mundo-brisa",
+          "activeInstances": 1,
+          "totalElements": 1,
+          "masterVolume": 0.5,
+          "ambientVolume": 0.4
+        },
+        "creados": 5,
+        "oldChile2": {
+          "i": 3,
+          "createdSrc": "media/atlas/audio/desierto-viento-generico.mp3",
+          "src": "",
+          "paused": true,
+          "ended": false,
+          "muted": false,
+          "volume": 0,
+          "currentTime": 0,
+          "readyState": 0,
+          "networkState": 0,
+          "loop": true,
+          "error": null,
+          "decoded": 0
+        },
+        "activos": [
+          {
+            "i": 4,
+            "createdSrc": "media/atlas/audio/mundo-brisa.mp3",
+            "src": "http://127.0.0.1:4200/media/atlas/audio/mundo-brisa.mp3",
+            "paused": false,
+            "ended": false,
+            "muted": false,
+            "volume": 0.09,
+            "currentTime": 1.34,
+            "readyState": 4,
+            "networkState": 1,
+            "loop": true,
+            "error": null,
+            "decoded": 23405
+          }
+        ],
+        "maxSimultaneo": 1
+      }
+    },
+    "navegacion-esc": {
+      "ok": true,
+      "datos": {
+        "panelAntesEsc": true,
+        "panelTrasEsc": {
+          "panel": false,
+          "a11y": false
+        },
+        "audioTrasEscPanel": {
+          "context": {
+            "scope": "country",
+            "country": "Australia",
+            "destinoId": null
+          },
+          "enabled": true,
+          "playing": true,
+          "loading": false,
+          "blocked": false,
+          "unavailable": false,
+          "stopped": false,
+          "currentTrackId": "mundo-brisa",
+          "activeInstances": 1,
+          "totalElements": 1,
+          "masterVolume": 0.5,
+          "ambientVolume": 0.4
+        },
+        "trasPrimerEsc": {
+          "level": "country",
+          "deck": true
+        },
+        "trasSegundoEsc": {
+          "level": "world",
+          "country": null
+        },
+        "audioTrasEscPais": {
+          "context": {
+            "scope": "world",
+            "country": null,
+            "destinoId": null
+          },
+          "enabled": true,
+          "playing": true,
+          "loading": false,
+          "blocked": false,
+          "unavailable": false,
+          "stopped": false,
+          "currentTrackId": "mundo-brisa",
+          "activeInstances": 1,
+          "totalElements": 1,
+          "masterVolume": 0.5,
+          "ambientVolume": 0.4
+        }
+      }
+    },
+    "pestana-oculta-y-visible": {
+      "ok": true,
+      "datos": {
+        "oculta": {
+          "context": {
+            "scope": "world",
+            "country": null,
+            "destinoId": null
+          },
+          "enabled": true,
+          "playing": false,
+          "loading": false,
+          "blocked": false,
+          "unavailable": false,
+          "stopped": false,
+          "currentTrackId": null,
+          "activeInstances": 0,
+          "totalElements": 0,
+          "masterVolume": 0.5,
+          "ambientVolume": 0.4
+        },
+        "ocultaVideo": {
+          "paused": true,
+          "src": "",
+          "volume": 0
+        },
+        "visible": {
+          "context": {
+            "scope": "world",
+            "country": null,
+            "destinoId": null
+          },
+          "enabled": true,
+          "playing": true,
+          "loading": false,
+          "blocked": false,
+          "unavailable": false,
+          "stopped": false,
+          "currentTrackId": "mundo-brisa",
+          "activeInstances": 1,
+          "totalElements": 1,
+          "masterVolume": 0.5,
+          "ambientVolume": 0.4
+        },
+        "activosVisibles": [
+          {
+            "i": 7,
+            "createdSrc": "media/atlas/audio/mundo-brisa.mp3",
+            "src": "http://127.0.0.1:4200/media/atlas/audio/mundo-brisa.mp3",
+            "paused": false,
+            "ended": false,
+            "muted": false,
+            "volume": 0.09,
+            "currentTime": 1.41,
+            "readyState": 4,
+            "networkState": 1,
+            "loop": true,
+            "error": null,
+            "decoded": 24137
+          }
+        ],
+        "maxSimultaneo": 1
+      }
+    },
+    "reproduccion-repetida-sin-duplicados": {
+      "ok": true,
+      "datos": {
+        "antes": {
+          "context": {
+            "scope": "world",
+            "country": null,
+            "destinoId": null
+          },
+          "enabled": true,
+          "playing": true,
+          "loading": false,
+          "blocked": false,
+          "unavailable": false,
+          "stopped": false,
+          "currentTrackId": "mundo-brisa",
+          "activeInstances": 1,
+          "totalElements": 1,
+          "masterVolume": 0.5,
+          "ambientVolume": 0.4
+        },
+        "tras": {
+          "context": {
+            "scope": "world",
+            "country": null,
+            "destinoId": null
+          },
+          "enabled": true,
+          "playing": true,
+          "loading": false,
+          "blocked": false,
+          "unavailable": false,
+          "stopped": false,
+          "currentTrackId": "mundo-brisa",
+          "activeInstances": 1,
+          "totalElements": 1,
+          "masterVolume": 0.5,
+          "ambientVolume": 0.4
+        },
+        "creados": 11,
+        "maxSimultaneo": 1
+      }
+    },
+    "portal-inmersivo-coordinacion": {
+      "ok": true,
+      "datos": {
+        "antes": {
+          "context": {
+            "scope": "world",
+            "country": null,
+            "destinoId": null
+          },
+          "enabled": true,
+          "playing": true,
+          "loading": false,
+          "blocked": false,
+          "unavailable": false,
+          "stopped": false,
+          "currentTrackId": "mundo-brisa",
+          "activeInstances": 1,
+          "totalElements": 1,
+          "masterVolume": 0.5,
+          "ambientVolume": 0.4
+        },
+        "enInmersion": {
+          "context": {
+            "scope": "destination",
+            "country": "Australia",
+            "destinoId": 40
+          },
+          "enabled": true,
+          "playing": false,
+          "loading": false,
+          "blocked": false,
+          "unavailable": false,
+          "stopped": false,
+          "currentTrackId": null,
+          "activeInstances": 0,
+          "totalElements": 0,
+          "masterVolume": 0.5,
+          "ambientVolume": 0.4
+        },
+        "activosEnInmersion": [],
+        "videoAlInicio": {
+          "paused": false,
+          "muted": false,
+          "ended": false,
+          "currentTime": 0.12,
+          "duration": 9.93,
+          "readyState": 4,
+          "decoded": 6991,
+          "error": null,
+          "videosEnDom": 1
+        },
+        "finVideo": true,
+        "videoAlFinal": {
+          "paused": true,
+          "muted": false,
+          "ended": true,
+          "currentTime": 9.93,
+          "duration": 9.93,
+          "readyState": 4,
+          "decoded": 185706,
+          "error": null,
+          "videosEnDom": 1
+        },
+        "enInmersionFinal": {
+          "context": {
+            "scope": "destination",
+            "country": "Australia",
+            "destinoId": 40
+          },
+          "enabled": true,
+          "playing": false,
+          "loading": false,
+          "blocked": false,
+          "unavailable": false,
+          "stopped": false,
+          "currentTrackId": null,
+          "activeInstances": 0,
+          "totalElements": 0,
+          "masterVolume": 0.5,
+          "ambientVolume": 0.4
+        },
+        "trasCerrar": {
+          "context": {
+            "scope": "country",
+            "country": "Australia",
+            "destinoId": 40
+          },
+          "enabled": true,
+          "playing": true,
+          "loading": false,
+          "blocked": false,
+          "unavailable": false,
+          "stopped": false,
+          "currentTrackId": "oceano-olas",
+          "activeInstances": 1,
+          "totalElements": 1,
+          "masterVolume": 0.5,
+          "ambientVolume": 0.4
+        },
+        "activosTrasCerrar": [
+          {
+            "i": 12,
+            "createdSrc": "media/atlas/audio/oceano-olas.mp3",
+            "src": "http://127.0.0.1:4200/media/atlas/audio/oceano-olas.mp3",
+            "paused": false,
+            "ended": false,
+            "muted": false,
+            "volume": 0.08,
+            "currentTime": 1.42,
+            "readyState": 4,
+            "networkState": 1,
+            "loop": true,
+            "error": null,
+            "decoded": 24503
+          }
+        ],
+        "videoTrasCerrar": null,
+        "maxSimultaneo": 1,
+        "maxSolapeAmbienteVideo": 0
+      }
+    },
+    "cambio-ruta-liberacion": {
+      "ok": true,
+      "datos": {
+        "antes": {
+          "context": {
+            "scope": "country",
+            "country": "Australia",
+            "destinoId": 40
+          },
+          "enabled": true,
+          "playing": true,
+          "loading": false,
+          "blocked": false,
+          "unavailable": false,
+          "stopped": false,
+          "currentTrackId": "oceano-olas",
+          "activeInstances": 1,
+          "totalElements": 1,
+          "masterVolume": 0.5,
+          "ambientVolume": 0.4
+        },
+        "trasRuta": {
+          "path": "/seccion1",
+          "comp": false,
+          "created": 13,
+          "activos": 0,
+          "todosPausadosYLiberados": true,
+          "els": [
+            {
+              "src": "",
+              "paused": true,
+              "volume": 0
+            },
+            {
+              "src": "",
+              "paused": true,
+              "volume": 0
+            },
+            {
+              "src": "",
+              "paused": true,
+              "volume": 0
+            },
+            {
+              "src": "",
+              "paused": true,
+              "volume": 0
+            },
+            {
+              "src": "",
+              "paused": true,
+              "volume": 0
+            },
+            {
+              "src": "",
+              "paused": true,
+              "volume": 0
+            },
+            {
+              "src": "",
+              "paused": true,
+              "volume": 0
+            },
+            {
+              "src": "",
+              "paused": true,
+              "volume": 0
+            },
+            {
+              "src": "",
+              "paused": true,
+              "volume": 0
+            },
+            {
+              "src": "",
+              "paused": true,
+              "volume": 0
+            },
+            {
+              "src": "",
+              "paused": true,
+              "volume": 0
+            },
+            {
+              "src": "",
+              "paused": true,
+              "volume": 0
+            },
+            {
+              "src": "",
+              "paused": true,
+              "volume": 0
+            }
+          ]
+        }
+      }
+    },
+    "navegacion-teclado": {
+      "ok": true,
+      "datos": {
+        "panelTeclado": true,
+        "trasEspacio1": {
+          "enabled": false,
+          "checked": "false",
+          "playing": false
+        },
+        "trasEspacio2": {
+          "enabled": true,
+          "checked": "true",
+          "playing": true
+        },
+        "masterAntes": 50,
+        "masterDespues": {
+          "valor": 40,
+          "volumen": 0.4,
+          "sesion": "0.4"
+        },
+        "ambientAntes": 40,
+        "ambientDespues": {
+          "valor": 45,
+          "volumen": 0.45,
+          "sesion": "0.45"
+        },
+        "panelTrasEscTeclado": {
+          "panel": false,
+          "playing": true
+        }
+      }
+    },
+    "navegacion-movil": {
+      "ok": true,
+      "datos": {
+        "movilInicial": {
+          "context": {
+            "scope": "world",
+            "country": null,
+            "destinoId": null
+          },
+          "enabled": true,
+          "playing": false,
+          "loading": false,
+          "blocked": false,
+          "unavailable": false,
+          "stopped": false,
+          "currentTrackId": null,
+          "activeInstances": 0,
+          "totalElements": 0,
+          "masterVolume": 0.4,
+          "ambientVolume": 0.45
+        },
+        "panelMovil": {
+          "abierto": true
+        },
+        "uiMovil": {
+          "vw": 390,
+          "vh": 844,
+          "scrollW": 390,
+          "topbar": {
+            "l": 0,
+            "t": 68,
+            "r": 390,
+            "b": 127,
+            "w": 390,
+            "h": 59
+          },
+          "panel": {
+            "l": 109,
+            "t": 132,
+            "r": 381,
+            "b": 650,
+            "w": 272,
+            "h": 518
+          },
+          "panelFits": true,
+          "panelControlsOverflow": [],
+          "botonesBarra": [
+            {
+              "label": "Reducir tamaño de texto",
+              "w": 44,
+              "h": 44,
+              "l": 243,
+              "r": 287,
+              "t": 75,
+              "b": 119
+            },
+            {
+              "label": "Aumentar tamaño de texto",
+              "w": 44,
+              "h": 44,
+              "l": 289,
+              "r": 333,
+              "t": 75,
+              "b": 119
+            },
+            {
+              "label": "Accesibilidad",
+              "w": 44,
+              "h": 44,
+              "l": 336,
+              "r": 380,
+              "t": 75,
+              "b": 119
+            },
+            {
+              "label": "Desactivado",
+              "w": 98,
+              "h": 44,
+              "l": 269,
+              "r": 367,
+              "t": 166,
+              "b": 210
+            },
+            {
+              "label": "Activado",
+              "w": 78,
+              "h": 44,
+              "l": 289,
+              "r": 367,
+              "t": 309,
+              "b": 353
+            },
+            {
+              "label": "Detener sonido",
+              "w": 244,
+              "h": 44,
+              "l": 123,
+              "r": 367,
+              "t": 526,
+              "b": 570
+            }
+          ],
+          "barraSolapa": false,
+          "controlesSonido": [
+            {
+              "tag": "BUTTON",
+              "name": "Desactivado",
+              "w": 98,
+              "h": 44,
+              "l": 269,
+              "t": 166,
+              "r": 367,
+              "b": 210
+            },
+            {
+              "tag": "BUTTON",
+              "name": "Activado",
+              "w": 78,
+              "h": 44,
+              "l": 289,
+              "t": 309,
+              "r": 367,
+              "b": 353
+            },
+            {
+              "tag": "INPUT",
+              "name": "Volumen general",
+              "w": 244,
+              "h": 44,
+              "l": 123,
+              "t": 379,
+              "r": 367,
+              "b": 423
+            },
+            {
+              "tag": "INPUT",
+              "name": "Volumen ambiental",
+              "w": 244,
+              "h": 44,
+              "l": 123,
+              "t": 450,
+              "r": 367,
+              "b": 494
+            },
+            {
+              "tag": "BUTTON",
+              "name": "Detener sonido",
+              "w": 244,
+              "h": 44,
+              "l": 123,
+              "t": 526,
+              "r": 367,
+              "b": 570
+            }
+          ],
+          "menores44": [],
+          "panelSolapaBarra": false,
+          "brandVisible": true
+        },
+        "enMovil": {
+          "context": {
+            "scope": "world",
+            "country": null,
+            "destinoId": null
+          },
+          "enabled": true,
+          "playing": true,
+          "loading": false,
+          "blocked": false,
+          "unavailable": false,
+          "stopped": false,
+          "currentTrackId": "mundo-brisa",
+          "activeInstances": 1,
+          "totalElements": 1,
+          "masterVolume": 0.4,
+          "ambientVolume": 0.45
+        },
+        "movilOff": {
+          "enabled": false,
+          "playing": false,
+          "activos": 0
+        },
+        "movilOn": {
+          "context": {
+            "scope": "world",
+            "country": null,
+            "destinoId": null
+          },
+          "enabled": true,
+          "playing": true,
+          "loading": false,
+          "blocked": false,
+          "unavailable": false,
+          "stopped": false,
+          "currentTrackId": "mundo-brisa",
+          "activeInstances": 1,
+          "totalElements": 1,
+          "masterVolume": 0.4,
+          "ambientVolume": 0.45
+        },
+        "activos": [
+          {
+            "i": 2,
+            "createdSrc": "media/atlas/audio/mundo-brisa.mp3",
+            "src": "http://127.0.0.1:4200/media/atlas/audio/mundo-brisa.mp3",
+            "paused": false,
+            "ended": false,
+            "muted": false,
+            "volume": 0.081,
+            "currentTime": 1.38,
+            "readyState": 4,
+            "networkState": 1,
+            "loop": true,
+            "error": null,
+            "decoded": 24137
+          }
+        ],
+        "maxSimultaneo": 1,
+        "movilMedicion": {
+          "active": true,
+          "ctxState": "running",
+          "rms": 0.002664,
+          "peak": 0.007512,
+          "before": {
+            "src": "http://127.0.0.1:4200/media/atlas/audio/mundo-brisa.mp3",
+            "volume": 0.081,
+            "paused": false,
+            "currentTime": 1.38,
+            "decoded": 24137,
+            "readyState": 4
+          },
+          "after": {
+            "currentTime": 1.93,
+            "decoded": 30720,
+            "paused": false
+          }
+        }
+      }
+    },
+    "fallo-audio-inexistente-404": {
+      "ok": true,
+      "datos": {
+        "diag": {
+          "context": {
+            "scope": "country",
+            "country": "Chile",
+            "destinoId": null
+          },
+          "enabled": true,
+          "playing": false,
+          "loading": false,
+          "blocked": false,
+          "unavailable": true,
+          "stopped": false,
+          "currentTrackId": null,
+          "activeInstances": 0,
+          "totalElements": 0,
+          "masterVolume": 0.4,
+          "ambientVolume": 0.45
+        },
+        "error": "No se pudo cargar el sonido.",
+        "status": "No se pudo cargar el sonido.",
+        "elementos": [
+          {
+            "i": 0,
+            "createdSrc": "media/atlas/audio/mundo-brisa.mp3",
+            "src": "",
+            "paused": true,
+            "ended": false,
+            "muted": false,
+            "volume": 0,
+            "currentTime": 0,
+            "readyState": 0,
+            "networkState": 0,
+            "loop": true,
+            "error": null,
+            "decoded": 0
+          },
+          {
+            "i": 1,
+            "createdSrc": "media/atlas/audio/chile-desierto-viento.mp3",
+            "src": "",
+            "paused": true,
+            "ended": false,
+            "muted": false,
+            "volume": 0,
+            "currentTime": 0,
+            "readyState": 0,
+            "networkState": 0,
+            "loop": true,
+            "error": null,
+            "decoded": 0
+          }
+        ]
+      }
+    },
+    "fallo-formato-no-compatible": {
+      "ok": true,
+      "datos": {
+        "diag": {
+          "context": {
+            "scope": "world",
+            "country": null,
+            "destinoId": null
+          },
+          "enabled": true,
+          "playing": false,
+          "loading": false,
+          "blocked": false,
+          "unavailable": true,
+          "stopped": false,
+          "currentTrackId": null,
+          "activeInstances": 0,
+          "totalElements": 0,
+          "masterVolume": 0.4,
+          "ambientVolume": 0.45
+        },
+        "error": "No se pudo cargar el sonido.",
+        "status": "No se pudo cargar el sonido.",
+        "elementos": [
+          {
+            "i": 0,
+            "createdSrc": "media/atlas/audio/mundo-brisa.mp3",
+            "src": "",
+            "paused": true,
+            "ended": false,
+            "muted": false,
+            "volume": 0,
+            "currentTime": 0,
+            "readyState": 0,
+            "networkState": 0,
+            "loop": true,
+            "error": null,
+            "decoded": 0
+          }
+        ]
+      }
+    },
+    "recuperacion-tras-fallos": {
+      "ok": true,
+      "datos": {
+        "diag": {
+          "context": {
+            "scope": "world",
+            "country": null,
+            "destinoId": null
+          },
+          "enabled": true,
+          "playing": false,
+          "loading": false,
+          "blocked": false,
+          "unavailable": false,
+          "stopped": false,
+          "currentTrackId": null,
+          "activeInstances": 0,
+          "totalElements": 0,
+          "masterVolume": 0.4,
+          "ambientVolume": 0.45
+        }
+      }
+    }
+  },
+  "consola": {
+    "total": 1,
+    "erroresNoEsperados": [],
+    "erroresRedEsperadosDuranteFallos": [
+      {
+        "tipo": "log.error",
+        "texto": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "fuente": "http://127.0.0.1:4200/media/atlas/audio/chile-desierto-viento.mp3"
+      }
+    ]
+  },
+  "resumen": {
+    "total": 18,
+    "ok": 18,
+    "fallos": [],
+    "consolaNoEsperada": 0
+  }
+}

@@ -1,0 +1,142 @@
+[
+  {
+    "id": "mundo-brisa",
+    "recommendedVolume": 0.34
+  },
+  {
+    "id": "chile-desierto-viento",
+    "recommendedVolume": 0.264
+  },
+  {
+    "id": "desierto-viento-generico",
+    "recommendedVolume": 0.391
+  },
+  {
+    "id": "oceano-olas",
+    "recommendedVolume": 0.215
+  },
+  {
+    "id": "bosque-aves",
+    "recommendedVolume": 0.578
+  },
+  {
+    "id": "rio-cascada",
+    "recommendedVolume": 0.486
+  },
+  {
+    "id": "ciudad-trafico",
+    "recommendedVolume": 0.419
+  },
+  {
+    "id": "selva-aves",
+    "recommendedVolume": 0.78
+  },
+  {
+    "id": "sabana-aves",
+    "recommendedVolume": 0.465
+  },
+  {
+    "id": "destino-03-samana",
+    "recommendedVolume": 0.386
+  },
+  {
+    "id": "destino-06-nueva-york",
+    "recommendedVolume": 0.303
+  },
+  {
+    "id": "destino-18-skogafoss",
+    "recommendedVolume": 0.361
+  },
+  {
+    "id": "destino-26-serengeti",
+    "recommendedVolume": 0.244
+  },
+  {
+    "id": "destino-27-cataratas-victoria",
+    "recommendedVolume": 0.386
+  },
+  {
+    "id": "destino-28-guiza",
+    "recommendedVolume": 0.34
+  },
+  {
+    "id": "destino-40-sidney",
+    "recommendedVolume": 0.325
+  },
+  {
+    "id": "oceano-olas-fuerte",
+    "recommendedVolume": 0.136
+  },
+  {
+    "id": "oceano-costero",
+    "recommendedVolume": 0.171
+  },
+  {
+    "id": "puerto-olas",
+    "recommendedVolume": 0.634
+  },
+  {
+    "id": "bosque-templado",
+    "recommendedVolume": 0.762
+  },
+  {
+    "id": "selva-tropical",
+    "recommendedVolume": 1
+  },
+  {
+    "id": "rio-suave",
+    "recommendedVolume": 0.552
+  },
+  {
+    "id": "ciudad-noche",
+    "recommendedVolume": 0.687
+  },
+  {
+    "id": "plaza-urbana",
+    "recommendedVolume": 0.337
+  },
+  {
+    "id": "viento-montana",
+    "recommendedVolume": 0.203
+  },
+  {
+    "id": "viento-bosque",
+    "recommendedVolume": 1
+  },
+  {
+    "id": "bosque-primavera",
+    "recommendedVolume": 1
+  },
+  {
+    "id": "rio-aves",
+    "recommendedVolume": 1
+  },
+  {
+    "id": "lluvia-suave",
+    "recommendedVolume": 0.716
+  },
+  {
+    "id": "selva-noche",
+    "recommendedVolume": 1
+  },
+  {
+    "id": "bosque-noche",
+    "recommendedVolume": 1
+  },
+  {
+    "id": "ciudad-trafico-diurno",
+    "recommendedVolume": 0.794
+  },
+  {
+    "id": "ciudad-medianoche",
+    "recommendedVolume": 0.822
+  },
+  {
+    "id": "ciudad-tranquila",
+    "recommendedVolume": 0.164
+  },
+  {
+    "id": "viento-hojas",
+    "recommendedVolume": 0.331
+  }
+]

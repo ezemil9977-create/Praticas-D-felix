@@ -1,0 +1,409 @@
+{
+  "resumen": {
+    "total": 50,
+    "ok": 50,
+    "fallos": []
+  },
+  "resultados": [
+    {
+      "destino": 1,
+      "track": "oceano-olas-fuerte",
+      "playing": true,
+      "rms": 0.007144,
+      "errores": [],
+      "ok": true
+    },
+    {
+      "destino": 2,
+      "track": "ciudad-noche",
+      "playing": true,
+      "rms": 0.000302,
+      "errores": [],
+      "ok": true
+    },
+    {
+      "destino": 3,
+      "track": "destino-03-samana",
+      "playing": true,
+      "rms": 0.006921,
+      "errores": [],
+      "ok": true
+    },
+    {
+      "destino": 4,
+      "track": "selva-tropical",
+      "playing": true,
+      "rms": 0.001641,
+      "errores": [],
+      "ok": true
+    },
+    {
+      "destino": 5,
+      "track": "selva-tropical",
+      "playing": true,
+      "rms": 0.001807,
+      "errores": [],
+      "ok": true
+    },
+    {
+      "destino": 6,
+      "track": "ciudad-trafico",
+      "playing": true,
+      "rms": 0.005357,
+      "errores": [],
+      "ok": true
+    },
+    {
+      "destino": 7,
+      "track": "bosque-templado",
+      "playing": true,
+      "rms": 0.007617,
+      "errores": [],
+      "ok": true
+    },
+    {
+      "destino": 8,
+      "track": "bosque-templado",
+      "playing": true,
+      "rms": 0.007515,
+      "errores": [],
+      "ok": true
+    },
+    {
+      "destino": 9,
+      "track": "rio-suave",
+      "playing": true,
+      "rms": 0.007952,
+      "errores": [],
+      "ok": true
+    },
+    {
+      "destino": 10,
+      "track": "viento-montana",
+      "playing": true,
+      "rms": 0.005676,
+      "errores": [],
+      "ok": true
+    },
+    {
+      "destino": 11,
+      "track": "viento-montana",
+      "playing": true,
+      "rms": 0.005313,
+      "errores": [],
+      "ok": true
+    },
+    {
+      "destino": 12,
+      "track": "bosque-templado",
+      "playing": true,
+      "rms": 0.005228,
+      "errores": [],
+      "ok": true
+    },
+    {
+      "destino": 13,
+      "track": "ciudad-noche",
+      "playing": true,
+      "rms": 0.000292,
+      "errores": [],
+      "ok": true
+    },
+    {
+      "destino": 14,
+      "track": "oceano-costero",
+      "playing": true,
+      "rms": 0.005537,
+      "errores": [],
+      "ok": true
+    },
+    {
+      "destino": 15,
+      "track": "ciudad-noche",
+      "playing": true,
+      "rms": 0.000302,
+      "errores": [],
+      "ok": true
+    },
+    {
+      "destino": 16,
+      "track": "bosque-templado",
+      "playing": true,
+      "rms": 0.007994,
+      "errores": [],
+      "ok": true
+    },
+    {
+      "destino": 17,
+      "track": "ciudad-noche",
+      "playing": true,
+      "rms": 0.000302,
+      "errores": [],
+      "ok": true
+    },
+    {
+      "destino": 18,
+      "track": "destino-18-skogafoss",
+      "playing": true,
+      "rms": 0.002883,
+      "errores": [],
+      "ok": true
+    },
+    {
+      "destino": 19,
+      "track": "ciudad-noche",
+      "playing": true,
+      "rms": 0.000315,
+      "errores": [],
+      "ok": true
+    },
+    {
+      "destino": 20,
+      "track": "oceano-costero",
+      "playing": true,
+      "rms": 0.003259,
+      "errores": [],
+      "ok": true
+    },
+    {
+      "destino": 21,
+      "track": "oceano-olas-fuerte",
+      "playing": true,
+      "rms": 0.00675,
+      "errores": [],
+      "ok": true
+    },
+    {
+      "destino": 22,
+      "track": "viento-montana",
+      "playing": true,
+      "rms": 0.004187,
+      "errores": [],
+      "ok": true
+    },
+    {
+      "destino": 23,
+      "track": "viento-montana",
+      "playing": true,
+      "rms": 0.005676,
+      "errores": [],
+      "ok": true
+    },
+    {
+      "destino": 24,
+      "track": "oceano-costero",
+      "playing": true,
+      "rms": 0.003584,
+      "errores": [],
+      "ok": true
+    },
+    {
+      "destino": 25,
+      "track": "ciudad-noche",
+      "playing": true,
+      "rms": 0.000307,
+      "errores": [],
+      "ok": true
+    },
+    {
+      "destino": 26,
+      "track": "sabana-aves",
+      "playing": true,
+      "rms": 0.016483,
+      "errores": [],
+      "ok": true
+    },
+    {
+      "destino": 27,
+      "track": "destino-27-cataratas-victoria",
+      "playing": true,
+      "rms": 0.007964,
+      "errores": [],
+      "ok": true
+    },
+    {
+      "destino": 28,
+      "track": "desierto-viento-generico",
+      "playing": true,
+      "rms": 0.005242,
+      "errores": [],
+      "ok": true
+    },
+    {
+      "destino": 29,
+      "track": "oceano-olas-fuerte",
+      "playing": true,
+      "rms": 0.007158,
+      "errores": [],
+      "ok": true
+    },
+    {
+      "destino": 30,
+      "track": "sabana-aves",
+      "playing": true,
+      "rms": 0.016483,
+      "errores": [],
+      "ok": true
+    },
+    {
+      "destino": 31,
+      "track": "plaza-urbana",
+      "playing": true,
+      "rms": 0.005905,
+      "errores": [],
+      "ok": true
+    },
+    {
+      "destino": 32,
+      "track": "selva-tropical",
+      "playing": true,
+      "rms": 0.001641,
+      "errores": [],
+      "ok": true
+    },
+    {
+      "destino": 33,
+      "track": "ciudad-noche",
+      "playing": true,
+      "rms": 0.000302,
+      "errores": [],
+      "ok": true
+    },
+    {
+      "destino": 34,
+      "track": "ciudad-noche",
+      "playing": true,
+      "rms": 0.000408,
+      "errores": [],
+      "ok": true
+    },
+    {
+      "destino": 35,
+      "track": "oceano-costero",
+      "playing": true,
+      "rms": 0.003327,
+      "errores": [],
+      "ok": true
+    },
+    {
+      "destino": 36,
+      "track": "viento-montana",
+      "playing": true,
+      "rms": 0.005676,
+      "errores": [],
+      "ok": true
+    },
+    {
+      "destino": 37,
+      "track": "ciudad-noche",
+      "playing": true,
+      "rms": 0.000307,
+      "errores": [],
+      "ok": true
+    },
+    {
+      "destino": 38,
+      "track": "bosque-templado",
+      "playing": true,
+      "rms": 0.005228,
+      "errores": [],
+      "ok": true
+    },
+    {
+      "destino": 39,
+      "track": "viento-bosque",
+      "playing": true,
+      "rms": 0.004753,
+      "errores": [],
+      "ok": true
+    },
+    {
+      "destino": 40,
+      "track": "oceano-olas",
+      "playing": true,
+      "rms": 0.004401,
+      "errores": [],
+      "ok": true
+    },
+    {
+      "destino": 41,
+      "track": "viento-bosque",
+      "playing": true,
+      "rms": 0.004829,
+      "errores": [],
+      "ok": true
+    },
+    {
+      "destino": 42,
+      "track": "oceano-olas-fuerte",
+      "playing": true,
+      "rms": 0.007052,
+      "errores": [],
+      "ok": true
+    },
+    {
+      "destino": 43,
+      "track": "puerto-olas",
+      "playing": true,
+      "rms": 0.000832,
+      "errores": [],
+      "ok": true
+    },
+    {
+      "destino": 44,
+      "track": "viento-montana",
+      "playing": true,
+      "rms": 0.003817,
+      "errores": [],
+      "ok": true
+    },
+    {
+      "destino": 45,
+      "track": "ciudad-noche",
+      "playing": true,
+      "rms": 0.000296,
+      "errores": [],
+      "ok": true
+    },
+    {
+      "destino": 46,
+      "track": "viento-montana",
+      "playing": true,
+      "rms": 0.005313,
+      "errores": [],
+      "ok": true
+    },
+    {
+      "destino": 47,
+      "track": "selva-tropical",
+      "playing": true,
+      "rms": 0.001721,
+      "errores": [],
+      "ok": true
+    },
+    {
+      "destino": 48,
+      "track": "bosque-templado",
+      "playing": true,
+      "rms": 0.007617,
+      "errores": [],
+      "ok": true
+    },
+    {
+      "destino": 49,
+      "track": "oceano-olas-fuerte",
+      "playing": true,
+      "rms": 0.006459,
+      "errores": [],
+      "ok": true
+    },
+    {
+      "destino": 50,
+      "track": "viento-bosque",
+      "playing": true,
+      "rms": 0.004853,
+      "errores": [],
+      "ok": true
+    }
+  ]
+}

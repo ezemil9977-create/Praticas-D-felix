@@ -1,0 +1,473 @@
+{
+  "A": {
+    "canvas": true,
+    "labels": 23,
+    "videos": 0,
+    "urls": [],
+    "url": "http://127.0.0.1:57731/seccion3"
+  },
+  "A_geo": {
+    "body": true,
+    "switches": 3,
+    "toggles": [
+      "Visualización geográfica –"
+    ]
+  },
+  "console_after_A": [
+    {
+      "t": "console",
+      "type": "debug",
+      "args": "[vite] connecting..."
+    },
+    {
+      "t": "console",
+      "type": "log",
+      "args": "Angular is running in development mode."
+    },
+    {
+      "t": "console",
+      "type": "debug",
+      "args": "[vite] connected."
+    }
+  ],
+  "panel": {
+    "items": 50,
+    "titles": [
+      "América del Norte",
+      "América Central y el Caribe",
+      "América del Sur",
+      "Europa",
+      "África",
+      "Asia",
+      "Oceanía"
+    ],
+    "playButtons": 3,
+    "novideo": 47
+  },
+  "destinations": {
+    "Punta Cana": {
+      "focusClicked": true,
+      "preview": {
+        "videos": [
+          {
+            "id": "1",
+            "paused": false,
+            "muted": true,
+            "loop": true,
+            "src": "27.0.0.1:57731/media/atlas/videos/preview/puntacana-loop.mp4",
+            "readyState": 4,
+            "currentTime": 4.500404,
+            "dur": 8,
+            "vw": 1080,
+            "vh": 720,
+            "w": 220,
+            "h": 220
+          },
+          {
+            "id": "3",
+            "paused": false,
+            "muted": true,
+            "loop": true,
+            "src": "//127.0.0.1:57731/media/atlas/videos/preview/samana-loop.mp4",
+            "readyState": 4,
+            "currentTime": 4.503473,
+            "dur": 8,
+            "vw": 1082,
+            "vh": 720,
+            "w": 220,
+            "h": 220
+          }
+        ],
+        "labels": [
+          "Punta Cana · República Dominicana",
+          "Samaná · República Dominicana"
+        ]
+      },
+      "elementAtWindowCenter": null,
+      "playClicked": true,
+      "immersionAtOpen": {
+        "found": true,
+        "title": "Punta Cana · República Dominicana",
+        "rect": {
+          "x": 64,
+          "y": 659.109375,
+          "w": 1137,
+          "h": 672.4375
+        },
+        "scrollY": 744,
+        "videoPaused": false,
+        "state": "Cargando vídeo…"
+      },
+      "immersion": {
+        "found": true,
+        "title": "Punta Cana · República Dominicana",
+        "stateText": "Sin audio. El sonido solo se activa con tu acción explícita.",
+        "paused": false,
+        "muted": true,
+        "controls": false,
+        "readyState": 4,
+        "currentTime": 5.953,
+        "duration": 9.999999,
+        "vw": 1920,
+        "vh": 1080,
+        "src": "http://127.0.0.1:57731/media/atlas/videos/immersive/puntacana/index.m3u8",
+        "poster": "http://127.0.0.1:57731/media/destinos/puntacana.jpg",
+        "rect": {
+          "x": 65,
+          "y": 660.109375,
+          "w": 1135,
+          "h": 638.4375
+        },
+        "headRect": {
+          "x": 65,
+          "y": 660.109375,
+          "w": 1135,
+          "h": 49.578125
+        },
+        "soundBtn": "Activar sonido",
+        "closeBtn": "Volver al globo",
+        "nativeControls": false,
+        "hasPauseButton": false
+      },
+      "afterClickVideo": {
+        "paused": false,
+        "currentTime": 7.1581,
+        "before": 5.955
+      },
+      "afterSoundOn": {
+        "muted": false,
+        "btn": "Silenciar",
+        "paused": true
+      },
+      "afterSoundOff": {
+        "muted": true,
+        "btn": "Activar sonido"
+      },
+      "afterCloseButton": {
+        "immersive": false,
+        "videos": 2,
+        "previewVideos": 2,
+        "canvas": true
+      }
+    },
+    "Santo Domingo": {
+      "focusClicked": true,
+      "preview": {
+        "videos": [
+          {
+            "id": "2",
+            "paused": false,
+            "muted": true,
+            "loop": true,
+            "src": "0.0.1:57731/media/atlas/videos/preview/santodomingo-loop.mp4",
+            "readyState": 4,
+            "currentTime": 4.10943,
+            "dur": 8,
+            "vw": 964,
+            "vh": 720,
+            "w": 220,
+            "h": 220
+          },
+          {
+            "id": "3",
+            "paused": false,
+            "muted": true,
+            "loop": true,
+            "src": "//127.0.0.1:57731/media/atlas/videos/preview/samana-loop.mp4",
+            "readyState": 4,
+            "currentTime": 3.720802,
+            "dur": 8,
+            "vw": 1082,
+            "vh": 720,
+            "w": 220,
+            "h": 220
+          }
+        ],
+        "labels": [
+          "Santo Domingo · República Dominicana",
+          "Samaná · República Dominicana"
+        ]
+      },
+      "elementAtWindowCenter": null,
+      "playClicked": true,
+      "immersionAtOpen": {
+        "found": true,
+        "title": "Santo Domingo · República Dominicana",
+        "rect": {
+          "x": 64,
+          "y": 654.109375,
+          "w": 1137,
+          "h": 672.4375
+        },
+        "scrollY": 749,
+        "videoPaused": false,
+        "state": "Sin audio. El sonido solo se activa con tu acción explícita."
+      },
+      "immersion": {
+        "found": true,
+        "title": "Santo Domingo · República Dominicana",
+        "stateText": "Sin audio. El sonido solo se activa con tu acción explícita.",
+        "paused": false,
+        "muted": true,
+        "controls": false,
+        "readyState": 4,
+        "currentTime": 6.4182,
+        "duration": 9.999999,
+        "vw": 1920,
+        "vh": 1080,
+        "src": "http://127.0.0.1:57731/media/atlas/videos/immersive/santodomingo/index.m3u8",
+        "poster": "http://127.0.0.1:57731/media/destinos/santodomingo.jpg",
+        "rect": {
+          "x": 65,
+          "y": 655.109375,
+          "w": 1135,
+          "h": 638.4375
+        },
+        "headRect": {
+          "x": 65,
+          "y": 655.109375,
+          "w": 1135,
+          "h": 49.578125
+        },
+        "soundBtn": "Activar sonido",
+        "closeBtn": "Volver al globo",
+        "nativeControls": false,
+        "hasPauseButton": false
+      },
+      "afterClickVideo": {
+        "paused": false,
+        "currentTime": 7.6309,
+        "before": 6.4196
+      },
+      "afterSoundOn": {
+        "muted": false,
+        "btn": "Silenciar",
+        "paused": true
+      },
+      "afterSoundOff": {
+        "muted": true,
+        "btn": "Activar sonido"
+      },
+      "afterCloseButton": {
+        "immersive": false,
+        "videos": 2,
+        "previewVideos": 2,
+        "canvas": true
+      }
+    },
+    "Samaná": {
+      "focusClicked": true,
+      "preview": {
+        "videos": [
+          {
+            "id": "2",
+            "paused": false,
+            "muted": true,
+            "loop": true,
+            "src": "0.0.1:57731/media/atlas/videos/preview/santodomingo-loop.mp4",
+            "readyState": 4,
+            "currentTime": 5.235121,
+            "dur": 8,
+            "vw": 964,
+            "vh": 720,
+            "w": 220,
+            "h": 220
+          },
+          {
+            "id": "3",
+            "paused": false,
+            "muted": true,
+            "loop": true,
+            "src": "//127.0.0.1:57731/media/atlas/videos/preview/samana-loop.mp4",
+            "readyState": 4,
+            "currentTime": 4.704294,
+            "dur": 8,
+            "vw": 1082,
+            "vh": 720,
+            "w": 220,
+            "h": 220
+          }
+        ],
+        "labels": [
+          "Santo Domingo · República Dominicana",
+          "Samaná · República Dominicana"
+        ]
+      },
+      "elementAtWindowCenter": null,
+      "playClicked": true,
+      "immersionAtOpen": {
+        "found": true,
+        "title": "Samaná · República Dominicana",
+        "rect": {
+          "x": 64,
+          "y": 654.109375,
+          "w": 1137,
+          "h": 672.4375
+        },
+        "scrollY": 749,
+        "videoPaused": false,
+        "state": "Sin audio. El sonido solo se activa con tu acción explícita."
+      },
+      "immersion": {
+        "found": true,
+        "title": "Samaná · República Dominicana",
+        "stateText": "Sin audio. El sonido solo se activa con tu acción explícita.",
+        "paused": false,
+        "muted": true,
+        "controls": false,
+        "readyState": 4,
+        "currentTime": 6.4433,
+        "duration": 9.999999,
+        "vw": 1920,
+        "vh": 1080,
+        "src": "http://127.0.0.1:57731/media/atlas/videos/immersive/samana/index.m3u8",
+        "poster": "http://127.0.0.1:57731/media/destinos/samana.jpg",
+        "rect": {
+          "x": 65,
+          "y": 655.109375,
+          "w": 1135,
+          "h": 638.4375
+        },
+        "headRect": {
+          "x": 65,
+          "y": 655.109375,
+          "w": 1135,
+          "h": 49.578125
+        },
+        "soundBtn": "Activar sonido",
+        "closeBtn": "Volver al globo",
+        "nativeControls": false,
+        "hasPauseButton": false
+      },
+      "afterClickVideo": {
+        "paused": false,
+        "currentTime": 7.8984,
+        "before": 6.4453
+      },
+      "afterSoundOn": {
+        "muted": false,
+        "btn": "Silenciar",
+        "paused": true
+      },
+      "afterSoundOff": {
+        "muted": true,
+        "btn": "Activar sonido"
+      },
+      "afterCloseButton": {
+        "immersive": false,
+        "videos": 2,
+        "previewVideos": 2,
+        "canvas": true
+      }
+    }
+  },
+  "D": {
+    "escape0": {
+      "immersive": false,
+      "videos": 2
+    },
+    "escape1": {
+      "immersive": false,
+      "videos": 2
+    },
+    "rapid": {
+      "clicked": true,
+      "state": {
+        "title": "Samaná · República Dominicana",
+        "videos": 3,
+        "immersiveVideos": 1,
+        "paused": true,
+        "stateText": "El vídeo no se pudo cargar. Puedes volver al globo: el globo no se ve afectado."
+      }
+    }
+  },
+  "E": {
+    "visBefore": "visible",
+    "afterHiddenDispatch": {
+      "videos": 0,
+      "canvas": true
+    },
+    "afterVisibleDispatch": {
+      "videos": [
+        {
+          "id": "3",
+          "paused": false
+        },
+        {
+          "id": "2",
+          "paused": false
+        }
+      ]
+    },
+    "contextLostAfter": {
+      "canvas": true,
+      "videos": 0
+    },
+    "contextLostCall": "lose-called",
+    "contextRestoredAfter": {
+      "canvas": true,
+      "labels": 52
+    },
+    "badFileFetch": {
+      "status": 200
+    }
+  },
+  "console_log": [
+    {
+      "t": "console",
+      "type": "debug",
+      "args": "[vite] connecting..."
+    },
+    {
+      "t": "console",
+      "type": "log",
+      "args": "Angular is running in development mode."
+    },
+    {
+      "t": "console",
+      "type": "debug",
+      "args": "[vite] connected."
+    },
+    {
+      "t": "netfail",
+      "url": "21440.82",
+      "err": "net::ERR_ABORTED",
+      "type": "Media"
+    },
+    {
+      "t": "netfail",
+      "url": "21440.87",
+      "err": "net::ERR_ABORTED",
+      "type": "Media"
+    },
+    {
+      "t": "netfail",
+      "url": "21440.91",
+      "err": "net::ERR_ABORTED",
+      "type": "Media"
+    },
+    {
+      "t": "netfail",
+      "url": "21440.95",
+      "err": "net::ERR_ABORTED",
+      "type": "Media"
+    },
+    {
+      "t": "netfail",
+      "url": "21440.106",
+      "err": "net::ERR_ABORTED",
+      "type": "Media"
+    },
+    {
+      "t": "netfail",
+      "url": "21440.105",
+      "err": "net::ERR_ABORTED",
+      "type": "Media"
+    },
+    {
+      "t": "console",
+      "type": "log",
+      "args": "THREE.WebGLRenderer: Context Lost."
+    }
+  ]
+}

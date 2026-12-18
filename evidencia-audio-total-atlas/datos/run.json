@@ -1,0 +1,9 @@
+{
+  "total": 18,
+  "ok": 17,
+  "fallos": [
+    "portal-inmersivo-coordinacion"
+  ],
+  "consolaNoEsperada": 0
+}
+FALLO: portal-inmersivo-coordinacion {"antes":{"context":{"scope":"world","country":null,"destinoId":null},"enabled":true,"playing":true,"loading":false,"blocked":false,"unavailable":false,"stopped":false,"currentTrackId":"mundo-brisa","activeInstances":1,"totalElements":1,"masterVolume":0.5,"ambientVolume":0.4},"enInmersion":{"context":{"scope":"destination","country":"Australia","destinoId":40},"enabled":true,"playing":true,"loading":false,"blocked":false,"unavailable":false,"stopped":false,"currentTrackId":"oceano-olas","activeInstances":1,"totalElements":1,"masterVolume":0.5,"ambientVolume":0.4},"activosEnInmersion":[{"i":11,"createdSrc":"media/atlas/audio/oceano-olas.mp3","src":"http://127.0.0.1:4200/media/atlas/audio/ocea

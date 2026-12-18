@@ -1,0 +1,202 @@
+[
+  {
+    "destino": 1,
+    "pista": "oceano-olas-fuerte"
+  },
+  {
+    "destino": 2,
+    "pista": "ciudad-medianoche"
+  },
+  {
+    "destino": 3,
+    "pista": "destino-03-samana"
+  },
+  {
+    "destino": 4,
+    "pista": "selva-noche"
+  },
+  {
+    "destino": 5,
+    "pista": "selva-noche"
+  },
+  {
+    "destino": 6,
+    "pista": "destino-06-nueva-york"
+  },
+  {
+    "destino": 7,
+    "pista": "bosque-templado"
+  },
+  {
+    "destino": 8,
+    "pista": "bosque-templado"
+  },
+  {
+    "destino": 9,
+    "pista": "rio-suave"
+  },
+  {
+    "destino": 10,
+    "pista": "viento-montana"
+  },
+  {
+    "destino": 11,
+    "pista": "viento-montana"
+  },
+  {
+    "destino": 12,
+    "pista": "bosque-templado"
+  },
+  {
+    "destino": 13,
+    "pista": "ciudad-medianoche"
+  },
+  {
+    "destino": 14,
+    "pista": "oceano-costero"
+  },
+  {
+    "destino": 15,
+    "pista": "ciudad-medianoche"
+  },
+  {
+    "destino": 16,
+    "pista": "bosque-templado"
+  },
+  {
+    "destino": 17,
+    "pista": "ciudad-tranquila"
+  },
+  {
+    "destino": 18,
+    "pista": "destino-18-skogafoss"
+  },
+  {
+    "destino": 19,
+    "pista": "ciudad-tranquila"
+  },
+  {
+    "destino": 20,
+    "pista": "oceano-costero"
+  },
+  {
+    "destino": 21,
+    "pista": "oceano-olas-fuerte"
+  },
+  {
+    "destino": 22,
+    "pista": "viento-montana"
+  },
+  {
+    "destino": 23,
+    "pista": "viento-montana"
+  },
+  {
+    "destino": 24,
+    "pista": "oceano-costero"
+  },
+  {
+    "destino": 25,
+    "pista": "ciudad-tranquila"
+  },
+  {
+    "destino": 26,
+    "pista": "destino-26-serengeti"
+  },
+  {
+    "destino": 27,
+    "pista": "destino-27-cataratas-victoria"
+  },
+  {
+    "destino": 28,
+    "pista": "destino-28-guiza"
+  },
+  {
+    "destino": 29,
+    "pista": "oceano-olas-fuerte"
+  },
+  {
+    "destino": 30,
+    "pista": "sabana-aves"
+  },
+  {
+    "destino": 31,
+    "pista": "plaza-urbana"
+  },
+  {
+    "destino": 32,
+    "pista": "lluvia-suave"
+  },
+  {
+    "destino": 33,
+    "pista": "ciudad-tranquila"
+  },
+  {
+    "destino": 34,
+    "pista": "ciudad-tranquila"
+  },
+  {
+    "destino": 35,
+    "pista": "oceano-costero"
+  },
+  {
+    "destino": 36,
+    "pista": "viento-montana"
+  },
+  {
+    "destino": 37,
+    "pista": "ciudad-trafico-diurno"
+  },
+  {
+    "destino": 38,
+    "pista": "bosque-primavera"
+  },
+  {
+    "destino": 39,
+    "pista": "viento-hojas"
+  },
+  {
+    "destino": 40,
+    "pista": "destino-40-sidney"
+  },
+  {
+    "destino": 41,
+    "pista": "viento-hojas"
+  },
+  {
+    "destino": 42,
+    "pista": "oceano-olas-fuerte"
+  },
+  {
+    "destino": 43,
+    "pista": "puerto-olas"
+  },
+  {
+    "destino": 44,
+    "pista": "viento-montana"
+  },
+  {
+    "destino": 45,
+    "pista": "ciudad-trafico-diurno"
+  },
+  {
+    "destino": 46,
+    "pista": "viento-montana"
+  },
+  {
+    "destino": 47,
+    "pista": "lluvia-suave"
+  },
+  {
+    "destino": 48,
+    "pista": "bosque-primavera"
+  },
+  {
+    "destino": 49,
+    "pista": "oceano-olas-fuerte"
+  },
+  {
+    "destino": 50,
+    "pista": "bosque-noche"
+  }
+]

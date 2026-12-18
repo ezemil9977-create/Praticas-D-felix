@@ -1,0 +1,432 @@
+{
+  "generado": "2026-12-11T00:41:53.116Z",
+  "destinos": [
+    {
+      "destinoId": 6,
+      "destino": "Nueva York",
+      "archivoOriginal": "nueva york.mp4",
+      "recursoId": "atlas-06-nueva-york",
+      "slug": "nueva-york",
+      "original": {
+        "info": {
+          "codec_name": "aac",
+          "sample_rate": "48000",
+          "channels": 2,
+          "duration": "60.330000",
+          "bit_rate": "253375"
+        },
+        "volumen": {
+          "maxDb": -3.1,
+          "meanDb": -18.7,
+          "peakLevelDb": -3.180949,
+          "rmsLevelDb": -18.507976,
+          "flatFactor": 0,
+          "peakCount": 2
+        }
+      },
+      "hls": {
+        "streams": [
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "start_time": "1.445333"
+          },
+          {
+            "codec_name": "aac",
+            "codec_type": "audio",
+            "sample_rate": "48000",
+            "channels": 2,
+            "start_time": "1.445333"
+          }
+        ],
+        "duracionPlaylistS": 60.3,
+        "duracionSumaSegmentosS": 61.205,
+        "segmentos": 16,
+        "erroresDecodificacionSegmentos": 0,
+        "bytesSegmentos": 13639400,
+        "volumen": {
+          "maxDb": -3.2,
+          "meanDb": -18.7,
+          "peakLevelDb": -3.171015,
+          "rmsLevelDb": -18.54784,
+          "flatFactor": 0,
+          "peakCount": 2
+        }
+      },
+      "preview": {
+        "tieneAudio": false,
+        "streams": [
+          {
+            "codec_type": "video"
+          }
+        ]
+      }
+    },
+    {
+      "destinoId": 18,
+      "destino": "Skógafoss",
+      "archivoOriginal": "skogafoss.mp4",
+      "recursoId": "atlas-18-skogafoss",
+      "slug": "skogafoss",
+      "original": {
+        "info": {
+          "codec_name": "aac",
+          "sample_rate": "48000",
+          "channels": 2,
+          "duration": "12.480000",
+          "bit_rate": "256000"
+        },
+        "volumen": {
+          "maxDb": -2.9,
+          "meanDb": -21.1,
+          "peakLevelDb": -3.483605,
+          "rmsLevelDb": -20.747033,
+          "flatFactor": 0,
+          "peakCount": 2
+        }
+      },
+      "hls": {
+        "streams": [
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "start_time": "1.445333"
+          },
+          {
+            "codec_name": "aac",
+            "codec_type": "audio",
+            "sample_rate": "48000",
+            "channels": 2,
+            "start_time": "1.445333"
+          }
+        ],
+        "duracionPlaylistS": 12.466667,
+        "duracionSumaSegmentosS": 12.659,
+        "segmentos": 4,
+        "erroresDecodificacionSegmentos": 0,
+        "bytesSegmentos": 3829748,
+        "volumen": {
+          "maxDb": -2.9,
+          "meanDb": -21.1,
+          "peakLevelDb": -3.579539,
+          "rmsLevelDb": -20.764188,
+          "flatFactor": 0,
+          "peakCount": 2
+        }
+      },
+      "preview": {
+        "tieneAudio": false,
+        "streams": [
+          {
+            "codec_type": "video"
+          }
+        ]
+      }
+    },
+    {
+      "destinoId": 40,
+      "destino": "Sídney",
+      "archivoOriginal": "sidney.mp4",
+      "recursoId": "atlas-40-sidney",
+      "slug": "sidney",
+      "original": {
+        "info": {
+          "codec_name": "aac",
+          "sample_rate": "48000",
+          "channels": 2,
+          "duration": "9.961667",
+          "bit_rate": "189679"
+        },
+        "volumen": {
+          "maxDb": -2.3,
+          "meanDb": -21.7,
+          "peakLevelDb": -3.191661,
+          "rmsLevelDb": -21.582653,
+          "flatFactor": 0,
+          "peakCount": 2
+        }
+      },
+      "hls": {
+        "streams": [
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "start_time": "1.445333"
+          },
+          {
+            "codec_name": "aac",
+            "codec_type": "audio",
+            "sample_rate": "48000",
+            "channels": 2,
+            "start_time": "1.445333"
+          }
+        ],
+        "duracionPlaylistS": 9.933333,
+        "duracionSumaSegmentosS": 10.072,
+        "segmentos": 3,
+        "erroresDecodificacionSegmentos": 0,
+        "bytesSegmentos": 2525780,
+        "volumen": {
+          "maxDb": -2.3,
+          "meanDb": -21.8,
+          "peakLevelDb": -3.548374,
+          "rmsLevelDb": -21.626189,
+          "flatFactor": 0,
+          "peakCount": 2
+        }
+      },
+      "preview": {
+        "tieneAudio": false,
+        "streams": [
+          {
+            "codec_type": "video"
+          }
+        ]
+      }
+    },
+    {
+      "destinoId": 27,
+      "destino": "Cataratas Victoria",
+      "archivoOriginal": "cataratas victoria.mp4",
+      "recursoId": "atlas-27-cataratas-victoria",
+      "slug": "cataratas-victoria",
+      "original": {
+        "info": {
+          "codec_name": "aac",
+          "sample_rate": "48000",
+          "channels": 2,
+          "duration": "10.986667",
+          "bit_rate": "253407"
+        },
+        "volumen": {
+          "maxDb": -11.7,
+          "meanDb": -24.7,
+          "peakLevelDb": -11.709122,
+          "rmsLevelDb": -24.783889,
+          "flatFactor": 0,
+          "peakCount": 2
+        }
+      },
+      "hls": {
+        "streams": [
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "start_time": "1.445333"
+          },
+          {
+            "codec_name": "aac",
+            "codec_type": "audio",
+            "sample_rate": "48000",
+            "channels": 2,
+            "start_time": "1.445333"
+          }
+        ],
+        "duracionPlaylistS": 10.966667,
+        "duracionSumaSegmentosS": 11.105,
+        "segmentos": 3,
+        "erroresDecodificacionSegmentos": 0,
+        "bytesSegmentos": 2362220,
+        "volumen": {
+          "maxDb": -11.7,
+          "meanDb": -24.8,
+          "peakLevelDb": -11.729557,
+          "rmsLevelDb": -24.804074,
+          "flatFactor": 0,
+          "peakCount": 2
+        }
+      },
+      "preview": {
+        "tieneAudio": false,
+        "streams": [
+          {
+            "codec_type": "video"
+          }
+        ]
+      }
+    },
+    {
+      "destinoId": 3,
+      "destino": "Samaná",
+      "archivoOriginal": "samana.mp4",
+      "recursoId": "atlas-03-samana",
+      "slug": "samana",
+      "original": {
+        "info": {
+          "codec_name": "aac",
+          "sample_rate": "48000",
+          "channels": 2,
+          "duration": "66.410000",
+          "bit_rate": "137007"
+        },
+        "volumen": {
+          "maxDb": -0.1,
+          "meanDb": -25.6,
+          "peakLevelDb": -0.055579,
+          "rmsLevelDb": -25.589672,
+          "flatFactor": 0,
+          "peakCount": 2
+        }
+      },
+      "hls": {
+        "streams": [
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "start_time": "1.445333"
+          },
+          {
+            "codec_name": "aac",
+            "codec_type": "audio",
+            "sample_rate": "48000",
+            "channels": 2,
+            "start_time": "1.445333"
+          }
+        ],
+        "duracionPlaylistS": 66.4,
+        "duracionSumaSegmentosS": 67.36,
+        "segmentos": 17,
+        "erroresDecodificacionSegmentos": 0,
+        "bytesSegmentos": 22475588,
+        "volumen": {
+          "maxDb": -1.5,
+          "meanDb": -27.1,
+          "peakLevelDb": -1.53852,
+          "rmsLevelDb": -27.122964,
+          "flatFactor": 0,
+          "peakCount": 2
+        }
+      },
+      "preview": {
+        "tieneAudio": false,
+        "streams": [
+          {
+            "codec_type": "video"
+          }
+        ]
+      }
+    },
+    {
+      "destinoId": 26,
+      "destino": "Serengeti",
+      "archivoOriginal": "serengeti.mp4",
+      "recursoId": "atlas-26-serengeti",
+      "slug": "serengeti",
+      "original": {
+        "info": {
+          "codec_name": "aac",
+          "sample_rate": "48000",
+          "channels": 2,
+          "duration": "17.663333",
+          "bit_rate": "189382"
+        },
+        "volumen": {
+          "maxDb": -4.3,
+          "meanDb": -28.5,
+          "peakLevelDb": -4.263414,
+          "rmsLevelDb": -28.27438,
+          "flatFactor": 0,
+          "peakCount": 2
+        }
+      },
+      "hls": {
+        "streams": [
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "start_time": "1.445333"
+          },
+          {
+            "codec_name": "aac",
+            "codec_type": "audio",
+            "sample_rate": "48000",
+            "channels": 2,
+            "start_time": "1.445333"
+          }
+        ],
+        "duracionPlaylistS": 17.633333,
+        "duracionSumaSegmentosS": 17.889,
+        "segmentos": 5,
+        "erroresDecodificacionSegmentos": 0,
+        "bytesSegmentos": 4668792,
+        "volumen": {
+          "maxDb": -4.3,
+          "meanDb": -28.5,
+          "peakLevelDb": -4.27338,
+          "rmsLevelDb": -28.289015,
+          "flatFactor": 0,
+          "peakCount": 2
+        }
+      },
+      "preview": {
+        "tieneAudio": false,
+        "streams": [
+          {
+            "codec_type": "video"
+          }
+        ]
+      }
+    },
+    {
+      "destinoId": 28,
+      "destino": "Guiza",
+      "archivoOriginal": "guiza.mp4",
+      "recursoId": "atlas-28-guiza",
+      "slug": "guiza",
+      "original": {
+        "info": {
+          "codec_name": "aac",
+          "sample_rate": "48000",
+          "channels": 2,
+          "duration": "9.620000",
+          "bit_rate": "253403"
+        },
+        "volumen": {
+          "maxDb": -13.4,
+          "meanDb": -31.7,
+          "peakLevelDb": -13.370863,
+          "rmsLevelDb": -31.022246,
+          "flatFactor": 0,
+          "peakCount": 2
+        }
+      },
+      "hls": {
+        "streams": [
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "start_time": "1.445333"
+          },
+          {
+            "codec_name": "aac",
+            "codec_type": "audio",
+            "sample_rate": "48000",
+            "channels": 2,
+            "start_time": "1.445333"
+          }
+        ],
+        "duracionPlaylistS": 9.6,
+        "duracionSumaSegmentosS": 9.739,
+        "segmentos": 3,
+        "erroresDecodificacionSegmentos": 0,
+        "bytesSegmentos": 1114840,
+        "volumen": {
+          "maxDb": -4.5,
+          "meanDb": -22.7,
+          "peakLevelDb": -4.479581,
+          "rmsLevelDb": -22.127139,
+          "flatFactor": 0,
+          "peakCount": 2
+        }
+      },
+      "preview": {
+        "tieneAudio": false,
+        "streams": [
+          {
+            "codec_type": "video"
+          }
+        ]
+      }
+    }
+  ]
+}

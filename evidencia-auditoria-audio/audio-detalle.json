@@ -1,0 +1,202 @@
+﻿[
+    {
+        "destinoId":  1,
+        "destino":  "Punta Cana",
+        "archivo":  "punta cana.mp4",
+        "rmsDb":  "- / -",
+        "peakDb":  "- / -",
+        "silencioDigital":  false,
+        "flatFactor":  "-",
+        "tramosSilencio40dB1s":  1
+    },
+    {
+        "destinoId":  2,
+        "destino":  "Santo Domingo",
+        "archivo":  "Santo domingo.mp4",
+        "rmsDb":  "- / -",
+        "peakDb":  "- / -",
+        "silencioDigital":  false,
+        "flatFactor":  "-",
+        "tramosSilencio40dB1s":  1
+    },
+    {
+        "destinoId":  3,
+        "destino":  "Samaná",
+        "archivo":  "samana.mp4",
+        "rmsDb":  "-25.589935 / -25.589935",
+        "peakDb":  "-0.055718 / -0.055718",
+        "silencioDigital":  false,
+        "flatFactor":  "0.000000",
+        "tramosSilencio40dB1s":  0
+    },
+    {
+        "destinoId":  6,
+        "destino":  "Nueva York",
+        "archivo":  "nueva york.mp4",
+        "rmsDb":  "-18.860335 / -18.680721",
+        "peakDb":  "-3.148497 / -3.148497",
+        "silencioDigital":  false,
+        "flatFactor":  "0.000000",
+        "tramosSilencio40dB1s":  0
+    },
+    {
+        "destinoId":  14,
+        "destino":  "Santorini",
+        "archivo":  "santorini.mp4",
+        "rmsDb":  "- / -",
+        "peakDb":  "- / -",
+        "silencioDigital":  false,
+        "flatFactor":  "-",
+        "tramosSilencio40dB1s":  1
+    },
+    {
+        "destinoId":  18,
+        "destino":  "Skógafoss",
+        "archivo":  "skogafoss.mp4",
+        "rmsDb":  "-21.431930 / -21.076137",
+        "peakDb":  "-2.864878 / -2.864878",
+        "silencioDigital":  false,
+        "flatFactor":  "0.000000",
+        "tramosSilencio40dB1s":  0
+    },
+    {
+        "destinoId":  19,
+        "destino":  "Barcelona",
+        "archivo":  "barcelona.mp4",
+        "rmsDb":  "- / -",
+        "peakDb":  "- / -",
+        "silencioDigital":  false,
+        "flatFactor":  "-",
+        "tramosSilencio40dB1s":  1
+    },
+    {
+        "destinoId":  23,
+        "destino":  "Sossusvlei",
+        "archivo":  "sossusvlei.mp4",
+        "rmsDb":  "- / -",
+        "peakDb":  "- / -",
+        "silencioDigital":  false,
+        "flatFactor":  "-",
+        "tramosSilencio40dB1s":  1
+    },
+    {
+        "destinoId":  24,
+        "destino":  "Ciudad del Cabo",
+        "archivo":  "ciudad del cabo.mp4",
+        "rmsDb":  "- / -",
+        "peakDb":  "- / -",
+        "silencioDigital":  false,
+        "flatFactor":  "-",
+        "tramosSilencio40dB1s":  1
+    },
+    {
+        "destinoId":  26,
+        "destino":  "Serengeti",
+        "archivo":  "serengeti.mp4",
+        "rmsDb":  "-28.704886 / -28.484439",
+        "peakDb":  "-7.194904 / -4.263775",
+        "silencioDigital":  false,
+        "flatFactor":  "0.000000",
+        "tramosSilencio40dB1s":  0
+    },
+    {
+        "destinoId":  27,
+        "destino":  "Cataratas Victoria",
+        "archivo":  "cataratas victoria.mp4",
+        "rmsDb":  "-24.616943 / -24.699745",
+        "peakDb":  "-11.677456 / -11.677456",
+        "silencioDigital":  false,
+        "flatFactor":  "0.000000",
+        "tramosSilencio40dB1s":  0
+    },
+    {
+        "destinoId":  28,
+        "destino":  "Guiza",
+        "archivo":  "guiza.mp4",
+        "rmsDb":  "-32.410131 / -31.661141",
+        "peakDb":  "-15.283999 / -13.370516",
+        "silencioDigital":  false,
+        "flatFactor":  "0.000000",
+        "tramosSilencio40dB1s":  0
+    },
+    {
+        "destinoId":  30,
+        "destino":  "Avenida de los Baobabs",
+        "archivo":  "avenida de baobabs.mp4",
+        "rmsDb":  "- / -",
+        "peakDb":  "- / -",
+        "silencioDigital":  false,
+        "flatFactor":  "-",
+        "tramosSilencio40dB1s":  1
+    },
+    {
+        "destinoId":  32,
+        "destino":  "Bali",
+        "archivo":  "bali.mp4",
+        "rmsDb":  "- / -",
+        "peakDb":  "- / -",
+        "silencioDigital":  false,
+        "flatFactor":  "-",
+        "tramosSilencio40dB1s":  1
+    },
+    {
+        "destinoId":  36,
+        "destino":  "Petra",
+        "archivo":  "petra.mp4",
+        "rmsDb":  "- / -",
+        "peakDb":  "- / -",
+        "silencioDigital":  false,
+        "flatFactor":  "-",
+        "tramosSilencio40dB1s":  1
+    },
+    {
+        "destinoId":  37,
+        "destino":  "Tokio",
+        "archivo":  "tokio.mp4",
+        "rmsDb":  "- / -",
+        "peakDb":  "- / -",
+        "silencioDigital":  false,
+        "flatFactor":  "-",
+        "tramosSilencio40dB1s":  1
+    },
+    {
+        "destinoId":  40,
+        "destino":  "Sídney",
+        "archivo":  "sidney.mp4",
+        "rmsDb":  "-21.852065 / -21.715407",
+        "peakDb":  "-2.333077 / -2.333077",
+        "silencioDigital":  false,
+        "flatFactor":  "0.000000",
+        "tramosSilencio40dB1s":  0
+    },
+    {
+        "destinoId":  47,
+        "destino":  "Angkor Wat",
+        "archivo":  "angkor wat.mp4",
+        "rmsDb":  "- / -",
+        "peakDb":  "- / -",
+        "silencioDigital":  false,
+        "flatFactor":  "-",
+        "tramosSilencio40dB1s":  1
+    },
+    {
+        "destinoId":  48,
+        "destino":  "Islas Lofoten",
+        "archivo":  "islas lofoten.mp4",
+        "rmsDb":  "- / -",
+        "peakDb":  "- / -",
+        "silencioDigital":  false,
+        "flatFactor":  "-",
+        "tramosSilencio40dB1s":  1
+    },
+    {
+        "destinoId":  49,
+        "destino":  "Maldivas",
+        "archivo":  "maldivas.mp4",
+        "rmsDb":  "- / -",
+        "peakDb":  "- / -",
+        "silencioDigital":  false,
+        "flatFactor":  "-",
+        "tramosSilencio40dB1s":  1
+    }
+]

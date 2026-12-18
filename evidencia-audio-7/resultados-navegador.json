@@ -1,0 +1,416 @@
+{
+  "inicio": {
+    "previews": [
+      {
+        "id": "26",
+        "muted": true,
+        "paused": false
+      },
+      {
+        "id": "29",
+        "muted": true,
+        "paused": false
+      }
+    ],
+    "videos": 2
+  },
+  "siete": [
+    {
+      "destino": "Nueva York",
+      "id": 6,
+      "clicConfiadoInicial": true,
+      "inicial": {
+        "found": false,
+        "t": null,
+        "d": null,
+        "audioBytes": null,
+        "videos": 2,
+        "playing": 2
+      },
+      "tras": {
+        "found": false,
+        "t": null,
+        "d": null,
+        "audioBytes": null,
+        "videos": 2,
+        "playing": 2
+      },
+      "erroresNuevos": []
+    },
+    {
+      "destino": "Skógafoss",
+      "id": 18,
+      "clicConfiadoInicial": false,
+      "inicial": {
+        "found": true,
+        "title": "Skógafoss · Islandia",
+        "t": 3.3,
+        "d": 12.5,
+        "paused": false,
+        "muted": false,
+        "audioBytes": 59264,
+        "btn": "🔊 Silenciar",
+        "state": "Reproduciendo…",
+        "videos": 1,
+        "playing": 1
+      },
+      "tras": {
+        "found": true,
+        "title": "Skógafoss · Islandia",
+        "t": 12.5,
+        "d": 12.5,
+        "paused": true,
+        "muted": false,
+        "audioBytes": 201429,
+        "btn": "🔊 Silenciar",
+        "state": "Vídeo terminado. Pulsa reproducir para verlo de nuevo.",
+        "videos": 1,
+        "playing": 0
+      },
+      "erroresNuevos": []
+    },
+    {
+      "destino": "Sídney",
+      "id": 40,
+      "clicConfiadoInicial": false,
+      "inicial": {
+        "found": true,
+        "title": "Sídney · Australia",
+        "t": 3.4,
+        "d": 9.9,
+        "paused": false,
+        "muted": false,
+        "audioBytes": 59623,
+        "btn": "🔊 Silenciar",
+        "state": "Reproduciendo…",
+        "videos": 1,
+        "playing": 1
+      },
+      "tras": {
+        "found": true,
+        "title": "Sídney · Australia",
+        "t": 9.9,
+        "d": 9.9,
+        "paused": true,
+        "muted": false,
+        "audioBytes": 162024,
+        "btn": "🔊 Silenciar",
+        "state": "Vídeo terminado. Pulsa reproducir para verlo de nuevo.",
+        "videos": 1,
+        "playing": 0
+      },
+      "erroresNuevos": []
+    },
+    {
+      "destino": "Cataratas Victoria",
+      "id": 27,
+      "clicConfiadoInicial": false,
+      "inicial": {
+        "found": true,
+        "title": "Cataratas Victoria · Zimbabue",
+        "t": 3.4,
+        "d": 11,
+        "paused": false,
+        "muted": false,
+        "audioBytes": 59983,
+        "btn": "🔊 Silenciar",
+        "state": "Reproduciendo…",
+        "videos": 1,
+        "playing": 1
+      },
+      "tras": {
+        "found": true,
+        "title": "Cataratas Victoria · Zimbabue",
+        "t": 11,
+        "d": 11,
+        "paused": true,
+        "muted": false,
+        "audioBytes": 179431,
+        "btn": "🔊 Silenciar",
+        "state": "Vídeo terminado. Pulsa reproducir para verlo de nuevo.",
+        "videos": 1,
+        "playing": 0
+      },
+      "erroresNuevos": []
+    },
+    {
+      "destino": "Samaná",
+      "id": 3,
+      "clicConfiadoInicial": false,
+      "inicial": {
+        "found": true,
+        "title": "Samaná · República Dominicana",
+        "t": 3.3,
+        "d": 66.4,
+        "paused": false,
+        "muted": false,
+        "audioBytes": 59301,
+        "btn": "🔊 Silenciar",
+        "state": "Reproduciendo…",
+        "videos": 1,
+        "playing": 1
+      },
+      "tras": {
+        "found": true,
+        "title": "Samaná · República Dominicana",
+        "t": 66.1,
+        "d": 66.4,
+        "paused": false,
+        "muted": false,
+        "audioBytes": 1084549,
+        "btn": "🔊 Silenciar",
+        "state": "Reproduciendo…",
+        "videos": 1,
+        "playing": 1
+      },
+      "erroresNuevos": []
+    },
+    {
+      "destino": "Serengeti",
+      "id": 26,
+      "clicConfiadoInicial": false,
+      "inicial": {
+        "found": true,
+        "title": "Serengeti · Tanzania",
+        "t": 3.4,
+        "d": 17.6,
+        "paused": false,
+        "muted": false,
+        "audioBytes": 60588,
+        "btn": "🔊 Silenciar",
+        "state": "Reproduciendo…",
+        "videos": 1,
+        "playing": 1
+      },
+      "tras": {
+        "found": true,
+        "title": "Serengeti · Tanzania",
+        "t": 17.6,
+        "d": 17.6,
+        "paused": false,
+        "muted": false,
+        "audioBytes": 288495,
+        "btn": "🔊 Silenciar",
+        "state": "Reproduciendo…",
+        "videos": 1,
+        "playing": 1
+      },
+      "erroresNuevos": []
+    },
+    {
+      "destino": "Guiza",
+      "id": 28,
+      "clicConfiadoInicial": false,
+      "inicial": {
+        "found": true,
+        "title": "Guiza · Egipto",
+        "t": 3.4,
+        "d": 9.6,
+        "paused": false,
+        "muted": false,
+        "audioBytes": 60161,
+        "btn": "🔊 Silenciar",
+        "state": "Reproduciendo…",
+        "videos": 1,
+        "playing": 1
+      },
+      "tras": {
+        "found": true,
+        "title": "Guiza · Egipto",
+        "t": 9.6,
+        "d": 9.6,
+        "paused": true,
+        "muted": false,
+        "audioBytes": 157102,
+        "btn": "🔊 Silenciar",
+        "state": "Vídeo terminado. Pulsa reproducir para verlo de nuevo.",
+        "videos": 1,
+        "playing": 0
+      },
+      "erroresNuevos": []
+    }
+  ],
+  "rapidos": [
+    {
+      "found": true,
+      "title": "Samaná · República Dominicana",
+      "t": 2.4,
+      "d": 66.4,
+      "paused": false,
+      "muted": false,
+      "audioBytes": 43632,
+      "btn": "🔊 Silenciar",
+      "state": "Reproduciendo…",
+      "videos": 1,
+      "playing": 1
+    },
+    {
+      "found": true,
+      "title": "Serengeti · Tanzania",
+      "t": 2.4,
+      "d": 17.6,
+      "paused": false,
+      "muted": false,
+      "audioBytes": 44236,
+      "btn": "🔊 Silenciar",
+      "state": "Reproduciendo…",
+      "videos": 1,
+      "playing": 1
+    }
+  ],
+  "sinAudio": [
+    {
+      "destino": "Punta Cana",
+      "id": 1,
+      "found": true,
+      "title": "Punta Cana · República Dominicana",
+      "t": 5,
+      "d": 19.2,
+      "paused": false,
+      "muted": false,
+      "audioBytes": 0,
+      "btn": "🔊 Silenciar",
+      "state": "Reproduciendo…",
+      "videos": 1,
+      "playing": 1
+    },
+    {
+      "destino": "Río de Janeiro",
+      "id": 4,
+      "found": true,
+      "title": "Río de Janeiro · Brasil",
+      "t": 5,
+      "d": 26.2,
+      "paused": false,
+      "muted": false,
+      "audioBytes": 0,
+      "btn": "🔊 Silenciar",
+      "state": "Reproduciendo…",
+      "videos": 1,
+      "playing": 1
+    },
+    {
+      "destino": "Santorini",
+      "id": 14,
+      "found": true,
+      "title": "Santorini · Grecia",
+      "t": 5,
+      "d": 29.1,
+      "paused": false,
+      "muted": false,
+      "audioBytes": 0,
+      "btn": "🔊 Silenciar",
+      "state": "Reproduciendo…",
+      "videos": 1,
+      "playing": 1
+    },
+    {
+      "destino": "Bali",
+      "id": 32,
+      "found": true,
+      "title": "Bali · Indonesia",
+      "t": 5,
+      "d": 24.5,
+      "paused": false,
+      "muted": false,
+      "audioBytes": 0,
+      "btn": "🔊 Silenciar",
+      "state": "Reproduciendo…",
+      "videos": 1,
+      "playing": 1
+    },
+    {
+      "destino": "Diamond Beach",
+      "id": 21,
+      "found": true,
+      "title": "Islandia – Diamond Beach · Islandia",
+      "t": 4.9,
+      "d": 18.5,
+      "paused": false,
+      "muted": false,
+      "audioBytes": 0,
+      "btn": "🔊 Silenciar",
+      "state": "Reproduciendo…",
+      "videos": 1,
+      "playing": 1
+    },
+    {
+      "destino": "Uluru",
+      "id": 44,
+      "found": true,
+      "title": "Uluru · Australia",
+      "t": 5,
+      "d": 34.2,
+      "paused": false,
+      "muted": false,
+      "audioBytes": 0,
+      "btn": "🔊 Silenciar",
+      "state": "Reproduciendo…",
+      "videos": 1,
+      "playing": 1
+    }
+  ],
+  "ocultar": {
+    "oculta": {
+      "found": true,
+      "title": "Nueva York · Estados Unidos",
+      "t": 2.9,
+      "d": 60.3,
+      "paused": true,
+      "muted": false,
+      "audioBytes": 50686,
+      "btn": "🔊 Silenciar",
+      "state": "Pausado.",
+      "videos": 1,
+      "playing": 0
+    },
+    "regreso": {
+      "found": true,
+      "title": "Nueva York · Estados Unidos",
+      "t": 2.9,
+      "d": 60.3,
+      "paused": true,
+      "muted": false,
+      "audioBytes": 50686,
+      "btn": "🔊 Silenciar",
+      "state": "Pausado.",
+      "videos": 1,
+      "playing": 0
+    }
+  },
+  "cierre": {
+    "immersive": false,
+    "videos": [
+      {
+        "muted": true,
+        "paused": false
+      },
+      {
+        "muted": true,
+        "paused": false
+      }
+    ],
+    "audiosSonando": 0
+  },
+  "salida": {
+    "url": "/seccion1",
+    "videos": 0,
+    "sonando": 0
+  },
+  "errores": [],
+  "desbloqueo": {
+    "antes": {
+      "found": true,
+      "title": "Nueva York · Estados Unidos",
+      "t": 2.9,
+      "d": 60.3,
+      "paused": true,
+      "muted": false,
+      "audioBytes": 50686,
+      "btn": "🔊 Silenciar",
+      "state": "Pausado.",
+      "videos": 1,
+      "playing": 0
+    }
+  }
+}
