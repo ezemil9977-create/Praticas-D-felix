@@ -1,0 +1,402 @@
+﻿[
+    {
+        "relPath":  "atlas destino\\africa\\avenida de baobabs.mp4",
+        "durationS":  15.02,
+        "t1":  1,
+        "t2":  14.02,
+        "frameDiffYAVG":  13.2345,
+        "formatTags":  "major_brand=mp42; minor_version=0; compatible_brands=mp42isomavc1; creation_time=2022-08-12T17:14:13.000000Z"
+    },
+    {
+        "relPath":  "atlas destino\\africa\\cataratas victoria.mp4",
+        "durationS":  10.99,
+        "t1":  1,
+        "t2":  9.99,
+        "frameDiffYAVG":  40.6284,
+        "formatTags":  "major_brand=mp42; minor_version=0; compatible_brands=mp42mp41isomavc1; creation_time=2021-09-01T19:07:03.000000Z"
+    },
+    {
+        "relPath":  "atlas destino\\africa\\ciudad del cabo.mp4",
+        "durationS":  21.8,
+        "t1":  1,
+        "t2":  20.8,
+        "frameDiffYAVG":  48.0758,
+        "formatTags":  "major_brand=mp42; minor_version=0; compatible_brands=mp42isomavc1; creation_time=2023-02-21T23:11:19.000000Z"
+    },
+    {
+        "relPath":  "atlas destino\\africa\\guiza.mp4",
+        "durationS":  9.62,
+        "t1":  1,
+        "t2":  8.62,
+        "frameDiffYAVG":  134.506,
+        "formatTags":  "major_brand=mp42; minor_version=0; compatible_brands=mp42mp41isomavc1; creation_time=2020-04-17T03:25:06.000000Z"
+    },
+    {
+        "relPath":  "atlas destino\\africa\\marrakech.mp4",
+        "durationS":  17.28,
+        "t1":  1,
+        "t2":  16.28,
+        "frameDiffYAVG":  15.8821,
+        "formatTags":  "major_brand=iso5; minor_version=512; compatible_brands=iso5iso6mp41; encoder=Lavf60.16.100"
+    },
+    {
+        "relPath":  "atlas destino\\africa\\serengeti.mp4",
+        "durationS":  17.66,
+        "t1":  1,
+        "t2":  16.66,
+        "frameDiffYAVG":  131.222,
+        "formatTags":  "major_brand=mp42; minor_version=0; compatible_brands=mp42isomavc1; creation_time=2023-09-19T18:31:59.000000Z"
+    },
+    {
+        "relPath":  "atlas destino\\africa\\sossusvlei.mp4",
+        "durationS":  22.76,
+        "t1":  1,
+        "t2":  21.76,
+        "frameDiffYAVG":  23.0522,
+        "formatTags":  "major_brand=mp42; minor_version=0; compatible_brands=mp42mp41isomavc1; creation_time=2022-03-22T14:43:25.000000Z"
+    },
+    {
+        "relPath":  "atlas destino\\africa\\zanzibar.mp4",
+        "durationS":  22.8,
+        "t1":  1,
+        "t2":  21.8,
+        "frameDiffYAVG":  25.9677,
+        "formatTags":  "major_brand=iso5; minor_version=512; compatible_brands=iso5iso6mp41; encoder=Lavf60.16.100"
+    },
+    {
+        "relPath":  "atlas destino\\america\\banff.mp4",
+        "durationS":  22.93,
+        "t1":  1,
+        "t2":  21.93,
+        "frameDiffYAVG":  24.5757,
+        "formatTags":  "major_brand=mp42; minor_version=0; compatible_brands=mp42isomavc1; creation_time=2024-03-12T03:09:27.000000Z"
+    },
+    {
+        "relPath":  "atlas destino\\america\\cataratas del iguazu.mp4",
+        "durationS":  20.99,
+        "t1":  1,
+        "t2":  19.99,
+        "frameDiffYAVG":  110.025,
+        "formatTags":  "major_brand=iso5; minor_version=512; compatible_brands=iso5iso6mp41; encoder=Lavf60.16.100"
+    },
+    {
+        "relPath":  "atlas destino\\america\\desierto de atacama.mp4",
+        "durationS":  25.96,
+        "t1":  1,
+        "t2":  24.96,
+        "frameDiffYAVG":  114.81,
+        "formatTags":  "major_brand=iso5; minor_version=512; compatible_brands=iso5iso6mp41; encoder=Lavf62.12.101"
+    },
+    {
+        "relPath":  "atlas destino\\america\\machu pichu.mp4",
+        "durationS":  7.57,
+        "t1":  1,
+        "t2":  6.57,
+        "frameDiffYAVG":  37.1449,
+        "formatTags":  "major_brand=iso5; minor_version=512; compatible_brands=iso5iso6mp41; encoder=Lavf60.16.100; location-eng=-13.1656-072.5450+2499.604004/; location=-13.1656-072.5450+2499.604004/"
+    },
+    {
+        "relPath":  "atlas destino\\america\\nueva york.mp4",
+        "durationS":  60.33,
+        "t1":  1,
+        "t2":  59.33,
+        "frameDiffYAVG":  141.719,
+        "formatTags":  "major_brand=mp42; minor_version=0; compatible_brands=mp42mp41isomavc1; creation_time=2019-09-26T11:44:12.000000Z"
+    },
+    {
+        "relPath":  "atlas destino\\america\\parque nacional del yosemite.mp4",
+        "durationS":  12.88,
+        "t1":  1,
+        "t2":  11.88,
+        "frameDiffYAVG":  39.4784,
+        "formatTags":  "major_brand=iso5; minor_version=512; compatible_brands=iso5iso6mp41; encoder=Lavf60.16.100"
+    },
+    {
+        "relPath":  "atlas destino\\america\\patagonia.mp4",
+        "durationS":  16.88,
+        "t1":  1,
+        "t2":  15.88,
+        "frameDiffYAVG":  17.4058,
+        "formatTags":  "major_brand=iso5; minor_version=512; compatible_brands=iso5iso6mp41; encoder=Lavf60.16.100"
+    },
+    {
+        "relPath":  "atlas destino\\america\\punta cana.mp4",
+        "durationS":  19.2,
+        "t1":  1,
+        "t2":  18.2,
+        "frameDiffYAVG":  54.9468,
+        "formatTags":  "major_brand=mp42; minor_version=0; compatible_brands=mp42mp41isomavc1; creation_time=2020-01-15T12:08:13.000000Z"
+    },
+    {
+        "relPath":  "atlas destino\\america\\rio de janeiro.mp4",
+        "durationS":  26.16,
+        "t1":  1,
+        "t2":  25.16,
+        "frameDiffYAVG":  39.9496,
+        "formatTags":  "major_brand=mp42; minor_version=0; compatible_brands=mp42isomavc1; creation_time=2023-03-21T14:19:02.000000Z"
+    },
+    {
+        "relPath":  "atlas destino\\america\\salar de uyuni.mp4",
+        "durationS":  11.55,
+        "t1":  1,
+        "t2":  10.55,
+        "frameDiffYAVG":  38.6134,
+        "formatTags":  "major_brand=mp42; minor_version=0; compatible_brands=mp42mp41isomavc1; creation_time=2022-04-21T03:50:18.000000Z"
+    },
+    {
+        "relPath":  "atlas destino\\america\\samana.mp4",
+        "durationS":  66.41,
+        "t1":  1,
+        "t2":  65.41,
+        "frameDiffYAVG":  173.364,
+        "formatTags":  "major_brand=mp42; minor_version=0; compatible_brands=mp42mp41isomavc1; creation_time=2018-10-07T06:26:07.000000Z"
+    },
+    {
+        "relPath":  "atlas destino\\america\\Santo domingo.mp4",
+        "durationS":  20.65,
+        "t1":  1,
+        "t2":  19.65,
+        "frameDiffYAVG":  121.617,
+        "formatTags":  "major_brand=mp42; minor_version=0; compatible_brands=mp42isomavc1; creation_time=2023-06-30T04:43:05.000000Z"
+    },
+    {
+        "relPath":  "atlas destino\\america\\torres del paine.mp4",
+        "durationS":  19.37,
+        "t1":  1,
+        "t2":  18.37,
+        "frameDiffYAVG":  39.1948,
+        "formatTags":  "major_brand=iso5; minor_version=512; compatible_brands=iso5iso6mp41; encoder=Lavf61.7.100"
+    },
+    {
+        "relPath":  "atlas destino\\asia\\angkor wat.mp4",
+        "durationS":  25.41,
+        "t1":  1,
+        "t2":  24.41,
+        "frameDiffYAVG":  26.6501,
+        "formatTags":  "major_brand=mp42; minor_version=0; compatible_brands=mp42mp41isomavc1; creation_time=2021-05-23T07:51:22.000000Z"
+    },
+    {
+        "relPath":  "atlas destino\\asia\\bahia de ha long.mp4",
+        "durationS":  13.78,
+        "t1":  1,
+        "t2":  12.78,
+        "frameDiffYAVG":  96.9138,
+        "formatTags":  "major_brand=iso5; minor_version=512; compatible_brands=iso5iso6mp41; encoder=Lavf60.16.100"
+    },
+    {
+        "relPath":  "atlas destino\\asia\\bali.mp4",
+        "durationS":  24.49,
+        "t1":  1,
+        "t2":  23.49,
+        "frameDiffYAVG":  38.2112,
+        "formatTags":  "major_brand=mp42; minor_version=0; compatible_brands=mp42mp41isomavc1; creation_time=2021-02-28T17:00:36.000000Z"
+    },
+    {
+        "relPath":  "atlas destino\\asia\\dubai.mp4",
+        "durationS":  12.97,
+        "t1":  1,
+        "t2":  11.97,
+        "frameDiffYAVG":  38.0484,
+        "formatTags":  "major_brand=iso5; minor_version=512; compatible_brands=iso5iso6mp41; encoder=Lavf60.16.100"
+    },
+    {
+        "relPath":  "atlas destino\\asia\\gran muralla china.mp4",
+        "durationS":  12.46,
+        "t1":  1,
+        "t2":  11.46,
+        "frameDiffYAVG":  14.8417,
+        "formatTags":  "major_brand=iso5; minor_version=512; compatible_brands=iso5iso6mp41; encoder=Lavf60.16.100"
+    },
+    {
+        "relPath":  "atlas destino\\asia\\kioto.mp4",
+        "durationS":  8.01,
+        "t1":  1,
+        "t2":  7.01,
+        "frameDiffYAVG":  30.3403,
+        "formatTags":  "major_brand=iso5; minor_version=512; compatible_brands=iso5iso6mp41; encoder=Lavf60.16.100"
+    },
+    {
+        "relPath":  "atlas destino\\asia\\maldivas.mp4",
+        "durationS":  23,
+        "t1":  1,
+        "t2":  22,
+        "frameDiffYAVG":  45.81,
+        "formatTags":  "major_brand=mp42; minor_version=0; compatible_brands=mp42mp41isomavc1; creation_time=2020-03-26T17:25:01.000000Z"
+    },
+    {
+        "relPath":  "atlas destino\\asia\\monte fuji.mp4",
+        "durationS":  27.08,
+        "t1":  1,
+        "t2":  26.08,
+        "frameDiffYAVG":  7.38054,
+        "formatTags":  "major_brand=iso5; minor_version=512; compatible_brands=iso5iso6mp41; encoder=Lavf61.7.100"
+    },
+    {
+        "relPath":  "atlas destino\\asia\\petra.mp4",
+        "durationS":  19.28,
+        "t1":  1,
+        "t2":  18.28,
+        "frameDiffYAVG":  22.7895,
+        "formatTags":  "major_brand=mp42; minor_version=0; compatible_brands=mp42mp41isomavc1; creation_time=2020-09-15T06:08:46.000000Z"
+    },
+    {
+        "relPath":  "atlas destino\\asia\\taj mahal.mp4",
+        "durationS":  11.3,
+        "t1":  1,
+        "t2":  10.3,
+        "frameDiffYAVG":  24.5567,
+        "formatTags":  "major_brand=iso5; minor_version=512; compatible_brands=iso5iso6mp41; encoder=Lavf60.16.100"
+    },
+    {
+        "relPath":  "atlas destino\\asia\\tokio.mp4",
+        "durationS":  14.76,
+        "t1":  1,
+        "t2":  13.76,
+        "frameDiffYAVG":  8.78222,
+        "formatTags":  "major_brand=mp42; minor_version=0; compatible_brands=mp42mp41isomavc1; creation_time=2021-11-08T18:30:45.000000Z"
+    },
+    {
+        "relPath":  "atlas destino\\asia\\wadi rum.mp4",
+        "durationS":  8.12,
+        "t1":  1,
+        "t2":  7.12,
+        "frameDiffYAVG":  35.8273,
+        "formatTags":  "major_brand=iso5; minor_version=512; compatible_brands=iso5iso6mp41; encoder=Lavf60.16.100"
+    },
+    {
+        "relPath":  "atlas destino\\europa\\alpes suizos.mp4",
+        "durationS":  14.06,
+        "t1":  1,
+        "t2":  13.06,
+        "frameDiffYAVG":  119.544,
+        "formatTags":  "major_brand=iso5; minor_version=512; compatible_brands=iso5iso6mp41; encoder=Lavf60.16.100"
+    },
+    {
+        "relPath":  "atlas destino\\europa\\barcelona.mp4",
+        "durationS":  16.06,
+        "t1":  1,
+        "t2":  15.06,
+        "frameDiffYAVG":  33.6353,
+        "formatTags":  "major_brand=mp42; minor_version=0; compatible_brands=mp42mp41isomavc1; creation_time=2019-10-28T19:36:36.000000Z"
+    },
+    {
+        "relPath":  "atlas destino\\europa\\capadocia.mp4",
+        "durationS":  10.4,
+        "t1":  1,
+        "t2":  9.4,
+        "frameDiffYAVG":  20.7269,
+        "formatTags":  "major_brand=mp42; minor_version=0; compatible_brands=mp42mp41isomavc1; creation_time=2020-11-23T20:19:54.000000Z"
+    },
+    {
+        "relPath":  "atlas destino\\europa\\costa de amalfitana.mp4",
+        "durationS":  15.37,
+        "t1":  1,
+        "t2":  14.37,
+        "frameDiffYAVG":  37.1995,
+        "formatTags":  "major_brand=iso5; minor_version=512; compatible_brands=iso5iso6mp41; encoder=Lavf60.16.100; comment=DE=None,SN=1SFLJCB0AL07RK, Type=Normal, HQ=Normal, Mode=P"
+    },
+    {
+        "relPath":  "atlas destino\\europa\\diamond beach.mp4",
+        "durationS":  18.47,
+        "t1":  1,
+        "t2":  17.47,
+        "frameDiffYAVG":  21.9813,
+        "formatTags":  "major_brand=iso5; minor_version=512; compatible_brands=iso5iso6mp41; encoder=Lavf60.16.100"
+    },
+    {
+        "relPath":  "atlas destino\\europa\\estanbul.mp4",
+        "durationS":  14.5,
+        "t1":  1,
+        "t2":  13.5,
+        "frameDiffYAVG":  28.6479,
+        "formatTags":  "major_brand=iso5; minor_version=512; compatible_brands=iso5iso6mp41; encoder=Lavf61.7.100"
+    },
+    {
+        "relPath":  "atlas destino\\europa\\islas lofoten.mp4",
+        "durationS":  23.76,
+        "t1":  1,
+        "t2":  22.76,
+        "frameDiffYAVG":  69.8163,
+        "formatTags":  "major_brand=mp42; minor_version=0; compatible_brands=mp42mp41isomavc1; creation_time=2021-11-25T16:13:05.000000Z"
+    },
+    {
+        "relPath":  "atlas destino\\europa\\paris.mp4",
+        "durationS":  21.35,
+        "t1":  1,
+        "t2":  20.35,
+        "frameDiffYAVG":  36.3697,
+        "formatTags":  "major_brand=iso5; minor_version=512; compatible_brands=iso5iso6mp41; encoder=Lavf60.16.100"
+    },
+    {
+        "relPath":  "atlas destino\\europa\\roma.mp4",
+        "durationS":  10.4,
+        "t1":  1,
+        "t2":  9.4,
+        "frameDiffYAVG":  31.467,
+        "formatTags":  "major_brand=iso5; minor_version=512; compatible_brands=iso5iso6mp41; encoder=Lavf60.16.100"
+    },
+    {
+        "relPath":  "atlas destino\\europa\\santorini.mp4",
+        "durationS":  29.12,
+        "t1":  1,
+        "t2":  28.12,
+        "frameDiffYAVG":  119.825,
+        "formatTags":  "major_brand=mp42; minor_version=0; compatible_brands=mp42isomavc1; creation_time=2024-02-25T18:51:59.000000Z"
+    },
+    {
+        "relPath":  "atlas destino\\europa\\skogafoss.mp4",
+        "durationS":  12.48,
+        "t1":  1,
+        "t2":  11.48,
+        "frameDiffYAVG":  23.898,
+        "formatTags":  "major_brand=mp42; minor_version=0; compatible_brands=mp42mp41isomavc1; creation_time=2016-12-02T21:41:52.000000Z"
+    },
+    {
+        "relPath":  "atlas destino\\europa\\venecia.mp4",
+        "durationS":  17.65,
+        "t1":  1,
+        "t2":  16.65,
+        "frameDiffYAVG":  41.6308,
+        "formatTags":  "major_brand=iso5; minor_version=512; compatible_brands=iso5iso6mp41; encoder=Lavf60.16.100"
+    },
+    {
+        "relPath":  "atlas destino\\oceania\\bora bora.mp4",
+        "durationS":  15.62,
+        "t1":  1,
+        "t2":  14.62,
+        "frameDiffYAVG":  143.764,
+        "formatTags":  "major_brand=iso5; minor_version=512; compatible_brands=iso5iso6mp41; encoder=Lavf60.16.100"
+    },
+    {
+        "relPath":  "atlas destino\\oceania\\gran arrecife de coral.mp4",
+        "durationS":  14.6,
+        "t1":  1,
+        "t2":  13.6,
+        "frameDiffYAVG":  57.9228,
+        "formatTags":  "major_brand=iso5; minor_version=512; compatible_brands=iso5iso6mp41; encoder=Lavf60.16.100"
+    },
+    {
+        "relPath":  "atlas destino\\oceania\\milford sounds.mp4",
+        "durationS":  9.96,
+        "t1":  1,
+        "t2":  8.96,
+        "frameDiffYAVG":  17.8365,
+        "formatTags":  "major_brand=mp42; minor_version=0; compatible_brands=mp42mp41isomavc1; creation_time=2019-11-11T10:51:08.000000Z"
+    },
+    {
+        "relPath":  "atlas destino\\oceania\\sidney.mp4",
+        "durationS":  9.96,
+        "t1":  1,
+        "t2":  8.96,
+        "frameDiffYAVG":  17.8033,
+        "formatTags":  "major_brand=mp42; minor_version=0; compatible_brands=mp42isomavc1; creation_time=2024-02-09T02:38:25.000000Z"
+    },
+    {
+        "relPath":  "atlas destino\\oceania\\uluru.mp4",
+        "durationS":  34.23,
+        "t1":  1,
+        "t2":  33.23,
+        "frameDiffYAVG":  120.863,
+        "formatTags":  "major_brand=iso5; minor_version=512; compatible_brands=iso5iso6mp41; encoder=Lavf61.7.100"
+    }
+]
