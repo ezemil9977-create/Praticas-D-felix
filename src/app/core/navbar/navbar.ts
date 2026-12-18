@@ -24,7 +24,7 @@ interface NavLink {
 const ACCENTS: Record<string, string> = {
   seccion1: '#2196f3',
   seccion2: '#52b788',
-  seccion3: '#f4631e',
+  seccion3: '#d4a857',
 };
 
 @Component({

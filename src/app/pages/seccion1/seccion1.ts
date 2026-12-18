@@ -26,7 +26,6 @@ export class Seccion1 implements AfterViewInit, OnDestroy {
   @ViewChild('heroBody') heroBody!: ElementRef<HTMLElement>;
   @ViewChild('heroCta') heroCta!: ElementRef<HTMLElement>;
   @ViewChildren('areaCard') areaCards!: QueryList<ElementRef<HTMLElement>>;
-  @ViewChild('mapContainer') mapContainer?: ElementRef<HTMLElement>;
 
   built = false;
 
@@ -75,41 +74,46 @@ export class Seccion1 implements AfterViewInit, OnDestroy {
     },
   ];
 
+  /** Todo lo que crea GSAP en esta sección se recoge aquí y se revierte al salir. */
+  private ctx?: gsap.Context;
+  /** Sondeo de seguridad del typewrite; se detiene al destruir. */
+  private heroWatch?: number;
+
   constructor(private swarm: SwarmService, private motion: MotionPreferenceService) {}
 
   ngAfterViewInit(): void {
-    const sec = document.getElementById('sec1');
-    if (sec) {
-      ScrollTrigger.create({
-        trigger: sec,
-        start: 'top 70%',
-        once: true,
-        onEnter: () => this.buildSection(),
-      });
+    this.ctx = gsap.context(() => {});
 
-      // Si la sección ya está en pantalla (carga directa o vuelta desde otra
-      // ruta), ScrollTrigger puede no emitir onEnter y el hero quedaría oculto.
-      // Se aplaza para que App haya inicializado los cursores del enjambre.
-      if (sec.getBoundingClientRect().top < window.innerHeight * 0.7) {
-        setTimeout(() => this.buildSection(), 0);
-      }
-    }
+    // Durante este ciclo la sección anterior puede seguir en el DOM y desplazar
+    // a la nueva. Se mide en el siguiente frame, cuando la vista ya está sola.
+    requestAnimationFrame(() => {
+      if (!this.ctx) return;
+      this.ctx.add(() => {
+        const sec = document.getElementById('sec1');
+        if (sec) {
+          ScrollTrigger.create({
+            trigger: sec,
+            start: 'top 70%',
+            once: true,
+            onEnter: () => this.buildSection(),
+          });
 
-    if (this.mapContainer) {
-      ScrollTrigger.create({
-        trigger: this.mapContainer.nativeElement,
-        start: 'top 85%',
-        once: true,
-        onEnter: () => this.swarm.buildElement(this.mapContainer!.nativeElement, 'map', '#2196f3'),
-      });
-    }
+          // Si la sección ya está en pantalla (carga directa o vuelta desde otra
+          // ruta), ScrollTrigger puede no emitir onEnter y el hero quedaría oculto.
+          // Se aplaza para que App haya inicializado los cursores del enjambre.
+          if (sec.getBoundingClientRect().top < window.innerHeight * 0.7) {
+            setTimeout(() => this.buildSection(), 0);
+          }
+        }
 
-    // En movimiento reducido las tarjetas deben verse desde el inicio.
-    if (this.motion.reduced()) {
-      this.areaCards.forEach((card) => {
-        gsap.set(card.nativeElement, { opacity: 1, y: 0 });
+        // En movimiento reducido las tarjetas deben verse desde el inicio.
+        if (this.motion.reduced()) {
+          this.areaCards.forEach((card) => {
+            gsap.set(card.nativeElement, { opacity: 1, y: 0 });
+          });
+        }
       });
-    }
+    });
   }
 
   buildSection(): void {
@@ -124,6 +128,7 @@ export class Seccion1 implements AfterViewInit, OnDestroy {
 
     // PASO B — título typewrite (delay 500ms)
     setTimeout(() => {
+      if (!this.ctx) return;
       this.swarm.typewriteElement(this.heroTitle.nativeElement, 0, () => {
         const r = this.heroTitle.nativeElement.getBoundingClientRect();
         this.swarm.showSelBox(r.left - 8, r.top - 8, r.width + 16, r.height + 16, 0.3);
@@ -150,25 +155,29 @@ export class Seccion1 implements AfterViewInit, OnDestroy {
 
     // PASO E — cards
     this.areaCards.forEach((cardRef) => {
-      ScrollTrigger.create({
-        trigger: cardRef.nativeElement,
-        start: 'top 88%',
-        once: true,
-        onEnter: () => {
-          const cw = this.swarm.getFreeCursors(2);
-          this.swarm.sendToWork(cw, cardRef.nativeElement, 30);
-          const r = cardRef.nativeElement.getBoundingClientRect();
-          this.swarm.showSelBox(r.left, r.top, r.width, r.height, 0.25);
-          setTimeout(() => {
-            if (this.motion.reduced()) {
-              gsap.set(cardRef.nativeElement, { opacity: 1, y: 0 });
-            } else {
-              gsap.to(cardRef.nativeElement, { opacity: 1, y: 0, duration: 0.5, ease: 'power3.out' });
-            }
-            this.swarm.hideSelBox(0.1);
-            this.swarm.disperseCursors(cw, 0.2);
-          }, 300);
-        },
+      this.ctx?.add(() => {
+        ScrollTrigger.create({
+          trigger: cardRef.nativeElement,
+          start: 'top 88%',
+          once: true,
+          onEnter: () => {
+            const cw = this.swarm.getFreeCursors(2);
+            this.swarm.sendToWork(cw, cardRef.nativeElement, 30);
+            const r = cardRef.nativeElement.getBoundingClientRect();
+            this.swarm.showSelBox(r.left, r.top, r.width, r.height, 0.25);
+            setTimeout(() => {
+              this.ctx?.add(() => {
+                if (this.motion.reduced()) {
+                  gsap.set(cardRef.nativeElement, { opacity: 1, y: 0 });
+                } else {
+                  gsap.to(cardRef.nativeElement, { opacity: 1, y: 0, duration: 0.5, ease: 'power3.out' });
+                }
+              });
+              this.swarm.hideSelBox(0.1);
+              this.swarm.disperseCursors(cw, 0.2);
+            }, 300);
+          },
+        });
       });
     });
   }
@@ -183,6 +192,10 @@ export class Seccion1 implements AfterViewInit, OnDestroy {
     let stalled = 0;
 
     const tick = window.setInterval(() => {
+      if (!this.ctx) {
+        window.clearInterval(tick);
+        return;
+      }
       const visible = chars.filter((ch) => getComputedStyle(ch).opacity !== '0').length;
       stalled = visible === lastVisible ? stalled + 1 : 0;
       lastVisible = visible;
@@ -195,15 +208,22 @@ export class Seccion1 implements AfterViewInit, OnDestroy {
       }
 
       window.clearInterval(tick);
+      this.heroWatch = undefined;
       if (!done) {
         chars.forEach((ch) => gsap.set(ch, { yPercent: 0, opacity: 1 }));
       }
       this.heroBody.nativeElement.classList.add('built');
       this.heroCta.nativeElement.classList.add('built');
     }, 400);
+    this.heroWatch = tick;
   }
 
   ngOnDestroy(): void {
-    ScrollTrigger.getAll().forEach((t) => t.kill());
+    if (this.heroWatch !== undefined) {
+      window.clearInterval(this.heroWatch);
+      this.heroWatch = undefined;
+    }
+    this.ctx?.revert();
+    this.ctx = undefined;
   }
 }

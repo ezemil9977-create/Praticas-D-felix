@@ -54,6 +54,8 @@ export class SwarmIntroComponent implements AfterViewInit, OnDestroy {
   phaseText = 'fase 00 · despliegue del enjambre';
 
   private finished = false;
+  /** Timelines de la intro; se matan al salir sin tocar animaciones ajenas. */
+  private readonly timelines: gsap.core.Timeline[] = [];
 
   constructor(private readonly cdr: ChangeDetectorRef, private readonly motion: MotionPreferenceService) {}
 
@@ -71,7 +73,7 @@ export class SwarmIntroComponent implements AfterViewInit, OnDestroy {
   }
 
   ngOnDestroy(): void {
-    gsap.killTweensOf('*');
+    this.killTimelines();
     this.clearSwarm();
   }
 
@@ -80,7 +82,7 @@ export class SwarmIntroComponent implements AfterViewInit, OnDestroy {
       return;
     }
 
-    gsap.killTweensOf('*');
+    this.killTimelines();
     this.clearSwarm();
     this.finished = true;
     this.introComplete.emit();
@@ -105,7 +107,7 @@ export class SwarmIntroComponent implements AfterViewInit, OnDestroy {
     const cy = window.innerHeight / 2;
 
     return new Promise<void>((resolve) => {
-      const tl = gsap.timeline({ onComplete: resolve });
+      const tl = this.timeline({ onComplete: resolve });
 
       for (let i = 0; i < 28; i++) {
         const el = document.createElement('div');
@@ -171,7 +173,7 @@ export class SwarmIntroComponent implements AfterViewInit, OnDestroy {
     const sel = this.selectBox(0, 0);
 
     return new Promise<void>((resolve) => {
-      const tl = gsap.timeline({ onComplete: resolve });
+      const tl = this.timeline({ onComplete: resolve });
 
       const crew = this.cursors.slice(0, 10);
       crew.forEach((c, i) => {
@@ -233,7 +235,7 @@ export class SwarmIntroComponent implements AfterViewInit, OnDestroy {
     sel.style.height = '0px';
 
     return new Promise<void>((resolve) => {
-      const tl = gsap.timeline({ onComplete: resolve });
+      const tl = this.timeline({ onComplete: resolve });
 
       this.cursors.slice(5, 16).forEach((c, i) => {
         const x = window.innerWidth * 0.05 + gsap.utils.random(40, 420);
@@ -304,7 +306,7 @@ export class SwarmIntroComponent implements AfterViewInit, OnDestroy {
     }
 
     return new Promise<void>((resolve) => {
-      const tl = gsap.timeline({ onComplete: resolve });
+      const tl = this.timeline({ onComplete: resolve });
 
       for (let ci = 0; ci < 3; ci++) {
         const offset = ci * 0.3;
@@ -349,7 +351,7 @@ export class SwarmIntroComponent implements AfterViewInit, OnDestroy {
     });
 
     return new Promise<void>((resolve) => {
-      const tl = gsap.timeline({ onComplete: resolve });
+      const tl = this.timeline({ onComplete: resolve });
 
       lines.forEach((line, i) => {
         const c = this.cursors[i * 3] ?? this.cursors[i];
@@ -375,7 +377,7 @@ export class SwarmIntroComponent implements AfterViewInit, OnDestroy {
     const cy = window.innerHeight / 2;
 
     return new Promise<void>((resolve) => {
-      const tl = gsap.timeline({ onComplete: resolve });
+      const tl = this.timeline({ onComplete: resolve });
 
       tl.to(
         this.wfEls,
@@ -454,8 +456,7 @@ export class SwarmIntroComponent implements AfterViewInit, OnDestroy {
     });
 
     return new Promise<void>((resolve) => {
-      gsap
-        .timeline({ onComplete: resolve })
+      this.timeline({ onComplete: resolve })
         .fromTo(
           [title, sub, btn],
           { y: 40, opacity: 0 },
@@ -465,6 +466,22 @@ export class SwarmIntroComponent implements AfterViewInit, OnDestroy {
   }
 
   /* ------------------------------ helpers ------------------------------ */
+  /** Crea una timeline de la intro y la registra para poder matarla al salir. */
+  private timeline(vars?: gsap.TimelineVars): gsap.core.Timeline {
+    const tl = gsap.timeline(vars);
+    this.timelines.push(tl);
+    return tl;
+  }
+
+  /** Detiene solo las timelines y tweens de esta intro. */
+  private killTimelines(): void {
+    this.timelines.forEach((tl) => tl.kill());
+    this.timelines.length = 0;
+    if (this.stage) {
+      gsap.killTweensOf(this.stage.querySelectorAll('*'));
+    }
+  }
+
   private wf(extraClass: string): HTMLDivElement {
     const el = document.createElement('div');
     el.className = `wf-element ${extraClass}`.trim();
@@ -491,7 +508,7 @@ export class SwarmIntroComponent implements AfterViewInit, OnDestroy {
     from = 0,
     to = this.cursors.length
   ): gsap.core.Timeline {
-    const tl = gsap.timeline();
+    const tl = this.timeline();
 
     this.cursors.slice(from, to).forEach((c, i) => {
       const x = gsap.utils.random(40, window.innerWidth - 40);

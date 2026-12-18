@@ -1,58 +1,32 @@
+/* Sección Atlas de Luz: el atlas ocupa el alto útil bajo la barra global del
+   sitio. La identidad y las herramientas viven dentro de app-atlas-globe. */
 section {
-  position:relative; z-index:10; min-height:100vh;
-  display:flex; flex-direction:column; justify-content:center;
-  padding:8rem 5vw 6rem;
-  background:radial-gradient(ellipse 70% 60% at 75% 40%,rgba(244,99,30,.07),transparent);
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  height: 100dvh;
+  min-height: 30rem;
+  padding: calc(var(--nav-h, 64px) + 0.25rem) 0 0;
+  background-color: #030817;
+  overflow: hidden;
 }
-.section-label {
-  font-size:.7rem; letter-spacing:.35em; color:rgba(255,255,255,0);
-  margin-bottom:1rem; transition:color .4s;
-}
-.section-label.built { color:rgba(255,255,255,.5); }
-.section-title {
-  font-family:'Playfair Display',serif;
-  font-size:clamp(2.2rem,5vw,4.5rem); line-height:1.1;
-}
-.section-title em { font-style:italic; color:#f4631e; }
-.destinos-grid {
-  display:grid; grid-template-columns:repeat(2,1fr);
-  gap:1.5px; background:rgba(255,255,255,.05); margin-top:4rem;
-}
-.destino-card {
-  position:relative; aspect-ratio:4/3; overflow:hidden; opacity:0;
-}
-.destino-img {
-  width:100%; height:100%; object-fit:cover; transform:scale(1.08);
-  filter:grayscale(60%) brightness(.6);
-  transition:transform .9s cubic-bezier(.4,0,.2,1), filter .9s;
-}
-.destino-card:hover .destino-img { transform:scale(1); filter:grayscale(0%) brightness(1); }
-.destino-overlay {
-  position:absolute; inset:0;
-  background:linear-gradient(to top,rgba(5,5,5,.9) 0%,transparent 55%);
-  display:flex; flex-direction:column; justify-content:flex-end;
-  padding:2rem; opacity:0; transition:opacity .4s;
-}
-.destino-card.built .destino-overlay { opacity:1; }
-.destino-name { font-size:1.3rem; font-weight:700; }
-.destino-sub { font-size:.78rem; color:rgba(255,255,255,.6); margin-top:.2rem; }
-.destino-pill {
-  position:absolute; top:1rem; right:1rem; padding:.3rem .8rem;
-  background:rgba(244,99,30,.95); color:#111; font-size:.7rem;
-  font-weight:600; letter-spacing:.08em;
+app-atlas-globe {
+  flex: 1 1 auto;
+  min-height: 0;
 }
 
-
-@media (max-width: 768px) {
-  section { padding: 5rem 1.25rem 4rem; }
-  .destinos-grid { grid-template-columns: 1fr; }
-  .destino-name { font-size: 1.1rem; }
+/* Pantallas muy bajas / zoom 200 % en portátil: la página puede desplazarse
+   en vertical y el atlas conserva una altura utilizable, sin recorte. */
+@media (max-height: 520px) {
+  section {
+    height: auto;
+    min-height: 100dvh;
+    overflow: visible;
+    padding-top: calc(var(--nav-h, 64px) + 0.15rem);
+  }
+  app-atlas-globe { min-height: max(24rem, 72vh); }
 }
-
-/* Con movimiento reducido el contenido no puede depender de la animación. */
-@media (prefers-reduced-motion: reduce) {
-  .section-label { color: rgba(255,255,255,.5); }
-  .destino-card { opacity: 1; }
-  .destino-overlay { opacity: 1; }
-  .destino-img { transition: none; transform: none; }
+@media (max-height: 520px) and (max-width: 300px) {
+  app-atlas-globe { min-height: 38rem; }
 }

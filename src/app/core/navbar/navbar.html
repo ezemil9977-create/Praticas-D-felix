@@ -13,8 +13,8 @@
       (click)="go($event, link.path)"
     >
       <span class="nav-num" aria-hidden="true">{{ link.num }}</span>
-      <span class="nav-label nav-label--full">{{ link.label }}</span>
-      <span class="nav-label nav-label--short">{{ link.shortLabel }}</span>
+      <span class="nav-label nav-label--full">{{ link.path === '/seccion3' && activePath() === '/seccion3' ? 'Atlas de Luz' : link.label }}</span>
+      <span class="nav-label nav-label--short">{{ link.path === '/seccion3' && activePath() === '/seccion3' ? 'Atlas' : link.shortLabel }}</span>
     </a>
   </nav>
 </header>

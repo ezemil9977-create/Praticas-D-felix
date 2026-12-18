@@ -1,30 +1,3 @@
-<section id="sec3" style="position:relative;">
-  <app-section-decor accent="#f4631e" variant="travel"></app-section-decor>
-  <div #sectionLabel class="section-label">
-    Sección 3 · Agencia de Viajes
-  </div>
-  <h1 #sectionTitle class="section-title">
-    <em>Explora</em><br>
-    <span class="word">República</span><br>
-    <span class="word">Dominicana</span>
-  </h1>
-  <div class="destinos-grid">
-    <div #destinoCard *ngFor="let d of destinos; let i=index"
-         class="destino-card">
-      <video class="destino-video" muted loop playsinline preload="none"
-             [poster]="d.poster" [src]="d.video"
-             (mouseenter)="playVideo($event)" (mouseleave)="pauseVideo($event)"></video>
-      <div class="destino-overlay">
-        <div class="destino-name">{{d.name}}</div>
-        <div class="destino-sub">{{d.sub}}</div>
-      </div>
-      <div class="destino-pill">{{d.pill}}</div>
-    </div>
-  </div>
-
-  <div class="reel-card" #reelCard>
-    <video #reelVideo class="reel-video" muted loop playsinline preload="metadata"
-           [poster]="reelPoster" [src]="reelVideoSrc" autoplay></video>
-    <button *ngIf="hasAudio" type="button" class="reel-sound" (click)="toggleSound()">{{ soundOn ? '🔊' : '🔇' }}</button>
-  </div>
+<section id="sec3" aria-label="Atlas de Luz">
+  <app-atlas-globe></app-atlas-globe>
 </section>

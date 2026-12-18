@@ -21,6 +21,7 @@ export class App implements AfterViewInit, OnDestroy {
   @ViewChild('cursorLayer') cursorLayer!: ElementRef<HTMLElement>;
 
   private rafId = 0;
+  private ringLoop: (() => void) | null = null;
   private onMove!: (e: MouseEvent) => void;
   private onScroll!: () => void;
   private readonly subscription = new Subscription();
@@ -53,18 +54,27 @@ export class App implements AfterViewInit, OnDestroy {
         gsap.set('#user-cursor', { x: mx, y: my });
       } else {
         gsap.to('#user-cursor', { x: mx, y: my, duration: 0.08 });
+        // El anillo solo se anima mientras hay movimiento: al quedarse quieto el
+        // bucle se detiene y se reanuda con el siguiente mousemove.
+        if (this.rafId === 0 && this.ringLoop) {
+          this.rafId = requestAnimationFrame(this.ringLoop);
+        }
       }
     };
     document.addEventListener('mousemove', this.onMove);
 
     if (!this.motion.reduced()) {
-      const raf = () => {
+      this.ringLoop = () => {
         rx += (mx - rx) * 0.11;
         ry += (my - ry) * 0.11;
         gsap.set('#user-ring', { x: rx, y: ry });
-        this.rafId = requestAnimationFrame(raf);
+        if (Math.abs(mx - rx) < 0.5 && Math.abs(my - ry) < 0.5) {
+          this.rafId = 0; // reposo: no gastar frames
+          return;
+        }
+        this.rafId = requestAnimationFrame(this.ringLoop!);
       };
-      this.rafId = requestAnimationFrame(raf);
+      this.rafId = requestAnimationFrame(this.ringLoop);
     } else {
       this.rafId = 0;
     }

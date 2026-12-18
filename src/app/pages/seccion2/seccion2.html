@@ -7,15 +7,32 @@
     <span class="word">Tu</span> <span class="word">universo</span><br>
     <span class="word">tecnológico</span>
   </h1>
-  <div class="services-container">
+  <p class="section-intro">
+    Soluciones tecnológicas integrales para personas y empresas:
+    reparación, redes, desarrollo y soporte. Atención profesional con
+    garantía y acompañamiento real.
+  </p>
+  <div id="services" class="services-container" tabindex="-1" aria-labelledby="services-title">
+    <h2 id="services-title" class="services-title">Servicios</h2>
     <div #serviceRow *ngFor="let s of services; let i=index"
          class="service-row">
-      <div class="service-num">{{s.num}}</div>
+      <div class="service-num" aria-hidden="true">{{s.num}}</div>
+      <div class="service-icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+             stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+          <path [attr.d]="s.icon" />
+        </svg>
+      </div>
       <div class="service-info">
         <div class="service-name">{{s.name}}</div>
         <div class="service-desc">{{s.desc}}</div>
       </div>
       <div class="service-tag">{{s.tag}}</div>
     </div>
+  </div>
+  <div class="section-cta">
+    <a class="cta-btn cta-btn--primary" href="#services"
+       aria-label="Ver lista de servicios">Ver servicios →</a>
+    <p class="cta-note">Diagnóstico inicial sin costo · Garantía de 90 días</p>
   </div>
 </section>
