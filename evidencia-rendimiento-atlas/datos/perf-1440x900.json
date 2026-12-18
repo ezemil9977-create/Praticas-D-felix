@@ -1,0 +1,223 @@
+{
+  "fecha": "2026-12-17T05:20:09.786Z",
+  "viewport": "1440x900",
+  "carga": {
+    "tInteractiveMs": 1503,
+    "tReadyMs": 2512,
+    "metrics": {
+      "Timestamp": 92859.415485,
+      "AudioHandlers": 0,
+      "AudioWorkletProcessors": 0,
+      "Documents": 6,
+      "Frames": 5,
+      "JSEventListeners": 63,
+      "LayoutObjects": 386,
+      "MediaKeySessions": 0,
+      "MediaKeys": 0,
+      "Nodes": 454,
+      "Resources": 47,
+      "ContextLifecycleStateObservers": 13,
+      "V8PerContextDatas": 2,
+      "WorkerGlobalScopes": 0,
+      "UACSSResources": 1,
+      "RTCPeerConnections": 0,
+      "ResourceFetchers": 6,
+      "AdSubframes": 0,
+      "DetachedScriptStates": 1,
+      "ArrayBufferContents": 8,
+      "LayoutCount": 10,
+      "RecalcStyleCount": 20,
+      "LayoutDuration": 0.04334,
+      "RecalcStyleDuration": 0.011063,
+      "DevToolsCommandDuration": 0.001535,
+      "ScriptDuration": 0.091741,
+      "V8CompileDuration": 0,
+      "TaskDuration": 1.604557,
+      "TaskOtherDuration": 1.456878,
+      "ThreadTime": 0.335828,
+      "ProcessTime": 0.652998,
+      "JSHeapUsedSize": 8168924,
+      "JSHeapTotalSize": 10747904,
+      "FirstMeaningfulPaint": 0,
+      "DomContentLoaded": 92857.832883,
+      "NavigationStart": 92856.55228
+    },
+    "resourcesCount": 35,
+    "totalTransferBytes": 15430818,
+    "transferByType": {
+      "script": 15379348,
+      "link": 50402,
+      "css": 1068
+    }
+  },
+  "interacciones": [
+    {
+      "name": "Arrastrar globo",
+      "frames": 65,
+      "median": 16.6,
+      "p95": 25.5,
+      "max": 628.2,
+      "long": 2
+    },
+    {
+      "name": "Zoom globo",
+      "frames": 160,
+      "median": 16.6,
+      "p95": 19.7,
+      "max": 20.4,
+      "long": 0
+    },
+    {
+      "name": "Pestaña Tiempo",
+      "frames": 129,
+      "median": 16.7,
+      "p95": 17.1,
+      "max": 18.1,
+      "long": 0
+    },
+    {
+      "name": "Pestaña Lugares",
+      "frames": 128,
+      "median": 16.7,
+      "p95": 18.7,
+      "max": 207.2,
+      "long": 4
+    },
+    {
+      "name": "Pestaña Mapa",
+      "frames": 215,
+      "median": 16.7,
+      "p95": 17.8,
+      "max": 27.6,
+      "long": 0
+    },
+    {
+      "name": "Búsqueda",
+      "frames": 258,
+      "median": 16.7,
+      "p95": 17,
+      "max": 17.1,
+      "long": 0
+    },
+    {
+      "name": "Nivel País (Chile)",
+      "frames": 189,
+      "median": 33.2,
+      "p95": 58.9,
+      "max": 116.9,
+      "long": 14
+    },
+    {
+      "name": "Inmersión abrir/cerrar",
+      "frames": 464,
+      "median": 16.7,
+      "p95": 269.5,
+      "max": 532.7,
+      "long": 48
+    },
+    {
+      "name": "Panel accesibilidad + sliders",
+      "frames": 43,
+      "median": 16.8,
+      "p95": 34.1,
+      "max": 44.1,
+      "long": 0
+    }
+  ],
+  "memoria": {
+    "usedJSHeapSize": 121227940,
+    "totalJSHeapSize": 152666868
+  },
+  "recursosPesados": [
+    {
+      "name": "three.module-Dl--ppud.js?v=400f69e8",
+      "type": "script",
+      "transfer": 5999968,
+      "duration": 66
+    },
+    {
+      "name": "core-DhkEolZq.js?v=400f69e8",
+      "type": "script",
+      "transfer": 3163988,
+      "duration": 63
+    },
+    {
+      "name": "@angular_router.js?v=400f69e8",
+      "type": "script",
+      "transfer": 732448,
+      "duration": 50
+    },
+    {
+      "name": "chunk-BAMEKYQ3.js",
+      "type": "script",
+      "transfer": 727857,
+      "duration": 10
+    },
+    {
+      "name": "gsap.js?v=400f69e8",
+      "type": "script",
+      "transfer": 630737,
+      "duration": 35
+    },
+    {
+      "name": "esm5-Doa4YBQt.js?v=400f69e8",
+      "type": "script",
+      "transfer": 621466,
+      "duration": 42
+    },
+    {
+      "name": "common-BhUMGzXq.js?v=400f69e8",
+      "type": "script",
+      "transfer": 533464,
+      "duration": 27
+    },
+    {
+      "name": "chunk-DXXMISQV.js",
+      "type": "script",
+      "transfer": 483767,
+      "duration": 24
+    },
+    {
+      "name": "@angular_platform-browser_animations.js?v=400f69e8",
+      "type": "script",
+      "transfer": 480982,
+      "duration": 26
+    },
+    {
+      "name": "gsap_ScrollTrigger.js?v=400f69e8",
+      "type": "script",
+      "transfer": 376992,
+      "duration": 36
+    },
+    {
+      "name": "platform-browser-B6UpQ4xw.js?v=400f69e8",
+      "type": "script",
+      "transfer": 317658,
+      "duration": 42
+    },
+    {
+      "name": "chunk-XVZZBH6G.js",
+      "type": "script",
+      "transfer": 241409,
+      "duration": 28
+    },
+    {
+      "name": "main.js",
+      "type": "script",
+      "transfer": 232496,
+      "duration": 29
+    },
+    {
+      "name": "client",
+      "type": "script",
+      "transfer": 221988,
+      "duration": 19
+    },
+    {
+      "name": "gsap_MotionPathPlugin.js?v=400f69e8",
+      "type": "script",
+      "transfer": 204858,
+      "duration": 43
+    }
+  ]
+}

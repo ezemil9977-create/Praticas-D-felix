@@ -1,0 +1,225 @@
+{
+  "fecha": "2026-12-17T05:18:36.015Z",
+  "viewport": "1440x900",
+  "carga": {
+    "tInteractiveMs": 1805,
+    "tReadyMs": 2809,
+    "metrics": {
+      "Timestamp": 92765.619383,
+      "AudioHandlers": 0,
+      "AudioWorkletProcessors": 0,
+      "Documents": 6,
+      "Frames": 5,
+      "JSEventListeners": 81,
+      "LayoutObjects": 387,
+      "MediaKeySessions": 0,
+      "MediaKeys": 0,
+      "Nodes": 457,
+      "Resources": 51,
+      "ContextLifecycleStateObservers": 13,
+      "V8PerContextDatas": 2,
+      "WorkerGlobalScopes": 0,
+      "UACSSResources": 1,
+      "RTCPeerConnections": 0,
+      "ResourceFetchers": 6,
+      "AdSubframes": 0,
+      "DetachedScriptStates": 1,
+      "ArrayBufferContents": 14,
+      "LayoutCount": 12,
+      "RecalcStyleCount": 24,
+      "LayoutDuration": 0.050732,
+      "RecalcStyleDuration": 0.015323,
+      "DevToolsCommandDuration": 0.001477,
+      "ScriptDuration": 1.186429,
+      "V8CompileDuration": 0,
+      "TaskDuration": 1.463227,
+      "TaskOtherDuration": 0.209266,
+      "ThreadTime": 0.320376,
+      "ProcessTime": 0.728536,
+      "JSHeapUsedSize": 7372676,
+      "JSHeapTotalSize": 11272192,
+      "FirstMeaningfulPaint": 0,
+      "DomContentLoaded": 92764.229341,
+      "NavigationStart": 92762.721004
+    },
+    "resourcesCount": 39,
+    "totalTransferBytes": 20898040,
+    "transferByType": {
+      "script": 15379348,
+      "link": 50448,
+      "css": 1068,
+      "fetch": 2705816,
+      "img": 2761360
+    }
+  },
+  "interacciones": [
+    {
+      "name": "Arrastrar globo",
+      "frames": 60,
+      "median": 16.8,
+      "p95": 22.7,
+      "max": 24,
+      "long": 0
+    },
+    {
+      "name": "Zoom globo",
+      "frames": 80,
+      "median": 16.7,
+      "p95": 19,
+      "max": 20.3,
+      "long": 0
+    },
+    {
+      "name": "Pestaña Tiempo",
+      "frames": 86,
+      "median": 16.7,
+      "p95": 17.2,
+      "max": 18.4,
+      "long": 0
+    },
+    {
+      "name": "Pestaña Lugares",
+      "frames": 96,
+      "median": 16.7,
+      "p95": 18.1,
+      "max": 201.1,
+      "long": 3
+    },
+    {
+      "name": "Pestaña Mapa",
+      "frames": 172,
+      "median": 16.7,
+      "p95": 17.5,
+      "max": 26,
+      "long": 0
+    },
+    {
+      "name": "Búsqueda",
+      "frames": 43,
+      "median": 16.7,
+      "p95": 16.9,
+      "max": 17.1,
+      "long": 0
+    },
+    {
+      "name": "Nivel País (Chile)",
+      "frames": 52,
+      "median": 33.1,
+      "p95": 71.6,
+      "max": 116.4,
+      "long": 4
+    },
+    {
+      "name": "Inmersión abrir/cerrar",
+      "frames": 186,
+      "median": 16.7,
+      "p95": 168.7,
+      "max": 510.5,
+      "long": 18
+    },
+    {
+      "name": "Panel accesibilidad + sliders",
+      "frames": 168,
+      "median": 16.8,
+      "p95": 33.7,
+      "max": 45.4,
+      "long": 0
+    }
+  ],
+  "memoria": {
+    "usedJSHeapSize": 55458095,
+    "totalJSHeapSize": 99898119
+  },
+  "recursosPesados": [
+    {
+      "name": "three.module-Dl--ppud.js?v=400f69e8",
+      "type": "script",
+      "transfer": 5999968,
+      "duration": 64
+    },
+    {
+      "name": "core-DhkEolZq.js?v=400f69e8",
+      "type": "script",
+      "transfer": 3163988,
+      "duration": 68
+    },
+    {
+      "name": "countries-10m.json",
+      "type": "fetch",
+      "transfer": 2705816,
+      "duration": 31
+    },
+    {
+      "name": "earth-day-3840.jpg",
+      "type": "img",
+      "transfer": 1422622,
+      "duration": 26
+    },
+    {
+      "name": "earth-night-3840.jpg",
+      "type": "img",
+      "transfer": 912159,
+      "duration": 16
+    },
+    {
+      "name": "@angular_router.js?v=400f69e8",
+      "type": "script",
+      "transfer": 732448,
+      "duration": 30
+    },
+    {
+      "name": "chunk-BAMEKYQ3.js",
+      "type": "script",
+      "transfer": 727857,
+      "duration": 12
+    },
+    {
+      "name": "gsap.js?v=400f69e8",
+      "type": "script",
+      "transfer": 630737,
+      "duration": 36
+    },
+    {
+      "name": "esm5-Doa4YBQt.js?v=400f69e8",
+      "type": "script",
+      "transfer": 621466,
+      "duration": 39
+    },
+    {
+      "name": "common-BhUMGzXq.js?v=400f69e8",
+      "type": "script",
+      "transfer": 533464,
+      "duration": 44
+    },
+    {
+      "name": "chunk-DXXMISQV.js",
+      "type": "script",
+      "transfer": 483767,
+      "duration": 7
+    },
+    {
+      "name": "@angular_platform-browser_animations.js?v=400f69e8",
+      "type": "script",
+      "transfer": 480982,
+      "duration": 22
+    },
+    {
+      "name": "earth-clouds-2048.jpg",
+      "type": "img",
+      "transfer": 426579,
+      "duration": 29
+    },
+    {
+      "name": "gsap_ScrollTrigger.js?v=400f69e8",
+      "type": "script",
+      "transfer": 376992,
+      "duration": 38
+    },
+    {
+      "name": "platform-browser-B6UpQ4xw.js?v=400f69e8",
+      "type": "script",
+      "transfer": 317658,
+      "duration": 40
+    }
+  ]
+}
