@@ -1,0 +1,117 @@
+{
+  "panel": {
+    "items": 50,
+    "play": 50,
+    "noVideo": 0
+  },
+  "trips": {
+    "1": {
+      "found": true,
+      "immersion": {
+        "title": "Punta Cana · República Dominicana",
+        "paused": false,
+        "t": 4.9,
+        "d": 19.2,
+        "vw": 1280,
+        "vh": 720,
+        "src": "atlas/videos/punta-cana/immersive/index.m3u8"
+      },
+      "afterClose": {
+        "immersive": false,
+        "videos": 2
+      }
+    },
+    "2": {
+      "found": true,
+      "immersion": {
+        "title": "Santo Domingo · República Dominicana",
+        "paused": false,
+        "t": 4.9,
+        "d": 20.6,
+        "vw": 1280,
+        "vh": 720,
+        "src": "atlas/videos/santo-domingo/immersive/index.m3u8"
+      },
+      "afterClose": {
+        "immersive": false,
+        "videos": 2
+      }
+    },
+    "3": {
+      "found": true,
+      "immersion": {
+        "title": "Samaná · República Dominicana",
+        "paused": false,
+        "t": 4.9,
+        "d": 66.4,
+        "vw": 1280,
+        "vh": 720,
+        "src": "atlas/videos/samana/immersive/index.m3u8"
+      },
+      "afterClose": {
+        "immersive": false,
+        "videos": 2
+      }
+    },
+    "20": {
+      "found": true,
+      "immersion": {
+        "title": "Costa Amalfitana · Italia",
+        "paused": false,
+        "t": 4.9,
+        "d": 15.366667,
+        "vw": 1280,
+        "vh": 720,
+        "src": "atlas/videos/costa-amalfitana/immersive/index.m3u8"
+      },
+      "afterClose": {
+        "immersive": false,
+        "videos": 2
+      }
+    },
+    "41": {
+      "found": true,
+      "immersion": {
+        "title": "Milford Sound · Nueva Zelanda",
+        "paused": false,
+        "t": 4.9,
+        "d": 9.966667,
+        "vw": 1280,
+        "vh": 720,
+        "src": "atlas/videos/milford-sound/immersive/index.m3u8"
+      },
+      "afterClose": {
+        "immersive": false,
+        "videos": 2
+      }
+    },
+    "45": {
+      "found": true,
+      "immersion": {
+        "title": "Estambul · Turquía",
+        "paused": false,
+        "t": 4.9,
+        "d": 14.5,
+        "vw": 1280,
+        "vh": 720,
+        "src": "atlas/videos/estambul/immersive/index.m3u8"
+      },
+      "afterClose": {
+        "immersive": false,
+        "videos": 2
+      }
+    }
+  },
+  "rapid": {
+    "title": "Samaná · República Dominicana",
+    "paused": false,
+    "src": "atlas/videos/samana/immersive/index.m3u8",
+    "state": "Reproduciendo…",
+    "videos": 1
+  },
+  "mobile": {
+    "overflowX": false,
+    "play": 50
+  },
+  "log": []
+}

@@ -1,0 +1,452 @@
+[
+  {
+    "id": 1,
+    "slug": "punta-cana",
+    "segs": 5,
+    "ok": true,
+    "err": null,
+    "d": 19.2,
+    "ms": 157
+  },
+  {
+    "id": 2,
+    "slug": "santo-domingo",
+    "segs": 6,
+    "ok": true,
+    "err": null,
+    "d": 20.6,
+    "ms": 161
+  },
+  {
+    "id": 3,
+    "slug": "samana",
+    "segs": 17,
+    "ok": true,
+    "err": null,
+    "d": 66.4,
+    "ms": 155
+  },
+  {
+    "id": 4,
+    "slug": "rio-de-janeiro",
+    "segs": 7,
+    "ok": true,
+    "err": null,
+    "d": 26.166667,
+    "ms": 150
+  },
+  {
+    "id": 5,
+    "slug": "machu-picchu",
+    "segs": 2,
+    "ok": true,
+    "err": null,
+    "d": 7.566667,
+    "ms": 152
+  },
+  {
+    "id": 6,
+    "slug": "nueva-york",
+    "segs": 16,
+    "ok": true,
+    "err": null,
+    "d": 60.3,
+    "ms": 152
+  },
+  {
+    "id": 7,
+    "slug": "banff",
+    "segs": 6,
+    "ok": true,
+    "err": null,
+    "d": 22.933333,
+    "ms": 152
+  },
+  {
+    "id": 8,
+    "slug": "patagonia",
+    "segs": 5,
+    "ok": true,
+    "err": null,
+    "d": 16.9,
+    "ms": 152
+  },
+  {
+    "id": 9,
+    "slug": "cataratas-del-iguazu",
+    "segs": 6,
+    "ok": true,
+    "err": null,
+    "d": 21,
+    "ms": 152
+  },
+  {
+    "id": 10,
+    "slug": "desierto-de-atacama",
+    "segs": 7,
+    "ok": true,
+    "err": null,
+    "d": 25.966667,
+    "ms": 150
+  },
+  {
+    "id": 11,
+    "slug": "salar-de-uyuni",
+    "segs": 3,
+    "ok": true,
+    "err": null,
+    "d": 11.566667,
+    "ms": 155
+  },
+  {
+    "id": 12,
+    "slug": "torres-del-paine",
+    "segs": 5,
+    "ok": true,
+    "err": null,
+    "d": 19.366667,
+    "ms": 151
+  },
+  {
+    "id": 13,
+    "slug": "roma",
+    "segs": 3,
+    "ok": true,
+    "err": null,
+    "d": 10.4,
+    "ms": 154
+  },
+  {
+    "id": 14,
+    "slug": "santorini",
+    "segs": 8,
+    "ok": true,
+    "err": null,
+    "d": 29.066667,
+    "ms": 151
+  },
+  {
+    "id": 15,
+    "slug": "paris",
+    "segs": 6,
+    "ok": true,
+    "err": null,
+    "d": 21.366667,
+    "ms": 152
+  },
+  {
+    "id": 16,
+    "slug": "alpes-suizos",
+    "segs": 4,
+    "ok": true,
+    "err": null,
+    "d": 14.066666,
+    "ms": 163
+  },
+  {
+    "id": 17,
+    "slug": "venecia",
+    "segs": 5,
+    "ok": true,
+    "err": null,
+    "d": 17.666667,
+    "ms": 157
+  },
+  {
+    "id": 18,
+    "slug": "skogafoss",
+    "segs": 4,
+    "ok": true,
+    "err": null,
+    "d": 12.466667,
+    "ms": 157
+  },
+  {
+    "id": 19,
+    "slug": "barcelona",
+    "segs": 5,
+    "ok": true,
+    "err": null,
+    "d": 16.066666,
+    "ms": 154
+  },
+  {
+    "id": 20,
+    "slug": "costa-amalfitana",
+    "segs": 4,
+    "ok": true,
+    "err": null,
+    "d": 15.366667,
+    "ms": 151
+  },
+  {
+    "id": 21,
+    "slug": "islandia-diamond-beach",
+    "segs": 5,
+    "ok": true,
+    "err": null,
+    "d": 18.466667,
+    "ms": 154
+  },
+  {
+    "id": 22,
+    "slug": "capadocia",
+    "segs": 3,
+    "ok": true,
+    "err": null,
+    "d": 10.4,
+    "ms": 153
+  },
+  {
+    "id": 23,
+    "slug": "sossusvlei",
+    "segs": 6,
+    "ok": true,
+    "err": null,
+    "d": 22.766667,
+    "ms": 154
+  },
+  {
+    "id": 24,
+    "slug": "ciudad-del-cabo",
+    "segs": 6,
+    "ok": true,
+    "err": null,
+    "d": 21.333333,
+    "ms": 152
+  },
+  {
+    "id": 25,
+    "slug": "marrakech",
+    "segs": 5,
+    "ok": true,
+    "err": null,
+    "d": 17.266667,
+    "ms": 155
+  },
+  {
+    "id": 26,
+    "slug": "serengeti",
+    "segs": 5,
+    "ok": true,
+    "err": null,
+    "d": 17.633333,
+    "ms": 154
+  },
+  {
+    "id": 27,
+    "slug": "cataratas-victoria",
+    "segs": 3,
+    "ok": true,
+    "err": null,
+    "d": 10.966667,
+    "ms": 154
+  },
+  {
+    "id": 28,
+    "slug": "guiza",
+    "segs": 3,
+    "ok": true,
+    "err": null,
+    "d": 9.6,
+    "ms": 151
+  },
+  {
+    "id": 29,
+    "slug": "zanzibar",
+    "segs": 6,
+    "ok": true,
+    "err": null,
+    "d": 22.8,
+    "ms": 154
+  },
+  {
+    "id": 30,
+    "slug": "avenida-de-los-baobabs",
+    "segs": 4,
+    "ok": true,
+    "err": null,
+    "d": 15,
+    "ms": 153
+  },
+  {
+    "id": 31,
+    "slug": "kioto",
+    "segs": 2,
+    "ok": true,
+    "err": null,
+    "d": 8,
+    "ms": 153
+  },
+  {
+    "id": 32,
+    "slug": "bali",
+    "segs": 7,
+    "ok": true,
+    "err": null,
+    "d": 24.466667,
+    "ms": 151
+  },
+  {
+    "id": 33,
+    "slug": "dubai",
+    "segs": 4,
+    "ok": true,
+    "err": null,
+    "d": 12.966667,
+    "ms": 154
+  },
+  {
+    "id": 34,
+    "slug": "taj-mahal",
+    "segs": 3,
+    "ok": true,
+    "err": null,
+    "d": 11.3,
+    "ms": 153
+  },
+  {
+    "id": 35,
+    "slug": "bahia-de-ha-long",
+    "segs": 4,
+    "ok": true,
+    "err": null,
+    "d": 13.766667,
+    "ms": 150
+  },
+  {
+    "id": 36,
+    "slug": "petra",
+    "segs": 5,
+    "ok": true,
+    "err": null,
+    "d": 19.266667,
+    "ms": 153
+  },
+  {
+    "id": 37,
+    "slug": "tokio",
+    "segs": 4,
+    "ok": true,
+    "err": null,
+    "d": 14.766667,
+    "ms": 151
+  },
+  {
+    "id": 38,
+    "slug": "monte-fuji",
+    "segs": 7,
+    "ok": true,
+    "err": null,
+    "d": 27.066667,
+    "ms": 156
+  },
+  {
+    "id": 39,
+    "slug": "gran-muralla-china",
+    "segs": 4,
+    "ok": true,
+    "err": null,
+    "d": 12.466667,
+    "ms": 153
+  },
+  {
+    "id": 40,
+    "slug": "sidney",
+    "segs": 3,
+    "ok": true,
+    "err": null,
+    "d": 9.933333,
+    "ms": 153
+  },
+  {
+    "id": 41,
+    "slug": "milford-sound",
+    "segs": 3,
+    "ok": true,
+    "err": null,
+    "d": 9.966667,
+    "ms": 152
+  },
+  {
+    "id": 42,
+    "slug": "bora-bora",
+    "segs": 4,
+    "ok": true,
+    "err": null,
+    "d": 15.6,
+    "ms": 152
+  },
+  {
+    "id": 43,
+    "slug": "gran-barrera-de-coral",
+    "segs": 4,
+    "ok": true,
+    "err": null,
+    "d": 14.6,
+    "ms": 155
+  },
+  {
+    "id": 44,
+    "slug": "uluru",
+    "segs": 9,
+    "ok": true,
+    "err": null,
+    "d": 34.233333,
+    "ms": 153
+  },
+  {
+    "id": 45,
+    "slug": "estambul",
+    "segs": 4,
+    "ok": true,
+    "err": null,
+    "d": 14.5,
+    "ms": 151
+  },
+  {
+    "id": 46,
+    "slug": "wadi-rum",
+    "segs": 3,
+    "ok": true,
+    "err": null,
+    "d": 8.133334,
+    "ms": 156
+  },
+  {
+    "id": 47,
+    "slug": "angkor-wat",
+    "segs": 7,
+    "ok": true,
+    "err": null,
+    "d": 25.4,
+    "ms": 153
+  },
+  {
+    "id": 48,
+    "slug": "islas-lofoten",
+    "segs": 6,
+    "ok": true,
+    "err": null,
+    "d": 23.766667,
+    "ms": 151
+  },
+  {
+    "id": 49,
+    "slug": "maldivas",
+    "segs": 6,
+    "ok": true,
+    "err": null,
+    "d": 23,
+    "ms": 156
+  },
+  {
+    "id": 50,
+    "slug": "parque-nacional-de-yosemite",
+    "segs": 4,
+    "ok": true,
+    "err": null,
+    "d": 12.866667,
+    "ms": 153
+  }
+]

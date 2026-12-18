@@ -1,0 +1,1407 @@
+{
+  "destinos": 50,
+  "errores": [],
+  "totalBytes": 196124116,
+  "filas": [
+    {
+      "destinoId": 1,
+      "destino": "Punta Cana",
+      "slug": "punta-cana",
+      "carpeta": "public/media/atlas/videos/punta-cana",
+      "preview": {
+        "w": 960,
+        "h": 540,
+        "codec": "h264",
+        "bytes": 201012
+      },
+      "poster": {
+        "bytes": 35717
+      },
+      "immersive": {
+        "segments": 5,
+        "segOk": true,
+        "w": 1280,
+        "h": 720,
+        "codec": "h264",
+        "bytes": 3362944
+      },
+      "original": {
+        "bytes": 56816137,
+        "esperado": 56816137,
+        "intacto": true
+      }
+    },
+    {
+      "destinoId": 2,
+      "destino": "Santo Domingo",
+      "slug": "santo-domingo",
+      "carpeta": "public/media/atlas/videos/santo-domingo",
+      "preview": {
+        "w": 960,
+        "h": 540,
+        "codec": "h264",
+        "bytes": 423360
+      },
+      "poster": {
+        "bytes": 46845
+      },
+      "immersive": {
+        "segments": 6,
+        "segOk": true,
+        "w": 1280,
+        "h": 720,
+        "codec": "h264",
+        "bytes": 4339792
+      },
+      "original": {
+        "bytes": 64031917,
+        "esperado": 64031917,
+        "intacto": true
+      }
+    },
+    {
+      "destinoId": 3,
+      "destino": "Samaná",
+      "slug": "samana",
+      "carpeta": "public/media/atlas/videos/samana",
+      "preview": {
+        "w": 960,
+        "h": 540,
+        "codec": "h264",
+        "bytes": 509616
+      },
+      "poster": {
+        "bytes": 46329
+      },
+      "immersive": {
+        "segments": 17,
+        "segOk": true,
+        "w": 1280,
+        "h": 720,
+        "codec": "h264",
+        "bytes": 22475588
+      },
+      "original": {
+        "bytes": 47494676,
+        "esperado": 47494676,
+        "intacto": true
+      }
+    },
+    {
+      "destinoId": 4,
+      "destino": "Río de Janeiro",
+      "slug": "rio-de-janeiro",
+      "carpeta": "public/media/atlas/videos/rio-de-janeiro",
+      "preview": {
+        "w": 960,
+        "h": 540,
+        "codec": "h264",
+        "bytes": 162828
+      },
+      "poster": {
+        "bytes": 48634
+      },
+      "immersive": {
+        "segments": 7,
+        "segOk": true,
+        "w": 1280,
+        "h": 720,
+        "codec": "h264",
+        "bytes": 4834232
+      },
+      "original": {
+        "bytes": 81964041,
+        "esperado": 81964041,
+        "intacto": true
+      }
+    },
+    {
+      "destinoId": 5,
+      "destino": "Machu Picchu",
+      "slug": "machu-picchu",
+      "carpeta": "public/media/atlas/videos/machu-picchu",
+      "preview": {
+        "w": 960,
+        "h": 540,
+        "codec": "h264",
+        "bytes": 261848
+      },
+      "poster": {
+        "bytes": 42979
+      },
+      "immersive": {
+        "segments": 2,
+        "segOk": true,
+        "w": 1280,
+        "h": 720,
+        "codec": "h264",
+        "bytes": 1292312
+      },
+      "original": {
+        "bytes": 40185270,
+        "esperado": 40185270,
+        "intacto": true
+      }
+    },
+    {
+      "destinoId": 6,
+      "destino": "Nueva York",
+      "slug": "nueva-york",
+      "carpeta": "public/media/atlas/videos/nueva-york",
+      "preview": {
+        "w": 960,
+        "h": 540,
+        "codec": "h264",
+        "bytes": 301290
+      },
+      "poster": {
+        "bytes": 42975
+      },
+      "immersive": {
+        "segments": 16,
+        "segOk": true,
+        "w": 1280,
+        "h": 720,
+        "codec": "h264",
+        "bytes": 13639400
+      },
+      "original": {
+        "bytes": 44010783,
+        "esperado": 44010783,
+        "intacto": true
+      }
+    },
+    {
+      "destinoId": 7,
+      "destino": "Banff",
+      "slug": "banff",
+      "carpeta": "public/media/atlas/videos/banff",
+      "preview": {
+        "w": 960,
+        "h": 540,
+        "codec": "h264",
+        "bytes": 95569
+      },
+      "poster": {
+        "bytes": 19449
+      },
+      "immersive": {
+        "segments": 6,
+        "segOk": true,
+        "w": 1280,
+        "h": 720,
+        "codec": "h264",
+        "bytes": 1394020
+      },
+      "original": {
+        "bytes": 14962033,
+        "esperado": 14962033,
+        "intacto": true
+      }
+    },
+    {
+      "destinoId": 8,
+      "destino": "Patagonia",
+      "slug": "patagonia",
+      "carpeta": "public/media/atlas/videos/patagonia",
+      "preview": {
+        "w": 960,
+        "h": 540,
+        "codec": "h264",
+        "bytes": 121190
+      },
+      "poster": {
+        "bytes": 32962
+      },
+      "immersive": {
+        "segments": 5,
+        "segOk": true,
+        "w": 1280,
+        "h": 720,
+        "codec": "h264",
+        "bytes": 1143416
+      },
+      "original": {
+        "bytes": 9303146,
+        "esperado": 9303146,
+        "intacto": true
+      }
+    },
+    {
+      "destinoId": 9,
+      "destino": "Cataratas del Iguazú",
+      "slug": "cataratas-del-iguazu",
+      "carpeta": "public/media/atlas/videos/cataratas-del-iguazu",
+      "preview": {
+        "w": 960,
+        "h": 540,
+        "codec": "h264",
+        "bytes": 217889
+      },
+      "poster": {
+        "bytes": 45251
+      },
+      "immersive": {
+        "segments": 6,
+        "segOk": true,
+        "w": 1280,
+        "h": 720,
+        "codec": "h264",
+        "bytes": 3059512
+      },
+      "original": {
+        "bytes": 26083426,
+        "esperado": 26083426,
+        "intacto": true
+      }
+    },
+    {
+      "destinoId": 10,
+      "destino": "Desierto de Atacama",
+      "slug": "desierto-de-atacama",
+      "carpeta": "public/media/atlas/videos/desierto-de-atacama",
+      "preview": {
+        "w": 960,
+        "h": 540,
+        "codec": "h264",
+        "bytes": 131963
+      },
+      "poster": {
+        "bytes": 44869
+      },
+      "immersive": {
+        "segments": 7,
+        "segOk": true,
+        "w": 1280,
+        "h": 720,
+        "codec": "h264",
+        "bytes": 3046728
+      },
+      "original": {
+        "bytes": 32119325,
+        "esperado": 32119325,
+        "intacto": true
+      }
+    },
+    {
+      "destinoId": 11,
+      "destino": "Salar de Uyuni",
+      "slug": "salar-de-uyuni",
+      "carpeta": "public/media/atlas/videos/salar-de-uyuni",
+      "preview": {
+        "w": 960,
+        "h": 540,
+        "codec": "h264",
+        "bytes": 47666
+      },
+      "poster": {
+        "bytes": 6337
+      },
+      "immersive": {
+        "segments": 3,
+        "segOk": true,
+        "w": 1280,
+        "h": 720,
+        "codec": "h264",
+        "bytes": 376376
+      },
+      "original": {
+        "bytes": 5251765,
+        "esperado": 5251765,
+        "intacto": true
+      }
+    },
+    {
+      "destinoId": 12,
+      "destino": "Torres del Paine",
+      "slug": "torres-del-paine",
+      "carpeta": "public/media/atlas/videos/torres-del-paine",
+      "preview": {
+        "w": 960,
+        "h": 540,
+        "codec": "h264",
+        "bytes": 364695
+      },
+      "poster": {
+        "bytes": 46511
+      },
+      "immersive": {
+        "segments": 5,
+        "segOk": true,
+        "w": 1280,
+        "h": 720,
+        "codec": "h264",
+        "bytes": 4104228
+      },
+      "original": {
+        "bytes": 26576951,
+        "esperado": 26576951,
+        "intacto": true
+      }
+    },
+    {
+      "destinoId": 13,
+      "destino": "Roma",
+      "slug": "roma",
+      "carpeta": "public/media/atlas/videos/roma",
+      "preview": {
+        "w": 960,
+        "h": 540,
+        "codec": "h264",
+        "bytes": 326715
+      },
+      "poster": {
+        "bytes": 48419
+      },
+      "immersive": {
+        "segments": 3,
+        "segOk": true,
+        "w": 1280,
+        "h": 720,
+        "codec": "h264",
+        "bytes": 2042432
+      },
+      "original": {
+        "bytes": 9336964,
+        "esperado": 9336964,
+        "intacto": true
+      }
+    },
+    {
+      "destinoId": 14,
+      "destino": "Santorini",
+      "slug": "santorini",
+      "carpeta": "public/media/atlas/videos/santorini",
+      "preview": {
+        "w": 960,
+        "h": 540,
+        "codec": "h264",
+        "bytes": 263846
+      },
+      "poster": {
+        "bytes": 43281
+      },
+      "immersive": {
+        "segments": 8,
+        "segOk": true,
+        "w": 1280,
+        "h": 720,
+        "codec": "h264",
+        "bytes": 4821824
+      },
+      "original": {
+        "bytes": 10895293,
+        "esperado": 10895293,
+        "intacto": true
+      }
+    },
+    {
+      "destinoId": 15,
+      "destino": "París",
+      "slug": "paris",
+      "carpeta": "public/media/atlas/videos/paris",
+      "preview": {
+        "w": 960,
+        "h": 540,
+        "codec": "h264",
+        "bytes": 194837
+      },
+      "poster": {
+        "bytes": 37037
+      },
+      "immersive": {
+        "segments": 6,
+        "segOk": true,
+        "w": 1280,
+        "h": 720,
+        "codec": "h264",
+        "bytes": 2804208
+      },
+      "original": {
+        "bytes": 22279355,
+        "esperado": 22279355,
+        "intacto": true
+      }
+    },
+    {
+      "destinoId": 16,
+      "destino": "Alpes suizos",
+      "slug": "alpes-suizos",
+      "carpeta": "public/media/atlas/videos/alpes-suizos",
+      "preview": {
+        "w": 960,
+        "h": 540,
+        "codec": "h264",
+        "bytes": 192390
+      },
+      "poster": {
+        "bytes": 50090
+      },
+      "immersive": {
+        "segments": 4,
+        "segOk": true,
+        "w": 1280,
+        "h": 720,
+        "codec": "h264",
+        "bytes": 2092440
+      },
+      "original": {
+        "bytes": 11982197,
+        "esperado": 11982197,
+        "intacto": true
+      }
+    },
+    {
+      "destinoId": 17,
+      "destino": "Venecia",
+      "slug": "venecia",
+      "carpeta": "public/media/atlas/videos/venecia",
+      "preview": {
+        "w": 960,
+        "h": 540,
+        "codec": "h264",
+        "bytes": 245236
+      },
+      "poster": {
+        "bytes": 44828
+      },
+      "immersive": {
+        "segments": 5,
+        "segOk": true,
+        "w": 1280,
+        "h": 720,
+        "codec": "h264",
+        "bytes": 2104848
+      },
+      "original": {
+        "bytes": 22982831,
+        "esperado": 22982831,
+        "intacto": true
+      }
+    },
+    {
+      "destinoId": 18,
+      "destino": "Skógafoss",
+      "slug": "skogafoss",
+      "carpeta": "public/media/atlas/videos/skogafoss",
+      "preview": {
+        "w": 960,
+        "h": 540,
+        "codec": "h264",
+        "bytes": 460775
+      },
+      "poster": {
+        "bytes": 43341
+      },
+      "immersive": {
+        "segments": 4,
+        "segOk": true,
+        "w": 1280,
+        "h": 720,
+        "codec": "h264",
+        "bytes": 3829748
+      },
+      "original": {
+        "bytes": 7336076,
+        "esperado": 7336076,
+        "intacto": true
+      }
+    },
+    {
+      "destinoId": 19,
+      "destino": "Barcelona",
+      "slug": "barcelona",
+      "carpeta": "public/media/atlas/videos/barcelona",
+      "preview": {
+        "w": 960,
+        "h": 540,
+        "codec": "h264",
+        "bytes": 254869
+      },
+      "poster": {
+        "bytes": 61123
+      },
+      "immersive": {
+        "segments": 5,
+        "segOk": true,
+        "w": 1280,
+        "h": 720,
+        "codec": "h264",
+        "bytes": 2987508
+      },
+      "original": {
+        "bytes": 11530423,
+        "esperado": 11530423,
+        "intacto": true
+      }
+    },
+    {
+      "destinoId": 20,
+      "destino": "Costa Amalfitana",
+      "slug": "costa-amalfitana",
+      "carpeta": "public/media/atlas/videos/costa-amalfitana",
+      "preview": {
+        "w": 960,
+        "h": 540,
+        "codec": "h264",
+        "bytes": 190328
+      },
+      "poster": {
+        "bytes": 52502
+      },
+      "immersive": {
+        "segments": 4,
+        "segOk": true,
+        "w": 1280,
+        "h": 720,
+        "codec": "h264",
+        "bytes": 2100900
+      },
+      "original": {
+        "bytes": 19383037,
+        "esperado": 19383037,
+        "intacto": true
+      }
+    },
+    {
+      "destinoId": 21,
+      "destino": "Islandia – Diamond Beach",
+      "slug": "islandia-diamond-beach",
+      "carpeta": "public/media/atlas/videos/islandia-diamond-beach",
+      "preview": {
+        "w": 960,
+        "h": 540,
+        "codec": "h264",
+        "bytes": 420940
+      },
+      "poster": {
+        "bytes": 32166
+      },
+      "immersive": {
+        "segments": 5,
+        "segOk": true,
+        "w": 1280,
+        "h": 720,
+        "codec": "h264",
+        "bytes": 5200080
+      },
+      "original": {
+        "bytes": 53038526,
+        "esperado": 53038526,
+        "intacto": true
+      }
+    },
+    {
+      "destinoId": 22,
+      "destino": "Capadocia",
+      "slug": "capadocia",
+      "carpeta": "public/media/atlas/videos/capadocia",
+      "preview": {
+        "w": 960,
+        "h": 540,
+        "codec": "h264",
+        "bytes": 95481
+      },
+      "poster": {
+        "bytes": 33258
+      },
+      "immersive": {
+        "segments": 3,
+        "segOk": true,
+        "w": 1280,
+        "h": 720,
+        "codec": "h264",
+        "bytes": 686764
+      },
+      "original": {
+        "bytes": 5767601,
+        "esperado": 5767601,
+        "intacto": true
+      }
+    },
+    {
+      "destinoId": 23,
+      "destino": "Sossusvlei",
+      "slug": "sossusvlei",
+      "carpeta": "public/media/atlas/videos/sossusvlei",
+      "preview": {
+        "w": 960,
+        "h": 540,
+        "codec": "h264",
+        "bytes": 185715
+      },
+      "poster": {
+        "bytes": 23877
+      },
+      "immersive": {
+        "segments": 6,
+        "segOk": true,
+        "w": 1280,
+        "h": 720,
+        "codec": "h264",
+        "bytes": 2540444
+      },
+      "original": {
+        "bytes": 16747669,
+        "esperado": 16747669,
+        "intacto": true
+      }
+    },
+    {
+      "destinoId": 24,
+      "destino": "Ciudad del Cabo",
+      "slug": "ciudad-del-cabo",
+      "carpeta": "public/media/atlas/videos/ciudad-del-cabo",
+      "preview": {
+        "w": 960,
+        "h": 540,
+        "codec": "h264",
+        "bytes": 467371
+      },
+      "poster": {
+        "bytes": 58741
+      },
+      "immersive": {
+        "segments": 6,
+        "segOk": true,
+        "w": 1280,
+        "h": 720,
+        "codec": "h264",
+        "bytes": 4430408
+      },
+      "original": {
+        "bytes": 16156419,
+        "esperado": 16156419,
+        "intacto": true
+      }
+    },
+    {
+      "destinoId": 25,
+      "destino": "Marrakech",
+      "slug": "marrakech",
+      "carpeta": "public/media/atlas/videos/marrakech",
+      "preview": {
+        "w": 960,
+        "h": 540,
+        "codec": "h264",
+        "bytes": 95810
+      },
+      "poster": {
+        "bytes": 23426
+      },
+      "immersive": {
+        "segments": 5,
+        "segOk": true,
+        "w": 1280,
+        "h": 720,
+        "codec": "h264",
+        "bytes": 1049040
+      },
+      "original": {
+        "bytes": 8179264,
+        "esperado": 8179264,
+        "intacto": true
+      }
+    },
+    {
+      "destinoId": 26,
+      "destino": "Serengeti",
+      "slug": "serengeti",
+      "carpeta": "public/media/atlas/videos/serengeti",
+      "preview": {
+        "w": 960,
+        "h": 540,
+        "codec": "h264",
+        "bytes": 313797
+      },
+      "poster": {
+        "bytes": 28724
+      },
+      "immersive": {
+        "segments": 5,
+        "segOk": true,
+        "w": 1280,
+        "h": 720,
+        "codec": "h264",
+        "bytes": 4668792
+      },
+      "original": {
+        "bytes": 13250795,
+        "esperado": 13250795,
+        "intacto": true
+      }
+    },
+    {
+      "destinoId": 27,
+      "destino": "Cataratas Victoria",
+      "slug": "cataratas-victoria",
+      "carpeta": "public/media/atlas/videos/cataratas-victoria",
+      "preview": {
+        "w": 960,
+        "h": 540,
+        "codec": "h264",
+        "bytes": 316618
+      },
+      "poster": {
+        "bytes": 27964
+      },
+      "immersive": {
+        "segments": 3,
+        "segOk": true,
+        "w": 1280,
+        "h": 720,
+        "codec": "h264",
+        "bytes": 2362220
+      },
+      "original": {
+        "bytes": 7245172,
+        "esperado": 7245172,
+        "intacto": true
+      }
+    },
+    {
+      "destinoId": 28,
+      "destino": "Guiza",
+      "slug": "guiza",
+      "carpeta": "public/media/atlas/videos/guiza",
+      "preview": {
+        "w": 960,
+        "h": 540,
+        "codec": "h264",
+        "bytes": 198352
+      },
+      "poster": {
+        "bytes": 31787
+      },
+      "immersive": {
+        "segments": 3,
+        "segOk": true,
+        "w": 1280,
+        "h": 720,
+        "codec": "h264",
+        "bytes": 1114840
+      },
+      "original": {
+        "bytes": 6185801,
+        "esperado": 6185801,
+        "intacto": true
+      }
+    },
+    {
+      "destinoId": 29,
+      "destino": "Zanzíbar",
+      "slug": "zanzibar",
+      "carpeta": "public/media/atlas/videos/zanzibar",
+      "preview": {
+        "w": 960,
+        "h": 540,
+        "codec": "h264",
+        "bytes": 187706
+      },
+      "poster": {
+        "bytes": 36744
+      },
+      "immersive": {
+        "segments": 6,
+        "segOk": true,
+        "w": 1280,
+        "h": 720,
+        "codec": "h264",
+        "bytes": 3546808
+      },
+      "original": {
+        "bytes": 61814257,
+        "esperado": 61814257,
+        "intacto": true
+      }
+    },
+    {
+      "destinoId": 30,
+      "destino": "Avenida de los Baobabs",
+      "slug": "avenida-de-los-baobabs",
+      "carpeta": "public/media/atlas/videos/avenida-de-los-baobabs",
+      "preview": {
+        "w": 960,
+        "h": 540,
+        "codec": "h264",
+        "bytes": 233904
+      },
+      "poster": {
+        "bytes": 19739
+      },
+      "immersive": {
+        "segments": 4,
+        "segOk": true,
+        "w": 1280,
+        "h": 720,
+        "codec": "h264",
+        "bytes": 1664552
+      },
+      "original": {
+        "bytes": 11116530,
+        "esperado": 11116530,
+        "intacto": true
+      }
+    },
+    {
+      "destinoId": 31,
+      "destino": "Kioto",
+      "slug": "kioto",
+      "carpeta": "public/media/atlas/videos/kioto",
+      "preview": {
+        "w": 960,
+        "h": 540,
+        "codec": "h264",
+        "bytes": 179566
+      },
+      "poster": {
+        "bytes": 63658
+      },
+      "immersive": {
+        "segments": 2,
+        "segOk": true,
+        "w": 1280,
+        "h": 720,
+        "codec": "h264",
+        "bytes": 973088
+      },
+      "original": {
+        "bytes": 9995854,
+        "esperado": 9995854,
+        "intacto": true
+      }
+    },
+    {
+      "destinoId": 32,
+      "destino": "Bali",
+      "slug": "bali",
+      "carpeta": "public/media/atlas/videos/bali",
+      "preview": {
+        "w": 960,
+        "h": 540,
+        "codec": "h264",
+        "bytes": 297282
+      },
+      "poster": {
+        "bytes": 46885
+      },
+      "immersive": {
+        "segments": 7,
+        "segOk": true,
+        "w": 1280,
+        "h": 720,
+        "codec": "h264",
+        "bytes": 5691512
+      },
+      "original": {
+        "bytes": 18016902,
+        "esperado": 18016902,
+        "intacto": true
+      }
+    },
+    {
+      "destinoId": 33,
+      "destino": "Dubái",
+      "slug": "dubai",
+      "carpeta": "public/media/atlas/videos/dubai",
+      "preview": {
+        "w": 960,
+        "h": 540,
+        "codec": "h264",
+        "bytes": 643224
+      },
+      "poster": {
+        "bytes": 68885
+      },
+      "immersive": {
+        "segments": 4,
+        "segOk": true,
+        "w": 1280,
+        "h": 720,
+        "codec": "h264",
+        "bytes": 5389208
+      },
+      "original": {
+        "bytes": 41434592,
+        "esperado": 41434592,
+        "intacto": true
+      }
+    },
+    {
+      "destinoId": 34,
+      "destino": "Taj Mahal",
+      "slug": "taj-mahal",
+      "carpeta": "public/media/atlas/videos/taj-mahal",
+      "preview": {
+        "w": 960,
+        "h": 540,
+        "codec": "h264",
+        "bytes": 259590
+      },
+      "poster": {
+        "bytes": 32240
+      },
+      "immersive": {
+        "segments": 3,
+        "segOk": true,
+        "w": 1280,
+        "h": 720,
+        "codec": "h264",
+        "bytes": 1685796
+      },
+      "original": {
+        "bytes": 9135308,
+        "esperado": 9135308,
+        "intacto": true
+      }
+    },
+    {
+      "destinoId": 35,
+      "destino": "Bahía de Ha Long",
+      "slug": "bahia-de-ha-long",
+      "carpeta": "public/media/atlas/videos/bahia-de-ha-long",
+      "preview": {
+        "w": 960,
+        "h": 540,
+        "codec": "h264",
+        "bytes": 66597
+      },
+      "poster": {
+        "bytes": 14808
+      },
+      "immersive": {
+        "segments": 4,
+        "segOk": true,
+        "w": 1280,
+        "h": 720,
+        "codec": "h264",
+        "bytes": 579792
+      },
+      "original": {
+        "bytes": 4298049,
+        "esperado": 4298049,
+        "intacto": true
+      }
+    },
+    {
+      "destinoId": 36,
+      "destino": "Petra",
+      "slug": "petra",
+      "carpeta": "public/media/atlas/videos/petra",
+      "preview": {
+        "w": 960,
+        "h": 540,
+        "codec": "h264",
+        "bytes": 105532
+      },
+      "poster": {
+        "bytes": 32030
+      },
+      "immersive": {
+        "segments": 5,
+        "segOk": true,
+        "w": 1280,
+        "h": 720,
+        "codec": "h264",
+        "bytes": 1529380
+      },
+      "original": {
+        "bytes": 12919047,
+        "esperado": 12919047,
+        "intacto": true
+      }
+    },
+    {
+      "destinoId": 37,
+      "destino": "Tokio",
+      "slug": "tokio",
+      "carpeta": "public/media/atlas/videos/tokio",
+      "preview": {
+        "w": 810,
+        "h": 540,
+        "codec": "h264",
+        "bytes": 423597
+      },
+      "poster": {
+        "bytes": 86559
+      },
+      "immersive": {
+        "segments": 4,
+        "segOk": true,
+        "w": 1080,
+        "h": 720,
+        "codec": "h264",
+        "bytes": 3313688
+      },
+      "original": {
+        "bytes": 10776013,
+        "esperado": 10776013,
+        "intacto": true
+      }
+    },
+    {
+      "destinoId": 38,
+      "destino": "Monte Fuji",
+      "slug": "monte-fuji",
+      "carpeta": "public/media/atlas/videos/monte-fuji",
+      "preview": {
+        "w": 960,
+        "h": 540,
+        "codec": "h264",
+        "bytes": 197476
+      },
+      "poster": {
+        "bytes": 25267
+      },
+      "immersive": {
+        "segments": 7,
+        "segOk": true,
+        "w": 1280,
+        "h": 720,
+        "codec": "h264",
+        "bytes": 6587520
+      },
+      "original": {
+        "bytes": 54576852,
+        "esperado": 54576852,
+        "intacto": true
+      }
+    },
+    {
+      "destinoId": 39,
+      "destino": "Gran Muralla China",
+      "slug": "gran-muralla-china",
+      "carpeta": "public/media/atlas/videos/gran-muralla-china",
+      "preview": {
+        "w": 960,
+        "h": 540,
+        "codec": "h264",
+        "bytes": 108413
+      },
+      "poster": {
+        "bytes": 30892
+      },
+      "immersive": {
+        "segments": 4,
+        "segOk": true,
+        "w": 1280,
+        "h": 720,
+        "codec": "h264",
+        "bytes": 978164
+      },
+      "original": {
+        "bytes": 7476001,
+        "esperado": 7476001,
+        "intacto": true
+      }
+    },
+    {
+      "destinoId": 40,
+      "destino": "Sídney",
+      "slug": "sidney",
+      "carpeta": "public/media/atlas/videos/sidney",
+      "preview": {
+        "w": 960,
+        "h": 540,
+        "codec": "h264",
+        "bytes": 385131
+      },
+      "poster": {
+        "bytes": 40725
+      },
+      "immersive": {
+        "segments": 3,
+        "segOk": true,
+        "w": 1280,
+        "h": 720,
+        "codec": "h264",
+        "bytes": 2525780
+      },
+      "original": {
+        "bytes": 7667498,
+        "esperado": 7667498,
+        "intacto": true
+      }
+    },
+    {
+      "destinoId": 41,
+      "destino": "Milford Sound",
+      "slug": "milford-sound",
+      "carpeta": "public/media/atlas/videos/milford-sound",
+      "preview": {
+        "w": 960,
+        "h": 540,
+        "codec": "h264",
+        "bytes": 205591
+      },
+      "poster": {
+        "bytes": 26766
+      },
+      "immersive": {
+        "segments": 3,
+        "segOk": true,
+        "w": 1280,
+        "h": 720,
+        "codec": "h264",
+        "bytes": 1305096
+      },
+      "original": {
+        "bytes": 6133701,
+        "esperado": 6133701,
+        "intacto": true
+      }
+    },
+    {
+      "destinoId": 42,
+      "destino": "Bora Bora",
+      "slug": "bora-bora",
+      "carpeta": "public/media/atlas/videos/bora-bora",
+      "preview": {
+        "w": 960,
+        "h": 540,
+        "codec": "h264",
+        "bytes": 262600
+      },
+      "poster": {
+        "bytes": 34211
+      },
+      "immersive": {
+        "segments": 4,
+        "segOk": true,
+        "w": 1280,
+        "h": 720,
+        "codec": "h264",
+        "bytes": 3133020
+      },
+      "original": {
+        "bytes": 37261071,
+        "esperado": 37261071,
+        "intacto": true
+      }
+    },
+    {
+      "destinoId": 43,
+      "destino": "Gran Barrera de Coral",
+      "slug": "gran-barrera-de-coral",
+      "carpeta": "public/media/atlas/videos/gran-barrera-de-coral",
+      "preview": {
+        "w": 960,
+        "h": 540,
+        "codec": "h264",
+        "bytes": 597552
+      },
+      "poster": {
+        "bytes": 74110
+      },
+      "immersive": {
+        "segments": 4,
+        "segOk": true,
+        "w": 1280,
+        "h": 720,
+        "codec": "h264",
+        "bytes": 4425708
+      },
+      "original": {
+        "bytes": 23599546,
+        "esperado": 23599546,
+        "intacto": true
+      }
+    },
+    {
+      "destinoId": 44,
+      "destino": "Uluru",
+      "slug": "uluru",
+      "carpeta": "public/media/atlas/videos/uluru",
+      "preview": {
+        "w": 960,
+        "h": 540,
+        "codec": "h264",
+        "bytes": 257477
+      },
+      "poster": {
+        "bytes": 46441
+      },
+      "immersive": {
+        "segments": 9,
+        "segOk": true,
+        "w": 1280,
+        "h": 720,
+        "codec": "h264",
+        "bytes": 6361544
+      },
+      "original": {
+        "bytes": 43477042,
+        "esperado": 43477042,
+        "intacto": true
+      }
+    },
+    {
+      "destinoId": 45,
+      "destino": "Estambul",
+      "slug": "estambul",
+      "carpeta": "public/media/atlas/videos/estambul",
+      "preview": {
+        "w": 960,
+        "h": 540,
+        "codec": "h264",
+        "bytes": 1160252
+      },
+      "poster": {
+        "bytes": 50613
+      },
+      "immersive": {
+        "segments": 4,
+        "segOk": true,
+        "w": 1280,
+        "h": 720,
+        "codec": "h264",
+        "bytes": 9827888
+      },
+      "original": {
+        "bytes": 45713264,
+        "esperado": 45713264,
+        "intacto": true
+      }
+    },
+    {
+      "destinoId": 46,
+      "destino": "Wadi Rum",
+      "slug": "wadi-rum",
+      "carpeta": "public/media/atlas/videos/wadi-rum",
+      "preview": {
+        "w": 960,
+        "h": 540,
+        "codec": "h264",
+        "bytes": 328557
+      },
+      "poster": {
+        "bytes": 47361
+      },
+      "immersive": {
+        "segments": 3,
+        "segOk": true,
+        "w": 1280,
+        "h": 720,
+        "codec": "h264",
+        "bytes": 1573936
+      },
+      "original": {
+        "bytes": 12150474,
+        "esperado": 12150474,
+        "intacto": true
+      }
+    },
+    {
+      "destinoId": 47,
+      "destino": "Angkor Wat",
+      "slug": "angkor-wat",
+      "carpeta": "public/media/atlas/videos/angkor-wat",
+      "preview": {
+        "w": 960,
+        "h": 540,
+        "codec": "h264",
+        "bytes": 112799
+      },
+      "poster": {
+        "bytes": 27491
+      },
+      "immersive": {
+        "segments": 7,
+        "segOk": true,
+        "w": 1280,
+        "h": 720,
+        "codec": "h264",
+        "bytes": 2328568
+      },
+      "original": {
+        "bytes": 18720554,
+        "esperado": 18720554,
+        "intacto": true
+      }
+    },
+    {
+      "destinoId": 48,
+      "destino": "Islas Lofoten",
+      "slug": "islas-lofoten",
+      "carpeta": "public/media/atlas/videos/islas-lofoten",
+      "preview": {
+        "w": 960,
+        "h": 540,
+        "codec": "h264",
+        "bytes": 223848
+      },
+      "poster": {
+        "bytes": 52872
+      },
+      "immersive": {
+        "segments": 6,
+        "segOk": true,
+        "w": 1280,
+        "h": 720,
+        "codec": "h264",
+        "bytes": 3096736
+      },
+      "original": {
+        "bytes": 17471322,
+        "esperado": 17471322,
+        "intacto": true
+      }
+    },
+    {
+      "destinoId": 49,
+      "destino": "Maldivas",
+      "slug": "maldivas",
+      "carpeta": "public/media/atlas/videos/maldivas",
+      "preview": {
+        "w": 960,
+        "h": 540,
+        "codec": "h264",
+        "bytes": 134132
+      },
+      "poster": {
+        "bytes": 24572
+      },
+      "immersive": {
+        "segments": 6,
+        "segOk": true,
+        "w": 1280,
+        "h": 720,
+        "codec": "h264",
+        "bytes": 2384968
+      },
+      "original": {
+        "bytes": 15429485,
+        "esperado": 15429485,
+        "intacto": true
+      }
+    },
+    {
+      "destinoId": 50,
+      "destino": "Parque Nacional de Yosemite",
+      "slug": "parque-nacional-de-yosemite",
+      "carpeta": "public/media/atlas/videos/parque-nacional-de-yosemite",
+      "preview": {
+        "w": 960,
+        "h": 540,
+        "codec": "h264",
+        "bytes": 343874
+      },
+      "poster": {
+        "bytes": 76691
+      },
+      "immersive": {
+        "segments": 4,
+        "segOk": true,
+        "w": 1280,
+        "h": 720,
+        "codec": "h264",
+        "bytes": 3480632
+      },
+      "original": {
+        "bytes": 22709724,
+        "esperado": 22709724,
+        "intacto": true
+      }
+    }
+  ]
+}
