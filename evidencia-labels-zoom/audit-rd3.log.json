@@ -1,0 +1,223 @@
+{
+  "enfoque": {
+    "count": 25,
+    "texts": [
+      "Ecuador",
+      "Meridiano de Greenwich",
+      "Trópico de Cáncer",
+      "Nigeria",
+      "Egipto",
+      "Turquía",
+      "España",
+      "Portugal",
+      "Rusia",
+      "Brasil",
+      "México",
+      "Canadá",
+      "Estados Unidos",
+      "Guatemala",
+      "Cuba",
+      "Colombia",
+      "Bahamas",
+      "Perú",
+      "Círculo Polar Ártico",
+      "Venezuela",
+      "Polo Norte",
+      "Reino Unido",
+      "Bélgica",
+      "Islandia",
+      "Irlanda"
+    ],
+    "cuba": {
+      "text": "Cuba",
+      "x": 554.90625,
+      "y": 444.046875
+    },
+    "rd": null,
+    "haiti": null,
+    "panel": null
+  },
+  "zoomRD": {
+    "count": 25,
+    "texts": [
+      "Ecuador",
+      "Meridiano de Greenwich",
+      "Trópico de Cáncer",
+      "Nigeria",
+      "Brasil",
+      "México",
+      "Canadá",
+      "Estados Unidos",
+      "Cuba",
+      "Bahamas",
+      "Aruba",
+      "Círculo Polar Ártico",
+      "Groenlandia",
+      "Polo Norte",
+      "Islandia",
+      "Irlanda",
+      "San Pedro y Miquelón",
+      "Anguila",
+      "Haití",
+      "Islas Caimán",
+      "Antigua y Barbuda",
+      "Rep. Dominicana",
+      "Islas Turcas y Caicos",
+      "Jamaica",
+      "Puerto Rico"
+    ],
+    "cuba": {
+      "text": "Cuba",
+      "x": 234.90625,
+      "y": 541.046875
+    },
+    "rd": {
+      "text": "Rep. Dominicana",
+      "x": 611.90625,
+      "y": 541.046875
+    },
+    "haiti": {
+      "text": "Haití",
+      "x": 469.8515625,
+      "y": 541.046875
+    },
+    "panel": null
+  },
+  "seleccion": {
+    "clic": {
+      "x": 611.90625,
+      "y": 541.046875,
+      "via": "etiqueta RD"
+    },
+    "count": 25,
+    "texts": [
+      "Ecuador",
+      "Meridiano de Greenwich",
+      "Trópico de Cáncer",
+      "Nigeria",
+      "Brasil",
+      "México",
+      "Canadá",
+      "Estados Unidos",
+      "Cuba",
+      "Bahamas",
+      "Aruba",
+      "Círculo Polar Ártico",
+      "Groenlandia",
+      "Polo Norte",
+      "Islandia",
+      "Irlanda",
+      "San Pedro y Miquelón",
+      "Anguila",
+      "Haití",
+      "Islas Caimán",
+      "Antigua y Barbuda",
+      "Rep. Dominicana",
+      "Islas Turcas y Caicos",
+      "Jamaica",
+      "Puerto Rico"
+    ],
+    "cuba": {
+      "text": "Cuba",
+      "x": 234.90625,
+      "y": 541.046875
+    },
+    "rd": {
+      "text": "Rep. Dominicana",
+      "x": 611.90625,
+      "y": 541.046875
+    },
+    "haiti": {
+      "text": "Haití",
+      "x": 469.8515625,
+      "y": 541.046875
+    },
+    "panel": null
+  },
+  "deseleccion": {
+    "botonQuitar": false,
+    "count": 25,
+    "texts": [
+      "Ecuador",
+      "Meridiano de Greenwich",
+      "Trópico de Cáncer",
+      "Nigeria",
+      "Brasil",
+      "México",
+      "Canadá",
+      "Estados Unidos",
+      "Cuba",
+      "Bahamas",
+      "Aruba",
+      "Círculo Polar Ártico",
+      "Groenlandia",
+      "Polo Norte",
+      "Islandia",
+      "Irlanda",
+      "San Pedro y Miquelón",
+      "Anguila",
+      "Haití",
+      "Islas Caimán",
+      "Antigua y Barbuda",
+      "Rep. Dominicana",
+      "Islas Turcas y Caicos",
+      "Jamaica",
+      "Puerto Rico"
+    ],
+    "cuba": {
+      "text": "Cuba",
+      "x": 234.90625,
+      "y": 541.046875
+    },
+    "rd": {
+      "text": "Rep. Dominicana",
+      "x": 611.90625,
+      "y": 541.046875
+    },
+    "haiti": {
+      "text": "Haití",
+      "x": 469.8515625,
+      "y": 541.046875
+    },
+    "panel": null
+  },
+  "alearse": {
+    "count": 25,
+    "texts": [
+      "Ecuador",
+      "Meridiano de Greenwich",
+      "Trópico de Cáncer",
+      "Turquía",
+      "España",
+      "Portugal",
+      "Rusia",
+      "Brasil",
+      "Alemania",
+      "México",
+      "Canadá",
+      "Estados Unidos",
+      "Guatemala",
+      "Cuba",
+      "Ecuador",
+      "Colombia",
+      "Panamá",
+      "Perú",
+      "Círculo Polar Ártico",
+      "Venezuela",
+      "Bolivia",
+      "Polo Norte",
+      "Senegal",
+      "Bélgica",
+      "Túnez"
+    ],
+    "cuba": {
+      "text": "Cuba",
+      "x": 596.90625,
+      "y": 401.046875
+    },
+    "rd": null,
+    "haiti": null,
+    "panel": null
+  },
+  "erroresConsola": []
+}

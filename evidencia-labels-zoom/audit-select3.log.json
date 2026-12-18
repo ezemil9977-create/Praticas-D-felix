@@ -1,0 +1,157 @@
+{
+  "pasos": [
+    {
+      "giro": 0,
+      "rd": false,
+      "haiti": false,
+      "cuba": false,
+      "mexico": false,
+      "eeuu": false,
+      "brasil": true
+    },
+    {
+      "giro": 1,
+      "rd": false,
+      "haiti": false,
+      "cuba": false,
+      "mexico": false,
+      "eeuu": false,
+      "brasil": true
+    },
+    {
+      "giro": 2,
+      "rd": false,
+      "haiti": false,
+      "cuba": true,
+      "mexico": true,
+      "eeuu": true,
+      "brasil": true
+    },
+    {
+      "giro": 3,
+      "rd": false,
+      "haiti": false,
+      "cuba": true,
+      "mexico": true,
+      "eeuu": true,
+      "brasil": false
+    },
+    {
+      "giro": 4,
+      "rd": false,
+      "haiti": false,
+      "cuba": false,
+      "mexico": true,
+      "eeuu": true,
+      "brasil": false
+    },
+    {
+      "giro": 5,
+      "rd": false,
+      "haiti": false,
+      "cuba": false,
+      "mexico": false,
+      "eeuu": true,
+      "brasil": false
+    },
+    {
+      "giro": 6,
+      "rd": false,
+      "haiti": false,
+      "cuba": false,
+      "mexico": false,
+      "eeuu": false,
+      "brasil": false
+    },
+    {
+      "giro": 7,
+      "rd": false,
+      "haiti": false,
+      "cuba": false,
+      "mexico": true,
+      "eeuu": true,
+      "brasil": true
+    }
+  ],
+  "zoomSinSeleccionar": {
+    "n": 23,
+    "rd": false,
+    "nombres": [
+      "Trópico de Cáncer",
+      "Rusia",
+      "Círculo Polar Ártico",
+      "Polo Norte",
+      "Estados Unidos",
+      "Canadá",
+      "México",
+      "Cuba",
+      "Groenlandia",
+      "Suecia",
+      "Bahamas",
+      "San Pedro y Miquelón",
+      "Finlandia",
+      "Japón",
+      "Corea del Sur",
+      "Mongolia",
+      "Kazajistán",
+      "Belice",
+      "Georgia",
+      "Kiribati",
+      "Sahara Occidental",
+      "Kirguistán",
+      "Armenia"
+    ]
+  },
+  "anclaRD": null,
+  "diagTrasClic": "{\"pick\":{\"hits\":-2,\"lat\":null,\"lng\":null,\"found\":null},\"labels\":{\"candidates\":220,\"rendered\":21,\"updateMs\":1.1999999955296516}}",
+  "trasSeleccion": {
+    "n": 21,
+    "rd": false,
+    "haiti": false,
+    "nombres": [
+      "Trópico de Cáncer",
+      "Rusia",
+      "Círculo Polar Ártico",
+      "Polo Norte",
+      "Estados Unidos",
+      "Canadá",
+      "México",
+      "Guatemala",
+      "Groenlandia",
+      "Bahamas",
+      "San Pedro y Miquelón",
+      "Finlandia",
+      "Japón",
+      "Corea del Sur",
+      "Mongolia",
+      "Kazajistán",
+      "Uzbekistán",
+      "Georgia",
+      "Kiribati",
+      "Kirguistán",
+      "Armenia"
+    ]
+  },
+  "botonQuitar": null,
+  "trasQuitar": {
+    "n": 21,
+    "rd": false,
+    "diag": "{\"pick\":{\"hits\":-2,\"lat\":null,\"lng\":null,\"found\":null},\"labels\":{\"candidates\":220,\"rendered\":21,\"updateMs\":1.1999999955296516}}"
+  },
+  "zoomOut": {
+    "n": 23,
+    "nombres": [
+      "Trópico de Cáncer",
+      "España",
+      "Alemania",
+      "Rusia",
+      "Círculo Polar Ártico",
+      "Reino Unido",
+      "Colombia",
+      "Polo Norte",
+      "Estados Unidos",
+      "Canadá"
+    ]
+  },
+  "erroresConsola": []
+}

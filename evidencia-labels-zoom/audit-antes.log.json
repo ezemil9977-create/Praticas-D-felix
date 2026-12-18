@@ -1,0 +1,12 @@
+{
+  "initial": "{\"canvases\":1,\"geoBtn\":true}",
+  "zoomMaximo": "captura tras 40 ruedas hacia dentro (distancia mínima actual 1.55)",
+  "fpsAntes": {
+    "frames": 116,
+    "avgMs": 25.97,
+    "fps": 39,
+    "p95Ms": 16.8,
+    "memMB": 26.7
+  },
+  "consoleErrors": []
+}

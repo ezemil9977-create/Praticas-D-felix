@@ -1,0 +1,183 @@
+{
+  "pasos": [
+    {
+      "intento": 0,
+      "nombres": [
+        "Trópico de Cáncer",
+        "Brasil",
+        "Argentina",
+        "Colombia",
+        "Perú",
+        "Chile",
+        "México",
+        "Venezuela",
+        "Bolivia",
+        "Ecuador",
+        "Cuba",
+        "Guatemala",
+        "Guyana",
+        "Surinam",
+        "Panamá",
+        "Uruguay",
+        "Polinesia Francesa",
+        "Bahamas",
+        "Costa Rica",
+        "Paraguay",
+        "Nicaragua"
+      ]
+    }
+  ],
+  "stage": {
+    "x": 65,
+    "y": 0.953125,
+    "w": 1150,
+    "h": 618,
+    "innerH": 1200
+  },
+  "trasGiroCuba": {
+    "ax": 730.90625,
+    "ay": 154.046875,
+    "offset": [
+      0,
+      0
+    ],
+    "text": "Cuba"
+  },
+  "zoomSinSeleccionar": {
+    "n": 23,
+    "rd": true,
+    "nombres": [
+      "Ecuador",
+      "Meridiano de Greenwich",
+      "Trópico de Cáncer",
+      "Brasil",
+      "Colombia",
+      "Perú",
+      "México",
+      "Venezuela",
+      "Bolivia",
+      "Ecuador",
+      "Cuba",
+      "Guyana",
+      "Surinam",
+      "Panamá",
+      "Jamaica",
+      "Bahamas",
+      "Costa Rica",
+      "Nicaragua",
+      "Honduras",
+      "Aruba",
+      "Curazao",
+      "Haití",
+      "Rep. Dominicana"
+    ]
+  },
+  "anclaRD": {
+    "ax": 611.90625,
+    "ay": 208.046875,
+    "offset": [
+      0,
+      0
+    ],
+    "text": "Rep. Dominicana"
+  },
+  "anclaRDTrasZoom": {
+    "ax": 608.90625,
+    "ay": 209.046875,
+    "offset": [
+      0,
+      0
+    ],
+    "text": "Rep. Dominicana"
+  },
+  "diagTrasClic": "{\"pick\":{\"hits\":1,\"lat\":18.791908351182222,\"lng\":-70.46304737727284,\"found\":\"República Dominicana\"},\"labels\":{\"candidates\":220,\"rendered\":23,\"updateMs\":4.800000004470348}}",
+  "trasSeleccion": {
+    "n": 23,
+    "rd": true,
+    "haiti": true,
+    "nombres": [
+      "Ecuador",
+      "Meridiano de Greenwich",
+      "Trópico de Cáncer",
+      "Brasil",
+      "Colombia",
+      "Perú",
+      "México",
+      "Venezuela",
+      "Bolivia",
+      "Ecuador",
+      "Cuba",
+      "Guyana",
+      "Surinam",
+      "Panamá",
+      "Jamaica",
+      "Bahamas",
+      "Costa Rica",
+      "Nicaragua",
+      "Honduras",
+      "Aruba",
+      "Curazao",
+      "Haití",
+      "Rep. Dominicana"
+    ]
+  },
+  "menuGeo": {
+    "wasAbierto": "false",
+    "ahora": "false"
+  },
+  "botonQuitar": {
+    "x": 337.9921875,
+    "y": 817.8203125,
+    "visible": true
+  },
+  "panelSel": {
+    "nameEs": "República Dominicana",
+    "iso": "DOM"
+  },
+  "signalSel": "{\"tipo\":\"function\",\"valor\":{\"nameEs\":\"República Dominicana\",\"iso\":\"DOM\"}}",
+  "domPanel": "República Dominicana DOMQuitar",
+  "geoPanelEnDOM": [
+    {
+      "tag": "SECTION",
+      "cls": "geopanel",
+      "text": "Visualización geográfica – Cinemático  Geográfico  Exploraci"
+    },
+    {
+      "tag": "DIV",
+      "cls": "geo-body",
+      "text": "NubesLíneas geográficasDivisiones entre paísesNombres de paí"
+    },
+    {
+      "tag": "P",
+      "cls": "geo-selected",
+      "text": "República Dominicana DOMQuitar"
+    },
+    {
+      "tag": "BUTTON",
+      "cls": "geo-clear",
+      "text": "Quitar"
+    }
+  ],
+  "trasQuitarSel": null,
+  "trasQuitar": {
+    "n": 23,
+    "rd": true,
+    "diag": "{\"pick\":{\"hits\":1,\"lat\":18.791908351182222,\"lng\":-70.46304737727284,\"found\":\"República Dominicana\"},\"labels\":{\"candidates\":220,\"rendered\":23,\"updateMs\":0.7000000029802322}}"
+  },
+  "zoomOut": {
+    "n": 24,
+    "nombres": [
+      "Ecuador",
+      "Meridiano de Greenwich",
+      "Trópico de Cáncer",
+      "Portugal",
+      "Brasil",
+      "Argentina",
+      "Colombia",
+      "Perú",
+      "Chile",
+      "Círculo Polar Ártico"
+    ]
+  },
+  "erroresConsola": []
+}

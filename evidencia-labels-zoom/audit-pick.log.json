@@ -1,0 +1,38 @@
+{
+  "spainLabel": {
+    "cx": 477.0078125,
+    "cy": 119.046875,
+    "w": 56.015625,
+    "h": 24.1875,
+    "ds": "-48,0"
+  },
+  "intentos": [
+    {
+      "dx": 48,
+      "dy": 0,
+      "diag": "{\"pick\":{\"hits\":1,\"lat\":39.91678355795309,\"lng\":-5.7574245954436405,\"found\":\"España\"},\"labels\":{\"candidates\":220,\"rendered\":23,\"updateMs\":1.6000000014901161}}"
+    },
+    {
+      "dx": 54,
+      "dy": 4,
+      "diag": "{\"pick\":{\"hits\":1,\"lat\":38.89780832911073,\"lng\":-3.7268001310367413,\"found\":\"España\"},\"labels\":{\"candidates\":220,\"rendered\":23,\"updateMs\":0.7999999970197678}}"
+    },
+    {
+      "dx": 42,
+      "dy": -4,
+      "diag": "{\"pick\":{\"hits\":1,\"lat\":40.98747009509058,\"lng\":-7.97513414269886,\"found\":\"Portugal\"},\"labels\":{\"candidates\":220,\"rendered\":23,\"updateMs\":0.8999999985098839}}"
+    },
+    {
+      "dx": 66,
+      "dy": 8,
+      "diag": "{\"pick\":{\"hits\":1,\"lat\":37.86478757527614,\"lng\":-0.4250365356001234,\"found\":null},\"labels\":{\"candidates\":220,\"rendered\":23,\"updateMs\":1.1999999955296516}}"
+    },
+    {
+      "dx": 36,
+      "dy": 0,
+      "diag": "{\"pick\":{\"hits\":1,\"lat\":40.10581480716598,\"lng\":-9.06883464398224,\"found\":null},\"labels\":{\"candidates\":220,\"rendered\":23,\"updateMs\":1.1999999955296516}}"
+    }
+  ],
+  "diagnostico": "{\"ok\":true,\"data\":{\"pick\":{\"hits\":1,\"lat\":40.10581480716598,\"lng\":-9.06883464398224,\"found\":null},\"labels\":{\"candidates\":220,\"rendered\":23,\"updateMs\":1.1999999955296516}}}",
+  "erroresConsola": []
+}

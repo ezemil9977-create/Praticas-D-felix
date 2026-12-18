@@ -1,0 +1,34 @@
+{
+  "punto": {
+    "x": 166,
+    "y": 208,
+    "text": "España",
+    "dataset": "-48,0",
+    "pe": "none"
+  },
+  "diag": [
+    {
+      "where": "window-capture",
+      "type": "pointerdown",
+      "x": 166,
+      "y": 208,
+      "top": "atlas-canvas#",
+      "label": ""
+    },
+    {
+      "where": "window-capture",
+      "type": "pointerup",
+      "x": 166,
+      "y": 208,
+      "top": "atlas-canvas#",
+      "label": ""
+    }
+  ],
+  "panel": null,
+  "etiquetaSpain": {
+    "pe": "none",
+    "display": "",
+    "transform": "translate(73px, 195px)"
+  },
+  "erroresConsola": []
+}

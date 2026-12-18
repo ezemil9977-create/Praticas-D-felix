@@ -1,0 +1,108 @@
+{
+  "pasos": [
+    {
+      "giro": 0,
+      "tieneRD": false,
+      "tieneHaiti": false,
+      "tieneCuba": false,
+      "tieneMex": false
+    },
+    {
+      "giro": 1,
+      "tieneRD": false,
+      "tieneHaiti": false,
+      "tieneCuba": false,
+      "tieneMex": false
+    },
+    {
+      "giro": 2,
+      "tieneRD": false,
+      "tieneHaiti": false,
+      "tieneCuba": false,
+      "tieneMex": false
+    },
+    {
+      "giro": 3,
+      "tieneRD": false,
+      "tieneHaiti": false,
+      "tieneCuba": false,
+      "tieneMex": true
+    },
+    {
+      "giro": 4,
+      "tieneRD": false,
+      "tieneHaiti": false,
+      "tieneCuba": false,
+      "tieneMex": false
+    },
+    {
+      "giro": 5,
+      "tieneRD": false,
+      "tieneHaiti": false,
+      "tieneCuba": false,
+      "tieneMex": false
+    },
+    {
+      "giro": 6,
+      "tieneRD": false,
+      "tieneHaiti": false,
+      "tieneCuba": false,
+      "tieneMex": false
+    }
+  ],
+  "zoomSinSeleccionar": {
+    "n": 22,
+    "rd": false
+  },
+  "anclaRD": null,
+  "diagTrasClic": "{\"pick\":{\"hits\":-2,\"lat\":null,\"lng\":null,\"found\":null},\"labels\":{\"candidates\":220,\"rendered\":22,\"updateMs\":0.9000000059604645}}",
+  "trasSeleccion": {
+    "n": 22,
+    "rd": false,
+    "haiti": false,
+    "nombres": [
+      "Ecuador",
+      "Sudáfrica",
+      "Brasil",
+      "Polinesia Francesa",
+      "Perú",
+      "Chile",
+      "Ecuador",
+      "Argentina",
+      "Bolivia",
+      "Panamá",
+      "Paraguay",
+      "Uruguay",
+      "Colombia",
+      "Guyana",
+      "Surinam",
+      "Islas Georgias de…",
+      "Polo Sur",
+      "Islas Malvinas",
+      "Antártida",
+      "Cabo Verde",
+      "Granada",
+      "Curazao"
+    ]
+  },
+  "botonQuitar": null,
+  "trasQuitar": {
+    "diag": "{\"pick\":{\"hits\":-2,\"lat\":null,\"lng\":null,\"found\":null},\"labels\":{\"candidates\":220,\"rendered\":22,\"updateMs\":0.9000000059604645}}",
+    "n": 22,
+    "rd": false
+  },
+  "zoomOut": {
+    "n": 22,
+    "urlsOM": [
+      "Ecuador",
+      "Trópico de Cáncer",
+      "Sudáfrica",
+      "Brasil",
+      "Polinesia Francesa",
+      "México",
+      "Guatemala",
+      "Perú"
+    ]
+  },
+  "erroresConsola": []
+}
