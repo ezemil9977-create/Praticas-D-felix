@@ -1,0 +1,777 @@
+{
+  "fecha": "2026-12-13T19:09:45.351Z",
+  "h20": {
+    "montajeInicial": {
+      "tier": "T0",
+      "quality": "T0",
+      "pr": 1,
+      "dpr": 1,
+      "geo": 14,
+      "tex": 6,
+      "programs": 9,
+      "calls": 1,
+      "tris": 2,
+      "objetosEscena": 26,
+      "mallasEscena": 15,
+      "canvas": 1,
+      "imagenes": 0,
+      "videos": 0,
+      "etiquetas": 43,
+      "nodos": 285,
+      "heapMB": 44.8,
+      "buffer": {
+        "w": 1728,
+        "h": 848
+      },
+      "canvasCss": {
+        "w": 1728,
+        "h": 848
+      }
+    },
+    "ciclos": [
+      {
+        "ciclo": 1,
+        "tier": "T0",
+        "quality": "T0",
+        "pr": 1,
+        "dpr": 1,
+        "geo": 15,
+        "tex": 6,
+        "programs": 9,
+        "calls": 1,
+        "tris": 2,
+        "objetosEscena": 26,
+        "mallasEscena": 15,
+        "canvas": 1,
+        "imagenes": 0,
+        "videos": 0,
+        "etiquetas": 68,
+        "nodos": 310,
+        "heapMB": 37.8,
+        "buffer": {
+          "w": 1728,
+          "h": 848
+        },
+        "canvasCss": {
+          "w": 1728,
+          "h": 848
+        }
+      },
+      {
+        "ciclo": 2,
+        "tier": "T0",
+        "quality": "T0",
+        "pr": 1,
+        "dpr": 1,
+        "geo": 15,
+        "tex": 6,
+        "programs": 9,
+        "calls": 1,
+        "tris": 2,
+        "objetosEscena": 26,
+        "mallasEscena": 15,
+        "canvas": 1,
+        "imagenes": 0,
+        "videos": 0,
+        "etiquetas": 68,
+        "nodos": 310,
+        "heapMB": 37.8,
+        "buffer": {
+          "w": 1728,
+          "h": 848
+        },
+        "canvasCss": {
+          "w": 1728,
+          "h": 848
+        }
+      },
+      {
+        "ciclo": 3,
+        "tier": "T0",
+        "quality": "T0",
+        "pr": 1,
+        "dpr": 1,
+        "geo": 15,
+        "tex": 6,
+        "programs": 9,
+        "calls": 1,
+        "tris": 2,
+        "objetosEscena": 26,
+        "mallasEscena": 15,
+        "canvas": 1,
+        "imagenes": 0,
+        "videos": 0,
+        "etiquetas": 68,
+        "nodos": 310,
+        "heapMB": 37.9,
+        "buffer": {
+          "w": 1728,
+          "h": 848
+        },
+        "canvasCss": {
+          "w": 1728,
+          "h": 848
+        }
+      },
+      {
+        "ciclo": 4,
+        "tier": "T0",
+        "quality": "T0",
+        "pr": 1,
+        "dpr": 1,
+        "geo": 15,
+        "tex": 6,
+        "programs": 9,
+        "calls": 1,
+        "tris": 2,
+        "objetosEscena": 26,
+        "mallasEscena": 15,
+        "canvas": 1,
+        "imagenes": 0,
+        "videos": 0,
+        "etiquetas": 68,
+        "nodos": 310,
+        "heapMB": 37.9,
+        "buffer": {
+          "w": 1728,
+          "h": 848
+        },
+        "canvasCss": {
+          "w": 1728,
+          "h": 848
+        }
+      },
+      {
+        "ciclo": 5,
+        "tier": "T0",
+        "quality": "T0",
+        "pr": 1,
+        "dpr": 1,
+        "geo": 15,
+        "tex": 6,
+        "programs": 9,
+        "calls": 1,
+        "tris": 2,
+        "objetosEscena": 26,
+        "mallasEscena": 15,
+        "canvas": 1,
+        "imagenes": 0,
+        "videos": 0,
+        "etiquetas": 68,
+        "nodos": 310,
+        "heapMB": 37.9,
+        "buffer": {
+          "w": 1728,
+          "h": 848
+        },
+        "canvasCss": {
+          "w": 1728,
+          "h": 848
+        }
+      },
+      {
+        "ciclo": 6,
+        "tier": "T0",
+        "quality": "T0",
+        "pr": 1,
+        "dpr": 1,
+        "geo": 15,
+        "tex": 6,
+        "programs": 9,
+        "calls": 1,
+        "tris": 2,
+        "objetosEscena": 26,
+        "mallasEscena": 15,
+        "canvas": 1,
+        "imagenes": 0,
+        "videos": 0,
+        "etiquetas": 68,
+        "nodos": 310,
+        "heapMB": 37.9,
+        "buffer": {
+          "w": 1728,
+          "h": 848
+        },
+        "canvasCss": {
+          "w": 1728,
+          "h": 848
+        }
+      },
+      {
+        "ciclo": 7,
+        "tier": "T0",
+        "quality": "T0",
+        "pr": 1,
+        "dpr": 1,
+        "geo": 15,
+        "tex": 6,
+        "programs": 9,
+        "calls": 1,
+        "tris": 2,
+        "objetosEscena": 26,
+        "mallasEscena": 15,
+        "canvas": 1,
+        "imagenes": 0,
+        "videos": 0,
+        "etiquetas": 68,
+        "nodos": 310,
+        "heapMB": 37.9,
+        "buffer": {
+          "w": 1728,
+          "h": 848
+        },
+        "canvasCss": {
+          "w": 1728,
+          "h": 848
+        }
+      },
+      {
+        "ciclo": 8,
+        "tier": "T0",
+        "quality": "T0",
+        "pr": 1,
+        "dpr": 1,
+        "geo": 15,
+        "tex": 6,
+        "programs": 9,
+        "calls": 1,
+        "tris": 2,
+        "objetosEscena": 26,
+        "mallasEscena": 15,
+        "canvas": 1,
+        "imagenes": 0,
+        "videos": 0,
+        "etiquetas": 68,
+        "nodos": 310,
+        "heapMB": 37.9,
+        "buffer": {
+          "w": 1728,
+          "h": 848
+        },
+        "canvasCss": {
+          "w": 1728,
+          "h": 848
+        }
+      },
+      {
+        "ciclo": 9,
+        "tier": "T0",
+        "quality": "T0",
+        "pr": 1,
+        "dpr": 1,
+        "geo": 15,
+        "tex": 6,
+        "programs": 9,
+        "calls": 1,
+        "tris": 2,
+        "objetosEscena": 26,
+        "mallasEscena": 15,
+        "canvas": 1,
+        "imagenes": 0,
+        "videos": 0,
+        "etiquetas": 68,
+        "nodos": 310,
+        "heapMB": 37.9,
+        "buffer": {
+          "w": 1728,
+          "h": 848
+        },
+        "canvasCss": {
+          "w": 1728,
+          "h": 848
+        }
+      },
+      {
+        "ciclo": 10,
+        "tier": "T0",
+        "quality": "T0",
+        "pr": 1,
+        "dpr": 1,
+        "geo": 15,
+        "tex": 6,
+        "programs": 9,
+        "calls": 1,
+        "tris": 2,
+        "objetosEscena": 26,
+        "mallasEscena": 15,
+        "canvas": 1,
+        "imagenes": 0,
+        "videos": 0,
+        "etiquetas": 68,
+        "nodos": 310,
+        "heapMB": 37.9,
+        "buffer": {
+          "w": 1728,
+          "h": 848
+        },
+        "canvasCss": {
+          "w": 1728,
+          "h": 848
+        }
+      },
+      {
+        "ciclo": 11,
+        "tier": "T0",
+        "quality": "T0",
+        "pr": 1,
+        "dpr": 1,
+        "geo": 15,
+        "tex": 6,
+        "programs": 9,
+        "calls": 1,
+        "tris": 2,
+        "objetosEscena": 26,
+        "mallasEscena": 15,
+        "canvas": 1,
+        "imagenes": 0,
+        "videos": 0,
+        "etiquetas": 68,
+        "nodos": 310,
+        "heapMB": 38,
+        "buffer": {
+          "w": 1728,
+          "h": 848
+        },
+        "canvasCss": {
+          "w": 1728,
+          "h": 848
+        }
+      },
+      {
+        "ciclo": 12,
+        "tier": "T0",
+        "quality": "T0",
+        "pr": 1,
+        "dpr": 1,
+        "geo": 15,
+        "tex": 6,
+        "programs": 9,
+        "calls": 1,
+        "tris": 2,
+        "objetosEscena": 26,
+        "mallasEscena": 15,
+        "canvas": 1,
+        "imagenes": 0,
+        "videos": 0,
+        "etiquetas": 68,
+        "nodos": 310,
+        "heapMB": 37.9,
+        "buffer": {
+          "w": 1728,
+          "h": 848
+        },
+        "canvasCss": {
+          "w": 1728,
+          "h": 848
+        }
+      },
+      {
+        "ciclo": 13,
+        "tier": "T0",
+        "quality": "T0",
+        "pr": 1,
+        "dpr": 1,
+        "geo": 15,
+        "tex": 6,
+        "programs": 9,
+        "calls": 1,
+        "tris": 2,
+        "objetosEscena": 26,
+        "mallasEscena": 15,
+        "canvas": 1,
+        "imagenes": 0,
+        "videos": 0,
+        "etiquetas": 68,
+        "nodos": 310,
+        "heapMB": 37.9,
+        "buffer": {
+          "w": 1728,
+          "h": 848
+        },
+        "canvasCss": {
+          "w": 1728,
+          "h": 848
+        }
+      },
+      {
+        "ciclo": 14,
+        "tier": "T0",
+        "quality": "T0",
+        "pr": 1,
+        "dpr": 1,
+        "geo": 15,
+        "tex": 6,
+        "programs": 9,
+        "calls": 1,
+        "tris": 2,
+        "objetosEscena": 26,
+        "mallasEscena": 15,
+        "canvas": 1,
+        "imagenes": 0,
+        "videos": 0,
+        "etiquetas": 68,
+        "nodos": 310,
+        "heapMB": 38,
+        "buffer": {
+          "w": 1728,
+          "h": 848
+        },
+        "canvasCss": {
+          "w": 1728,
+          "h": 848
+        }
+      },
+      {
+        "ciclo": 15,
+        "tier": "T0",
+        "quality": "T0",
+        "pr": 1,
+        "dpr": 1,
+        "geo": 15,
+        "tex": 6,
+        "programs": 9,
+        "calls": 1,
+        "tris": 2,
+        "objetosEscena": 26,
+        "mallasEscena": 15,
+        "canvas": 1,
+        "imagenes": 0,
+        "videos": 0,
+        "etiquetas": 68,
+        "nodos": 310,
+        "heapMB": 38,
+        "buffer": {
+          "w": 1728,
+          "h": 848
+        },
+        "canvasCss": {
+          "w": 1728,
+          "h": 848
+        }
+      },
+      {
+        "ciclo": 16,
+        "tier": "T0",
+        "quality": "T0",
+        "pr": 1,
+        "dpr": 1,
+        "geo": 15,
+        "tex": 6,
+        "programs": 9,
+        "calls": 1,
+        "tris": 2,
+        "objetosEscena": 26,
+        "mallasEscena": 15,
+        "canvas": 1,
+        "imagenes": 0,
+        "videos": 0,
+        "etiquetas": 68,
+        "nodos": 310,
+        "heapMB": 38,
+        "buffer": {
+          "w": 1728,
+          "h": 848
+        },
+        "canvasCss": {
+          "w": 1728,
+          "h": 848
+        }
+      },
+      {
+        "ciclo": 17,
+        "tier": "T0",
+        "quality": "T0",
+        "pr": 1,
+        "dpr": 1,
+        "geo": 15,
+        "tex": 6,
+        "programs": 9,
+        "calls": 1,
+        "tris": 2,
+        "objetosEscena": 26,
+        "mallasEscena": 15,
+        "canvas": 1,
+        "imagenes": 0,
+        "videos": 0,
+        "etiquetas": 68,
+        "nodos": 310,
+        "heapMB": 38,
+        "buffer": {
+          "w": 1728,
+          "h": 848
+        },
+        "canvasCss": {
+          "w": 1728,
+          "h": 848
+        }
+      },
+      {
+        "ciclo": 18,
+        "tier": "T0",
+        "quality": "T0",
+        "pr": 1,
+        "dpr": 1,
+        "geo": 15,
+        "tex": 6,
+        "programs": 9,
+        "calls": 1,
+        "tris": 2,
+        "objetosEscena": 26,
+        "mallasEscena": 15,
+        "canvas": 1,
+        "imagenes": 0,
+        "videos": 0,
+        "etiquetas": 68,
+        "nodos": 310,
+        "heapMB": 38,
+        "buffer": {
+          "w": 1728,
+          "h": 848
+        },
+        "canvasCss": {
+          "w": 1728,
+          "h": 848
+        }
+      },
+      {
+        "ciclo": 19,
+        "tier": "T0",
+        "quality": "T0",
+        "pr": 1,
+        "dpr": 1,
+        "geo": 15,
+        "tex": 6,
+        "programs": 9,
+        "calls": 1,
+        "tris": 2,
+        "objetosEscena": 26,
+        "mallasEscena": 15,
+        "canvas": 1,
+        "imagenes": 0,
+        "videos": 0,
+        "etiquetas": 68,
+        "nodos": 310,
+        "heapMB": 38,
+        "buffer": {
+          "w": 1728,
+          "h": 848
+        },
+        "canvasCss": {
+          "w": 1728,
+          "h": 848
+        }
+      },
+      {
+        "ciclo": 20,
+        "tier": "T0",
+        "quality": "T0",
+        "pr": 1,
+        "dpr": 1,
+        "geo": 15,
+        "tex": 6,
+        "programs": 9,
+        "calls": 1,
+        "tris": 2,
+        "objetosEscena": 26,
+        "mallasEscena": 15,
+        "canvas": 1,
+        "imagenes": 0,
+        "videos": 0,
+        "etiquetas": 68,
+        "nodos": 310,
+        "heapMB": 38,
+        "buffer": {
+          "w": 1728,
+          "h": 848
+        },
+        "canvasCss": {
+          "w": 1728,
+          "h": 848
+        }
+      }
+    ],
+    "deltas": {
+      "geometrias": 1,
+      "texturas": 0,
+      "programas": 0,
+      "objetosEscena": 0,
+      "mallasEscena": 0,
+      "heapMB": -6.8
+    },
+    "porCiclo": {
+      "geometrias": 0
+    }
+  },
+  "h21": {
+    "inicial": {
+      "tier": "T0",
+      "quality": "T0",
+      "pr": 1,
+      "dpr": 1,
+      "geo": 14,
+      "tex": 6,
+      "programs": 9,
+      "calls": 1,
+      "tris": 2,
+      "objetosEscena": 26,
+      "mallasEscena": 15,
+      "canvas": 1,
+      "imagenes": 0,
+      "videos": 0,
+      "etiquetas": 43,
+      "nodos": 285,
+      "heapMB": 44.8,
+      "buffer": {
+        "w": 1728,
+        "h": 848
+      },
+      "canvasCss": {
+        "w": 1728,
+        "h": 848
+      }
+    },
+    "pasos": [
+      {
+        "resolucion": "1366x768",
+        "tier": "T0",
+        "quality": "T0",
+        "pr": 1,
+        "dpr": 1,
+        "geo": 14,
+        "tex": 6,
+        "programs": 9,
+        "calls": 1,
+        "tris": 2,
+        "objetosEscena": 26,
+        "mallasEscena": 15,
+        "canvas": 1,
+        "imagenes": 0,
+        "videos": 0,
+        "etiquetas": 52,
+        "nodos": 294,
+        "heapMB": 37.6,
+        "buffer": {
+          "w": 1229,
+          "h": 571
+        },
+        "canvasCss": {
+          "w": 1229,
+          "h": 571
+        }
+      },
+      {
+        "resolucion": "900x1200",
+        "tier": "T0",
+        "quality": "T0",
+        "pr": 1,
+        "dpr": 1,
+        "geo": 15,
+        "tex": 6,
+        "programs": 9,
+        "calls": 1,
+        "tris": 2,
+        "objetosEscena": 26,
+        "mallasEscena": 15,
+        "canvas": 1,
+        "imagenes": 0,
+        "videos": 0,
+        "etiquetas": 64,
+        "nodos": 306,
+        "heapMB": 37.6,
+        "buffer": {
+          "w": 810,
+          "h": 1003
+        },
+        "canvasCss": {
+          "w": 810,
+          "h": 1003
+        }
+      },
+      {
+        "resolucion": "834x1112",
+        "tier": "T0",
+        "quality": "T0",
+        "pr": 1,
+        "dpr": 1,
+        "geo": 15,
+        "tex": 6,
+        "programs": 9,
+        "calls": 1,
+        "tris": 2,
+        "objetosEscena": 26,
+        "mallasEscena": 15,
+        "canvas": 1,
+        "imagenes": 0,
+        "videos": 0,
+        "etiquetas": 68,
+        "nodos": 310,
+        "heapMB": 37.7,
+        "buffer": {
+          "w": 751,
+          "h": 920
+        },
+        "canvasCss": {
+          "w": 751,
+          "h": 920
+        }
+      },
+      {
+        "resolucion": "390x844",
+        "tier": "T0",
+        "quality": "T0",
+        "pr": 1,
+        "dpr": 1,
+        "geo": 15,
+        "tex": 6,
+        "programs": 9,
+        "calls": 1,
+        "tris": 2,
+        "objetosEscena": 26,
+        "mallasEscena": 15,
+        "canvas": 1,
+        "imagenes": 0,
+        "videos": 0,
+        "etiquetas": 68,
+        "nodos": 310,
+        "heapMB": 37.7,
+        "buffer": {
+          "w": 350,
+          "h": 589
+        },
+        "canvasCss": {
+          "w": 350,
+          "h": 589
+        }
+      },
+      {
+        "resolucion": "1920x1080",
+        "tier": "T0",
+        "quality": "T0",
+        "pr": 1,
+        "dpr": 1,
+        "geo": 15,
+        "tex": 6,
+        "programs": 9,
+        "calls": 1,
+        "tris": 2,
+        "objetosEscena": 26,
+        "mallasEscena": 15,
+        "canvas": 1,
+        "imagenes": 0,
+        "videos": 0,
+        "etiquetas": 68,
+        "nodos": 310,
+        "heapMB": 37.7,
+        "buffer": {
+          "w": 1728,
+          "h": 848
+        },
+        "canvasCss": {
+          "w": 1728,
+          "h": 848
+        }
+      }
+    ]
+  },
+  "errores": []
+}

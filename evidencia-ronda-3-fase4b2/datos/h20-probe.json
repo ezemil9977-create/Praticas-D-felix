@@ -1,0 +1,29 @@
+{
+  "fecha": "2026-12-13T19:11:59.863Z",
+  "antes": {
+    "objetos": 26,
+    "info": {
+      "geometries": 14,
+      "textures": 6
+    },
+    "geometrias": 15
+  },
+  "despues": {
+    "objetos": 26,
+    "info": {
+      "geometries": 15,
+      "textures": 6
+    },
+    "geometrias": 15
+  },
+  "vuelta": {
+    "objetos": 26,
+    "info": {
+      "geometries": 15,
+      "textures": 6
+    },
+    "geometrias": 15
+  },
+  "geometriasNuevas": [],
+  "objetosNuevos": []
+}

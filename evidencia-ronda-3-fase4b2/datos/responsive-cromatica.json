@@ -1,0 +1,723 @@
+{
+  "fecha": "2026-12-13T19:03:09.645Z",
+  "app": "http://127.0.0.1:4311/seccion3",
+  "metrica": "geometría de cámara + layout DOM",
+  "responsives": [
+    {
+      "nombre": "1920x1080",
+      "archivo": "capturas/resp-1920x1080.png",
+      "resolucionCss": {
+        "w": 1920,
+        "h": 1080
+      },
+      "dpr": 1,
+      "canvas": {
+        "rect": {
+          "x": 96,
+          "y": 199.7,
+          "w": 1728,
+          "h": 848.3
+        },
+        "buffer": {
+          "w": 1728,
+          "h": 848
+        },
+        "ratio": 1
+      },
+      "camara": {
+        "distancia": 2.6,
+        "fov": 42,
+        "aspecto": 2.0377
+      },
+      "globo": {
+        "Rpx": 460.23,
+        "desbordeVerticalPx": 36.23,
+        "desbordeHorizontalPx": -403.77,
+        "desbordeSuperior": 163.42,
+        "desbordeInferior": 3.89,
+        "diametroSobreAlto": 1.0855
+      },
+      "desbordeDocumento": {
+        "scrollW": 1920,
+        "scrollH": 1080,
+        "overflowX": false,
+        "overflowY": false
+      },
+      "etiquetas": {
+        "total": 43,
+        "visibles": 43,
+        "muestra": [
+          "Ecuador",
+          "Meridiano de Greenwich",
+          "Trópico de Cáncer",
+          "Rep. Dem. del Congo",
+          "Nigeria",
+          "Kenia"
+        ]
+      },
+      "marcadoresDestino": 0,
+      "paneles": [
+        {
+          "tag": "NAV",
+          "cls": "navcrumb",
+          "rect": {
+            "x": 1497.7,
+            "y": 215.7,
+            "w": 318.3,
+            "h": 63.6
+          }
+        },
+        {
+          "tag": "NAV",
+          "cls": "atlas-rail",
+          "rect": {
+            "x": 106.4,
+            "y": 351.8,
+            "w": 62.4,
+            "h": 544
+          }
+        },
+        {
+          "tag": "SECTION",
+          "cls": "controldeck",
+          "rect": {
+            "x": 174.4,
+            "y": 439.1,
+            "w": 320,
+            "h": 369.5
+          }
+        }
+      ],
+      "tier": "T0",
+      "bufferPixelRatio": 1,
+      "fondoDocumento": "rgb(5, 5, 5)",
+      "nodos": 285
+    },
+    {
+      "nombre": "1366x768",
+      "archivo": "capturas/resp-1366x768.png",
+      "resolucionCss": {
+        "w": 1366,
+        "h": 768
+      },
+      "dpr": 1,
+      "canvas": {
+        "rect": {
+          "x": 68.3,
+          "y": 173.5,
+          "w": 1229.4,
+          "h": 570.5
+        },
+        "buffer": {
+          "w": 1229,
+          "h": 571
+        },
+        "ratio": 1
+      },
+      "camara": {
+        "distancia": 2.6,
+        "fov": 42,
+        "aspecto": 2.1524
+      },
+      "globo": {
+        "Rpx": 309.9,
+        "desbordeVerticalPx": 24.4,
+        "desbordeHorizontalPx": -304.81,
+        "desbordeSuperior": 149.1,
+        "desbordeInferior": 0.9,
+        "diametroSobreAlto": 1.0855
+      },
+      "desbordeDocumento": {
+        "scrollW": 1366,
+        "scrollH": 768,
+        "overflowX": false,
+        "overflowY": false
+      },
+      "etiquetas": {
+        "total": 33,
+        "visibles": 33,
+        "muestra": [
+          "Ecuador",
+          "Rep. Dem. del Congo",
+          "Nigeria",
+          "Kenia",
+          "Etiopía",
+          "Egipto"
+        ]
+      },
+      "marcadoresDestino": 0,
+      "paneles": [
+        {
+          "tag": "NAV",
+          "cls": "navcrumb",
+          "rect": {
+            "x": 971.4,
+            "y": 189.5,
+            "w": 318.3,
+            "h": 63.6
+          }
+        },
+        {
+          "tag": "NAV",
+          "cls": "atlas-rail",
+          "rect": {
+            "x": 78.7,
+            "y": 193.5,
+            "w": 62.4,
+            "h": 530.5
+          }
+        },
+        {
+          "tag": "SECTION",
+          "cls": "controldeck",
+          "rect": {
+            "x": 146.7,
+            "y": 278,
+            "w": 320,
+            "h": 361.5
+          }
+        }
+      ],
+      "tier": "T1",
+      "bufferPixelRatio": 1,
+      "fondoDocumento": "rgb(5, 5, 5)",
+      "nodos": 275
+    },
+    {
+      "nombre": "834x1112",
+      "archivo": "capturas/resp-834x1112.png",
+      "resolucionCss": {
+        "w": 834,
+        "h": 1112
+      },
+      "dpr": 1,
+      "canvas": {
+        "rect": {
+          "x": 41.7,
+          "y": 160,
+          "w": 750.6,
+          "h": 920
+        },
+        "buffer": {
+          "w": 751,
+          "h": 920
+        },
+        "ratio": 1
+      },
+      "camara": {
+        "distancia": 2.894,
+        "fov": 42,
+        "aspecto": 0.8163
+      },
+      "globo": {
+        "Rpx": 441.27,
+        "desbordeVerticalPx": -18.73,
+        "desbordeHorizontalPx": 65.96,
+        "desbordeSuperior": 178.76,
+        "desbordeInferior": -50.7,
+        "diametroSobreAlto": 0.9593
+      },
+      "desbordeDocumento": {
+        "scrollW": 834,
+        "scrollH": 1112,
+        "overflowX": false,
+        "overflowY": false
+      },
+      "etiquetas": {
+        "total": 24,
+        "visibles": 24,
+        "muestra": [
+          "Kenia",
+          "Etiopía",
+          "Egipto",
+          "Arabia Saudita",
+          "Turquía",
+          "Sudáfrica"
+        ]
+      },
+      "marcadoresDestino": 0,
+      "paneles": [
+        {
+          "tag": "NAV",
+          "cls": "navcrumb",
+          "rect": {
+            "x": 466,
+            "y": 176,
+            "w": 318.3,
+            "h": 63.6
+          }
+        },
+        {
+          "tag": "NAV",
+          "cls": "atlas-rail",
+          "rect": {
+            "x": 52.1,
+            "y": 348,
+            "w": 62.4,
+            "h": 544
+          }
+        },
+        {
+          "tag": "SECTION",
+          "cls": "controldeck",
+          "rect": {
+            "x": 120.1,
+            "y": 435.3,
+            "w": 288,
+            "h": 369.5
+          }
+        }
+      ],
+      "tier": "T2",
+      "bufferPixelRatio": 1,
+      "fondoDocumento": "rgb(5, 5, 5)",
+      "nodos": 266
+    },
+    {
+      "nombre": "900x1200",
+      "archivo": "capturas/resp-900x1200.png",
+      "resolucionCss": {
+        "w": 900,
+        "h": 1200
+      },
+      "dpr": 1,
+      "canvas": {
+        "rect": {
+          "x": 45,
+          "y": 164.6,
+          "w": 810,
+          "h": 1003.4
+        },
+        "buffer": {
+          "w": 810,
+          "h": 1003
+        },
+        "ratio": 1
+      },
+      "camara": {
+        "distancia": 2.908,
+        "fov": 42,
+        "aspecto": 0.8076
+      },
+      "globo": {
+        "Rpx": 478.46,
+        "desbordeVerticalPx": -23.04,
+        "desbordeHorizontalPx": 73.46,
+        "desbordeSuperior": 187.63,
+        "desbordeInferior": -55.44,
+        "diametroSobreAlto": 0.9541
+      },
+      "desbordeDocumento": {
+        "scrollW": 900,
+        "scrollH": 1200,
+        "overflowX": false,
+        "overflowY": false
+      },
+      "etiquetas": {
+        "total": 32,
+        "visibles": 32,
+        "muestra": [
+          "Kenia",
+          "Etiopía",
+          "Egipto",
+          "Arabia Saudita",
+          "Turquía",
+          "Sudáfrica"
+        ]
+      },
+      "marcadoresDestino": 0,
+      "paneles": [
+        {
+          "tag": "NAV",
+          "cls": "navcrumb",
+          "rect": {
+            "x": 528.7,
+            "y": 180.6,
+            "w": 318.3,
+            "h": 63.6
+          }
+        },
+        {
+          "tag": "NAV",
+          "cls": "atlas-rail",
+          "rect": {
+            "x": 55.4,
+            "y": 394.3,
+            "w": 62.4,
+            "h": 544
+          }
+        },
+        {
+          "tag": "SECTION",
+          "cls": "controldeck",
+          "rect": {
+            "x": 123.4,
+            "y": 481.5,
+            "w": 288,
+            "h": 369.5
+          }
+        }
+      ],
+      "tier": "T1",
+      "bufferPixelRatio": 1,
+      "fondoDocumento": "rgb(5, 5, 5)",
+      "nodos": 274
+    },
+    {
+      "nombre": "390x844",
+      "archivo": "capturas/resp-390x844.png",
+      "resolucionCss": {
+        "w": 390,
+        "h": 844
+      },
+      "dpr": 1,
+      "canvas": {
+        "rect": {
+          "x": 20,
+          "y": 191.2,
+          "w": 350,
+          "h": 588.8
+        },
+        "buffer": {
+          "w": 350,
+          "h": 589
+        },
+        "ratio": 1
+      },
+      "camara": {
+        "distancia": 3.2,
+        "fov": 42,
+        "aspecto": 0.5942
+      },
+      "globo": {
+        "Rpx": 252.39,
+        "desbordeVerticalPx": -42.11,
+        "desbordeHorizontalPx": 77.39,
+        "desbordeSuperior": 233.3,
+        "desbordeInferior": -105.92,
+        "diametroSobreAlto": 0.857
+      },
+      "desbordeDocumento": {
+        "scrollW": 390,
+        "scrollH": 844,
+        "overflowX": false,
+        "overflowY": false
+      },
+      "etiquetas": {
+        "total": 17,
+        "visibles": 17,
+        "muestra": [
+          "Ecuador",
+          "Meridiano de Greenwich",
+          "Rep. Dem. del Congo",
+          "Nigeria",
+          "Kenia",
+          "Etiopía"
+        ]
+      },
+      "marcadoresDestino": 0,
+      "paneles": [
+        {
+          "tag": "NAV",
+          "cls": "navcrumb",
+          "rect": {
+            "x": 43.7,
+            "y": 207.2,
+            "w": 318.3,
+            "h": 63.6
+          }
+        },
+        {
+          "tag": "NAV",
+          "cls": "atlas-rail",
+          "rect": {
+            "x": 28,
+            "y": 716.4,
+            "w": 334,
+            "h": 55.6
+          }
+        }
+      ],
+      "tier": "T3",
+      "bufferPixelRatio": 1,
+      "fondoDocumento": "rgb(5, 5, 5)",
+      "nodos": 240
+    }
+  ],
+  "cromaticas": [
+    {
+      "id": "T0-dia",
+      "archivo": "capturas/cromatica-T0-dia.png",
+      "minutos": 720,
+      "resolucionCss": {
+        "w": 1920,
+        "h": 1080
+      },
+      "dpr": 1,
+      "canvas": {
+        "rect": {
+          "x": 96,
+          "y": 199.7,
+          "w": 1728,
+          "h": 848.3
+        },
+        "buffer": {
+          "w": 1728,
+          "h": 848
+        },
+        "ratio": 1
+      },
+      "camara": {
+        "distancia": 2.6,
+        "fov": 42,
+        "aspecto": 2.0377
+      },
+      "globo": {
+        "Rpx": 460.23,
+        "desbordeVerticalPx": 36.23,
+        "desbordeHorizontalPx": -403.77,
+        "desbordeSuperior": 163.42,
+        "desbordeInferior": 3.89,
+        "diametroSobreAlto": 1.0855
+      },
+      "desbordeDocumento": {
+        "scrollW": 1920,
+        "scrollH": 1080,
+        "overflowX": false,
+        "overflowY": false
+      },
+      "etiquetas": {
+        "total": 43,
+        "visibles": 43,
+        "muestra": [
+          "Ecuador",
+          "Meridiano de Greenwich",
+          "Trópico de Cáncer",
+          "Rep. Dem. del Congo",
+          "Nigeria",
+          "Kenia"
+        ]
+      },
+      "marcadoresDestino": 0,
+      "paneles": [
+        {
+          "tag": "NAV",
+          "cls": "navcrumb",
+          "rect": {
+            "x": 1497.7,
+            "y": 215.7,
+            "w": 318.3,
+            "h": 63.6
+          }
+        },
+        {
+          "tag": "NAV",
+          "cls": "atlas-rail",
+          "rect": {
+            "x": 106.4,
+            "y": 351.8,
+            "w": 62.4,
+            "h": 544
+          }
+        },
+        {
+          "tag": "SECTION",
+          "cls": "controldeck",
+          "rect": {
+            "x": 174.4,
+            "y": 439.1,
+            "w": 320,
+            "h": 369.5
+          }
+        }
+      ],
+      "tier": "T0",
+      "bufferPixelRatio": 1,
+      "fondoDocumento": "rgb(5, 5, 5)",
+      "nodos": 285
+    },
+    {
+      "id": "T0-noche",
+      "archivo": "capturas/cromatica-T0-noche.png",
+      "minutos": 60,
+      "resolucionCss": {
+        "w": 1920,
+        "h": 1080
+      },
+      "dpr": 1,
+      "canvas": {
+        "rect": {
+          "x": 96,
+          "y": 199.7,
+          "w": 1728,
+          "h": 848.3
+        },
+        "buffer": {
+          "w": 1728,
+          "h": 848
+        },
+        "ratio": 1
+      },
+      "camara": {
+        "distancia": 2.6,
+        "fov": 42,
+        "aspecto": 2.0377
+      },
+      "globo": {
+        "Rpx": 460.23,
+        "desbordeVerticalPx": 36.23,
+        "desbordeHorizontalPx": -403.77,
+        "desbordeSuperior": 163.42,
+        "desbordeInferior": 3.89,
+        "diametroSobreAlto": 1.0855
+      },
+      "desbordeDocumento": {
+        "scrollW": 1920,
+        "scrollH": 1080,
+        "overflowX": false,
+        "overflowY": false
+      },
+      "etiquetas": {
+        "total": 43,
+        "visibles": 43,
+        "muestra": [
+          "Ecuador",
+          "Meridiano de Greenwich",
+          "Trópico de Cáncer",
+          "Rep. Dem. del Congo",
+          "Nigeria",
+          "Kenia"
+        ]
+      },
+      "marcadoresDestino": 0,
+      "paneles": [
+        {
+          "tag": "NAV",
+          "cls": "navcrumb",
+          "rect": {
+            "x": 1497.7,
+            "y": 215.7,
+            "w": 318.3,
+            "h": 63.6
+          }
+        },
+        {
+          "tag": "NAV",
+          "cls": "atlas-rail",
+          "rect": {
+            "x": 106.4,
+            "y": 351.8,
+            "w": 62.4,
+            "h": 544
+          }
+        },
+        {
+          "tag": "SECTION",
+          "cls": "controldeck",
+          "rect": {
+            "x": 174.4,
+            "y": 439.1,
+            "w": 320,
+            "h": 369.5
+          }
+        }
+      ],
+      "tier": "T0",
+      "bufferPixelRatio": 1,
+      "fondoDocumento": "rgb(5, 5, 5)",
+      "nodos": 285
+    },
+    {
+      "id": "T3-dia",
+      "archivo": "capturas/cromatica-T3-dia.png",
+      "minutos": 720,
+      "resolucionCss": {
+        "w": 1920,
+        "h": 1080
+      },
+      "dpr": 1,
+      "canvas": {
+        "rect": {
+          "x": 96,
+          "y": 199.7,
+          "w": 1728,
+          "h": 848.3
+        },
+        "buffer": {
+          "w": 1728,
+          "h": 848
+        },
+        "ratio": 1
+      },
+      "camara": {
+        "distancia": 2.6,
+        "fov": 42,
+        "aspecto": 2.0377
+      },
+      "globo": {
+        "Rpx": 460.23,
+        "desbordeVerticalPx": 36.23,
+        "desbordeHorizontalPx": -403.77,
+        "desbordeSuperior": 163.42,
+        "desbordeInferior": 3.89,
+        "diametroSobreAlto": 1.0855
+      },
+      "desbordeDocumento": {
+        "scrollW": 1920,
+        "scrollH": 1080,
+        "overflowX": false,
+        "overflowY": false
+      },
+      "etiquetas": {
+        "total": 19,
+        "visibles": 19,
+        "muestra": [
+          "Ecuador",
+          "Meridiano de Greenwich",
+          "Trópico de Cáncer",
+          "Rep. Dem. del Congo",
+          "Nigeria",
+          "Kenia"
+        ]
+      },
+      "marcadoresDestino": 0,
+      "paneles": [
+        {
+          "tag": "NAV",
+          "cls": "navcrumb",
+          "rect": {
+            "x": 1497.7,
+            "y": 215.7,
+            "w": 318.3,
+            "h": 63.6
+          }
+        },
+        {
+          "tag": "NAV",
+          "cls": "atlas-rail",
+          "rect": {
+            "x": 106.4,
+            "y": 351.8,
+            "w": 62.4,
+            "h": 544
+          }
+        },
+        {
+          "tag": "SECTION",
+          "cls": "controldeck",
+          "rect": {
+            "x": 174.4,
+            "y": 439.1,
+            "w": 320,
+            "h": 369.5
+          }
+        }
+      ],
+      "tier": "T3",
+      "bufferPixelRatio": 1,
+      "fondoDocumento": "rgb(5, 5, 5)",
+      "nodos": 261
+    }
+  ],
+  "erroresConsola": []
+}

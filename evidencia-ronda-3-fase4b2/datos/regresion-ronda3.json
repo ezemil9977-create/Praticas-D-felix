@@ -1,0 +1,320 @@
+{
+  "fecha": "2026-12-15T00:03:06.475Z",
+  "app": "http://127.0.0.1:54895/seccion3",
+  "pruebas": {
+    "inicial": {
+      "tier": "T0",
+      "nav": {
+        "level": "world",
+        "country": null,
+        "destinoIds": [],
+        "animating": false
+      },
+      "video": {
+        "activeDecoders": 0,
+        "domElements": 0,
+        "playing": 0
+      },
+      "marc": {
+        "selectedDestinoId": null,
+        "marker": {
+          "destinoId": null,
+          "visible": false
+        }
+      },
+      "fase": "idle",
+      "abierto": false,
+      "canvas": 1,
+      "atlasCanvas": 1,
+      "componentes": 1,
+      "overlays": 0,
+      "videos": 0,
+      "videosReproduciendo": 0,
+      "distancia": 2.892,
+      "geo": 15,
+      "tex": 6,
+      "canvasBuffer": {
+        "w": 1728,
+        "h": 848
+      }
+    },
+    "trasDobleClic": {
+      "tier": "T0",
+      "nav": {
+        "level": "country",
+        "country": "Brasil",
+        "destinoIds": [
+          4
+        ],
+        "animating": false
+      },
+      "video": {
+        "activeDecoders": 1,
+        "domElements": 1,
+        "playing": 1
+      },
+      "marc": {
+        "selectedDestinoId": null,
+        "marker": {
+          "destinoId": null,
+          "visible": false
+        }
+      },
+      "fase": "idle",
+      "abierto": false,
+      "canvas": 1,
+      "atlasCanvas": 1,
+      "componentes": 1,
+      "overlays": 0,
+      "videos": 1,
+      "videosReproduciendo": 1,
+      "distancia": 2.413,
+      "geo": 16,
+      "tex": 6,
+      "canvasBuffer": {
+        "w": 1728,
+        "h": 848
+      }
+    },
+    "destinosDelPais": [
+      4
+    ],
+    "trasSeleccion": {
+      "tier": "T0",
+      "nav": {
+        "level": "country",
+        "country": "Brasil",
+        "destinoIds": [
+          4
+        ],
+        "animating": false
+      },
+      "video": {
+        "activeDecoders": 1,
+        "domElements": 1,
+        "playing": 1
+      },
+      "marc": {
+        "selectedDestinoId": 4,
+        "marker": {
+          "destinoId": 4,
+          "visible": true
+        }
+      },
+      "fase": "idle",
+      "abierto": false,
+      "canvas": 1,
+      "atlasCanvas": 1,
+      "componentes": 1,
+      "overlays": 0,
+      "videos": 1,
+      "videosReproduciendo": 1,
+      "distancia": 2.413,
+      "geo": 16,
+      "tex": 6,
+      "canvasBuffer": {
+        "w": 1728,
+        "h": 848
+      }
+    },
+    "autoplayTrasSeleccion": true,
+    "trasPortal": {
+      "tier": "T0",
+      "nav": {
+        "level": "country",
+        "country": "Brasil",
+        "destinoIds": [
+          4
+        ],
+        "animating": false
+      },
+      "video": {
+        "activeDecoders": 0,
+        "domElements": 0,
+        "playing": 0
+      },
+      "marc": {
+        "selectedDestinoId": 4,
+        "marker": {
+          "destinoId": 4,
+          "visible": true
+        }
+      },
+      "fase": "immersive",
+      "abierto": true,
+      "canvas": 1,
+      "atlasCanvas": 1,
+      "componentes": 1,
+      "overlays": 1,
+      "videos": 1,
+      "videosReproduciendo": 1,
+      "distancia": 2.413,
+      "geo": 17,
+      "tex": 11,
+      "canvasBuffer": {
+        "w": 960,
+        "h": 540
+      }
+    },
+    "trasPrimerEsc": {
+      "tier": "T0",
+      "nav": {
+        "level": "country",
+        "country": "Brasil",
+        "destinoIds": [
+          4
+        ],
+        "animating": false
+      },
+      "video": {
+        "activeDecoders": 1,
+        "domElements": 1,
+        "playing": 1
+      },
+      "marc": {
+        "selectedDestinoId": 4,
+        "marker": {
+          "destinoId": 4,
+          "visible": true
+        }
+      },
+      "fase": "idle",
+      "abierto": false,
+      "canvas": 1,
+      "atlasCanvas": 1,
+      "componentes": 1,
+      "overlays": 0,
+      "videos": 1,
+      "videosReproduciendo": 1,
+      "distancia": 2.413,
+      "geo": 16,
+      "tex": 6,
+      "canvasBuffer": {
+        "w": 1728,
+        "h": 848
+      }
+    },
+    "trasSegundoEsc": {
+      "tier": "T0",
+      "nav": {
+        "level": "world",
+        "country": null,
+        "destinoIds": [],
+        "animating": false
+      },
+      "video": {
+        "activeDecoders": 0,
+        "domElements": 0,
+        "playing": 0
+      },
+      "marc": {
+        "selectedDestinoId": null,
+        "marker": {
+          "destinoId": null,
+          "visible": false
+        }
+      },
+      "fase": "idle",
+      "abierto": false,
+      "canvas": 1,
+      "atlasCanvas": 1,
+      "componentes": 1,
+      "overlays": 0,
+      "videos": 0,
+      "videosReproduciendo": 0,
+      "distancia": 2.892,
+      "geo": 16,
+      "tex": 6,
+      "canvasBuffer": {
+        "w": 1728,
+        "h": 848
+      }
+    },
+    "camaraCanonica": {
+      "distancia": 2.892,
+      "dir": {
+        "x": 0.34,
+        "y": 0.12,
+        "z": 0.933
+      },
+      "marcadoresDom": 1
+    },
+    "fueraDeSeccion3": {
+      "canvas": 0,
+      "componentes": 0
+    },
+    "alVolver": {
+      "tier": "T0",
+      "nav": {
+        "level": "world",
+        "country": null,
+        "destinoIds": [],
+        "animating": false
+      },
+      "video": {
+        "activeDecoders": 0,
+        "domElements": 0,
+        "playing": 0
+      },
+      "marc": {
+        "selectedDestinoId": null,
+        "marker": {
+          "destinoId": null,
+          "visible": false
+        }
+      },
+      "fase": "idle",
+      "abierto": false,
+      "canvas": 1,
+      "atlasCanvas": 1,
+      "componentes": 1,
+      "overlays": 0,
+      "videos": 0,
+      "videosReproduciendo": 0,
+      "distancia": 2.892,
+      "geo": 15,
+      "tex": 6,
+      "canvasBuffer": {
+        "w": 1728,
+        "h": 848
+      }
+    },
+    "trasCiclosPortal": {
+      "tier": "T0",
+      "nav": {
+        "level": "world",
+        "country": null,
+        "destinoIds": [],
+        "animating": false
+      },
+      "video": {
+        "activeDecoders": 0,
+        "domElements": 0,
+        "playing": 0
+      },
+      "marc": {
+        "selectedDestinoId": null,
+        "marker": {
+          "destinoId": null,
+          "visible": false
+        }
+      },
+      "fase": "idle",
+      "abierto": false,
+      "canvas": 1,
+      "atlasCanvas": 1,
+      "componentes": 1,
+      "overlays": 0,
+      "videos": 0,
+      "videosReproduciendo": 0,
+      "distancia": 2.892,
+      "geo": 16,
+      "tex": 6,
+      "canvasBuffer": {
+        "w": 1728,
+        "h": 848
+      }
+    }
+  },
+  "errores": []
+}

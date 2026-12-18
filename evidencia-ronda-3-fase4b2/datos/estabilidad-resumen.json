@@ -1,0 +1,111 @@
+{
+  "fecha": "2026-12-14T23:13:36.271Z",
+  "tramos": {
+    "T0": {
+      "perfil": "T0",
+      "cores": 8,
+      "minutosPedidos": 60,
+      "inicio": "2026-12-13T19:18:47.194Z",
+      "fin": "2026-12-13T20:18:48.315Z",
+      "muestras": 120,
+      "duracionMin": 60,
+      "fps": {
+        "medio": 140,
+        "mediana": 139.4,
+        "p05": 114.9,
+        "p95": 163.1,
+        "minimo": 91.3,
+        "maximo": 202.2,
+        "primeros10": 121,
+        "ultimos10": 140.6,
+        "derivaPorcentual": 16.3,
+        "pendienteFpsPorMinuto": 0.36
+      },
+      "frameMs": {
+        "medio": 7.23,
+        "p95Medio": 11.34,
+        "maximo": 106
+      },
+      "memoria": {
+        "heapInicioMB": 44.8,
+        "heapFinMB": 37.8,
+        "heapMinMB": 37.8,
+        "heapMaxMB": 44.8,
+        "pendienteMBPorHora": -0.64,
+        "geometrias": [
+          14
+        ],
+        "texturas": [
+          6
+        ],
+        "programas": [
+          9
+        ],
+        "nodosDom": [
+          285
+        ],
+        "canvases": [
+          1
+        ]
+      },
+      "buffer": [
+        "1728x848"
+      ],
+      "errores": 0,
+      "erroresMuestra": []
+    },
+    "T3": {
+      "perfil": "T3",
+      "cores": 2,
+      "minutosPedidos": 60,
+      "inicio": "2026-12-14T22:13:23.710Z",
+      "fin": "2026-12-14T23:13:24.726Z",
+      "muestras": 120,
+      "duracionMin": 60,
+      "fps": {
+        "medio": 1228,
+        "mediana": 1254.1,
+        "p05": 983,
+        "p95": 1437,
+        "minimo": 816.5,
+        "maximo": 1634.7,
+        "primeros10": 1242,
+        "ultimos10": 1255.2,
+        "derivaPorcentual": 1.1,
+        "pendienteFpsPorMinuto": -0.995
+      },
+      "frameMs": {
+        "medio": 0.83,
+        "p95Medio": 1.6,
+        "maximo": 29.2
+      },
+      "memoria": {
+        "heapInicioMB": 28.1,
+        "heapFinMB": 26.4,
+        "heapMinMB": 26.1,
+        "heapMaxMB": 28.1,
+        "pendienteMBPorHora": 0.08,
+        "geometrias": [
+          11
+        ],
+        "texturas": [
+          3
+        ],
+        "programas": [
+          5
+        ],
+        "nodosDom": [
+          261
+        ],
+        "canvases": [
+          1
+        ]
+      },
+      "buffer": [
+        "1728x848"
+      ],
+      "errores": 0,
+      "erroresMuestra": []
+    }
+  }
+}

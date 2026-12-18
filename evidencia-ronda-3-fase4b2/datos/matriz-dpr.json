@@ -1,0 +1,1149 @@
+{
+  "fecha": "2026-12-13T18:55:38.752Z",
+  "app": "http://127.0.0.1:4311/seccion3",
+  "gpu": {
+    "vendor": "Google Inc. (AMD)",
+    "renderer": "ANGLE (AMD, AMD Radeon 780M Graphics (0x00001900) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)"
+  },
+  "metodo": "DPR emulado en CDP, arrastre real 3 s, 3 repeticiones",
+  "dpr": [
+    {
+      "dprSolicitado": 1,
+      "reps": [
+        {
+          "fps": 94,
+          "fpsMin": 33.7,
+          "frameMedioMs": 10.64,
+          "p50Ms": 10.5,
+          "p95Ms": 16,
+          "frameMinMs": 1.5,
+          "frameMaxMs": 29.7,
+          "pasesPorFrame": 7.35,
+          "muestraFrame": 282,
+          "heapMB": 92.9,
+          "antes": {
+            "frame": 2373,
+            "calls": 1,
+            "tris": 2,
+            "geo": 14,
+            "tex": 6,
+            "pr": 1,
+            "buf": {
+              "w": 1728,
+              "h": 848
+            },
+            "css": {
+              "w": 1728,
+              "h": 848
+            },
+            "dpr": 1,
+            "heap": 79.1
+          }
+        },
+        {
+          "fps": 103.7,
+          "fpsMin": 44.8,
+          "frameMedioMs": 9.64,
+          "p50Ms": 9.5,
+          "p95Ms": 15.6,
+          "frameMinMs": 1.5,
+          "frameMaxMs": 22.3,
+          "pasesPorFrame": 7.36,
+          "muestraFrame": 312,
+          "heapMB": 65.4,
+          "antes": {
+            "frame": 2296,
+            "calls": 1,
+            "tris": 2,
+            "geo": 14,
+            "tex": 6,
+            "pr": 1,
+            "buf": {
+              "w": 1728,
+              "h": 848
+            },
+            "css": {
+              "w": 1728,
+              "h": 848
+            },
+            "dpr": 1,
+            "heap": 72.7
+          }
+        },
+        {
+          "fps": 96.7,
+          "fpsMin": 40.5,
+          "frameMedioMs": 10.34,
+          "p50Ms": 10.3,
+          "p95Ms": 16.5,
+          "frameMinMs": 0.8,
+          "frameMaxMs": 24.7,
+          "pasesPorFrame": 7.24,
+          "muestraFrame": 290,
+          "heapMB": 126.1,
+          "antes": {
+            "frame": 2394,
+            "calls": 1,
+            "tris": 2,
+            "geo": 14,
+            "tex": 6,
+            "pr": 1,
+            "buf": {
+              "w": 1728,
+              "h": 848
+            },
+            "css": {
+              "w": 1728,
+              "h": 848
+            },
+            "dpr": 1,
+            "heap": 125.5
+          }
+        }
+      ],
+      "resumen": {
+        "fpsMedio": 98.1,
+        "fpsMinimo": 94,
+        "fpsMaximo": 103.7,
+        "dprEfectivo": 1,
+        "buffer": {
+          "w": 1728,
+          "h": 848
+        },
+        "css": {
+          "w": 1728,
+          "h": 848
+        },
+        "megapixeles": 1.47,
+        "pasesPorFrame": 7.35,
+        "memoriaGrafica": {
+          "geometrias": 14,
+          "texturas": 6
+        }
+      }
+    },
+    {
+      "dprSolicitado": 1.25,
+      "reps": [
+        {
+          "fps": 61.9,
+          "fpsMin": 22.7,
+          "frameMedioMs": 16.15,
+          "p50Ms": 15.7,
+          "p95Ms": 27.2,
+          "frameMinMs": 3.3,
+          "frameMaxMs": 44.1,
+          "pasesPorFrame": 7.15,
+          "muestraFrame": 186,
+          "heapMB": 205.1,
+          "antes": {
+            "frame": 1820,
+            "calls": 1,
+            "tris": 2,
+            "geo": 14,
+            "tex": 6,
+            "pr": 1.25,
+            "buf": {
+              "w": 2160,
+              "h": 1060
+            },
+            "css": {
+              "w": 1728,
+              "h": 848
+            },
+            "dpr": 1.25,
+            "heap": 225.5
+          }
+        },
+        {
+          "fps": 73.9,
+          "fpsMin": 30.2,
+          "frameMedioMs": 13.53,
+          "p50Ms": 13.6,
+          "p95Ms": 21.1,
+          "frameMinMs": 1.3,
+          "frameMaxMs": 33.1,
+          "pasesPorFrame": 7.25,
+          "muestraFrame": 222,
+          "heapMB": 169.3,
+          "antes": {
+            "frame": 2219,
+            "calls": 1,
+            "tris": 2,
+            "geo": 14,
+            "tex": 6,
+            "pr": 1.25,
+            "buf": {
+              "w": 2160,
+              "h": 1060
+            },
+            "css": {
+              "w": 1728,
+              "h": 848
+            },
+            "dpr": 1.25,
+            "heap": 169.4
+          }
+        },
+        {
+          "fps": 62.3,
+          "fpsMin": 29.8,
+          "frameMedioMs": 16.05,
+          "p50Ms": 15.9,
+          "p95Ms": 27.9,
+          "frameMinMs": 2.1,
+          "frameMaxMs": 33.6,
+          "pasesPorFrame": 7.11,
+          "muestraFrame": 187,
+          "heapMB": 221,
+          "antes": {
+            "frame": 2142,
+            "calls": 1,
+            "tris": 2,
+            "geo": 14,
+            "tex": 6,
+            "pr": 1.25,
+            "buf": {
+              "w": 2160,
+              "h": 1060
+            },
+            "css": {
+              "w": 1728,
+              "h": 848
+            },
+            "dpr": 1.25,
+            "heap": 262.3
+          }
+        }
+      ],
+      "resumen": {
+        "fpsMedio": 66,
+        "fpsMinimo": 61.9,
+        "fpsMaximo": 73.9,
+        "dprEfectivo": 1.25,
+        "buffer": {
+          "w": 2160,
+          "h": 1060
+        },
+        "css": {
+          "w": 1728,
+          "h": 848
+        },
+        "megapixeles": 2.29,
+        "pasesPorFrame": 7.15,
+        "memoriaGrafica": {
+          "geometrias": 14,
+          "texturas": 6
+        }
+      }
+    },
+    {
+      "dprSolicitado": 1.5,
+      "reps": [
+        {
+          "fps": 82.1,
+          "fpsMin": 2.3,
+          "frameMedioMs": 12.18,
+          "p50Ms": 10.6,
+          "p95Ms": 21.8,
+          "frameMinMs": 0.6,
+          "frameMaxMs": 427.9,
+          "pasesPorFrame": 5.72,
+          "muestraFrame": 247,
+          "heapMB": 330.1,
+          "antes": {
+            "frame": 2569,
+            "calls": 1,
+            "tris": 2,
+            "geo": 14,
+            "tex": 6,
+            "pr": 1.5,
+            "buf": {
+              "w": 2592,
+              "h": 1272
+            },
+            "css": {
+              "w": 1728,
+              "h": 848
+            },
+            "dpr": 1.5,
+            "heap": 318.4
+          }
+        },
+        {
+          "fps": 71.8,
+          "fpsMin": 14.5,
+          "frameMedioMs": 13.92,
+          "p50Ms": 11.6,
+          "p95Ms": 45.7,
+          "frameMinMs": 2.1,
+          "frameMaxMs": 68.8,
+          "pasesPorFrame": 7.06,
+          "muestraFrame": 217,
+          "heapMB": 198.6,
+          "antes": {
+            "frame": 2625,
+            "calls": 1,
+            "tris": 2,
+            "geo": 14,
+            "tex": 6,
+            "pr": 1.5,
+            "buf": {
+              "w": 2592,
+              "h": 1272
+            },
+            "css": {
+              "w": 1728,
+              "h": 848
+            },
+            "dpr": 1.5,
+            "heap": 175.2
+          }
+        },
+        {
+          "fps": 62.6,
+          "fpsMin": 14.7,
+          "frameMedioMs": 15.97,
+          "p50Ms": 14.6,
+          "p95Ms": 28.2,
+          "frameMinMs": 1.6,
+          "frameMaxMs": 68,
+          "pasesPorFrame": 7.07,
+          "muestraFrame": 190,
+          "heapMB": 242.9,
+          "antes": {
+            "frame": 2422,
+            "calls": 1,
+            "tris": 2,
+            "geo": 14,
+            "tex": 6,
+            "pr": 1.5,
+            "buf": {
+              "w": 2592,
+              "h": 1272
+            },
+            "css": {
+              "w": 1728,
+              "h": 848
+            },
+            "dpr": 1.5,
+            "heap": 225
+          }
+        }
+      ],
+      "resumen": {
+        "fpsMedio": 72.2,
+        "fpsMinimo": 62.6,
+        "fpsMaximo": 82.1,
+        "dprEfectivo": 1.5,
+        "buffer": {
+          "w": 2592,
+          "h": 1272
+        },
+        "css": {
+          "w": 1728,
+          "h": 848
+        },
+        "megapixeles": 3.3,
+        "pasesPorFrame": 5.72,
+        "memoriaGrafica": {
+          "geometrias": 14,
+          "texturas": 6
+        }
+      }
+    },
+    {
+      "dprSolicitado": 1.75,
+      "reps": [
+        {
+          "fps": 59.7,
+          "fpsMin": 3.5,
+          "frameMedioMs": 16.75,
+          "p50Ms": 13.7,
+          "p95Ms": 29.5,
+          "frameMinMs": 3,
+          "frameMaxMs": 288.2,
+          "pasesPorFrame": 7.04,
+          "muestraFrame": 183,
+          "heapMB": 282.1,
+          "antes": {
+            "frame": 3031,
+            "calls": 1,
+            "tris": 2,
+            "geo": 14,
+            "tex": 6,
+            "pr": 1.75,
+            "buf": {
+              "w": 3024,
+              "h": 1484
+            },
+            "css": {
+              "w": 1728,
+              "h": 848
+            },
+            "dpr": 1.75,
+            "heap": 317.5
+          }
+        },
+        {
+          "fps": 59.4,
+          "fpsMin": 1.5,
+          "frameMedioMs": 16.84,
+          "p50Ms": 12,
+          "p95Ms": 20.3,
+          "frameMinMs": 1.1,
+          "frameMaxMs": 686.4,
+          "pasesPorFrame": 7.07,
+          "muestraFrame": 199,
+          "heapMB": 239.7,
+          "antes": {
+            "frame": 2653,
+            "calls": 1,
+            "tris": 2,
+            "geo": 14,
+            "tex": 6,
+            "pr": 1.75,
+            "buf": {
+              "w": 3024,
+              "h": 1484
+            },
+            "css": {
+              "w": 1728,
+              "h": 848
+            },
+            "dpr": 1.75,
+            "heap": 265.9
+          }
+        },
+        {
+          "fps": 56.3,
+          "fpsMin": 1.4,
+          "frameMedioMs": 17.75,
+          "p50Ms": 12.9,
+          "p95Ms": 23.9,
+          "frameMinMs": 1.3,
+          "frameMaxMs": 695.1,
+          "pasesPorFrame": 7.07,
+          "muestraFrame": 190,
+          "heapMB": 281.7,
+          "antes": {
+            "frame": 2681,
+            "calls": 1,
+            "tris": 2,
+            "geo": 14,
+            "tex": 6,
+            "pr": 1.75,
+            "buf": {
+              "w": 3024,
+              "h": 1484
+            },
+            "css": {
+              "w": 1728,
+              "h": 848
+            },
+            "dpr": 1.75,
+            "heap": 324.1
+          }
+        }
+      ],
+      "resumen": {
+        "fpsMedio": 58.5,
+        "fpsMinimo": 56.3,
+        "fpsMaximo": 59.7,
+        "dprEfectivo": 1.75,
+        "buffer": {
+          "w": 3024,
+          "h": 1484
+        },
+        "css": {
+          "w": 1728,
+          "h": 848
+        },
+        "megapixeles": 4.49,
+        "pasesPorFrame": 7.04,
+        "memoriaGrafica": {
+          "geometrias": 14,
+          "texturas": 6
+        }
+      }
+    },
+    {
+      "dprSolicitado": 2,
+      "reps": [
+        {
+          "fps": 51.4,
+          "fpsMin": 0.9,
+          "frameMedioMs": 19.46,
+          "p50Ms": 12,
+          "p95Ms": 30.1,
+          "frameMinMs": 2.1,
+          "frameMaxMs": 1096.3,
+          "pasesPorFrame": 7.12,
+          "muestraFrame": 177,
+          "heapMB": 209.9,
+          "antes": {
+            "frame": 2884,
+            "calls": 1,
+            "tris": 2,
+            "geo": 14,
+            "tex": 6,
+            "pr": 2,
+            "buf": {
+              "w": 3456,
+              "h": 1696
+            },
+            "css": {
+              "w": 1728,
+              "h": 848
+            },
+            "dpr": 2,
+            "heap": 210.8
+          }
+        },
+        {
+          "fps": 60.2,
+          "fpsMin": 1.4,
+          "frameMedioMs": 16.62,
+          "p50Ms": 12.4,
+          "p95Ms": 19.3,
+          "frameMinMs": 1.8,
+          "frameMaxMs": 740.2,
+          "pasesPorFrame": 7.23,
+          "muestraFrame": 181,
+          "heapMB": 250.6,
+          "antes": {
+            "frame": 2737,
+            "calls": 1,
+            "tris": 2,
+            "geo": 14,
+            "tex": 6,
+            "pr": 2,
+            "buf": {
+              "w": 3456,
+              "h": 1696
+            },
+            "css": {
+              "w": 1728,
+              "h": 848
+            },
+            "dpr": 2,
+            "heap": 228.6
+          }
+        },
+        {
+          "fps": 48,
+          "fpsMin": 0.5,
+          "frameMedioMs": 20.83,
+          "p50Ms": 10.8,
+          "p95Ms": 18.9,
+          "frameMinMs": 1.1,
+          "frameMaxMs": 1974.6,
+          "pasesPorFrame": 7.07,
+          "muestraFrame": 200,
+          "heapMB": 204.7,
+          "antes": {
+            "frame": 3052,
+            "calls": 1,
+            "tris": 2,
+            "geo": 14,
+            "tex": 6,
+            "pr": 2,
+            "buf": {
+              "w": 3456,
+              "h": 1696
+            },
+            "css": {
+              "w": 1728,
+              "h": 848
+            },
+            "dpr": 2,
+            "heap": 193.3
+          }
+        }
+      ],
+      "resumen": {
+        "fpsMedio": 53.2,
+        "fpsMinimo": 48,
+        "fpsMaximo": 60.2,
+        "dprEfectivo": 2,
+        "buffer": {
+          "w": 3456,
+          "h": 1696
+        },
+        "css": {
+          "w": 1728,
+          "h": 848
+        },
+        "megapixeles": 5.86,
+        "pasesPorFrame": 7.12,
+        "memoriaGrafica": {
+          "geometrias": 14,
+          "texturas": 6
+        }
+      }
+    },
+    {
+      "dprSolicitado": 2.25,
+      "reps": [
+        {
+          "fps": 49.6,
+          "fpsMin": 0.9,
+          "frameMedioMs": 20.16,
+          "p50Ms": 11.8,
+          "p95Ms": 26.5,
+          "frameMinMs": 1.2,
+          "frameMaxMs": 1143.5,
+          "pasesPorFrame": 7.04,
+          "muestraFrame": 189,
+          "heapMB": 206.7,
+          "antes": {
+            "frame": 2534,
+            "calls": 1,
+            "tris": 2,
+            "geo": 14,
+            "tex": 6,
+            "pr": 2,
+            "buf": {
+              "w": 3456,
+              "h": 1696
+            },
+            "css": {
+              "w": 1728,
+              "h": 848
+            },
+            "dpr": 2.25,
+            "heap": 192.9
+          }
+        },
+        {
+          "fps": 55.7,
+          "fpsMin": 2.5,
+          "frameMedioMs": 17.94,
+          "p50Ms": 15.7,
+          "p95Ms": 31.9,
+          "frameMinMs": 2.4,
+          "frameMaxMs": 398.1,
+          "pasesPorFrame": 7.08,
+          "muestraFrame": 182,
+          "heapMB": 210.4,
+          "antes": {
+            "frame": 2625,
+            "calls": 1,
+            "tris": 2,
+            "geo": 14,
+            "tex": 6,
+            "pr": 2,
+            "buf": {
+              "w": 3456,
+              "h": 1696
+            },
+            "css": {
+              "w": 1728,
+              "h": 848
+            },
+            "dpr": 2.25,
+            "heap": 192.9
+          }
+        },
+        {
+          "fps": 50.3,
+          "fpsMin": 0.9,
+          "frameMedioMs": 19.9,
+          "p50Ms": 12.8,
+          "p95Ms": 30.3,
+          "frameMinMs": 1.7,
+          "frameMaxMs": 1060.1,
+          "pasesPorFrame": 7.07,
+          "muestraFrame": 190,
+          "heapMB": 150,
+          "antes": {
+            "frame": 2597,
+            "calls": 1,
+            "tris": 2,
+            "geo": 14,
+            "tex": 6,
+            "pr": 2,
+            "buf": {
+              "w": 3456,
+              "h": 1696
+            },
+            "css": {
+              "w": 1728,
+              "h": 848
+            },
+            "dpr": 2.25,
+            "heap": 156.9
+          }
+        }
+      ],
+      "resumen": {
+        "fpsMedio": 51.9,
+        "fpsMinimo": 49.6,
+        "fpsMaximo": 55.7,
+        "dprEfectivo": 2,
+        "buffer": {
+          "w": 3456,
+          "h": 1696
+        },
+        "css": {
+          "w": 1728,
+          "h": 848
+        },
+        "megapixeles": 5.86,
+        "pasesPorFrame": 7.04,
+        "memoriaGrafica": {
+          "geometrias": 14,
+          "texturas": 6
+        }
+      }
+    },
+    {
+      "dprSolicitado": 2.5,
+      "reps": [
+        {
+          "fps": 38.2,
+          "fpsMin": 14.6,
+          "frameMedioMs": 26.15,
+          "p50Ms": 25,
+          "p95Ms": 44.8,
+          "frameMinMs": 2.5,
+          "frameMaxMs": 68.4,
+          "pasesPorFrame": 7.3,
+          "muestraFrame": 115,
+          "heapMB": 170.4,
+          "antes": {
+            "frame": 1603,
+            "calls": 1,
+            "tris": 2,
+            "geo": 14,
+            "tex": 6,
+            "pr": 2,
+            "buf": {
+              "w": 3456,
+              "h": 1696
+            },
+            "css": {
+              "w": 1728,
+              "h": 848
+            },
+            "dpr": 2.5,
+            "heap": 173.4
+          }
+        },
+        {
+          "fps": 52.7,
+          "fpsMin": 23.7,
+          "frameMedioMs": 18.96,
+          "p50Ms": 20.3,
+          "p95Ms": 36,
+          "frameMinMs": 3.2,
+          "frameMaxMs": 42.2,
+          "pasesPorFrame": 7.22,
+          "muestraFrame": 159,
+          "heapMB": 265.6,
+          "antes": {
+            "frame": 826,
+            "calls": 1,
+            "tris": 2,
+            "geo": 14,
+            "tex": 6,
+            "pr": 2,
+            "buf": {
+              "w": 3456,
+              "h": 1696
+            },
+            "css": {
+              "w": 1728,
+              "h": 848
+            },
+            "dpr": 2.5,
+            "heap": 246.3
+          }
+        },
+        {
+          "fps": 40.3,
+          "fpsMin": 20.7,
+          "frameMedioMs": 24.79,
+          "p50Ms": 24.9,
+          "p95Ms": 38.5,
+          "frameMinMs": 3,
+          "frameMaxMs": 48.4,
+          "pasesPorFrame": 7.23,
+          "muestraFrame": 122,
+          "heapMB": 354.4,
+          "antes": {
+            "frame": 1813,
+            "calls": 1,
+            "tris": 2,
+            "geo": 14,
+            "tex": 6,
+            "pr": 2,
+            "buf": {
+              "w": 3456,
+              "h": 1696
+            },
+            "css": {
+              "w": 1728,
+              "h": 848
+            },
+            "dpr": 2.5,
+            "heap": 339.4
+          }
+        }
+      ],
+      "resumen": {
+        "fpsMedio": 43.7,
+        "fpsMinimo": 38.2,
+        "fpsMaximo": 52.7,
+        "dprEfectivo": 2,
+        "buffer": {
+          "w": 3456,
+          "h": 1696
+        },
+        "css": {
+          "w": 1728,
+          "h": 848
+        },
+        "megapixeles": 5.86,
+        "pasesPorFrame": 7.3,
+        "memoriaGrafica": {
+          "geometrias": 14,
+          "texturas": 6
+        }
+      }
+    },
+    {
+      "dprSolicitado": 2.75,
+      "reps": [
+        {
+          "fps": 46.5,
+          "fpsMin": 21.7,
+          "frameMedioMs": 21.49,
+          "p50Ms": 23.3,
+          "p95Ms": 38.2,
+          "frameMinMs": 2.2,
+          "frameMaxMs": 46,
+          "pasesPorFrame": 7.15,
+          "muestraFrame": 140,
+          "heapMB": 143.2,
+          "antes": {
+            "frame": 1680,
+            "calls": 1,
+            "tris": 2,
+            "geo": 14,
+            "tex": 6,
+            "pr": 2,
+            "buf": {
+              "w": 3456,
+              "h": 1696
+            },
+            "css": {
+              "w": 1728,
+              "h": 848
+            },
+            "dpr": 2.75,
+            "heap": 183.2
+          }
+        },
+        {
+          "fps": 53.6,
+          "fpsMin": 23.3,
+          "frameMedioMs": 18.67,
+          "p50Ms": 20.4,
+          "p95Ms": 36.9,
+          "frameMinMs": 1.8,
+          "frameMaxMs": 43,
+          "pasesPorFrame": 7.17,
+          "muestraFrame": 161,
+          "heapMB": 116,
+          "antes": {
+            "frame": 2100,
+            "calls": 1,
+            "tris": 2,
+            "geo": 14,
+            "tex": 6,
+            "pr": 2,
+            "buf": {
+              "w": 3456,
+              "h": 1696
+            },
+            "css": {
+              "w": 1728,
+              "h": 848
+            },
+            "dpr": 2.75,
+            "heap": 107.8
+          }
+        },
+        {
+          "fps": 43.7,
+          "fpsMin": 0.6,
+          "frameMedioMs": 22.89,
+          "p50Ms": 14.3,
+          "p95Ms": 20.9,
+          "frameMinMs": 2.8,
+          "frameMaxMs": 1548.7,
+          "pasesPorFrame": 7.08,
+          "muestraFrame": 180,
+          "heapMB": 132.8,
+          "antes": {
+            "frame": 2401,
+            "calls": 1,
+            "tris": 2,
+            "geo": 14,
+            "tex": 6,
+            "pr": 2,
+            "buf": {
+              "w": 3456,
+              "h": 1696
+            },
+            "css": {
+              "w": 1728,
+              "h": 848
+            },
+            "dpr": 2.75,
+            "heap": 118.8
+          }
+        }
+      ],
+      "resumen": {
+        "fpsMedio": 47.9,
+        "fpsMinimo": 43.7,
+        "fpsMaximo": 53.6,
+        "dprEfectivo": 2,
+        "buffer": {
+          "w": 3456,
+          "h": 1696
+        },
+        "css": {
+          "w": 1728,
+          "h": 848
+        },
+        "megapixeles": 5.86,
+        "pasesPorFrame": 7.15,
+        "memoriaGrafica": {
+          "geometrias": 14,
+          "texturas": 6
+        }
+      }
+    },
+    {
+      "dprSolicitado": 3,
+      "reps": [
+        {
+          "fps": 59.7,
+          "fpsMin": 9.5,
+          "frameMedioMs": 16.75,
+          "p50Ms": 15.6,
+          "p95Ms": 29.6,
+          "frameMinMs": 2.8,
+          "frameMaxMs": 105.3,
+          "pasesPorFrame": 7.04,
+          "muestraFrame": 181,
+          "heapMB": 154.6,
+          "antes": {
+            "frame": 2016,
+            "calls": 1,
+            "tris": 2,
+            "geo": 14,
+            "tex": 6,
+            "pr": 2,
+            "buf": {
+              "w": 3456,
+              "h": 1696
+            },
+            "css": {
+              "w": 1728,
+              "h": 848
+            },
+            "dpr": 3,
+            "heap": 136.9
+          }
+        },
+        {
+          "fps": 51.1,
+          "fpsMin": 21.8,
+          "frameMedioMs": 19.56,
+          "p50Ms": 19.9,
+          "p95Ms": 37.6,
+          "frameMinMs": 2,
+          "frameMaxMs": 45.9,
+          "pasesPorFrame": 7.18,
+          "muestraFrame": 154,
+          "heapMB": 167.4,
+          "antes": {
+            "frame": 1855,
+            "calls": 1,
+            "tris": 2,
+            "geo": 14,
+            "tex": 6,
+            "pr": 2,
+            "buf": {
+              "w": 3456,
+              "h": 1696
+            },
+            "css": {
+              "w": 1728,
+              "h": 848
+            },
+            "dpr": 3,
+            "heap": 155
+          }
+        },
+        {
+          "fps": 65.7,
+          "fpsMin": 9.3,
+          "frameMedioMs": 15.21,
+          "p50Ms": 13.4,
+          "p95Ms": 28.5,
+          "frameMinMs": 2.3,
+          "frameMaxMs": 107.2,
+          "pasesPorFrame": 7.04,
+          "muestraFrame": 199,
+          "heapMB": 257.5,
+          "antes": {
+            "frame": 2149,
+            "calls": 1,
+            "tris": 2,
+            "geo": 14,
+            "tex": 6,
+            "pr": 2,
+            "buf": {
+              "w": 3456,
+              "h": 1696
+            },
+            "css": {
+              "w": 1728,
+              "h": 848
+            },
+            "dpr": 3,
+            "heap": 247.7
+          }
+        }
+      ],
+      "resumen": {
+        "fpsMedio": 58.8,
+        "fpsMinimo": 51.1,
+        "fpsMaximo": 65.7,
+        "dprEfectivo": 2,
+        "buffer": {
+          "w": 3456,
+          "h": 1696
+        },
+        "css": {
+          "w": 1728,
+          "h": 848
+        },
+        "megapixeles": 5.86,
+        "pasesPorFrame": 7.04,
+        "memoriaGrafica": {
+          "geometrias": 14,
+          "texturas": 6
+        }
+      }
+    }
+  ],
+  "comparativa": [
+    {
+      "perfil": "T1",
+      "cores": 6,
+      "dprSolicitado": 2,
+      "fps": 66.1,
+      "fpsMin": 26.8,
+      "frameMedioMs": 15.14,
+      "p50Ms": 14.3,
+      "p95Ms": 30.3,
+      "frameMinMs": 1.3,
+      "frameMaxMs": 37.3,
+      "pasesPorFrame": 7.11,
+      "muestraFrame": 199,
+      "heapMB": 257.3,
+      "antes": {
+        "frame": 2443,
+        "calls": 1,
+        "tris": 2,
+        "geo": 14,
+        "tex": 6,
+        "pr": 1.75,
+        "buf": {
+          "w": 3024,
+          "h": 1484
+        },
+        "css": {
+          "w": 1728,
+          "h": 848
+        },
+        "dpr": 2,
+        "heap": 240.7
+      }
+    },
+    {
+      "perfil": "T2",
+      "cores": 4,
+      "dprSolicitado": 2,
+      "fps": 168.4,
+      "fpsMin": 69.9,
+      "frameMedioMs": 5.94,
+      "p50Ms": 6.1,
+      "p95Ms": 9.5,
+      "frameMinMs": 1.1,
+      "frameMaxMs": 14.3,
+      "pasesPorFrame": 1.98,
+      "muestraFrame": 505,
+      "heapMB": 175.1,
+      "antes": {
+        "frame": 10,
+        "calls": 1,
+        "tris": 2,
+        "geo": 13,
+        "tex": 4,
+        "pr": 1.25,
+        "buf": {
+          "w": 2160,
+          "h": 1060
+        },
+        "css": {
+          "w": 1728,
+          "h": 848
+        },
+        "dpr": 2,
+        "heap": 168.6
+      }
+    },
+    {
+      "perfil": "T3",
+      "cores": 2,
+      "dprSolicitado": 2,
+      "fps": 171.5,
+      "fpsMin": 68.5,
+      "frameMedioMs": 5.83,
+      "p50Ms": 6,
+      "p95Ms": 8.7,
+      "frameMinMs": 0.7,
+      "frameMaxMs": 14.6,
+      "pasesPorFrame": 2.03,
+      "muestraFrame": 515,
+      "heapMB": 162.4,
+      "antes": {
+        "frame": 12,
+        "calls": 1,
+        "tris": 2,
+        "geo": 11,
+        "tex": 3,
+        "pr": 1,
+        "buf": {
+          "w": 1728,
+          "h": 848
+        },
+        "css": {
+          "w": 1728,
+          "h": 848
+        },
+        "dpr": 2,
+        "heap": 206.2
+      }
+    }
+  ],
+  "erroresConsola": []
+}
