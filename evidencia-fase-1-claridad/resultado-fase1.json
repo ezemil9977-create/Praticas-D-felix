@@ -1,0 +1,252 @@
+{
+  "steps": [
+    {
+      "name": "etiquetas-iniciales",
+      "labels": 29,
+      "overlaps": 0,
+      "labelWindowHits": 0,
+      "windows": [
+        {
+          "id": "26",
+          "x": 668.1875,
+          "y": 787.9375,
+          "w": 220,
+          "h": 220
+        },
+        {
+          "id": "29",
+          "x": 847.1875,
+          "y": 813.9375,
+          "w": 220,
+          "h": 220
+        }
+      ],
+      "texts": [
+        "Ecuador",
+        "Meridiano de Greenwich",
+        "Trópico de Cáncer",
+        "Rep. Dem. del Congo",
+        "Nigeria",
+        "Kenia",
+        "Etiopía",
+        "Egipto",
+        "Arabia Saudita",
+        "Turquía",
+        "Italia",
+        "España",
+        "Irán",
+        "Portugal",
+        "Francia",
+        "Pakistán",
+        "Rusia",
+        "India",
+        "Brasil",
+        "Ghana",
+        "Irak",
+        "Senegal",
+        "Madagascar",
+        "Afganistán",
+        "Irlanda",
+        "Noruega",
+        "Kazajistán",
+        "Sri Lanka",
+        "Islandia"
+      ],
+      "scrollX": false,
+      "viewport": "1904x985"
+    },
+    {
+      "name": "busqueda-sidney",
+      "opts": [
+        "SídneyAustralia"
+      ],
+      "input": "Sidney",
+      "active": "atlas-search-opt-0",
+      "activeClass": true
+    },
+    {
+      "name": "busqueda-vacia",
+      "empty": "Sin resultados para «Sidneyzzzzinexistente». Prueba con otro nombre o país.",
+      "clear": true
+    },
+    {
+      "name": "busqueda-limpiar",
+      "value": "",
+      "focusHere": true
+    },
+    {
+      "name": "seleccion-sidney",
+      "immersive": false,
+      "card": "Destino seleccionadoSídney · AustraliaVer en el globoVer vídeoQuitar selección",
+      "marker": "atlas-destination-marker",
+      "markerVisible": true,
+      "previews": 2
+    },
+    {
+      "name": "busqueda-por-pais",
+      "card": "Gran Barrera de Coral · Australia",
+      "immersive": false
+    },
+    {
+      "name": "panel-mapa",
+      "switches": [
+        "true",
+        "true",
+        "false"
+      ],
+      "fixed": "Siempre activos",
+      "labelsStill": 96
+    },
+    {
+      "name": "tiempo",
+      "clock": "14:13",
+      "on": [
+        "Atardecer"
+      ]
+    },
+    {
+      "name": "zoom-in",
+      "labels": 27,
+      "texts": [
+        "Indonesia",
+        "Camboya",
+        "Malasia",
+        "Territorios Austr…",
+        "Territorio Britán…",
+        "Timor Oriental",
+        "Filipinas",
+        "Papúa Nueva Guinea"
+      ]
+    },
+    {
+      "name": "tarjeta-con-video",
+      "playBtn": true
+    },
+    {
+      "name": "inmersion-desde-tarjeta",
+      "immersive": true,
+      "title": "Gran Barrera de Coral · Australia",
+      "ready": 4,
+      "paused": false,
+      "w": 1280,
+      "h": 720
+    },
+    {
+      "name": "inmersion-cerrada",
+      "immersive": false
+    },
+    {
+      "name": "1366",
+      "sw": 1366,
+      "iw": 1366,
+      "horiz": false
+    },
+    {
+      "name": "tableta",
+      "sw": 1009,
+      "iw": 834,
+      "horiz": true
+    },
+    {
+      "name": "movil-390",
+      "sw": 988,
+      "iw": 988,
+      "horiz": false,
+      "deck": {
+        "x": 20,
+        "w": 350
+      },
+      "input": {
+        "x": 33.796875,
+        "w": 322.40625
+      },
+      "tabs": [
+        {
+          "t": "Tiempo",
+          "w": 84,
+          "h": 44
+        },
+        {
+          "t": "Lugares",
+          "w": 95,
+          "h": 44
+        },
+        {
+          "t": "Mapa",
+          "w": 71,
+          "h": 44
+        }
+      ]
+    },
+    {
+      "name": "movil-busqueda",
+      "opts": 1,
+      "horiz": false
+    },
+    {
+      "name": "reduced-motion",
+      "reduce": true
+    }
+  ],
+  "errors": {
+    "exceptions": [],
+    "consoleErrors": []
+  },
+  "ok": true,
+  "labelsInitial": {
+    "labels": 29,
+    "overlaps": 0,
+    "labelWindowHits": 0,
+    "windows": [
+      {
+        "id": "26",
+        "x": 668.1875,
+        "y": 787.9375,
+        "w": 220,
+        "h": 220
+      },
+      {
+        "id": "29",
+        "x": 847.1875,
+        "y": 813.9375,
+        "w": 220,
+        "h": 220
+      }
+    ],
+    "texts": [
+      "Ecuador",
+      "Meridiano de Greenwich",
+      "Trópico de Cáncer",
+      "Rep. Dem. del Congo",
+      "Nigeria",
+      "Kenia",
+      "Etiopía",
+      "Egipto",
+      "Arabia Saudita",
+      "Turquía",
+      "Italia",
+      "España",
+      "Irán",
+      "Portugal",
+      "Francia",
+      "Pakistán",
+      "Rusia",
+      "India",
+      "Brasil",
+      "Ghana",
+      "Irak",
+      "Senegal",
+      "Madagascar",
+      "Afganistán",
+      "Irlanda",
+      "Noruega",
+      "Kazajistán",
+      "Sri Lanka",
+      "Islandia"
+    ],
+    "scrollX": false,
+    "viewport": "1904x985"
+  },
+  "exceptions": [],
+  "consoleErrors": []
+}
