@@ -1,0 +1,34 @@
+{
+  "ready": {
+    "ready": true,
+    "canvas": true,
+    "w": 1728,
+    "h": 848,
+    "cores": 16
+  },
+  "info": {
+    "canvases": 1,
+    "atlasCanvases": 1,
+    "stageReady": true,
+    "rect": {
+      "x": 96,
+      "y": 199.65625,
+      "w": 1728,
+      "h": 848.34375
+    },
+    "buffer": {
+      "w": 1728,
+      "h": 848
+    },
+    "dpr": 1,
+    "clock": "00:16",
+    "aria": "00:16 UTC",
+    "date": "2026-12-13",
+    "mask": "radial-gradient(50% 50%, rgb(0, 0, 0) 76%, rgba(0, 0, 0, 0) 92%)",
+    "innerWidth": 1920,
+    "innerHeight": 1080
+  },
+  "setTime": true,
+  "errors": [],
+  "at": "2026-12-13T01:55:17.352Z"
+}
