@@ -1,0 +1,23 @@
+{
+  "destinos": [
+    {
+      "nombre": "Punta Cana · República Dominicana",
+      "t": 2.9,
+      "fit": "contain",
+      "ambientOpacity": 0.85,
+      "canvas": true,
+      "muted": true,
+      "audioBytes": 0
+    },
+    {
+      "nombre": "Santorini · Grecia",
+      "t": 2.9,
+      "fit": "contain",
+      "ambientOpacity": 0.85,
+      "canvas": true,
+      "muted": true,
+      "audioBytes": 0
+    }
+  ],
+  "errores": []
+}

@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mockup — iluminación ambiental Atlas de Luz</title>
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; height: 100%; background: #05070b; overflow: hidden; }
+  body { font-family: system-ui, sans-serif; }
+
+  .stage {
+    position: relative; width: 100vw; height: 100vh; overflow: hidden;
+    display: flex; align-items: center; justify-content: center; isolation: isolate;
+    background: #05070b;
+  }
+
+  /* CAPA A+B: extensión visual muy desenfocada del propio fotograma. */
+  .ambient {
+    position: absolute; inset: -18%;
+    background-image: var(--frame);
+    background-size: cover; background-position: center;
+    filter: blur(64px) saturate(1.45) brightness(0.85);
+    transform: scale(1.15);
+    opacity: 0.9; z-index: 0;
+  }
+  /* Reflejo cercano: más nítido y contenido, para que el borde no quede plano. */
+  .ambient-near {
+    position: absolute; inset: -6%;
+    background-image: var(--frame);
+    background-size: cover; background-position: center;
+    filter: blur(28px) saturate(1.6) brightness(0.7);
+    opacity: 0.55; z-index: 1;
+    mask-image: radial-gradient(ellipse 62% 58% at 50% 50%, transparent 55%, #000 88%);
+    -webkit-mask-image: radial-gradient(ellipse 62% 58% at 50% 50%, transparent 55%, #000 88%);
+  }
+  /* Viñeta cinematográfica: evita halos brillantes en los bordes del viewport. */
+  .vignette {
+    position: absolute; inset: 0; z-index: 2; pointer-events: none;
+    background:
+      radial-gradient(ellipse 85% 75% at 50% 50%, transparent 40%, rgba(2,3,6,0.82) 100%),
+      linear-gradient(180deg, rgba(2,3,6,0.35), transparent 22%, transparent 78%, rgba(2,3,6,0.5));
+  }
+
+  /* El vídeo real permanece nítido y es el protagonista. */
+  .frame {
+    position: relative; z-index: 3; flex: 0 0 auto;
+    width: var(--frame-w); height: auto; aspect-ratio: 16 / 9;
+    overflow: hidden; border-radius: 2px;
+    box-shadow: 0 30px 90px -30px rgba(0,0,0,0.9), 0 0 0 1px rgba(255,255,255,0.06);
+    background: #000;
+  }
+  .frame img { display: block; width: 100%; height: 100%; object-fit: cover; }
+
+  .mode-mobile .frame { --frame-w: calc(100vw - 20px); }
+
+  /* Comparativa: dos escenarios lado a lado, mismo fotograma. */
+  .compare { display: grid; grid-template-columns: 1fr 1fr; width: 100vw; height: 100vh; }
+  .panel { position: relative; overflow: hidden; display: flex; align-items: center; justify-content: center; }
+  .panel.plain { background: #000; }
+  .panel .frame { --frame-w: 86%; }
+  .panel .tag {
+    position: absolute; bottom: 18px; left: 50%; transform: translateX(-50%);
+    font-size: 11px; letter-spacing: 0.22em; text-transform: uppercase;
+    color: rgba(255,255,255,0.55); z-index: 5;
+  }
+  .panel.plain .tag { color: rgba(255,255,255,0.35); }
+</style>
+</head>
+<body>
+  <div id="app"></div>
+<script>
+  const q = new URLSearchParams(location.search);
+  const slug = q.get('slug') || 'sidney';
+  const src = `../public/media/atlas/videos/${slug}/poster.jpg`;
+  const compare = q.get('compare') === '1';
+  const mobile = q.get('mode') === 'mobile';
+
+  function unit(cls) {
+    return `
+      <div class="stage ${cls}">
+        ${cls.includes('ambient-on') ? `<div class="ambient" style="--frame:url('${src}')"></div>
+        <div class="ambient-near" style="--frame:url('${src}')"></div>` : ''}
+        <div class="vignette"></div>
+        <div class="frame"><img src="${src}" alt=""></div>
+      </div>`;
+  }
+
+  const app = document.getElementById('app');
+  if (compare) {
+    app.innerHTML = `
+      <div class="compare">
+        <div class="panel plain">${unit('')}<span class="tag">Sin iluminación ambiental</span></div>
+        <div class="panel ambient-on">${unit('ambient-on')}<span class="tag">Con iluminación ambiental</span></div>
+      </div>`;
+  } else {
+    document.body.classList.toggle('mode-mobile', mobile);
+    app.innerHTML = unit('ambient-on ' + (mobile ? 'mode-mobile' : ''));
+  }
+</script>
+</body>
+</html>

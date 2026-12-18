@@ -1,0 +1,25 @@
+{
+  "modo": "reduced",
+  "reducido": true,
+  "estado": {
+    "videoFit": "contain",
+    "t": 3.3,
+    "paused": false,
+    "ambientOpacity": 0.85,
+    "ambientBg": "radial-gradient(95% 60% at 50% 0%, rgba(114, 136, ",
+    "canvasInFrame": false,
+    "canvasEnEscenario": true,
+    "toggle": "✨ Ambiente",
+    "state": "Reproduciendo…"
+  },
+  "fps": 61,
+  "pausa": {
+    "paused": true,
+    "t": 5,
+    "ambientOpacity": 0.85
+  },
+  "oculta": {
+    "paused": true
+  },
+  "errores": []
+}

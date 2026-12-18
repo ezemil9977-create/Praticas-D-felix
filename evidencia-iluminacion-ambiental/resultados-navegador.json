@@ -1,0 +1,104 @@
+{
+  "escritorio": {
+    "sydney": {
+      "videoFit": "contain",
+      "videoMuted": true,
+      "t": 2.6,
+      "ambientCssOpacity": 0.85,
+      "ambientBg": "radial-gradient(95% 60% at 50% 0%, rgba(152, 168, 191, 0.95)",
+      "canvasInFrame": true,
+      "canvasSize": {
+        "w": 632,
+        "h": 400,
+        "cw": 1265,
+        "ch": 800
+      },
+      "stageCanvasVisible": null,
+      "toggle": "✨ Ambiente",
+      "panel": false,
+      "state": "Reproduciendo…"
+    },
+    "fpsConAmbiente": 60,
+    "serengeti": {
+      "videoFit": "contain",
+      "videoMuted": true,
+      "t": 2.7,
+      "ambientCssOpacity": 0.85,
+      "ambientBg": "radial-gradient(95% 60% at 50% 0%, rgba(152, 166, 182, 0.95)",
+      "canvasInFrame": true,
+      "canvasSize": {
+        "w": 632,
+        "h": 400,
+        "cw": 1265,
+        "ch": 800
+      },
+      "stageCanvasVisible": null,
+      "toggle": "✨ Ambiente",
+      "panel": false,
+      "state": "Reproduciendo…"
+    }
+  },
+  "movil": {
+    "guiza": {
+      "videoFit": "contain",
+      "videoMuted": true,
+      "t": 2.7,
+      "ambientCssOpacity": 0.85,
+      "ambientBg": "radial-gradient(95% 60% at 50% 0%, rgba(114, 136, 157, 0.95)",
+      "canvasInFrame": true,
+      "canvasSize": {
+        "w": 341,
+        "h": 738,
+        "cw": 390,
+        "ch": 844
+      },
+      "stageCanvasVisible": null,
+      "toggle": "✨ Ambiente",
+      "panel": false,
+      "state": "Reproduciendo…"
+    },
+    "fps": 60
+  },
+  "controles": {
+    "apagado": {
+      "videoFit": "contain",
+      "videoMuted": true,
+      "t": 5.8,
+      "ambientCssOpacity": 0,
+      "ambientBg": "radial-gradient(95% 60% at 50% 0%, rgba(152, 168, 191, 0.95)",
+      "canvasInFrame": false,
+      "canvasSize": null,
+      "stageCanvasVisible": "hidden",
+      "toggle": "✨ Ambiente apagado",
+      "panel": false,
+      "state": "Reproduciendo…"
+    },
+    "fpsSinAmbiente": 60,
+    "encendido": {
+      "videoFit": "contain",
+      "videoMuted": true,
+      "t": 9.4,
+      "ambientCssOpacity": 0.85,
+      "ambientBg": "radial-gradient(95% 60% at 50% 0%, rgba(152, 168, 191, 0.95)",
+      "canvasInFrame": true,
+      "canvasSize": {
+        "w": 632,
+        "h": 400,
+        "cw": 1265,
+        "ch": 800
+      },
+      "stageCanvasVisible": null,
+      "toggle": "✨ Ambiente",
+      "panel": true,
+      "state": "Reproduciendo…"
+    },
+    "panelAbierto": true,
+    "intensidad20": "20"
+  },
+  "cierre": {
+    "immersive": false,
+    "canvasEnEscenario": true,
+    "canvasEnFrame": false
+  },
+  "errores": []
+}

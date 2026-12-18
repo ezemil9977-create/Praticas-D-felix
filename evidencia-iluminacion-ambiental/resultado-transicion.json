@@ -1,0 +1,210 @@
+{
+  "rampa": [
+    {
+      "ms": 0,
+      "fase": "Viajando al destino…",
+      "luz": 0,
+      "t": 0,
+      "muted": true,
+      "audio": 0,
+      "canvas": false
+    },
+    {
+      "ms": 167,
+      "fase": "Cargando vídeo…",
+      "luz": 0.297479,
+      "t": 0,
+      "muted": true,
+      "audio": 0,
+      "canvas": false
+    },
+    {
+      "ms": 291,
+      "fase": "Reproduciendo…",
+      "luz": 0.575108,
+      "t": 0,
+      "muted": true,
+      "audio": 5964,
+      "canvas": true
+    },
+    {
+      "ms": 431,
+      "fase": "Reproduciendo…",
+      "luz": 0.814548,
+      "t": 0.2,
+      "muted": true,
+      "audio": 7684,
+      "canvas": true
+    },
+    {
+      "ms": 571,
+      "fase": "Reproduciendo…",
+      "luz": 0.848449,
+      "t": 0.3,
+      "muted": true,
+      "audio": 10112,
+      "canvas": true
+    },
+    {
+      "ms": 695,
+      "fase": "Reproduciendo…",
+      "luz": 0.85,
+      "t": 0.4,
+      "muted": true,
+      "audio": 11866,
+      "canvas": true
+    },
+    {
+      "ms": 819,
+      "fase": "Reproduciendo…",
+      "luz": 0.85,
+      "t": 0.6,
+      "muted": true,
+      "audio": 13980,
+      "canvas": true
+    },
+    {
+      "ms": 944,
+      "fase": "Reproduciendo…",
+      "luz": 0.85,
+      "t": 0.7,
+      "muted": true,
+      "audio": 16391,
+      "canvas": true
+    },
+    {
+      "ms": 1083,
+      "fase": "Reproduciendo…",
+      "luz": 0.85,
+      "t": 0.8,
+      "muted": true,
+      "audio": 18489,
+      "canvas": true
+    },
+    {
+      "ms": 1206,
+      "fase": "Reproduciendo…",
+      "luz": 0.85,
+      "t": 1,
+      "muted": true,
+      "audio": 20556,
+      "canvas": true
+    },
+    {
+      "ms": 1345,
+      "fase": "Reproduciendo…",
+      "luz": 0.85,
+      "t": 1.1,
+      "muted": true,
+      "audio": 22680,
+      "canvas": true
+    },
+    {
+      "ms": 1471,
+      "fase": "Reproduciendo…",
+      "luz": 0.85,
+      "t": 1.2,
+      "muted": true,
+      "audio": 24752,
+      "canvas": true
+    },
+    {
+      "ms": 1595,
+      "fase": "Reproduciendo…",
+      "luz": 0.85,
+      "t": 1.3,
+      "muted": true,
+      "audio": 26836,
+      "canvas": true
+    },
+    {
+      "ms": 1734,
+      "fase": "Reproduciendo…",
+      "luz": 0.85,
+      "t": 1.5,
+      "muted": true,
+      "audio": 28881,
+      "canvas": true
+    },
+    {
+      "ms": 1860,
+      "fase": "Reproduciendo…",
+      "luz": 0.85,
+      "t": 1.6,
+      "muted": true,
+      "audio": 31308,
+      "canvas": true
+    },
+    {
+      "ms": 2001,
+      "fase": "Reproduciendo…",
+      "luz": 0.85,
+      "t": 1.7,
+      "muted": true,
+      "audio": 33229,
+      "canvas": true
+    },
+    {
+      "ms": 2126,
+      "fase": "Reproduciendo…",
+      "luz": 0.85,
+      "t": 1.9,
+      "muted": true,
+      "audio": 35255,
+      "canvas": true
+    },
+    {
+      "ms": 2253,
+      "fase": "Reproduciendo…",
+      "luz": 0.85,
+      "t": 2,
+      "muted": true,
+      "audio": 36980,
+      "canvas": true
+    },
+    {
+      "ms": 2375,
+      "fase": "Reproduciendo…",
+      "luz": 0.85,
+      "t": 2.1,
+      "muted": true,
+      "audio": 39072,
+      "canvas": true
+    },
+    {
+      "ms": 2501,
+      "fase": "Reproduciendo…",
+      "luz": 0.85,
+      "t": 2.2,
+      "muted": true,
+      "audio": 41511,
+      "canvas": true
+    }
+  ],
+  "reposo": {
+    "fase": "Reproduciendo…",
+    "luz": 0.85,
+    "t": 4.9,
+    "muted": true,
+    "audio": 83996,
+    "canvas": true
+  },
+  "conAudio": {
+    "fase": "Reproduciendo…",
+    "luz": 0.85,
+    "t": 6.9,
+    "muted": false,
+    "audio": 117097,
+    "canvas": true
+  },
+  "salidaMedia": {
+    "luz": 0.122608,
+    "fase": "Pausado."
+  },
+  "salida": {
+    "immersive": false,
+    "canvasEnEscenario": true,
+    "canvasEnFrame": false
+  },
+  "errores": []
+}
