@@ -1,0 +1,203 @@
+{
+  "app": "http://127.0.0.1:4200/seccion3",
+  "fecha": "2026-12-12T22:53:27.839Z",
+  "sizes": [
+    {
+      "name": "vista-planetaria-1920x1080",
+      "vw": 1920,
+      "vh": 1080,
+      "cores": 8,
+      "title": "Atlas de Luz",
+      "stage": {
+        "x": 96,
+        "y": 199.65625,
+        "w": 1728,
+        "h": 848.34375
+      },
+      "canvas": {
+        "w": 1728,
+        "h": 848
+      },
+      "scrollW": 1920,
+      "scrollH": 1080,
+      "ready": true,
+      "titleDone": true
+    },
+    {
+      "name": "vista-planetaria-1366x768",
+      "vw": 1366,
+      "vh": 768,
+      "cores": 8,
+      "title": "Atlas de Luz",
+      "stage": {
+        "x": 68.296875,
+        "y": 173.5,
+        "w": 1229.40625,
+        "h": 570.5
+      },
+      "canvas": {
+        "w": 1229,
+        "h": 571
+      },
+      "scrollW": 1366,
+      "scrollH": 768,
+      "ready": true,
+      "titleDone": true
+    },
+    {
+      "name": "vista-planetaria-834x1112",
+      "vw": 834,
+      "vh": 1112,
+      "cores": 8,
+      "title": "Atlas de Luz",
+      "stage": {
+        "x": 41.6875,
+        "y": 160.03125,
+        "w": 750.625,
+        "h": 919.96875
+      },
+      "canvas": {
+        "w": 751,
+        "h": 920
+      },
+      "scrollW": 834,
+      "scrollH": 1112,
+      "ready": true,
+      "titleDone": true
+    },
+    {
+      "name": "vista-planetaria-390x844",
+      "vw": 390,
+      "vh": 844,
+      "cores": 8,
+      "title": "Atlas de Luz",
+      "stage": {
+        "x": 20,
+        "y": 191.1875,
+        "w": 350,
+        "h": 588.8125
+      },
+      "canvas": {
+        "w": 350,
+        "h": 589
+      },
+      "scrollW": 390,
+      "scrollH": 844,
+      "ready": true,
+      "titleDone": true
+    },
+    {
+      "name": "densidad-t0-1600x900",
+      "vw": 1600,
+      "vh": 900,
+      "cores": 8,
+      "title": "Atlas de Luz",
+      "stage": {
+        "x": 80,
+        "y": 199.65625,
+        "w": 1440,
+        "h": 668.34375
+      },
+      "canvas": {
+        "w": 1440,
+        "h": 668
+      },
+      "scrollW": 1600,
+      "scrollH": 900,
+      "ready": true,
+      "titleDone": true
+    },
+    {
+      "name": "densidad-t1-1600x900",
+      "vw": 1600,
+      "vh": 900,
+      "cores": 6,
+      "title": "Atlas de Luz",
+      "stage": {
+        "x": 80,
+        "y": 199.65625,
+        "w": 1440,
+        "h": 668.34375
+      },
+      "canvas": {
+        "w": 1440,
+        "h": 668
+      },
+      "scrollW": 1600,
+      "scrollH": 900,
+      "ready": true,
+      "titleDone": true
+    },
+    {
+      "name": "densidad-t2-1600x900",
+      "vw": 1600,
+      "vh": 900,
+      "cores": 4,
+      "title": "Atlas de Luz",
+      "stage": {
+        "x": 80,
+        "y": 199.65625,
+        "w": 1440,
+        "h": 668.34375
+      },
+      "canvas": {
+        "w": 1440,
+        "h": 668
+      },
+      "scrollW": 1600,
+      "scrollH": 900,
+      "ready": true,
+      "titleDone": true
+    },
+    {
+      "name": "ambiente-t3-1600x900",
+      "vw": 1600,
+      "vh": 900,
+      "cores": 2,
+      "title": "Atlas de Luz",
+      "stage": {
+        "x": 80,
+        "y": 199.65625,
+        "w": 1440,
+        "h": 668.34375
+      },
+      "canvas": {
+        "w": 1440,
+        "h": 668
+      },
+      "scrollW": 1600,
+      "scrollH": 900,
+      "ready": true,
+      "titleDone": true
+    },
+    {
+      "name": "ambiente-t3-escritorio-1366x768",
+      "vw": 1366,
+      "vh": 768,
+      "cores": 2,
+      "title": "Atlas de Luz",
+      "stage": {
+        "x": 68.296875,
+        "y": 173.5,
+        "w": 1229.40625,
+        "h": 570.5
+      },
+      "canvas": {
+        "w": 1229,
+        "h": 571
+      },
+      "scrollW": 1366,
+      "scrollH": 768,
+      "ready": true,
+      "titleDone": true
+    }
+  ],
+  "heapCyclesKb": [
+    60401,
+    40554,
+    54603,
+    31714,
+    57084
+  ],
+  "errors": []
+}
