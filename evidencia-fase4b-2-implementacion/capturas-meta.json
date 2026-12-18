@@ -1,0 +1,50 @@
+[
+  {
+    "name": "dia-1920x1080",
+    "w": 1920,
+    "h": 1080,
+    "date": "2026-12-13",
+    "minutes": 720,
+    "set": "720",
+    "canvases": 1,
+    "atlasCanvases": 1,
+    "clock": "12:00",
+    "state": "Simulado",
+    "ready": true,
+    "tier": "T0",
+    "cores": 16,
+    "file": "dia-1920x1080.png"
+  },
+  {
+    "name": "atardecer-1920x1080",
+    "w": 1920,
+    "h": 1080,
+    "date": "2026-12-13",
+    "minutes": 1290,
+    "set": "1290",
+    "canvases": 1,
+    "atlasCanvases": 1,
+    "clock": "21:30",
+    "state": "Simulado",
+    "ready": true,
+    "tier": "T0",
+    "cores": 16,
+    "file": "atardecer-1920x1080.png"
+  },
+  {
+    "name": "noche-1920x1080",
+    "w": 1920,
+    "h": 1080,
+    "date": "2026-12-13",
+    "minutes": 240,
+    "set": "240",
+    "canvases": 1,
+    "atlasCanvases": 1,
+    "clock": "04:00",
+    "state": "Simulado",
+    "ready": true,
+    "tier": "T0",
+    "cores": 16,
+    "file": "noche-1920x1080.png"
+  }
+]
