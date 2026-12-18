@@ -1,0 +1,200 @@
+[
+  {
+    "variant": "ref",
+    "w": 1920,
+    "h": 1080,
+    "tag": "1920x1080",
+    "ready": true,
+    "canvases": 1,
+    "clock": "00:16En vivoAhora",
+    "title": "Explora República Dominicana · Agencia de viajes — Prácticas D. Félix",
+    "file": "ref-1920x1080.png"
+  },
+  {
+    "variant": "noglow",
+    "w": 1920,
+    "h": 1080,
+    "tag": "1920x1080",
+    "ready": true,
+    "canvases": 1,
+    "clock": "00:16En vivoAhora",
+    "title": "Explora República Dominicana · Agencia de viajes — Prácticas D. Félix",
+    "file": "noglow-1920x1080.png"
+  },
+  {
+    "variant": "nobloom",
+    "w": 1920,
+    "h": 1080,
+    "tag": "1920x1080",
+    "ready": true,
+    "canvases": 1,
+    "clock": "00:17En vivoAhora",
+    "title": "Explora República Dominicana · Agencia de viajes — Prácticas D. Félix",
+    "file": "nobloom-1920x1080.png"
+  },
+  {
+    "variant": "norim",
+    "w": 1920,
+    "h": 1080,
+    "tag": "1920x1080",
+    "ready": true,
+    "canvases": 1,
+    "clock": "00:17En vivoAhora",
+    "title": "Explora República Dominicana · Agencia de viajes — Prácticas D. Félix",
+    "file": "norim-1920x1080.png"
+  },
+  {
+    "variant": "noatmo",
+    "w": 1920,
+    "h": 1080,
+    "tag": "1920x1080",
+    "ready": true,
+    "canvases": 1,
+    "clock": "00:17En vivoAhora",
+    "title": "Explora República Dominicana · Agencia de viajes — Prácticas D. Félix",
+    "file": "noatmo-1920x1080.png"
+  },
+  {
+    "variant": "noatmo+nobloom",
+    "w": 1920,
+    "h": 1080,
+    "tag": "1920x1080",
+    "ready": true,
+    "canvases": 1,
+    "clock": "00:17En vivoAhora",
+    "title": "Explora República Dominicana · Agencia de viajes — Prácticas D. Félix",
+    "file": "noatmo_nobloom-1920x1080.png"
+  },
+  {
+    "variant": "noglow+nobloom",
+    "w": 1920,
+    "h": 1080,
+    "tag": "1920x1080",
+    "ready": true,
+    "canvases": 1,
+    "clock": "00:17En vivoAhora",
+    "title": "Explora República Dominicana · Agencia de viajes — Prácticas D. Félix",
+    "file": "noglow_nobloom-1920x1080.png"
+  },
+  {
+    "variant": "norim+nobloom",
+    "w": 1920,
+    "h": 1080,
+    "tag": "1920x1080",
+    "ready": true,
+    "canvases": 1,
+    "clock": "00:17En vivoAhora",
+    "title": "Explora República Dominicana · Agencia de viajes — Prácticas D. Félix",
+    "file": "norim_nobloom-1920x1080.png"
+  },
+  {
+    "variant": "rimlow",
+    "w": 1920,
+    "h": 1080,
+    "tag": "1920x1080",
+    "ready": true,
+    "canvases": 1,
+    "clock": "00:17En vivoAhora",
+    "title": "Explora República Dominicana · Agencia de viajes — Prácticas D. Félix",
+    "file": "rimlow-1920x1080.png"
+  },
+  {
+    "variant": "ref",
+    "w": 390,
+    "h": 844,
+    "tag": "390x844",
+    "ready": true,
+    "canvases": 1,
+    "clock": null,
+    "title": "Explora República Dominicana · Agencia de viajes — Prácticas D. Félix",
+    "file": "ref-390x844.png"
+  },
+  {
+    "variant": "noglow",
+    "w": 390,
+    "h": 844,
+    "tag": "390x844",
+    "ready": true,
+    "canvases": 1,
+    "clock": null,
+    "title": "Explora República Dominicana · Agencia de viajes — Prácticas D. Félix",
+    "file": "noglow-390x844.png"
+  },
+  {
+    "variant": "nobloom",
+    "w": 390,
+    "h": 844,
+    "tag": "390x844",
+    "ready": true,
+    "canvases": 1,
+    "clock": null,
+    "title": "Explora República Dominicana · Agencia de viajes — Prácticas D. Félix",
+    "file": "nobloom-390x844.png"
+  },
+  {
+    "variant": "norim",
+    "w": 390,
+    "h": 844,
+    "tag": "390x844",
+    "ready": true,
+    "canvases": 1,
+    "clock": null,
+    "title": "Explora República Dominicana · Agencia de viajes — Prácticas D. Félix",
+    "file": "norim-390x844.png"
+  },
+  {
+    "variant": "noatmo",
+    "w": 390,
+    "h": 844,
+    "tag": "390x844",
+    "ready": true,
+    "canvases": 1,
+    "clock": null,
+    "title": "Explora República Dominicana · Agencia de viajes — Prácticas D. Félix",
+    "file": "noatmo-390x844.png"
+  },
+  {
+    "variant": "noatmo+nobloom",
+    "w": 390,
+    "h": 844,
+    "tag": "390x844",
+    "ready": true,
+    "canvases": 1,
+    "clock": null,
+    "title": "Explora República Dominicana · Agencia de viajes — Prácticas D. Félix",
+    "file": "noatmo_nobloom-390x844.png"
+  },
+  {
+    "variant": "noglow+nobloom",
+    "w": 390,
+    "h": 844,
+    "tag": "390x844",
+    "ready": true,
+    "canvases": 1,
+    "clock": null,
+    "title": "Explora República Dominicana · Agencia de viajes — Prácticas D. Félix",
+    "file": "noglow_nobloom-390x844.png"
+  },
+  {
+    "variant": "norim+nobloom",
+    "w": 390,
+    "h": 844,
+    "tag": "390x844",
+    "ready": true,
+    "canvases": 1,
+    "clock": null,
+    "title": "Explora República Dominicana · Agencia de viajes — Prácticas D. Félix",
+    "file": "norim_nobloom-390x844.png"
+  },
+  {
+    "variant": "rimlow",
+    "w": 390,
+    "h": 844,
+    "tag": "390x844",
+    "ready": true,
+    "canvases": 1,
+    "clock": null,
+    "title": "Explora República Dominicana · Agencia de viajes — Prácticas D. Félix",
+    "file": "rimlow-390x844.png"
+  }
+]

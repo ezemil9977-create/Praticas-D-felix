@@ -1,0 +1,81 @@
+{
+  "fecha": "2026-12-12",
+  "metodo": "Muestreo del canal azul (B) sobre las capturas corregidas de 4B-1, en una linea horizontal que pasa por el centro del planeta. Sin realce. Los valores son RGB de 8 bits leidos del PNG.",
+  "capturas": [
+    {
+      "archivo": "evidencia-fase4b-1-correcciones/vista-planetaria-1920x1080.png",
+      "perfil": "T0",
+      "viewport": [1920, 1080],
+      "centro_planeta_px": [960, 624],
+      "limbo_derecho_px_aprox": 1420,
+      "radio_planeta_px_aprox": 460,
+      "muestras_B": {
+        "1385": 0,
+        "1410": 0,
+        "1435": 122,
+        "1460": 116,
+        "1510": 115,
+        "1560": 116,
+        "1610": 115,
+        "1635": 102,
+        "1660": 85,
+        "1685": 68,
+        "1710": 52,
+        "1735": 34,
+        "1760": 21,
+        "1800": 21
+      },
+      "extension_halo_aprox_px": 330,
+      "extension_en_radios": 0.72,
+      "observacion": "Meseta de B~115 desde el limbo hasta ~215 px; luego caida hasta el fondo (B~21). No es una caida atmosferica natural."
+    },
+    {
+      "archivo": "evidencia-fase4b-1-correcciones/vista-planetaria-1366x768.png",
+      "perfil": "T1",
+      "viewport": [1366, 768],
+      "centro_planeta_px": [683, 459],
+      "limbo_derecho_px_aprox": 1020,
+      "radio_planeta_px_aprox": 337,
+      "muestras_B": {
+        "983": 14,
+        "1008": 44,
+        "1033": 116,
+        "1058": 115,
+        "1108": 115,
+        "1133": 115,
+        "1158": 106,
+        "1183": 83,
+        "1208": 58,
+        "1233": 35,
+        "1258": 22
+      },
+      "extension_halo_aprox_px": 238,
+      "extension_en_radios": 0.71,
+      "observacion": "Misma forma que 1920: meseta y caida."
+    },
+    {
+      "archivo": "evidencia-fase4b-1-correcciones/vista-planetaria-390x844.png",
+      "perfil": "T3",
+      "viewport": [390, 844],
+      "centro_planeta_px": [195, 485],
+      "limbo_derecho_px_aprox": 295,
+      "radio_planeta_px_aprox": 100,
+      "muestras_B": {
+        "270": 13,
+        "295": 172,
+        "320": 18,
+        "345": 20,
+        "370": 23
+      },
+      "extension_halo_aprox_px": 25,
+      "extension_en_radios": 0.25,
+      "observacion": "Sin bloom ni outerGlow (T3): el halo es un borde fino. Confirma que la amplitud de T0/T1 procede del bloom y del glow, no del shader del cielo."
+    }
+  ],
+  "perfiles": {
+    "T0": { "bloom": true, "outerGlow": true, "rim": true },
+    "T1": { "bloom": true, "outerGlow": true, "rim": true },
+    "T2": { "bloom": false, "outerGlow": false, "rim": true },
+    "T3": { "bloom": false, "outerGlow": false, "rim": true }
+  }
+}

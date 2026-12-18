@@ -1,0 +1,450 @@
+{
+  "method": "Canal B sobre y=624 (1920), limbo fijo x=1420 (geometria identica). Fondo mediano x=1804..1917. Sin realce.",
+  "results": {
+    "ref": {
+      "bg": 23,
+      "peak": 171,
+      "peakX": 1427,
+      "limb": 1420,
+      "extent": 323,
+      "r90": 310,
+      "plateau": 15,
+      "fieldPeak": 116,
+      "fieldPlateau": 182,
+      "peakRGB": [
+        130,
+        154,
+        171
+      ]
+    },
+    "noglow": {
+      "bg": 23,
+      "peak": 168,
+      "peakX": 1425,
+      "limb": 1420,
+      "extent": 323,
+      "r90": 310,
+      "plateau": 15,
+      "fieldPeak": 116,
+      "fieldPlateau": 182,
+      "peakRGB": [
+        123,
+        149,
+        168
+      ]
+    },
+    "nobloom": {
+      "bg": 23,
+      "peak": 171,
+      "peakX": 1427,
+      "limb": 1420,
+      "extent": 323,
+      "r90": 310,
+      "plateau": 15,
+      "fieldPeak": 116,
+      "fieldPlateau": 182,
+      "peakRGB": [
+        130,
+        154,
+        171
+      ]
+    },
+    "norim": {
+      "bg": 23,
+      "peak": 125,
+      "peakX": 1443,
+      "limb": 1420,
+      "extent": 323,
+      "r90": 316,
+      "plateau": 199,
+      "fieldPeak": 116,
+      "fieldPlateau": 182,
+      "peakRGB": [
+        0,
+        74,
+        125
+      ]
+    },
+    "noatmo": {
+      "bg": 23,
+      "peak": 116,
+      "peakX": 1422,
+      "limb": 1420,
+      "extent": 323,
+      "r90": 318,
+      "plateau": 211,
+      "fieldPeak": 116,
+      "fieldPlateau": 182,
+      "peakRGB": [
+        0,
+        54,
+        116
+      ]
+    },
+    "noatmo_nobloom": {
+      "bg": 23,
+      "peak": 116,
+      "peakX": 1422,
+      "limb": 1420,
+      "extent": 323,
+      "r90": 318,
+      "plateau": 211,
+      "fieldPeak": 116,
+      "fieldPlateau": 182,
+      "peakRGB": [
+        0,
+        54,
+        116
+      ]
+    },
+    "noglow_nobloom": {
+      "bg": 23,
+      "peak": 168,
+      "peakX": 1425,
+      "limb": 1420,
+      "extent": 323,
+      "r90": 310,
+      "plateau": 15,
+      "fieldPeak": 116,
+      "fieldPlateau": 182,
+      "peakRGB": [
+        123,
+        149,
+        168
+      ]
+    },
+    "norim_nobloom": {
+      "bg": 23,
+      "peak": 126,
+      "peakX": 1446,
+      "limb": 1420,
+      "extent": 323,
+      "r90": 316,
+      "plateau": 198,
+      "fieldPeak": 116,
+      "fieldPlateau": 182,
+      "peakRGB": [
+        0,
+        75,
+        126
+      ]
+    },
+    "rimlow": {
+      "bg": 23,
+      "peak": 139,
+      "peakX": 1430,
+      "limb": 1420,
+      "extent": 323,
+      "r90": 315,
+      "plateau": 18,
+      "fieldPeak": 116,
+      "fieldPlateau": 182,
+      "peakRGB": [
+        54,
+        100,
+        139
+      ]
+    }
+  },
+  "diffs": {
+    "ref__noglow": {
+      "field": {
+        "mean": 0,
+        "max": 0
+      },
+      "rim": {
+        "mean": 4.53,
+        "max": 41
+      },
+      "stars": {
+        "mean": 0.82,
+        "max": 209
+      }
+    },
+    "ref__nobloom": {
+      "field": {
+        "mean": 0,
+        "max": 2
+      },
+      "rim": {
+        "mean": 0.23,
+        "max": 38
+      },
+      "stars": {
+        "mean": 1.38,
+        "max": 209
+      }
+    },
+    "ref__norim": {
+      "field": {
+        "mean": 0,
+        "max": 0
+      },
+      "rim": {
+        "mean": 20.75,
+        "max": 165
+      },
+      "stars": {
+        "mean": 0.47,
+        "max": 209
+      }
+    },
+    "ref__noatmo": {
+      "field": {
+        "mean": 0,
+        "max": 0
+      },
+      "rim": {
+        "mean": 25.68,
+        "max": 165
+      },
+      "stars": {
+        "mean": 0.06,
+        "max": 100
+      }
+    },
+    "ref__noatmo_nobloom": {
+      "field": {
+        "mean": 0,
+        "max": 2
+      },
+      "rim": {
+        "mean": 25.72,
+        "max": 165
+      },
+      "stars": {
+        "mean": 1.84,
+        "max": 209
+      }
+    },
+    "noatmo__noatmo_nobloom": {
+      "field": {
+        "mean": 0,
+        "max": 2
+      },
+      "rim": {
+        "mean": 0.08,
+        "max": 59
+      },
+      "stars": {
+        "mean": 1.84,
+        "max": 209
+      }
+    },
+    "ref__rimlow": {
+      "field": {
+        "mean": 0,
+        "max": 0
+      },
+      "rim": {
+        "mean": 13.59,
+        "max": 114
+      },
+      "stars": {
+        "mean": 0.47,
+        "max": 209
+      }
+    },
+    "noglow__noglow_nobloom": {
+      "field": {
+        "mean": 0,
+        "max": 2
+      },
+      "rim": {
+        "mean": 0.26,
+        "max": 36
+      },
+      "stars": {
+        "mean": 0.23,
+        "max": 209
+      }
+    },
+    "norim__norim_nobloom": {
+      "field": {
+        "mean": 0,
+        "max": 2
+      },
+      "rim": {
+        "mean": 0.42,
+        "max": 109
+      },
+      "stars": {
+        "mean": 0.58,
+        "max": 209
+      }
+    }
+  },
+  "small": {
+    "ref": {
+      "bordeDerecho_B": [
+        22,
+        22,
+        22,
+        21,
+        21,
+        21,
+        22,
+        21,
+        22,
+        22,
+        23,
+        21,
+        23,
+        23,
+        23,
+        23,
+        23,
+        23,
+        23,
+        23,
+        23,
+        23,
+        23,
+        23,
+        23,
+        23,
+        23,
+        23,
+        23,
+        23,
+        23,
+        23,
+        23,
+        23,
+        23,
+        23,
+        23,
+        23,
+        23,
+        23,
+        23,
+        23,
+        23,
+        23,
+        23,
+        23,
+        23,
+        23,
+        23,
+        23,
+        23,
+        23
+      ],
+      "max": 23
+    },
+    "noatmo": {
+      "bordeDerecho_B": [
+        22,
+        22,
+        22,
+        21,
+        21,
+        21,
+        22,
+        21,
+        22,
+        22,
+        23,
+        21,
+        23,
+        23,
+        23,
+        23,
+        23,
+        23,
+        23,
+        23,
+        23,
+        23,
+        23,
+        23,
+        23,
+        23,
+        23,
+        23,
+        23,
+        23,
+        23,
+        23,
+        23,
+        23,
+        23,
+        23,
+        23,
+        23,
+        23,
+        23,
+        23,
+        23,
+        23,
+        23,
+        23,
+        23,
+        23,
+        23,
+        23,
+        23,
+        23,
+        23
+      ],
+      "max": 23
+    },
+    "noatmo_nobloom": {
+      "bordeDerecho_B": [
+        22,
+        22,
+        22,
+        21,
+        21,
+        21,
+        22,
+        21,
+        22,
+        22,
+        23,
+        21,
+        23,
+        23,
+        23,
+        23,
+        23,
+        23,
+        23,
+        23,
+        23,
+        23,
+        23,
+        23,
+        23,
+        23,
+        23,
+        23,
+        23,
+        23,
+        23,
+        23,
+        23,
+        23,
+        23,
+        23,
+        23,
+        23,
+        23,
+        23,
+        23,
+        23,
+        23,
+        23,
+        23,
+        23,
+        23,
+        23,
+        23,
+        23,
+        23,
+        23
+      ],
+      "max": 23
+    }
+  }
+}
