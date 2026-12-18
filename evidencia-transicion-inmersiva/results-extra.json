@@ -1,0 +1,98 @@
+{
+  "samanaWindows": [
+    {
+      "id": "3",
+      "x": 510,
+      "y": 585,
+      "topId": "3"
+    },
+    {
+      "id": "1",
+      "x": 695,
+      "y": 718,
+      "topId": "1"
+    }
+  ],
+  "samanaClick": {
+    "title": "Samaná · República Dominicana",
+    "paused": false,
+    "t": 7.0829,
+    "d": 9.999999,
+    "src": "samana/index.m3u8"
+  },
+  "rapidLong": {
+    "title": "Samaná · República Dominicana",
+    "paused": false,
+    "t": 8.8475,
+    "d": 9.999999,
+    "state": "Reproduciendo…",
+    "src": "samana/index.m3u8"
+  },
+  "hlsBlocked": {
+    "title": "Punta Cana · República Dominicana",
+    "state": "El vídeo no se pudo cargar. Puedes reintentar o volver al globo: el globo no se ve afectado.",
+    "hasRetry": true,
+    "hasClose": true,
+    "canvas": true,
+    "blockedCount": 2
+  },
+  "hlsRetry": {
+    "title": "Punta Cana · República Dominicana",
+    "paused": false,
+    "t": 8.8562,
+    "d": 9.999999,
+    "state": "Reproduciendo…"
+  },
+  "hiddenTab": {
+    "before": {
+      "paused": false,
+      "t": 5.8659
+    },
+    "hiddenState": {
+      "vis": "hidden",
+      "paused": false,
+      "previews": 0
+    },
+    "after": {
+      "vis": "visible",
+      "paused": true,
+      "t": 9.999999,
+      "previews": 0
+    }
+  },
+  "afterHiddenClose": {
+    "immersive": false,
+    "previews": 2,
+    "canvas": true
+  },
+  "context": {
+    "mid": {
+      "lost": true,
+      "notice": null,
+      "layers": 59,
+      "previews": 0
+    },
+    "after": {
+      "restored": true,
+      "canvas": true,
+      "labels": 61,
+      "previews": 2
+    }
+  },
+  "mobile360imm": {
+    "found": true,
+    "title": "Punta Cana · República Dominicana",
+    "paused": false,
+    "t": 6.8652,
+    "d": 9.999999,
+    "iw": 360,
+    "ih": 800,
+    "rect": {
+      "w": 360,
+      "h": 800
+    },
+    "overflowX": false,
+    "hasPlay": true,
+    "hasClose": true
+  }
+}

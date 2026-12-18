@@ -1,0 +1,247 @@
+{
+  "pc": {
+    "focused": true,
+    "windows": {
+      "list": [
+        {
+          "id": "1",
+          "x": 507,
+          "y": 585,
+          "w": 220
+        },
+        {
+          "id": "3",
+          "x": 323,
+          "y": 450,
+          "w": 220
+        }
+      ]
+    },
+    "click": {
+      "x": 627,
+      "y": 695.953125,
+      "topId": "1"
+    },
+    "immersion": {
+      "found": true,
+      "title": "Punta Cana · República Dominicana",
+      "paused": false,
+      "muted": true,
+      "t": 8.6728,
+      "d": 9.999999,
+      "vw": 1920,
+      "vh": 1080,
+      "rect": {
+        "w": 1265,
+        "h": 900
+      },
+      "fs": false
+    },
+    "paused": {
+      "paused": true,
+      "t": 8.6761,
+      "btn": "▶ Reproducir"
+    },
+    "resumed": {
+      "paused": false,
+      "t": 9.8866
+    },
+    "soundOn": {
+      "muted": false,
+      "paused": true
+    },
+    "afterClose": {
+      "immersive": false,
+      "immVideos": 0,
+      "previews": 2,
+      "fs": false
+    }
+  },
+  "sd": {
+    "focused": true,
+    "windows": {
+      "list": [
+        {
+          "id": "2",
+          "x": 519,
+          "y": 587,
+          "w": 220
+        },
+        {
+          "id": "3",
+          "x": 651,
+          "y": 437,
+          "w": 220
+        }
+      ]
+    },
+    "click": {
+      "x": 629,
+      "y": 696.953125,
+      "topId": "2"
+    },
+    "immersion": {
+      "found": true,
+      "title": "Santo Domingo · República Dominicana",
+      "paused": false,
+      "muted": true,
+      "t": 8.3555,
+      "d": 9.999999,
+      "vw": 1920,
+      "vh": 1080,
+      "rect": {
+        "w": 1265,
+        "h": 900
+      },
+      "fs": false
+    },
+    "paused": {
+      "paused": true,
+      "t": 8.3582,
+      "btn": "▶ Reproducir"
+    },
+    "resumed": {
+      "paused": false,
+      "t": 9.5734
+    },
+    "soundOn": {
+      "muted": false,
+      "paused": true
+    },
+    "afterClose": {
+      "immersive": false,
+      "immVideos": 0,
+      "previews": 2,
+      "fs": false
+    }
+  },
+  "sam": {
+    "focused": true,
+    "windows": {
+      "list": [
+        {
+          "id": "2",
+          "x": 393,
+          "y": 737,
+          "w": 220
+        },
+        {
+          "id": "3",
+          "x": 525,
+          "y": 584,
+          "w": 220
+        }
+      ]
+    },
+    "click": {
+      "x": 635,
+      "y": 693.953125,
+      "topId": "3"
+    },
+    "immersion": {
+      "found": true,
+      "title": "Samaná · República Dominicana",
+      "paused": false,
+      "muted": true,
+      "t": 8.5117,
+      "d": 9.999999,
+      "vw": 1920,
+      "vh": 1080,
+      "rect": {
+        "w": 1265,
+        "h": 900
+      },
+      "fs": false
+    },
+    "paused": {
+      "paused": true,
+      "t": 8.513,
+      "btn": "▶ Reproducir"
+    },
+    "resumed": {
+      "paused": false,
+      "t": 9.7293
+    },
+    "soundOn": {
+      "muted": false,
+      "paused": true
+    },
+    "afterClose": {
+      "immersive": false,
+      "immVideos": 0,
+      "previews": 2,
+      "fs": false
+    }
+  },
+  "rapid": {
+    "title": "Santo Domingo · República Dominicana",
+    "paused": false,
+    "state": "Reproduciendo…",
+    "error": false,
+    "videos": 1
+  },
+  "ended": {
+    "ended": true,
+    "paused": true,
+    "state": "Vídeo terminado. Pulsa reproducir para verlo de nuevo."
+  },
+  "afterSound": {
+    "muted": false,
+    "paused": false,
+    "ended": false,
+    "t": 1.136
+  },
+  "cycles": [
+    {
+      "immersive": false,
+      "immVideos": 0,
+      "previews": 2
+    },
+    {
+      "immersive": false,
+      "immVideos": 0,
+      "previews": 2
+    },
+    {
+      "immersive": false,
+      "immVideos": 0,
+      "previews": 2
+    },
+    {
+      "immersive": false,
+      "immVideos": 0,
+      "previews": 2
+    },
+    {
+      "immersive": false,
+      "immVideos": 0,
+      "previews": 2
+    },
+    {
+      "immersive": false,
+      "immVideos": 0,
+      "previews": 2
+    },
+    {
+      "immersive": false,
+      "immVideos": 0,
+      "previews": 2
+    },
+    {
+      "immersive": false,
+      "immVideos": 0,
+      "previews": 2
+    },
+    {
+      "immersive": false,
+      "immVideos": 0,
+      "previews": 2
+    },
+    {
+      "immersive": false,
+      "immVideos": 0,
+      "previews": 2
+    }
+  ],
+  "log": []
+}
