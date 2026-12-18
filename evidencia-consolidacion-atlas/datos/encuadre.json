@@ -1,0 +1,76 @@
+{
+  "fov": 42,
+  "margin": 0.04,
+  "rows": [
+    {
+      "viewport": "1920×1080",
+      "tier": "T0",
+      "canvasCss": "1728×848",
+      "aspect": 2.0377,
+      "oldDistance": 2.6,
+      "newDistance": 2.892,
+      "oldRadiusPx": 460.23,
+      "newRadiusPx": 407.04,
+      "oldOverflowShortPx": 36.23,
+      "newOverflowShortPx": -16.96,
+      "oldDiameterPctShort": 108.5,
+      "newDiameterPctShort": 96
+    },
+    {
+      "viewport": "1366×768",
+      "tier": "T1",
+      "canvasCss": "1229×571",
+      "aspect": 2.1524,
+      "oldDistance": 2.6,
+      "newDistance": 2.892,
+      "oldRadiusPx": 309.9,
+      "newRadiusPx": 274.08,
+      "oldOverflowShortPx": 24.4,
+      "newOverflowShortPx": -11.42,
+      "oldDiameterPctShort": 108.5,
+      "newDiameterPctShort": 96
+    },
+    {
+      "viewport": "900×1200",
+      "tier": "T1",
+      "canvasCss": "810×1003",
+      "aspect": 0.8076,
+      "oldDistance": 2.7539,
+      "newDistance": 3.5059,
+      "oldRadiusPx": 509.15,
+      "newRadiusPx": 388.8,
+      "oldOverflowShortPx": 104.15,
+      "newOverflowShortPx": -16.2,
+      "oldDiameterPctShort": 125.7,
+      "newDiameterPctShort": 96
+    },
+    {
+      "viewport": "834×1112",
+      "tier": "T2",
+      "canvasCss": "751×920",
+      "aspect": 0.8163,
+      "oldDistance": 2.747,
+      "newDistance": 3.4714,
+      "oldRadiusPx": 468.38,
+      "newRadiusPx": 360.48,
+      "oldOverflowShortPx": 92.88,
+      "newOverflowShortPx": -15.02,
+      "oldDiameterPctShort": 124.7,
+      "newDiameterPctShort": 96
+    },
+    {
+      "viewport": "390×844",
+      "tier": "T3",
+      "canvasCss": "350×589",
+      "aspect": 0.5942,
+      "oldDistance": 2.9,
+      "newDistance": 4.6749,
+      "oldRadiusPx": 281.84,
+      "newRadiusPx": 168,
+      "oldOverflowShortPx": 106.84,
+      "newOverflowShortPx": -7,
+      "oldDiameterPctShort": 161,
+      "newDiameterPctShort": 96
+    }
+  ]
+}

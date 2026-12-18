@@ -1,0 +1,368 @@
+{
+  "resumen": {
+    "destinosCatalogo": 50,
+    "entradasManifiesto": 50,
+    "idsUnicos": 50,
+    "destinosSinVideo": [],
+    "idsFueraDeCatalogo": [],
+    "archivosVerificados": 150,
+    "carpetasSinDestino": [
+      "immersive",
+      "preview"
+    ],
+    "problemas": [],
+    "veredicto": "ASOCIACIÓN COMPLETA Y ARCHIVOS PRESENTES"
+  },
+  "filas": [
+    {
+      "id": 1,
+      "destino": "Punta Cana",
+      "carpeta": "punta-cana",
+      "archivos": 3,
+      "estado": "OK"
+    },
+    {
+      "id": 2,
+      "destino": "Santo Domingo",
+      "carpeta": "santo-domingo",
+      "archivos": 3,
+      "estado": "OK"
+    },
+    {
+      "id": 3,
+      "destino": "Samaná",
+      "carpeta": "samana",
+      "archivos": 3,
+      "estado": "OK"
+    },
+    {
+      "id": 4,
+      "destino": "Río de Janeiro",
+      "carpeta": "rio-de-janeiro",
+      "archivos": 3,
+      "estado": "OK"
+    },
+    {
+      "id": 5,
+      "destino": "Machu Picchu",
+      "carpeta": "machu-picchu",
+      "archivos": 3,
+      "estado": "OK"
+    },
+    {
+      "id": 6,
+      "destino": "Nueva York",
+      "carpeta": "nueva-york",
+      "archivos": 3,
+      "estado": "OK"
+    },
+    {
+      "id": 7,
+      "destino": "Banff",
+      "carpeta": "banff",
+      "archivos": 3,
+      "estado": "OK"
+    },
+    {
+      "id": 8,
+      "destino": "Patagonia",
+      "carpeta": "patagonia",
+      "archivos": 3,
+      "estado": "OK"
+    },
+    {
+      "id": 9,
+      "destino": "Cataratas del Iguazú",
+      "carpeta": "cataratas-del-iguazu",
+      "archivos": 3,
+      "estado": "OK"
+    },
+    {
+      "id": 10,
+      "destino": "Desierto de Atacama",
+      "carpeta": "desierto-de-atacama",
+      "archivos": 3,
+      "estado": "OK"
+    },
+    {
+      "id": 11,
+      "destino": "Salar de Uyuni",
+      "carpeta": "salar-de-uyuni",
+      "archivos": 3,
+      "estado": "OK"
+    },
+    {
+      "id": 12,
+      "destino": "Torres del Paine",
+      "carpeta": "torres-del-paine",
+      "archivos": 3,
+      "estado": "OK"
+    },
+    {
+      "id": 13,
+      "destino": "Roma",
+      "carpeta": "roma",
+      "archivos": 3,
+      "estado": "OK"
+    },
+    {
+      "id": 14,
+      "destino": "Santorini",
+      "carpeta": "santorini",
+      "archivos": 3,
+      "estado": "OK"
+    },
+    {
+      "id": 15,
+      "destino": "París",
+      "carpeta": "paris",
+      "archivos": 3,
+      "estado": "OK"
+    },
+    {
+      "id": 16,
+      "destino": "Alpes suizos",
+      "carpeta": "alpes-suizos",
+      "archivos": 3,
+      "estado": "OK"
+    },
+    {
+      "id": 17,
+      "destino": "Venecia",
+      "carpeta": "venecia",
+      "archivos": 3,
+      "estado": "OK"
+    },
+    {
+      "id": 18,
+      "destino": "Skógafoss",
+      "carpeta": "skogafoss",
+      "archivos": 3,
+      "estado": "OK"
+    },
+    {
+      "id": 19,
+      "destino": "Barcelona",
+      "carpeta": "barcelona",
+      "archivos": 3,
+      "estado": "OK"
+    },
+    {
+      "id": 20,
+      "destino": "Costa Amalfitana",
+      "carpeta": "costa-amalfitana",
+      "archivos": 3,
+      "estado": "OK"
+    },
+    {
+      "id": 21,
+      "destino": "Islandia – Diamond Beach",
+      "carpeta": "islandia-diamond-beach",
+      "archivos": 3,
+      "estado": "OK"
+    },
+    {
+      "id": 22,
+      "destino": "Capadocia",
+      "carpeta": "capadocia",
+      "archivos": 3,
+      "estado": "OK"
+    },
+    {
+      "id": 23,
+      "destino": "Sossusvlei",
+      "carpeta": "sossusvlei",
+      "archivos": 3,
+      "estado": "OK"
+    },
+    {
+      "id": 24,
+      "destino": "Ciudad del Cabo",
+      "carpeta": "ciudad-del-cabo",
+      "archivos": 3,
+      "estado": "OK"
+    },
+    {
+      "id": 25,
+      "destino": "Marrakech",
+      "carpeta": "marrakech",
+      "archivos": 3,
+      "estado": "OK"
+    },
+    {
+      "id": 26,
+      "destino": "Serengeti",
+      "carpeta": "serengeti",
+      "archivos": 3,
+      "estado": "OK"
+    },
+    {
+      "id": 27,
+      "destino": "Cataratas Victoria",
+      "carpeta": "cataratas-victoria",
+      "archivos": 3,
+      "estado": "OK"
+    },
+    {
+      "id": 28,
+      "destino": "Guiza",
+      "carpeta": "guiza",
+      "archivos": 3,
+      "estado": "OK"
+    },
+    {
+      "id": 29,
+      "destino": "Zanzíbar",
+      "carpeta": "zanzibar",
+      "archivos": 3,
+      "estado": "OK"
+    },
+    {
+      "id": 30,
+      "destino": "Avenida de los Baobabs",
+      "carpeta": "avenida-de-los-baobabs",
+      "archivos": 3,
+      "estado": "OK"
+    },
+    {
+      "id": 31,
+      "destino": "Kioto",
+      "carpeta": "kioto",
+      "archivos": 3,
+      "estado": "OK"
+    },
+    {
+      "id": 32,
+      "destino": "Bali",
+      "carpeta": "bali",
+      "archivos": 3,
+      "estado": "OK"
+    },
+    {
+      "id": 33,
+      "destino": "Dubái",
+      "carpeta": "dubai",
+      "archivos": 3,
+      "estado": "OK"
+    },
+    {
+      "id": 34,
+      "destino": "Taj Mahal",
+      "carpeta": "taj-mahal",
+      "archivos": 3,
+      "estado": "OK"
+    },
+    {
+      "id": 35,
+      "destino": "Bahía de Ha Long",
+      "carpeta": "bahia-de-ha-long",
+      "archivos": 3,
+      "estado": "OK"
+    },
+    {
+      "id": 36,
+      "destino": "Petra",
+      "carpeta": "petra",
+      "archivos": 3,
+      "estado": "OK"
+    },
+    {
+      "id": 37,
+      "destino": "Tokio",
+      "carpeta": "tokio",
+      "archivos": 3,
+      "estado": "OK"
+    },
+    {
+      "id": 38,
+      "destino": "Monte Fuji",
+      "carpeta": "monte-fuji",
+      "archivos": 3,
+      "estado": "OK"
+    },
+    {
+      "id": 39,
+      "destino": "Gran Muralla China",
+      "carpeta": "gran-muralla-china",
+      "archivos": 3,
+      "estado": "OK"
+    },
+    {
+      "id": 40,
+      "destino": "Sídney",
+      "carpeta": "sidney",
+      "archivos": 3,
+      "estado": "OK"
+    },
+    {
+      "id": 41,
+      "destino": "Milford Sound",
+      "carpeta": "milford-sound",
+      "archivos": 3,
+      "estado": "OK"
+    },
+    {
+      "id": 42,
+      "destino": "Bora Bora",
+      "carpeta": "bora-bora",
+      "archivos": 3,
+      "estado": "OK"
+    },
+    {
+      "id": 43,
+      "destino": "Gran Barrera de Coral",
+      "carpeta": "gran-barrera-de-coral",
+      "archivos": 3,
+      "estado": "OK"
+    },
+    {
+      "id": 44,
+      "destino": "Uluru",
+      "carpeta": "uluru",
+      "archivos": 3,
+      "estado": "OK"
+    },
+    {
+      "id": 45,
+      "destino": "Estambul",
+      "carpeta": "estambul",
+      "archivos": 3,
+      "estado": "OK"
+    },
+    {
+      "id": 46,
+      "destino": "Wadi Rum",
+      "carpeta": "wadi-rum",
+      "archivos": 3,
+      "estado": "OK"
+    },
+    {
+      "id": 47,
+      "destino": "Angkor Wat",
+      "carpeta": "angkor-wat",
+      "archivos": 3,
+      "estado": "OK"
+    },
+    {
+      "id": 48,
+      "destino": "Islas Lofoten",
+      "carpeta": "islas-lofoten",
+      "archivos": 3,
+      "estado": "OK"
+    },
+    {
+      "id": 49,
+      "destino": "Maldivas",
+      "carpeta": "maldivas",
+      "archivos": 3,
+      "estado": "OK"
+    },
+    {
+      "id": 50,
+      "destino": "Parque Nacional de Yosemite",
+      "carpeta": "parque-nacional-de-yosemite",
+      "archivos": 3,
+      "estado": "OK"
+    }
+  ]
+}

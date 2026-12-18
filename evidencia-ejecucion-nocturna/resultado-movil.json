@@ -1,0 +1,170 @@
+{
+  "mobile": [
+    {
+      "mark": 0.6,
+      "w": 390,
+      "h": 844,
+      "dpr": 2,
+      "immersive": true,
+      "intro": true,
+      "portal": true,
+      "rings": 2,
+      "parts": 26,
+      "ambient": 0.349978,
+      "canvasInFrame": false,
+      "video": {
+        "ready": 4,
+        "paused": false,
+        "t": 0.27,
+        "w": 1280,
+        "h": 720,
+        "muted": false,
+        "clip": "circle(0px at 50% 50%)"
+      },
+      "previews": 0
+    },
+    {
+      "mark": 1.6,
+      "w": 390,
+      "h": 844,
+      "dpr": 2,
+      "immersive": true,
+      "intro": true,
+      "portal": true,
+      "rings": 2,
+      "parts": 26,
+      "ambient": 0.35,
+      "canvasInFrame": false,
+      "video": {
+        "ready": 4,
+        "paused": false,
+        "t": 1.28,
+        "w": 1280,
+        "h": 720,
+        "muted": false,
+        "clip": "circle(0px at 50% 50%)"
+      },
+      "previews": 0
+    },
+    {
+      "mark": 3,
+      "w": 390,
+      "h": 844,
+      "dpr": 2,
+      "immersive": true,
+      "intro": true,
+      "portal": true,
+      "rings": 2,
+      "parts": 26,
+      "ambient": 0.35,
+      "canvasInFrame": false,
+      "video": {
+        "ready": 4,
+        "paused": false,
+        "t": 0.9,
+        "w": 1280,
+        "h": 720,
+        "muted": false,
+        "clip": "circle(381.6px at 50% 50%)"
+      },
+      "previews": 0
+    },
+    {
+      "mark": 4.2,
+      "w": 390,
+      "h": 844,
+      "dpr": 2,
+      "immersive": true,
+      "intro": false,
+      "portal": true,
+      "rings": 2,
+      "parts": 26,
+      "ambient": 0.706252,
+      "canvasInFrame": false,
+      "video": {
+        "ready": 4,
+        "paused": false,
+        "t": 2.1,
+        "w": 1280,
+        "h": 720,
+        "muted": false,
+        "clip": "circle(576.4px at 50% 50%)"
+      },
+      "previews": 0
+    },
+    {
+      "mark": 5.2,
+      "w": 390,
+      "h": 844,
+      "dpr": 2,
+      "immersive": true,
+      "intro": false,
+      "portal": true,
+      "rings": 2,
+      "parts": 26,
+      "ambient": 0.85,
+      "canvasInFrame": false,
+      "video": {
+        "ready": 4,
+        "paused": false,
+        "t": 3.11,
+        "w": 1280,
+        "h": 720,
+        "muted": false,
+        "clip": "circle(576.4px at 50% 50%)"
+      },
+      "previews": 0
+    }
+  ],
+  "reduced": [
+    {
+      "at": "0.9s",
+      "w": 390,
+      "h": 844,
+      "dpr": 2,
+      "immersive": true,
+      "intro": false,
+      "portal": false,
+      "rings": 0,
+      "parts": 0,
+      "ambient": 0.85,
+      "canvasInFrame": false,
+      "video": {
+        "ready": 4,
+        "paused": false,
+        "t": 0.79,
+        "w": 1280,
+        "h": 720,
+        "muted": false,
+        "clip": ""
+      },
+      "previews": 0
+    },
+    {
+      "at": "3.1s",
+      "w": 390,
+      "h": 844,
+      "dpr": 2,
+      "immersive": true,
+      "intro": false,
+      "portal": false,
+      "rings": 0,
+      "parts": 0,
+      "ambient": 0.85,
+      "canvasInFrame": false,
+      "video": {
+        "ready": 4,
+        "paused": false,
+        "t": 3.69,
+        "w": 1280,
+        "h": 720,
+        "muted": false,
+        "clip": ""
+      },
+      "previews": 0
+    }
+  ],
+  "errors": [],
+  "mobileFps": 60,
+  "reducedFps": 61
+}

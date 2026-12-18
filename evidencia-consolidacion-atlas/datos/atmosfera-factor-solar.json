@@ -1,0 +1,23 @@
+{
+  "cap": 1.36,
+  "maxRaw": 1.35025,
+  "peakNdl": -0.0622,
+  "peakElevationDeg": -3.57,
+  "plateauSamples": 0,
+  "plateauWidthNdl": 0,
+  "plateauWidthDeg": 0,
+  "nonIncreasingStepsBeforePeak": 0,
+  "nonDecreasingStepsAfterPeak": 0,
+  "monotonicityBandNdl": [
+    -0.36,
+    0.4
+  ],
+  "daySaturationValue": 0.2,
+  "nightSaturationValue": 1,
+  "reference": {
+    "day_ndl_0_6": 0.2,
+    "night_ndl_minus0_6": 1,
+    "terminator_ndl_0": 1.314,
+    "dusk_ndl_minus0_1": 1.3389
+  }
+}

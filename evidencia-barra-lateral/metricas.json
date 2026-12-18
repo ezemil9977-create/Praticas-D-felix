@@ -1,0 +1,593 @@
+{
+  "1920x1080": {
+    "vw": 1920,
+    "vh": 1080,
+    "scrollW": 1920,
+    "scrollH": 1080,
+    "stage": {
+      "x": 96,
+      "y": 368,
+      "w": 1728,
+      "h": 680,
+      "sh": 680,
+      "ch": 680,
+      "display": "block"
+    },
+    "nav": {
+      "x": 1476,
+      "y": 384,
+      "w": 340,
+      "h": 64,
+      "sh": 62,
+      "ch": 62,
+      "display": "flex"
+    },
+    "rail": {
+      "x": 106,
+      "y": 436,
+      "w": 62,
+      "h": 544,
+      "sh": 542,
+      "ch": 542,
+      "display": "flex"
+    },
+    "deck": {
+      "x": 174,
+      "y": 523,
+      "w": 320,
+      "h": 370,
+      "sh": 368,
+      "ch": 368,
+      "display": "block"
+    },
+    "panelTitle": "Tiempo",
+    "tabs": 6,
+    "btns": [
+      {
+        "label": "Tiempo",
+        "w": 48,
+        "h": 48,
+        "ico": 20,
+        "on": true,
+        "checked": null
+      },
+      {
+        "label": "Lugares",
+        "w": 48,
+        "h": 48,
+        "ico": 20,
+        "on": false,
+        "checked": null
+      },
+      {
+        "label": "Mapa",
+        "w": 48,
+        "h": 48,
+        "ico": 20,
+        "on": false,
+        "checked": null
+      },
+      {
+        "label": "Nubes",
+        "w": 48,
+        "h": 48,
+        "ico": 20,
+        "on": true,
+        "checked": "true"
+      },
+      {
+        "label": "Divisiones entre países",
+        "w": 48,
+        "h": 48,
+        "ico": 20,
+        "on": false,
+        "checked": "false"
+      },
+      {
+        "label": "Líneas geográficas",
+        "w": 48,
+        "h": 48,
+        "ico": 20,
+        "on": true,
+        "checked": "true"
+      }
+    ],
+    "labels": 29,
+    "labelsUnderRail": 0,
+    "labelsUnderDeck": 0,
+    "pageScrollY": 0
+  },
+  "1366x768": {
+    "vw": 1366,
+    "vh": 768,
+    "scrollW": 1366,
+    "scrollH": 768,
+    "stage": {
+      "x": 68,
+      "y": 253,
+      "w": 1229,
+      "h": 491,
+      "sh": 491,
+      "ch": 491,
+      "display": "block"
+    },
+    "nav": {
+      "x": 949,
+      "y": 269,
+      "w": 340,
+      "h": 64,
+      "sh": 62,
+      "ch": 62,
+      "display": "flex"
+    },
+    "rail": {
+      "x": 79,
+      "y": 273,
+      "w": 62,
+      "h": 451,
+      "sh": 449,
+      "ch": 449,
+      "display": "flex"
+    },
+    "deck": {
+      "x": 147,
+      "y": 318,
+      "w": 320,
+      "h": 361,
+      "sh": 359,
+      "ch": 359,
+      "display": "block"
+    },
+    "panelTitle": "Tiempo",
+    "tabs": 6,
+    "btns": [
+      {
+        "label": "Tiempo",
+        "w": 48,
+        "h": 48,
+        "ico": 20,
+        "on": true,
+        "checked": null
+      },
+      {
+        "label": "Lugares",
+        "w": 48,
+        "h": 48,
+        "ico": 20,
+        "on": false,
+        "checked": null
+      },
+      {
+        "label": "Mapa",
+        "w": 48,
+        "h": 48,
+        "ico": 20,
+        "on": false,
+        "checked": null
+      },
+      {
+        "label": "Nubes",
+        "w": 48,
+        "h": 48,
+        "ico": 20,
+        "on": true,
+        "checked": "true"
+      },
+      {
+        "label": "Divisiones entre países",
+        "w": 48,
+        "h": 48,
+        "ico": 20,
+        "on": false,
+        "checked": "false"
+      },
+      {
+        "label": "Líneas geográficas",
+        "w": 48,
+        "h": 48,
+        "ico": 20,
+        "on": true,
+        "checked": "true"
+      }
+    ],
+    "labels": 23,
+    "labelsUnderRail": 0,
+    "labelsUnderDeck": 0,
+    "pageScrollY": 0
+  },
+  "834x1112": {
+    "vw": 834,
+    "vh": 1112,
+    "scrollW": 834,
+    "scrollH": 1112,
+    "stage": {
+      "x": 42,
+      "y": 259,
+      "w": 751,
+      "h": 821,
+      "sh": 821,
+      "ch": 821,
+      "display": "block"
+    },
+    "nav": {
+      "x": 444,
+      "y": 275,
+      "w": 340,
+      "h": 64,
+      "sh": 62,
+      "ch": 62,
+      "display": "flex"
+    },
+    "rail": {
+      "x": 52,
+      "y": 398,
+      "w": 62,
+      "h": 544,
+      "sh": 542,
+      "ch": 542,
+      "display": "flex"
+    },
+    "deck": {
+      "x": 120,
+      "y": 485,
+      "w": 288,
+      "h": 370,
+      "sh": 368,
+      "ch": 368,
+      "display": "block"
+    },
+    "panelTitle": "Tiempo",
+    "tabs": 6,
+    "btns": [
+      {
+        "label": "Tiempo",
+        "w": 48,
+        "h": 48,
+        "ico": 20,
+        "on": true,
+        "checked": null
+      },
+      {
+        "label": "Lugares",
+        "w": 48,
+        "h": 48,
+        "ico": 20,
+        "on": false,
+        "checked": null
+      },
+      {
+        "label": "Mapa",
+        "w": 48,
+        "h": 48,
+        "ico": 20,
+        "on": false,
+        "checked": null
+      },
+      {
+        "label": "Nubes",
+        "w": 48,
+        "h": 48,
+        "ico": 20,
+        "on": true,
+        "checked": "true"
+      },
+      {
+        "label": "Divisiones entre países",
+        "w": 48,
+        "h": 48,
+        "ico": 20,
+        "on": false,
+        "checked": "false"
+      },
+      {
+        "label": "Líneas geográficas",
+        "w": 48,
+        "h": 48,
+        "ico": 20,
+        "on": true,
+        "checked": "true"
+      }
+    ],
+    "labels": 12,
+    "labelsUnderRail": 0,
+    "labelsUnderDeck": 0,
+    "pageScrollY": 0
+  },
+  "390x844": {
+    "vw": 390,
+    "vh": 844,
+    "scrollW": 390,
+    "scrollH": 844,
+    "stage": {
+      "x": 20,
+      "y": 254,
+      "w": 350,
+      "h": 526,
+      "sh": 526,
+      "ch": 526,
+      "display": "block"
+    },
+    "nav": {
+      "x": 28,
+      "y": 270,
+      "w": 334,
+      "h": 89,
+      "sh": 87,
+      "ch": 87,
+      "display": "flex"
+    },
+    "rail": {
+      "x": 28,
+      "y": 360,
+      "w": 62,
+      "h": 349,
+      "sh": 347,
+      "ch": 347,
+      "display": "flex"
+    },
+    "deck": null,
+    "panelTitle": null,
+    "tabs": 6,
+    "btns": [
+      {
+        "label": "Tiempo",
+        "w": 51,
+        "h": 48,
+        "ico": 20,
+        "on": false,
+        "checked": null
+      },
+      {
+        "label": "Lugares",
+        "w": 51,
+        "h": 48,
+        "ico": 20,
+        "on": false,
+        "checked": null
+      },
+      {
+        "label": "Mapa",
+        "w": 51,
+        "h": 48,
+        "ico": 20,
+        "on": false,
+        "checked": null
+      },
+      {
+        "label": "Nubes",
+        "w": 51,
+        "h": 48,
+        "ico": 20,
+        "on": true,
+        "checked": "true"
+      },
+      {
+        "label": "Divisiones entre países",
+        "w": 51,
+        "h": 48,
+        "ico": 20,
+        "on": false,
+        "checked": "false"
+      },
+      {
+        "label": "Líneas geográficas",
+        "w": 51,
+        "h": 48,
+        "ico": 20,
+        "on": true,
+        "checked": "true"
+      }
+    ],
+    "labels": 9,
+    "labelsUnderRail": 0,
+    "labelsUnderDeck": 0,
+    "pageScrollY": 0
+  },
+  "390x844-open": {
+    "vw": 390,
+    "vh": 844,
+    "scrollW": 390,
+    "scrollH": 844,
+    "stage": {
+      "x": 20,
+      "y": 254,
+      "w": 350,
+      "h": 526,
+      "sh": 526,
+      "ch": 526,
+      "display": "block"
+    },
+    "nav": {
+      "x": 28,
+      "y": 270,
+      "w": 334,
+      "h": 89,
+      "sh": 87,
+      "ch": 87,
+      "display": "flex"
+    },
+    "rail": {
+      "x": 28,
+      "y": 360,
+      "w": 62,
+      "h": 349,
+      "sh": 347,
+      "ch": 347,
+      "display": "flex"
+    },
+    "deck": {
+      "x": 98,
+      "y": 356,
+      "w": 264,
+      "h": 360,
+      "sh": 358,
+      "ch": 358,
+      "display": "block"
+    },
+    "panelTitle": "Tiempo",
+    "tabs": 6,
+    "btns": [
+      {
+        "label": "Tiempo",
+        "w": 51,
+        "h": 48,
+        "ico": 20,
+        "on": true,
+        "checked": null
+      },
+      {
+        "label": "Lugares",
+        "w": 51,
+        "h": 48,
+        "ico": 20,
+        "on": false,
+        "checked": null
+      },
+      {
+        "label": "Mapa",
+        "w": 51,
+        "h": 48,
+        "ico": 20,
+        "on": false,
+        "checked": null
+      },
+      {
+        "label": "Nubes",
+        "w": 51,
+        "h": 48,
+        "ico": 20,
+        "on": true,
+        "checked": "true"
+      },
+      {
+        "label": "Divisiones entre países",
+        "w": 51,
+        "h": 48,
+        "ico": 20,
+        "on": false,
+        "checked": "false"
+      },
+      {
+        "label": "Líneas geográficas",
+        "w": 51,
+        "h": 48,
+        "ico": 20,
+        "on": true,
+        "checked": "true"
+      }
+    ],
+    "labels": 1,
+    "labelsUnderRail": 0,
+    "labelsUnderDeck": 0,
+    "pageScrollY": 0
+  },
+  "tooltip": {
+    "display": "block",
+    "text": "Tiempo",
+    "w": 66,
+    "h": 27
+  },
+  "mapa": {
+    "vw": 1366,
+    "vh": 768,
+    "scrollW": 1366,
+    "scrollH": 768,
+    "stage": {
+      "x": 68,
+      "y": 253,
+      "w": 1229,
+      "h": 491,
+      "sh": 491,
+      "ch": 491,
+      "display": "block"
+    },
+    "nav": {
+      "x": 949,
+      "y": 269,
+      "w": 340,
+      "h": 64,
+      "sh": 62,
+      "ch": 62,
+      "display": "flex"
+    },
+    "rail": {
+      "x": 79,
+      "y": 273,
+      "w": 62,
+      "h": 451,
+      "sh": 449,
+      "ch": 449,
+      "display": "flex"
+    },
+    "deck": {
+      "x": 147,
+      "y": 353,
+      "w": 320,
+      "h": 291,
+      "sh": 289,
+      "ch": 289,
+      "display": "block"
+    },
+    "panelTitle": "Mapa",
+    "tabs": 6,
+    "btns": [
+      {
+        "label": "Tiempo",
+        "w": 48,
+        "h": 48,
+        "ico": 20,
+        "on": false,
+        "checked": null
+      },
+      {
+        "label": "Lugares",
+        "w": 48,
+        "h": 48,
+        "ico": 20,
+        "on": false,
+        "checked": null
+      },
+      {
+        "label": "Mapa",
+        "w": 48,
+        "h": 48,
+        "ico": 20,
+        "on": true,
+        "checked": null
+      },
+      {
+        "label": "Nubes",
+        "w": 48,
+        "h": 48,
+        "ico": 20,
+        "on": true,
+        "checked": "true"
+      },
+      {
+        "label": "Divisiones entre países",
+        "w": 48,
+        "h": 48,
+        "ico": 20,
+        "on": false,
+        "checked": "false"
+      },
+      {
+        "label": "Líneas geográficas",
+        "w": 48,
+        "h": 48,
+        "ico": 20,
+        "on": true,
+        "checked": "true"
+      }
+    ],
+    "labels": 23,
+    "labelsUnderRail": 0,
+    "labelsUnderDeck": 0,
+    "pageScrollY": 0
+  },
+  "clouds": {
+    "checked": "false",
+    "on": false
+  },
+  "errors": []
+}
