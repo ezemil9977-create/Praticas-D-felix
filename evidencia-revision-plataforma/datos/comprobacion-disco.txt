@@ -1,0 +1,57 @@
+== fecha ==
+2026-12-16T20:40:46-04:00
+== md5 seccion1 / seccion2 ==
+12adba2213abcb57030e8e6135ef5650 *src/app/pages/seccion1/seccion1.ts
+e2e0a189ad6477dfc46483fdec73ef7d *src/app/pages/seccion2/seccion2.ts
+478c3a2f3d8a053ddb80d1f72e9618c7 *src/app/pages/seccion1/seccion1.scss
+d0699b6bf39262edddbf85b2e953331c *src/app/pages/seccion1/seccion1.html
+4e8591850714d1ea1fbc1324602ad681 *src/app/pages/seccion2/seccion2.scss
+571b8bfc9bf400cb4835c4d54375cb41 *src/app/pages/seccion2/seccion2.html
+== md5 engine ==
+620af85fbe27c4e474dac9c1e47609b1 *src/app/pages/seccion3/atlas/engine/ambient-light.spec.ts
+6a5b33a89b5200c0a8a4373400980e58 *src/app/pages/seccion3/atlas/engine/ambient-light.ts
+d78857a2a44bd388b15ef28090c59c22 *src/app/pages/seccion3/atlas/engine/ambient-palette.spec.ts
+64b3b9788422deaa6a9159655c75e076 *src/app/pages/seccion3/atlas/engine/ambient-palette.ts
+aa19a31c668b9df0ad1118bb06eca797 *src/app/pages/seccion3/atlas/engine/ambient-quality.spec.ts
+db5f6f4d7d8619b184eb512f1fca4651 *src/app/pages/seccion3/atlas/engine/atlas-palette.ts
+7024b6f683d21962f82474ed5e4e306c *src/app/pages/seccion3/atlas/engine/cloud-layer.ts
+3e2a08c94eef86ee2180d0c68814eb9c *src/app/pages/seccion3/atlas/engine/frame-loop.ts
+147a6f64168bc12b49a1eaf89b121449 *src/app/pages/seccion3/atlas/engine/geo-data.spec.ts
+b8c4fa52d6d5c64c34664bb85eafdc6c *src/app/pages/seccion3/atlas/engine/geo-data.ts
+966043ccfd7bf400219b1b582d1b80f1 *src/app/pages/seccion3/atlas/engine/geo-label-dom.ts
+4d9a37ca18ae1d075ef1c5b9ca0c82a1 *src/app/pages/seccion3/atlas/engine/geo-labels.spec.ts
+3177539593e910343c642249ff89c6af *src/app/pages/seccion3/atlas/engine/geo-labels.ts
+f5b4be0e2afdb746037125370a4c1b29 *src/app/pages/seccion3/atlas/engine/geo-layers.spec.ts
+7661f9879c67c7ed55caac0656d41d91 *src/app/pages/seccion3/atlas/engine/geo-layers.ts
+2b9145e9407a06b29b839f3c00b378bb *src/app/pages/seccion3/atlas/engine/globe-engine.ts
+b918cf0de7d052573830a6b102022013 *src/app/pages/seccion3/atlas/engine/globe-material.spec.ts
+5d6e89a9572d1d04a0e0128f9f77d6db *src/app/pages/seccion3/atlas/engine/globe-material.ts
+4b299825f4e8e682a72199cb6dbb567d *src/app/pages/seccion3/atlas/engine/planet-controls.spec.ts
+0061696c6a90434542da2763a4b3120d *src/app/pages/seccion3/atlas/engine/planet-controls.ts
+efe230a4f6c6c13f70dde0ae58ff31a6 *src/app/pages/seccion3/atlas/engine/post-processing.ts
+6b10b402eccb02808ecc2155d4d6bf5c *src/app/pages/seccion3/atlas/engine/quality-geo.spec.ts
+4cab1ca8594757e7be1bb1063aa3f25b *src/app/pages/seccion3/atlas/engine/quality.spec.ts
+7804d1f8f560575493438965122c7726 *src/app/pages/seccion3/atlas/engine/quality.ts
+cd96f86355c9ec843eff06b4443db9aa *src/app/pages/seccion3/atlas/engine/resource-registry.spec.ts
+5a71474fcc785acaaf3eb1e1b2794d46 *src/app/pages/seccion3/atlas/engine/resource-registry.ts
+2c96050f9b2c6c43d8826a76ae8fb016 *src/app/pages/seccion3/atlas/engine/scene-builder.ts
+090aaf9b1ab6db298ea49792a4e02b49 *src/app/pages/seccion3/atlas/engine/space.ts
+ccd4c589e0e2c55f289b87276eba7316 *src/app/pages/seccion3/atlas/engine/sun-light.ts
+== git diff --stat seccion1/seccion2 ==
+ src/app/pages/seccion1/seccion1.ts | 114 +++++++++++++++++++++++--------------
+ src/app/pages/seccion2/seccion2.ts |  72 ++++++++++++++---------
+ 2 files changed, 117 insertions(+), 69 deletions(-)
+== git status engine ==
+?? src/app/pages/seccion3/atlas/engine/
+== catalogo: destinos (id:) y videos (recursoId:) ==
+50
+51
+-- destinoId duplicados en videos-reales --
+-- recursoId unicos --
+50
+== temporales ==
+ls: cannot access '_redesign_tmp': No such file or directory
+ls: cannot access '_fix_tmp': No such file or directory
+ls: cannot access '_tmp_resize.ps1': No such file or directory
+== git HEAD ==
+9c21ceb50ebaefbff8eb094455b2c73e1883a26a

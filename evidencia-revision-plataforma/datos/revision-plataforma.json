@@ -1,0 +1,2887 @@
+{
+  "fecha": "2026-12-17T01:41:39.087Z",
+  "app": "http://127.0.0.1:4200/seccion3",
+  "resultados": {
+    "carga1920-datos": {
+      "ok": true,
+      "tipo": "dato",
+      "datos": {
+        "url": "http://127.0.0.1:4200/seccion3?rev=1797471699090",
+        "title": "Explora República Dominicana · Agencia de viajes — Prácticas D. Félix",
+        "stageReady": true,
+        "canvas": true,
+        "errUI": false,
+        "fallback": false,
+        "ng": "object"
+      }
+    },
+    "1-carga-1920-sin-errores-consola-ni-peticiones-fallidas": {
+      "ok": true,
+      "datos": {
+        "consola": [],
+        "http": [],
+        "fallidas": []
+      }
+    },
+    "2-cada-pestana-abre-su-panel-unico": {
+      "ok": true,
+      "datos": {
+        "panelInicial": {
+          "abierto": true,
+          "titulo": "Tiempo",
+          "activo": "Tiempo"
+        },
+        "tabs": [
+          {
+            "i": 0,
+            "titulo": "Tiempo",
+            "paneles": 1,
+            "contenido": {
+              "tiempo": true,
+              "lugares": false,
+              "mapa": false,
+              "capas": false
+            }
+          },
+          {
+            "i": 1,
+            "titulo": "Lugares",
+            "paneles": 1,
+            "contenido": {
+              "tiempo": false,
+              "lugares": true,
+              "mapa": false,
+              "capas": false
+            }
+          },
+          {
+            "i": 2,
+            "titulo": "Mapa",
+            "paneles": 1,
+            "contenido": {
+              "tiempo": false,
+              "lugares": false,
+              "mapa": true,
+              "capas": false
+            }
+          },
+          {
+            "i": 3,
+            "titulo": "Capas",
+            "paneles": 1,
+            "contenido": {
+              "tiempo": false,
+              "lugares": false,
+              "mapa": false,
+              "capas": true
+            }
+          }
+        ],
+        "toggle": {
+          "plegado": {
+            "panel": false,
+            "activos": 0
+          },
+          "reabierto": {
+            "panel": true,
+            "titulo": "Capas"
+          }
+        }
+      }
+    },
+    "3-tiempo-en-vivo-simulado-hora-fecha-ahora": {
+      "ok": true,
+      "datos": {
+        "inicial": {
+          "estado": "En vivo",
+          "sliderDis": true,
+          "fechaDis": true,
+          "reloj": "01:41",
+          "fecha": "jue, 17 de diciembre de 2026",
+          "zona": "ZONA HORARIA UTC (referencia) POSICIÓN SOLAR (INFORMATIVA) Punto subsolar: -23.3°, 153.5°",
+          "solar": "Punto subsolar: -23.3°, 153.5°",
+          "presetsSolar": {
+            "amanecer": false,
+            "atardecer": false,
+            "noche": false
+          }
+        },
+        "simulado": {
+          "estado": "Simulado",
+          "vivoBadge": "Simulado",
+          "sliderDis": false,
+          "fechaDis": false
+        },
+        "horaAntes": "01:41",
+        "horaDespues": "12:00",
+        "fechaDespues": "dom, 21 de junio de 2026",
+        "ahora": {
+          "estado": "En vivo",
+          "vivoBadge": "En vivo",
+          "sliderDis": true,
+          "fechaDis": true
+        }
+      }
+    },
+    "3-sin-presets-solares-amanecer-atardecer-noche": {
+      "ok": true,
+      "datos": {
+        "amanecer": false,
+        "atardecer": false,
+        "noche": false
+      }
+    },
+    "3-zona-horaria-y-posicion-solar-informativas": {
+      "ok": true,
+      "datos": {
+        "zona": "ZONA HORARIA UTC (referencia) POSICIÓN SOLAR (INFORMATIVA) Punto subsolar: -23.3°, 153.5°",
+        "solar": "Punto subsolar: -23.3°, 153.5°"
+      }
+    },
+    "4-buscador-resultados-reales": {
+      "ok": true,
+      "datos": [
+        {
+          "query": "Sídney",
+          "resultados": [
+            "Sídney Australia"
+          ],
+          "total": 1,
+          "vacio": null,
+          "expanded": "true"
+        },
+        {
+          "query": "Brasil",
+          "resultados": [
+            "Río de Janeiro Brasil"
+          ],
+          "total": 1,
+          "vacio": null,
+          "expanded": "true"
+        },
+        {
+          "query": "París",
+          "resultados": [
+            "París Francia"
+          ],
+          "total": 1,
+          "vacio": null,
+          "expanded": "true"
+        },
+        {
+          "query": "zzzz",
+          "resultados": [],
+          "total": 0,
+          "vacio": "Sin resultados para «zzzz». Prueba con otro nombre o país.",
+          "expanded": "true"
+        }
+      ]
+    },
+    "4-regiones-abren-y-listados": {
+      "ok": true,
+      "datos": {
+        "regiones": [
+          "América del Norte",
+          "América Central y el Caribe",
+          "América del Sur",
+          "Europa",
+          "África",
+          "Asia",
+          "Oceanía"
+        ],
+        "items": 50
+      }
+    },
+    "4-destinos-del-pais-y-seleccion": {
+      "ok": true,
+      "datos": {
+        "primero": {
+          "nivel": "Australia  · Sídney",
+          "migas": "MUNDO › Australia › Sídney",
+          "paisTitulo": "Australia · 3 destinos",
+          "destinosPais": [
+            "Sídney",
+            "Gran Barrera de Coral",
+            "Uluru"
+          ],
+          "tarjeta": "DESTINO SELECCIONADO Sídney · Australia -33.86°, 151.22° · Australia/Sydney VER EN EL GLOBO VER VÍDEO QUITAR SELECCIÓN",
+          "tarjetaVisible": true,
+          "migasVisible": true,
+          "inmersion": false,
+          "panelSigue": "Lugares"
+        },
+        "segundo": {
+          "destino": "Gran Barrera de Coral · Australia",
+          "migas": "MUNDO › Australia › Gran Barrera de Coral",
+          "nivel": "Australia  · Gran Barrera de Coral",
+          "tarjeta": "DESTINO SELECCIONADO Gran Barrera de Coral · Australia -16.05°, 145.85° · Australia/Brisbane VER EN EL GLOBO VER VÍDEO QUITAR SELECCIÓN"
+        }
+      }
+    },
+    "2-cierre-panel-conserva-migas-y-tarjeta": {
+      "ok": true,
+      "datos": {
+        "panelCerrado": true,
+        "tarjetaVisible": true,
+        "migasVisible": true,
+        "nivel": "Australia  · Gran Barrera de Coral"
+      }
+    },
+    "5-mapa-3-presets-cambian-capas-de-verdad": {
+      "ok": true,
+      "datos": {
+        "presetsInfo": {
+          "presets": [
+            {
+              "nombre": "Cinemático",
+              "desc": "Nubes del usuario; sin fronteras, líneas, grilla ni polos",
+              "pressed": "false"
+            },
+            {
+              "nombre": "Geográfico",
+              "desc": "Fronteras, líneas principales y polos; sin grilla",
+              "pressed": "false"
+            },
+            {
+              "nombre": "Exploración",
+              "desc": "Fronteras, líneas, polos y grilla cada 30°",
+              "pressed": "false"
+            }
+          ]
+        },
+        "ruidoBase": {
+          "meanAbs": 39.26,
+          "changedFrac": 0.3819,
+          "w": 640,
+          "h": 620
+        },
+        "estadosPreset": [
+          {
+            "preset": "Cinemático",
+            "pressed": "true",
+            "antes": {
+              "clouds": true,
+              "borders": false,
+              "labels": true,
+              "lines": true,
+              "equator": true,
+              "tropics": true,
+              "polarCircles": true,
+              "greenwich": true,
+              "antimeridian": true,
+              "poles": true,
+              "grid": false,
+              "gridStep": 30
+            },
+            "despues": {
+              "clouds": true,
+              "borders": false,
+              "labels": true,
+              "lines": false,
+              "equator": true,
+              "tropics": true,
+              "polarCircles": true,
+              "greenwich": true,
+              "antimeridian": true,
+              "poles": false,
+              "grid": false,
+              "gridStep": 30
+            },
+            "diff": {
+              "meanAbs": 49.8,
+              "changedFrac": 0.4531,
+              "w": 640,
+              "h": 620
+            },
+            "cambioReal": true
+          },
+          {
+            "preset": "Geográfico",
+            "pressed": "true",
+            "antes": {
+              "clouds": true,
+              "borders": false,
+              "labels": true,
+              "lines": false,
+              "equator": true,
+              "tropics": true,
+              "polarCircles": true,
+              "greenwich": true,
+              "antimeridian": true,
+              "poles": false,
+              "grid": false,
+              "gridStep": 30
+            },
+            "despues": {
+              "clouds": true,
+              "borders": true,
+              "labels": true,
+              "lines": true,
+              "equator": true,
+              "tropics": true,
+              "polarCircles": true,
+              "greenwich": true,
+              "antimeridian": true,
+              "poles": true,
+              "grid": false,
+              "gridStep": 30
+            },
+            "diff": {
+              "meanAbs": 40.96,
+              "changedFrac": 0.4184,
+              "w": 640,
+              "h": 620
+            },
+            "cambioReal": true
+          },
+          {
+            "preset": "Exploración",
+            "pressed": "true",
+            "antes": {
+              "clouds": true,
+              "borders": true,
+              "labels": true,
+              "lines": true,
+              "equator": true,
+              "tropics": true,
+              "polarCircles": true,
+              "greenwich": true,
+              "antimeridian": true,
+              "poles": true,
+              "grid": false,
+              "gridStep": 30
+            },
+            "despues": {
+              "clouds": true,
+              "borders": true,
+              "labels": true,
+              "lines": true,
+              "equator": true,
+              "tropics": true,
+              "polarCircles": true,
+              "greenwich": true,
+              "antimeridian": true,
+              "poles": true,
+              "grid": true,
+              "gridStep": 30
+            },
+            "diff": {
+              "meanAbs": 42.61,
+              "changedFrac": 0.4071,
+              "w": 640,
+              "h": 620
+            },
+            "cambioReal": true
+          }
+        ],
+        "detalle": {
+          "geoBody": true,
+          "lineas": [
+            "Ecuador · 0°",
+            "Trópico de Cáncer · +23.44°",
+            "Trópico de Capricornio · −23.44°",
+            "Círculo polar ártico · +66.56°",
+            "Círculo polar antártico · −66.56°",
+            "Meridiano de Greenwich · 0°",
+            "Antimeridiano · 180°",
+            "Cuadrícula de coordenadas cada 15°30°45°90°"
+          ],
+          "select": "30",
+          "opciones": [
+            "15",
+            "30",
+            "45",
+            "90"
+          ],
+          "pais": "Australia AUS QUITAR",
+          "nota": "Fronteras según Natural Earth (criterio cartográfico y de facto; los límites disputados no son una verdad política).",
+          "gridStepEstado": 30,
+          "selectCoincide": true
+        },
+        "estadoExploracion": {
+          "geo": {
+            "clouds": true,
+            "borders": true,
+            "labels": true,
+            "lines": true,
+            "equator": true,
+            "tropics": true,
+            "polarCircles": true,
+            "greenwich": true,
+            "antimeridian": true,
+            "poles": true,
+            "grid": true,
+            "gridStep": 30
+          },
+          "tab": "mapa",
+          "collapsed": false,
+          "level": "country",
+          "country": "Australia",
+          "dest": "Gran Barrera de Coral",
+          "preset": "exploration",
+          "live": true,
+          "ready": true
+        }
+      }
+    },
+    "5-grilla-y-pais-seleccionado": {
+      "ok": true,
+      "datos": {
+        "geoBody": true,
+        "lineas": [
+          "Ecuador · 0°",
+          "Trópico de Cáncer · +23.44°",
+          "Trópico de Capricornio · −23.44°",
+          "Círculo polar ártico · +66.56°",
+          "Círculo polar antártico · −66.56°",
+          "Meridiano de Greenwich · 0°",
+          "Antimeridiano · 180°",
+          "Cuadrícula de coordenadas cada 15°30°45°90°"
+        ],
+        "select": "30",
+        "opciones": [
+          "15",
+          "30",
+          "45",
+          "90"
+        ],
+        "pais": "Australia AUS QUITAR",
+        "nota": "Fronteras según Natural Earth (criterio cartográfico y de facto; los límites disputados no son una verdad política).",
+        "gridStepEstado": 30,
+        "selectCoincide": true
+      }
+    },
+    "6-capas-nubes-fronteras-lineas-activan-y-desactivan": {
+      "ok": true,
+      "datos": [
+        {
+          "id": "capa-nubes",
+          "de": true,
+          "a": false,
+          "trasEnter": true,
+          "ariaTrasClick": "false",
+          "diff": {
+            "meanAbs": 20.92,
+            "changedFrac": 0.2004,
+            "w": 640,
+            "h": 620
+          }
+        },
+        {
+          "id": "capa-fronteras",
+          "de": true,
+          "a": false,
+          "trasEnter": true,
+          "ariaTrasClick": "false",
+          "diff": {
+            "meanAbs": 40.87,
+            "changedFrac": 0.3721,
+            "w": 640,
+            "h": 620
+          }
+        },
+        {
+          "id": "capa-lineas",
+          "de": true,
+          "a": false,
+          "trasEnter": true,
+          "ariaTrasClick": "false",
+          "diff": {
+            "meanAbs": 49.16,
+            "changedFrac": 0.4352,
+            "w": 640,
+            "h": 620
+          }
+        }
+      ]
+    },
+    "6-nombres-paises-siempre-activo-no-interruptor": {
+      "ok": true,
+      "datos": {
+        "fixedTexto": "Nombres de países SIEMPRE ACTIVOS",
+        "fixedAria": "Nombres de países: siempre activos",
+        "fixedSwitches": 0,
+        "switches": [
+          {
+            "id": "capa-nubes",
+            "texto": "Activadas",
+            "checked": "true",
+            "role": "switch"
+          },
+          {
+            "id": "capa-fronteras",
+            "texto": "Activadas",
+            "checked": "true",
+            "role": "switch"
+          },
+          {
+            "id": "capa-lineas",
+            "texto": "Activadas",
+            "checked": "true",
+            "role": "switch"
+          }
+        ],
+        "checkboxes": 0
+      }
+    },
+    "7-escape-cierra-panel-y-vuelve-de-pais-a-mundo": {
+      "ok": true,
+      "datos": {
+        "trasEsc1": {
+          "panelCerrado": true,
+          "nivel": "country",
+          "migas": "MUNDO › Australia › Gran Barrera de Coral"
+        },
+        "trasEsc2": {
+          "panelCerrado": true,
+          "nivel": "world",
+          "paisTitulo": null,
+          "tarjeta": null,
+          "nivelUI": "Mundo"
+        }
+      }
+    },
+    "7-mundo-pais-destino-video-portal-reproduce-esc": {
+      "ok": true,
+      "datos": {
+        "nivelTrasSeleccion": {
+          "geo": {
+            "clouds": true,
+            "borders": true,
+            "labels": true,
+            "lines": true,
+            "equator": true,
+            "tropics": true,
+            "polarCircles": true,
+            "greenwich": true,
+            "antimeridian": true,
+            "poles": true,
+            "grid": true,
+            "gridStep": 30
+          },
+          "tab": "lugares",
+          "collapsed": false,
+          "level": "country",
+          "country": "Australia",
+          "dest": "Sídney",
+          "preset": null,
+          "live": true,
+          "ready": true
+        },
+        "abierto1500ms": {
+          "existe": true,
+          "faseClase": "immersive immersive--open immersive--intro",
+          "titulo": "Sídney · Australia",
+          "estado": "Viajando al destino…",
+          "video": {
+            "src": "http://127.0.0.1:4200/media/atlas/videos/sidney/immersive/index.m3u8",
+            "readyState": 4,
+            "paused": false,
+            "currentTime": 0.92,
+            "duration": 9.9,
+            "error": null
+          }
+        },
+        "abierto4000ms": {
+          "estado": "Reproduciendo…",
+          "video": {
+            "readyState": 4,
+            "paused": false,
+            "currentTime": 1.95,
+            "duration": 9.9,
+            "error": null
+          },
+          "portal": true,
+          "boton": "Volver al globo"
+        },
+        "trasEscape": {
+          "cerrado": true,
+          "migas": "MUNDO › Australia › Sídney",
+          "nivel": "Australia  · Sídney"
+        }
+      }
+    },
+    "8-sin-scroll-horizontal": {
+      "ok": true,
+      "datos": {
+        "900x1200": {
+          "scrollW": 900,
+          "vw": 900
+        },
+        "390x844": {
+          "scrollW": 390,
+          "vw": 390
+        },
+        "360x800": {
+          "scrollW": 360,
+          "vw": 360
+        },
+        "zoom200-escritorio-960x540": {
+          "scrollW": 960,
+          "vw": 960
+        },
+        "zoom200-movil-195x422": {
+          "scrollW": 279,
+          "vw": 279
+        }
+      }
+    },
+    "8-sin-solapes-propios-barra-panel-pila": {
+      "ok": true,
+      "datos": {
+        "900x1200": {
+          "deckHead": false,
+          "deckRail": false,
+          "headRail": false,
+          "deckTopbar": false,
+          "headTopbar": false
+        },
+        "390x844": {
+          "deckHead": false,
+          "deckRail": false,
+          "headRail": false,
+          "deckTopbar": false,
+          "headTopbar": false
+        },
+        "360x800": {
+          "deckHead": false,
+          "deckRail": false,
+          "headRail": false,
+          "deckTopbar": false,
+          "headTopbar": false
+        },
+        "zoom200-escritorio-960x540": {
+          "deckHead": false,
+          "deckRail": false,
+          "headRail": false,
+          "deckTopbar": false,
+          "headTopbar": false
+        },
+        "zoom200-movil-195x422": {
+          "deckHead": false,
+          "deckRail": false,
+          "headRail": false,
+          "deckTopbar": false,
+          "headTopbar": false
+        }
+      }
+    },
+    "8-controles-visibles-mayores-44px": {
+      "ok": true,
+      "datos": {
+        "900x1200": {
+          "visibles": 14,
+          "menores44": [],
+          "menores40": []
+        },
+        "390x844": {
+          "visibles": 14,
+          "menores44": [],
+          "menores40": []
+        },
+        "360x800": {
+          "visibles": 14,
+          "menores44": [],
+          "menores40": []
+        },
+        "zoom200-escritorio-960x540": {
+          "visibles": 14,
+          "menores44": [],
+          "menores40": []
+        },
+        "zoom200-movil-195x422": {
+          "visibles": 14,
+          "menores44": [],
+          "menores40": []
+        }
+      }
+    },
+    "8-tablet-vertical-hoja-inferior-y-movil-barra-4-pestanas": {
+      "ok": true,
+      "datos": {
+        "m900": {
+          "plegado": true,
+          "deck": {
+            "l": 9,
+            "t": 743,
+            "r": 891,
+            "b": 1127,
+            "w": 882,
+            "h": 384
+          },
+          "rail": {
+            "l": 9,
+            "t": 1132,
+            "r": 891,
+            "b": 1191,
+            "w": 882,
+            "h": 60
+          },
+          "tabs": 4
+        },
+        "m390": {
+          "plegado": true,
+          "deck": {
+            "l": 9,
+            "t": 387,
+            "r": 381,
+            "b": 771,
+            "w": 372,
+            "h": 384
+          },
+          "rail": {
+            "l": 9,
+            "t": 776,
+            "r": 381,
+            "b": 835,
+            "w": 372,
+            "h": 60
+          },
+          "tabs": 4
+        },
+        "m360": {
+          "plegado": true,
+          "deck": {
+            "l": 9,
+            "t": 343,
+            "r": 351,
+            "b": 727,
+            "w": 342,
+            "h": 384
+          },
+          "rail": {
+            "l": 9,
+            "t": 732,
+            "r": 351,
+            "b": 791,
+            "w": 342,
+            "h": 60
+          },
+          "tabs": 4
+        }
+      }
+    },
+    "1-carga-1366-sin-errores-consola-ni-peticiones-fallidas": {
+      "ok": true,
+      "datos": {
+        "carga": {
+          "stageReady": true,
+          "canvas": true,
+          "errorUI": false,
+          "fallback": false,
+          "scrollW": 1366,
+          "vw": 1366,
+          "panel": "Tiempo"
+        },
+        "errores": {
+          "consola": [],
+          "http": [],
+          "fallidas": []
+        }
+      }
+    },
+    "9-arbol-accesibilidad-y-tab-con-foco-visible": {
+      "ok": true,
+      "datos": {
+        "tecladoParadas": 22
+      }
+    },
+    "9-alternativa-2d-sin-webgl-50-destinos": {
+      "ok": true,
+      "datos": {
+        "visible": true,
+        "destinos": 50,
+        "botonesVideo": 50,
+        "regiones": [
+          "América del Norte",
+          "América Central y el Caribe",
+          "América del Sur",
+          "Europa",
+          "África",
+          "Asia",
+          "Oceanía"
+        ],
+        "aviso": "La vista 3D no está disponible en este navegador. Puedes seguir explorando la sección.",
+        "lead": "Vista 3D no disponible. Esta lista tiene la misma información: elige un destino para ver su vídeo."
+      }
+    }
+  },
+  "errores": {
+    "carga1920": {
+      "consola": [],
+      "http": [],
+      "fallidas": []
+    },
+    "carga1366": {
+      "consola": [],
+      "http": [],
+      "fallidas": []
+    },
+    "sinWebgl": [
+      {
+        "tipo": "error",
+        "texto": "THREE.WebGLRenderer: THREE.WebGLRenderer: Error creating WebGL context."
+      }
+    ],
+    "totales": {
+      "consola": [
+        {
+          "tipo": "error",
+          "texto": "THREE.WebGLRenderer: THREE.WebGLRenderer: Error creating WebGL context."
+        }
+      ],
+      "httpErrores": [],
+      "peticionesFallidas": []
+    }
+  },
+  "carga1920": {
+    "url": "http://127.0.0.1:4200/seccion3?rev=1797471699090",
+    "title": "Explora República Dominicana · Agencia de viajes — Prácticas D. Félix",
+    "stageReady": true,
+    "canvas": true,
+    "errUI": false,
+    "fallback": false,
+    "ng": "object"
+  },
+  "barra": {
+    "brandTitle": "Atlas de Luz",
+    "brandSub": "Siempre es hora dorada en algún lugar",
+    "tabs": [
+      "Tiempo",
+      "Lugares",
+      "Mapa",
+      "Capas"
+    ],
+    "nivel": "Mundo",
+    "vivo": "En vivo",
+    "botonesTopbar": [
+      {
+        "label": "Reducir tamaño de texto",
+        "cls": "atlas-iconbtn atlas-textsize-btn",
+        "r": {
+          "w": 44,
+          "h": 44
+        }
+      },
+      {
+        "label": "Aumentar tamaño de texto",
+        "cls": "atlas-iconbtn atlas-textsize-btn",
+        "r": {
+          "w": 44,
+          "h": 44
+        }
+      },
+      {
+        "label": "Accesibilidad",
+        "cls": "atlas-iconbtn atlas-a11y-btn",
+        "r": {
+          "w": 44,
+          "h": 44
+        }
+      }
+    ],
+    "topbarTexto": "ATLAS DE LUZ Siempre es hora dorada en algún lugar Mundo En vivo A− A+",
+    "headHtml": "<div _ngcontent-ng-c231342458=\"\" aria-label=\"Atlas de Luz. Siempre es hora dorada en algún lugar\" class=\"atlas-brand\">[svg]<span _ngcontent-ng-c231342458=\"\" class=\"brand-text\"><span _ngcontent-ng-c231342458=\"\" class=\"brand-title\">Atlas de Luz</span><span _ngcontent-ng-c231342458=\"\" class=\"brand-sub\">Siempre es hora dorada en algún lugar</span></span></div><div _ngcontent-ng-c231342458=\"\" class=\"atlas-status\"><span _ngcontent-ng-c231342458=\"\" role=\"status\" aria-live=\"polite\" class=\"atlas-level\"> Mundo <!--container--><!--container--></span><span _ngcontent-ng-c231342458=\"\" role=\"status\" class=\""
+  },
+  "panelInicial": {
+    "abierto": true,
+    "titulo": "Tiempo",
+    "activo": "Tiempo"
+  },
+  "tabs": [
+    {
+      "indice": 0,
+      "titulo": "Tiempo",
+      "paneles": 1,
+      "activos": 1,
+      "expanded": [
+        "true",
+        "false",
+        "false",
+        "false"
+      ],
+      "contenido": {
+        "tiempo": true,
+        "lugares": false,
+        "mapa": false,
+        "capas": false
+      },
+      "ariaLabelPanel": "Panel de Tiempo"
+    },
+    {
+      "indice": 1,
+      "titulo": "Lugares",
+      "paneles": 1,
+      "activos": 1,
+      "expanded": [
+        "false",
+        "true",
+        "false",
+        "false"
+      ],
+      "contenido": {
+        "tiempo": false,
+        "lugares": true,
+        "mapa": false,
+        "capas": false
+      },
+      "ariaLabelPanel": "Panel de Lugares"
+    },
+    {
+      "indice": 2,
+      "titulo": "Mapa",
+      "paneles": 1,
+      "activos": 1,
+      "expanded": [
+        "false",
+        "false",
+        "true",
+        "false"
+      ],
+      "contenido": {
+        "tiempo": false,
+        "lugares": false,
+        "mapa": true,
+        "capas": false
+      },
+      "ariaLabelPanel": "Panel de Mapa"
+    },
+    {
+      "indice": 3,
+      "titulo": "Capas",
+      "paneles": 1,
+      "activos": 1,
+      "expanded": [
+        "false",
+        "false",
+        "false",
+        "true"
+      ],
+      "contenido": {
+        "tiempo": false,
+        "lugares": false,
+        "mapa": false,
+        "capas": true
+      },
+      "ariaLabelPanel": "Panel de Capas"
+    }
+  ],
+  "togglePestana": {
+    "plegado": {
+      "panel": false,
+      "activos": 0
+    },
+    "reabierto": {
+      "panel": true,
+      "titulo": "Capas"
+    }
+  },
+  "tiempo": {
+    "inicial": {
+      "estado": "En vivo",
+      "sliderDis": true,
+      "fechaDis": true,
+      "reloj": "01:41",
+      "fecha": "jue, 17 de diciembre de 2026",
+      "zona": "ZONA HORARIA UTC (referencia) POSICIÓN SOLAR (INFORMATIVA) Punto subsolar: -23.3°, 153.5°",
+      "solar": "Punto subsolar: -23.3°, 153.5°",
+      "presetsSolar": {
+        "amanecer": false,
+        "atardecer": false,
+        "noche": false
+      }
+    },
+    "simulado": {
+      "estado": "Simulado",
+      "vivoBadge": "Simulado",
+      "sliderDis": false,
+      "fechaDis": false
+    },
+    "horaAntes": "01:41",
+    "horaDespues": "12:00",
+    "fechaDespues": "dom, 21 de junio de 2026",
+    "ahora": {
+      "estado": "En vivo",
+      "vivoBadge": "En vivo",
+      "sliderDis": true,
+      "fechaDis": true
+    }
+  },
+  "busquedas": [
+    {
+      "query": "Sídney",
+      "resultados": [
+        "Sídney Australia"
+      ],
+      "total": 1,
+      "vacio": null,
+      "expanded": "true"
+    },
+    {
+      "query": "Brasil",
+      "resultados": [
+        "Río de Janeiro Brasil"
+      ],
+      "total": 1,
+      "vacio": null,
+      "expanded": "true"
+    },
+    {
+      "query": "París",
+      "resultados": [
+        "París Francia"
+      ],
+      "total": 1,
+      "vacio": null,
+      "expanded": "true"
+    },
+    {
+      "query": "zzzz",
+      "resultados": [],
+      "total": 0,
+      "vacio": "Sin resultados para «zzzz». Prueba con otro nombre o país.",
+      "expanded": "true"
+    }
+  ],
+  "regiones": {
+    "abierto": true,
+    "regiones": [
+      "América del Norte",
+      "América Central y el Caribe",
+      "América del Sur",
+      "Europa",
+      "África",
+      "Asia",
+      "Oceanía"
+    ],
+    "items": 50,
+    "toggleTxt": "Regiones –"
+  },
+  "seleccion": {
+    "primero": {
+      "nivel": "Australia  · Sídney",
+      "migas": "MUNDO › Australia › Sídney",
+      "paisTitulo": "Australia · 3 destinos",
+      "destinosPais": [
+        "Sídney",
+        "Gran Barrera de Coral",
+        "Uluru"
+      ],
+      "tarjeta": "DESTINO SELECCIONADO Sídney · Australia -33.86°, 151.22° · Australia/Sydney VER EN EL GLOBO VER VÍDEO QUITAR SELECCIÓN",
+      "tarjetaVisible": true,
+      "migasVisible": true,
+      "inmersion": false,
+      "panelSigue": "Lugares"
+    },
+    "segundo": {
+      "destino": "Gran Barrera de Coral · Australia",
+      "migas": "MUNDO › Australia › Gran Barrera de Coral",
+      "nivel": "Australia  · Gran Barrera de Coral",
+      "tarjeta": "DESTINO SELECCIONADO Gran Barrera de Coral · Australia -16.05°, 145.85° · Australia/Brisbane VER EN EL GLOBO VER VÍDEO QUITAR SELECCIÓN"
+    }
+  },
+  "zonaDestino": {
+    "zona": "ZONA HORARIA Australia/Brisbane · 11:41 POSICIÓN SOLAR (INFORMATIVA) Gran Barrera de Coral: altura 80° · azimut 136°",
+    "solar": "Gran Barrera de Coral: altura 80° · azimut 136°"
+  },
+  "cierrePanel": {
+    "panelCerrado": true,
+    "tarjetaVisible": true,
+    "migasVisible": true,
+    "nivel": "Australia  · Gran Barrera de Coral"
+  },
+  "nivelPais": {
+    "geo": {
+      "clouds": true,
+      "borders": false,
+      "labels": true,
+      "lines": true,
+      "equator": true,
+      "tropics": true,
+      "polarCircles": true,
+      "greenwich": true,
+      "antimeridian": true,
+      "poles": true,
+      "grid": false,
+      "gridStep": 30
+    },
+    "tab": "tiempo",
+    "collapsed": true,
+    "level": "country",
+    "country": "Australia",
+    "dest": "Gran Barrera de Coral",
+    "preset": null,
+    "live": true,
+    "ready": true
+  },
+  "mapa": {
+    "presetsInfo": {
+      "presets": [
+        {
+          "nombre": "Cinemático",
+          "desc": "Nubes del usuario; sin fronteras, líneas, grilla ni polos",
+          "pressed": "false"
+        },
+        {
+          "nombre": "Geográfico",
+          "desc": "Fronteras, líneas principales y polos; sin grilla",
+          "pressed": "false"
+        },
+        {
+          "nombre": "Exploración",
+          "desc": "Fronteras, líneas, polos y grilla cada 30°",
+          "pressed": "false"
+        }
+      ]
+    },
+    "ruidoBase": {
+      "meanAbs": 39.26,
+      "changedFrac": 0.3819,
+      "w": 640,
+      "h": 620
+    },
+    "estadosPreset": [
+      {
+        "preset": "Cinemático",
+        "pressed": "true",
+        "antes": {
+          "clouds": true,
+          "borders": false,
+          "labels": true,
+          "lines": true,
+          "equator": true,
+          "tropics": true,
+          "polarCircles": true,
+          "greenwich": true,
+          "antimeridian": true,
+          "poles": true,
+          "grid": false,
+          "gridStep": 30
+        },
+        "despues": {
+          "clouds": true,
+          "borders": false,
+          "labels": true,
+          "lines": false,
+          "equator": true,
+          "tropics": true,
+          "polarCircles": true,
+          "greenwich": true,
+          "antimeridian": true,
+          "poles": false,
+          "grid": false,
+          "gridStep": 30
+        },
+        "diff": {
+          "meanAbs": 49.8,
+          "changedFrac": 0.4531,
+          "w": 640,
+          "h": 620
+        },
+        "cambioReal": true
+      },
+      {
+        "preset": "Geográfico",
+        "pressed": "true",
+        "antes": {
+          "clouds": true,
+          "borders": false,
+          "labels": true,
+          "lines": false,
+          "equator": true,
+          "tropics": true,
+          "polarCircles": true,
+          "greenwich": true,
+          "antimeridian": true,
+          "poles": false,
+          "grid": false,
+          "gridStep": 30
+        },
+        "despues": {
+          "clouds": true,
+          "borders": true,
+          "labels": true,
+          "lines": true,
+          "equator": true,
+          "tropics": true,
+          "polarCircles": true,
+          "greenwich": true,
+          "antimeridian": true,
+          "poles": true,
+          "grid": false,
+          "gridStep": 30
+        },
+        "diff": {
+          "meanAbs": 40.96,
+          "changedFrac": 0.4184,
+          "w": 640,
+          "h": 620
+        },
+        "cambioReal": true
+      },
+      {
+        "preset": "Exploración",
+        "pressed": "true",
+        "antes": {
+          "clouds": true,
+          "borders": true,
+          "labels": true,
+          "lines": true,
+          "equator": true,
+          "tropics": true,
+          "polarCircles": true,
+          "greenwich": true,
+          "antimeridian": true,
+          "poles": true,
+          "grid": false,
+          "gridStep": 30
+        },
+        "despues": {
+          "clouds": true,
+          "borders": true,
+          "labels": true,
+          "lines": true,
+          "equator": true,
+          "tropics": true,
+          "polarCircles": true,
+          "greenwich": true,
+          "antimeridian": true,
+          "poles": true,
+          "grid": true,
+          "gridStep": 30
+        },
+        "diff": {
+          "meanAbs": 42.61,
+          "changedFrac": 0.4071,
+          "w": 640,
+          "h": 620
+        },
+        "cambioReal": true
+      }
+    ],
+    "detalle": {
+      "geoBody": true,
+      "lineas": [
+        "Ecuador · 0°",
+        "Trópico de Cáncer · +23.44°",
+        "Trópico de Capricornio · −23.44°",
+        "Círculo polar ártico · +66.56°",
+        "Círculo polar antártico · −66.56°",
+        "Meridiano de Greenwich · 0°",
+        "Antimeridiano · 180°",
+        "Cuadrícula de coordenadas cada 15°30°45°90°"
+      ],
+      "select": "30",
+      "opciones": [
+        "15",
+        "30",
+        "45",
+        "90"
+      ],
+      "pais": "Australia AUS QUITAR",
+      "nota": "Fronteras según Natural Earth (criterio cartográfico y de facto; los límites disputados no son una verdad política).",
+      "gridStepEstado": 30,
+      "selectCoincide": true
+    },
+    "estadoExploracion": {
+      "geo": {
+        "clouds": true,
+        "borders": true,
+        "labels": true,
+        "lines": true,
+        "equator": true,
+        "tropics": true,
+        "polarCircles": true,
+        "greenwich": true,
+        "antimeridian": true,
+        "poles": true,
+        "grid": true,
+        "gridStep": 30
+      },
+      "tab": "mapa",
+      "collapsed": false,
+      "level": "country",
+      "country": "Australia",
+      "dest": "Gran Barrera de Coral",
+      "preset": "exploration",
+      "live": true,
+      "ready": true
+    }
+  },
+  "capas": {
+    "fixedTexto": "Nombres de países SIEMPRE ACTIVOS",
+    "fixedAria": "Nombres de países: siempre activos",
+    "fixedSwitches": 0,
+    "switches": [
+      {
+        "id": "capa-nubes",
+        "texto": "Activadas",
+        "checked": "true",
+        "role": "switch"
+      },
+      {
+        "id": "capa-fronteras",
+        "texto": "Activadas",
+        "checked": "true",
+        "role": "switch"
+      },
+      {
+        "id": "capa-lineas",
+        "texto": "Activadas",
+        "checked": "true",
+        "role": "switch"
+      }
+    ],
+    "checkboxes": 0,
+    "hint": "Nubes, fronteras y líneas son capas independientes.",
+    "toggles": [
+      {
+        "id": "capa-nubes",
+        "key": "clouds",
+        "ariaAntes": "true",
+        "ariaTrasClick": "false",
+        "estadoAntes": true,
+        "estadoDespues": false,
+        "estadoTrasEnter": true,
+        "diff": {
+          "meanAbs": 20.92,
+          "changedFrac": 0.2004,
+          "w": 640,
+          "h": 620
+        },
+        "ariaLabel": {
+          "role": "switch",
+          "name": "Nubes",
+          "props": {
+            "invalid": "false",
+            "focusable": true,
+            "focused": true,
+            "checked": "true"
+          },
+          "ignored": false
+        }
+      },
+      {
+        "id": "capa-fronteras",
+        "key": "borders",
+        "ariaAntes": "true",
+        "ariaTrasClick": "false",
+        "estadoAntes": true,
+        "estadoDespues": false,
+        "estadoTrasEnter": true,
+        "diff": {
+          "meanAbs": 40.87,
+          "changedFrac": 0.3721,
+          "w": 640,
+          "h": 620
+        },
+        "ariaLabel": {
+          "role": "switch",
+          "name": "Fronteras",
+          "props": {
+            "invalid": "false",
+            "focusable": true,
+            "focused": true,
+            "checked": "true"
+          },
+          "ignored": false
+        }
+      },
+      {
+        "id": "capa-lineas",
+        "key": "lines",
+        "ariaAntes": "true",
+        "ariaTrasClick": "false",
+        "estadoAntes": true,
+        "estadoDespues": false,
+        "estadoTrasEnter": true,
+        "diff": {
+          "meanAbs": 49.16,
+          "changedFrac": 0.4352,
+          "w": 640,
+          "h": 620
+        },
+        "ariaLabel": {
+          "role": "switch",
+          "name": "Líneas geográficas",
+          "props": {
+            "invalid": "false",
+            "focusable": true,
+            "focused": true,
+            "checked": "true"
+          },
+          "ignored": false
+        }
+      }
+    ]
+  },
+  "escapePais": {
+    "trasEsc1": {
+      "panelCerrado": true,
+      "nivel": "country",
+      "migas": "MUNDO › Australia › Gran Barrera de Coral"
+    },
+    "trasEsc2": {
+      "panelCerrado": true,
+      "nivel": "world",
+      "paisTitulo": null,
+      "tarjeta": null,
+      "nivelUI": "Mundo"
+    }
+  },
+  "escapeBusqueda": {
+    "antes": {
+      "abierta": true,
+      "nivel": "Mundo"
+    },
+    "despues": {
+      "abierta": false,
+      "valor": "",
+      "panel": true
+    }
+  },
+  "navegacionVideo": {
+    "nivelTrasSeleccion": {
+      "geo": {
+        "clouds": true,
+        "borders": true,
+        "labels": true,
+        "lines": true,
+        "equator": true,
+        "tropics": true,
+        "polarCircles": true,
+        "greenwich": true,
+        "antimeridian": true,
+        "poles": true,
+        "grid": true,
+        "gridStep": 30
+      },
+      "tab": "lugares",
+      "collapsed": false,
+      "level": "country",
+      "country": "Australia",
+      "dest": "Sídney",
+      "preset": null,
+      "live": true,
+      "ready": true
+    },
+    "abierto1500ms": {
+      "existe": true,
+      "faseClase": "immersive immersive--open immersive--intro",
+      "titulo": "Sídney · Australia",
+      "estado": "Viajando al destino…",
+      "video": {
+        "src": "http://127.0.0.1:4200/media/atlas/videos/sidney/immersive/index.m3u8",
+        "readyState": 4,
+        "paused": false,
+        "currentTime": 0.92,
+        "duration": 9.9,
+        "error": null
+      }
+    },
+    "abierto4000ms": {
+      "estado": "Reproduciendo…",
+      "video": {
+        "readyState": 4,
+        "paused": false,
+        "currentTime": 1.95,
+        "duration": 9.9,
+        "error": null
+      },
+      "portal": true,
+      "boton": "Volver al globo"
+    },
+    "trasEscape": {
+      "cerrado": true,
+      "migas": "MUNDO › Australia › Sídney",
+      "nivel": "Australia  · Sídney"
+    }
+  },
+  "responsive": {
+    "900x1200": {
+      "panelInicialPlegado": true,
+      "inicial": {
+        "viewport": {
+          "w": 900,
+          "h": 1200
+        },
+        "scrollW": 900,
+        "scrollH": 1200,
+        "topbar": {
+          "l": 0,
+          "t": 68,
+          "r": 900,
+          "b": 127,
+          "w": 900,
+          "h": 59
+        },
+        "rail": {
+          "l": 9,
+          "t": 1132,
+          "r": 891,
+          "b": 1191,
+          "w": 882,
+          "h": 60
+        },
+        "deck": null,
+        "head": {
+          "l": 9,
+          "t": 134,
+          "r": 891,
+          "b": 196,
+          "w": 882,
+          "h": 62
+        },
+        "toolPos": "absolute",
+        "solape": {
+          "deckHead": null,
+          "deckRail": null,
+          "headRail": false,
+          "deckTopbar": null,
+          "headTopbar": false
+        },
+        "botonesVisibles": 8,
+        "botonesMenores44": [],
+        "botonesMenores40": [],
+        "fueraHorizontal": [
+          {
+            "c": "",
+            "t": ""
+          }
+        ],
+        "tabsVis": [
+          {
+            "name": "Tiempo",
+            "r": {
+              "w": 215,
+              "h": 48,
+              "t": 1137
+            }
+          },
+          {
+            "name": "Lugares",
+            "r": {
+              "w": 215,
+              "h": 48,
+              "t": 1137
+            }
+          },
+          {
+            "name": "Mapa",
+            "r": {
+              "w": 215,
+              "h": 48,
+              "t": 1137
+            }
+          },
+          {
+            "name": "Capas",
+            "r": {
+              "w": 215,
+              "h": 48,
+              "t": 1137
+            }
+          }
+        ],
+        "panelAbierto": false,
+        "panelTab": null
+      },
+      "conPanel": {
+        "viewport": {
+          "w": 900,
+          "h": 1200
+        },
+        "scrollW": 900,
+        "scrollH": 1200,
+        "topbar": {
+          "l": 0,
+          "t": 68,
+          "r": 900,
+          "b": 127,
+          "w": 900,
+          "h": 59
+        },
+        "rail": {
+          "l": 9,
+          "t": 1132,
+          "r": 891,
+          "b": 1191,
+          "w": 882,
+          "h": 60
+        },
+        "deck": {
+          "l": 9,
+          "t": 743,
+          "r": 891,
+          "b": 1127,
+          "w": 882,
+          "h": 384
+        },
+        "head": {
+          "l": 9,
+          "t": 134,
+          "r": 891,
+          "b": 196,
+          "w": 882,
+          "h": 62
+        },
+        "toolPos": "absolute",
+        "solape": {
+          "deckHead": false,
+          "deckRail": false,
+          "headRail": false,
+          "deckTopbar": false,
+          "headTopbar": false
+        },
+        "botonesVisibles": 14,
+        "botonesMenores44": [],
+        "botonesMenores40": [],
+        "fueraHorizontal": [
+          {
+            "c": "",
+            "t": ""
+          }
+        ],
+        "tabsVis": [
+          {
+            "name": "Tiempo",
+            "r": {
+              "w": 215,
+              "h": 48,
+              "t": 1137
+            }
+          },
+          {
+            "name": "Lugares",
+            "r": {
+              "w": 215,
+              "h": 48,
+              "t": 1137
+            }
+          },
+          {
+            "name": "Mapa",
+            "r": {
+              "w": 215,
+              "h": 48,
+              "t": 1137
+            }
+          },
+          {
+            "name": "Capas",
+            "r": {
+              "w": 215,
+              "h": 48,
+              "t": 1137
+            }
+          }
+        ],
+        "panelAbierto": true,
+        "panelTab": "Tiempo"
+      }
+    },
+    "390x844": {
+      "panelInicialPlegado": true,
+      "inicial": {
+        "viewport": {
+          "w": 390,
+          "h": 844
+        },
+        "scrollW": 390,
+        "scrollH": 844,
+        "topbar": {
+          "l": 0,
+          "t": 68,
+          "r": 390,
+          "b": 127,
+          "w": 390,
+          "h": 59
+        },
+        "rail": {
+          "l": 9,
+          "t": 776,
+          "r": 381,
+          "b": 835,
+          "w": 372,
+          "h": 60
+        },
+        "deck": null,
+        "head": {
+          "l": 9,
+          "t": 134,
+          "r": 381,
+          "b": 196,
+          "w": 372,
+          "h": 62
+        },
+        "toolPos": "absolute",
+        "solape": {
+          "deckHead": null,
+          "deckRail": null,
+          "headRail": false,
+          "deckTopbar": null,
+          "headTopbar": false
+        },
+        "botonesVisibles": 8,
+        "botonesMenores44": [],
+        "botonesMenores40": [],
+        "fueraHorizontal": [
+          {
+            "c": "",
+            "t": ""
+          },
+          {
+            "c": "page-dots",
+            "t": "Secciones del sitio"
+          },
+          {
+            "c": "page-dot",
+            "t": "Ir a la sección 1"
+          },
+          {
+            "c": "page-dot",
+            "t": "Ir a la sección 2"
+          },
+          {
+            "c": "page-dot active",
+            "t": "Ir a la sección 3"
+          }
+        ],
+        "tabsVis": [
+          {
+            "name": "Tiempo",
+            "r": {
+              "w": 87,
+              "h": 48,
+              "t": 781
+            }
+          },
+          {
+            "name": "Lugares",
+            "r": {
+              "w": 87,
+              "h": 48,
+              "t": 781
+            }
+          },
+          {
+            "name": "Mapa",
+            "r": {
+              "w": 87,
+              "h": 48,
+              "t": 781
+            }
+          },
+          {
+            "name": "Capas",
+            "r": {
+              "w": 87,
+              "h": 48,
+              "t": 781
+            }
+          }
+        ],
+        "panelAbierto": false,
+        "panelTab": null
+      },
+      "conPanel": {
+        "viewport": {
+          "w": 390,
+          "h": 844
+        },
+        "scrollW": 390,
+        "scrollH": 844,
+        "topbar": {
+          "l": 0,
+          "t": 68,
+          "r": 390,
+          "b": 127,
+          "w": 390,
+          "h": 59
+        },
+        "rail": {
+          "l": 9,
+          "t": 776,
+          "r": 381,
+          "b": 835,
+          "w": 372,
+          "h": 60
+        },
+        "deck": {
+          "l": 9,
+          "t": 387,
+          "r": 381,
+          "b": 771,
+          "w": 372,
+          "h": 384
+        },
+        "head": {
+          "l": 9,
+          "t": 134,
+          "r": 381,
+          "b": 196,
+          "w": 372,
+          "h": 62
+        },
+        "toolPos": "absolute",
+        "solape": {
+          "deckHead": false,
+          "deckRail": false,
+          "headRail": false,
+          "deckTopbar": false,
+          "headTopbar": false
+        },
+        "botonesVisibles": 14,
+        "botonesMenores44": [],
+        "botonesMenores40": [],
+        "fueraHorizontal": [
+          {
+            "c": "",
+            "t": ""
+          },
+          {
+            "c": "page-dots",
+            "t": "Secciones del sitio"
+          },
+          {
+            "c": "page-dot",
+            "t": "Ir a la sección 1"
+          },
+          {
+            "c": "page-dot",
+            "t": "Ir a la sección 2"
+          },
+          {
+            "c": "page-dot active",
+            "t": "Ir a la sección 3"
+          }
+        ],
+        "tabsVis": [
+          {
+            "name": "Tiempo",
+            "r": {
+              "w": 87,
+              "h": 48,
+              "t": 781
+            }
+          },
+          {
+            "name": "Lugares",
+            "r": {
+              "w": 87,
+              "h": 48,
+              "t": 781
+            }
+          },
+          {
+            "name": "Mapa",
+            "r": {
+              "w": 87,
+              "h": 48,
+              "t": 781
+            }
+          },
+          {
+            "name": "Capas",
+            "r": {
+              "w": 87,
+              "h": 48,
+              "t": 781
+            }
+          }
+        ],
+        "panelAbierto": true,
+        "panelTab": "Tiempo"
+      }
+    },
+    "360x800": {
+      "panelInicialPlegado": true,
+      "inicial": {
+        "viewport": {
+          "w": 360,
+          "h": 800
+        },
+        "scrollW": 360,
+        "scrollH": 800,
+        "topbar": {
+          "l": 0,
+          "t": 68,
+          "r": 360,
+          "b": 127,
+          "w": 360,
+          "h": 59
+        },
+        "rail": {
+          "l": 9,
+          "t": 732,
+          "r": 351,
+          "b": 791,
+          "w": 342,
+          "h": 60
+        },
+        "deck": null,
+        "head": {
+          "l": 9,
+          "t": 134,
+          "r": 351,
+          "b": 196,
+          "w": 342,
+          "h": 62
+        },
+        "toolPos": "absolute",
+        "solape": {
+          "deckHead": null,
+          "deckRail": null,
+          "headRail": false,
+          "deckTopbar": null,
+          "headTopbar": false
+        },
+        "botonesVisibles": 8,
+        "botonesMenores44": [],
+        "botonesMenores40": [],
+        "fueraHorizontal": [
+          {
+            "c": "",
+            "t": ""
+          },
+          {
+            "c": "page-dots",
+            "t": "Secciones del sitio"
+          },
+          {
+            "c": "page-dot",
+            "t": "Ir a la sección 1"
+          },
+          {
+            "c": "page-dot",
+            "t": "Ir a la sección 2"
+          },
+          {
+            "c": "page-dot active",
+            "t": "Ir a la sección 3"
+          }
+        ],
+        "tabsVis": [
+          {
+            "name": "Tiempo",
+            "r": {
+              "w": 80,
+              "h": 48,
+              "t": 737
+            }
+          },
+          {
+            "name": "Lugares",
+            "r": {
+              "w": 80,
+              "h": 48,
+              "t": 737
+            }
+          },
+          {
+            "name": "Mapa",
+            "r": {
+              "w": 80,
+              "h": 48,
+              "t": 737
+            }
+          },
+          {
+            "name": "Capas",
+            "r": {
+              "w": 80,
+              "h": 48,
+              "t": 737
+            }
+          }
+        ],
+        "panelAbierto": false,
+        "panelTab": null
+      },
+      "conPanel": {
+        "viewport": {
+          "w": 360,
+          "h": 800
+        },
+        "scrollW": 360,
+        "scrollH": 800,
+        "topbar": {
+          "l": 0,
+          "t": 68,
+          "r": 360,
+          "b": 127,
+          "w": 360,
+          "h": 59
+        },
+        "rail": {
+          "l": 9,
+          "t": 732,
+          "r": 351,
+          "b": 791,
+          "w": 342,
+          "h": 60
+        },
+        "deck": {
+          "l": 9,
+          "t": 343,
+          "r": 351,
+          "b": 727,
+          "w": 342,
+          "h": 384
+        },
+        "head": {
+          "l": 9,
+          "t": 134,
+          "r": 351,
+          "b": 196,
+          "w": 342,
+          "h": 62
+        },
+        "toolPos": "absolute",
+        "solape": {
+          "deckHead": false,
+          "deckRail": false,
+          "headRail": false,
+          "deckTopbar": false,
+          "headTopbar": false
+        },
+        "botonesVisibles": 14,
+        "botonesMenores44": [],
+        "botonesMenores40": [],
+        "fueraHorizontal": [
+          {
+            "c": "",
+            "t": ""
+          },
+          {
+            "c": "page-dots",
+            "t": "Secciones del sitio"
+          },
+          {
+            "c": "page-dot",
+            "t": "Ir a la sección 1"
+          },
+          {
+            "c": "page-dot",
+            "t": "Ir a la sección 2"
+          },
+          {
+            "c": "page-dot active",
+            "t": "Ir a la sección 3"
+          }
+        ],
+        "tabsVis": [
+          {
+            "name": "Tiempo",
+            "r": {
+              "w": 80,
+              "h": 48,
+              "t": 737
+            }
+          },
+          {
+            "name": "Lugares",
+            "r": {
+              "w": 80,
+              "h": 48,
+              "t": 737
+            }
+          },
+          {
+            "name": "Mapa",
+            "r": {
+              "w": 80,
+              "h": 48,
+              "t": 737
+            }
+          },
+          {
+            "name": "Capas",
+            "r": {
+              "w": 80,
+              "h": 48,
+              "t": 737
+            }
+          }
+        ],
+        "panelAbierto": true,
+        "panelTab": "Tiempo"
+      }
+    },
+    "zoom200-escritorio-960x540": {
+      "panelInicialPlegado": false,
+      "inicial": {
+        "viewport": {
+          "w": 960,
+          "h": 540
+        },
+        "scrollW": 960,
+        "scrollH": 540,
+        "topbar": {
+          "l": 0,
+          "t": 68,
+          "r": 960,
+          "b": 131,
+          "w": 960,
+          "h": 63
+        },
+        "rail": {
+          "l": 276,
+          "t": 77,
+          "r": 684,
+          "b": 132,
+          "w": 408,
+          "h": 55
+        },
+        "deck": {
+          "l": 14,
+          "t": 138,
+          "r": 318,
+          "b": 526,
+          "w": 304,
+          "h": 389
+        },
+        "head": {
+          "l": 642,
+          "t": 138,
+          "r": 946,
+          "b": 223,
+          "w": 304,
+          "h": 85
+        },
+        "toolPos": "absolute",
+        "solape": {
+          "deckHead": false,
+          "deckRail": false,
+          "headRail": false,
+          "deckTopbar": false,
+          "headTopbar": false
+        },
+        "botonesVisibles": 14,
+        "botonesMenores44": [],
+        "botonesMenores40": [],
+        "fueraHorizontal": [
+          {
+            "c": "",
+            "t": ""
+          }
+        ],
+        "tabsVis": [
+          {
+            "name": "Tiempo",
+            "r": {
+              "w": 99,
+              "h": 44,
+              "t": 82
+            }
+          },
+          {
+            "name": "Lugares",
+            "r": {
+              "w": 103,
+              "h": 44,
+              "t": 82
+            }
+          },
+          {
+            "name": "Mapa",
+            "r": {
+              "w": 88,
+              "h": 44,
+              "t": 82
+            }
+          },
+          {
+            "name": "Capas",
+            "r": {
+              "w": 92,
+              "h": 44,
+              "t": 82
+            }
+          }
+        ],
+        "panelAbierto": true,
+        "panelTab": "Tiempo"
+      },
+      "conPanel": {
+        "viewport": {
+          "w": 960,
+          "h": 540
+        },
+        "scrollW": 960,
+        "scrollH": 540,
+        "topbar": {
+          "l": 0,
+          "t": 68,
+          "r": 960,
+          "b": 131,
+          "w": 960,
+          "h": 63
+        },
+        "rail": {
+          "l": 276,
+          "t": 77,
+          "r": 684,
+          "b": 132,
+          "w": 408,
+          "h": 55
+        },
+        "deck": {
+          "l": 14,
+          "t": 138,
+          "r": 318,
+          "b": 526,
+          "w": 304,
+          "h": 389
+        },
+        "head": {
+          "l": 642,
+          "t": 138,
+          "r": 946,
+          "b": 223,
+          "w": 304,
+          "h": 85
+        },
+        "toolPos": "absolute",
+        "solape": {
+          "deckHead": false,
+          "deckRail": false,
+          "headRail": false,
+          "deckTopbar": false,
+          "headTopbar": false
+        },
+        "botonesVisibles": 14,
+        "botonesMenores44": [],
+        "botonesMenores40": [],
+        "fueraHorizontal": [
+          {
+            "c": "",
+            "t": ""
+          }
+        ],
+        "tabsVis": [
+          {
+            "name": "Tiempo",
+            "r": {
+              "w": 99,
+              "h": 44,
+              "t": 82
+            }
+          },
+          {
+            "name": "Lugares",
+            "r": {
+              "w": 103,
+              "h": 44,
+              "t": 82
+            }
+          },
+          {
+            "name": "Mapa",
+            "r": {
+              "w": 88,
+              "h": 44,
+              "t": 82
+            }
+          },
+          {
+            "name": "Capas",
+            "r": {
+              "w": 92,
+              "h": 44,
+              "t": 82
+            }
+          }
+        ],
+        "panelAbierto": true,
+        "panelTab": "Tiempo"
+      }
+    },
+    "zoom200-movil-195x422": {
+      "panelInicialPlegado": true,
+      "inicial": {
+        "viewport": {
+          "w": 279,
+          "h": 604
+        },
+        "scrollW": 279,
+        "scrollH": 674,
+        "topbar": {
+          "l": 0,
+          "t": 66,
+          "r": 195,
+          "b": 126,
+          "w": 195,
+          "h": 59
+        },
+        "rail": {
+          "l": 9,
+          "t": 554,
+          "r": 186,
+          "b": 666,
+          "w": 177,
+          "h": 112
+        },
+        "deck": null,
+        "head": {
+          "l": 9,
+          "t": 132,
+          "r": 186,
+          "b": 226,
+          "w": 177,
+          "h": 94
+        },
+        "toolPos": "absolute",
+        "solape": {
+          "deckHead": null,
+          "deckRail": null,
+          "headRail": false,
+          "deckTopbar": null,
+          "headTopbar": false
+        },
+        "botonesVisibles": 8,
+        "botonesMenores44": [],
+        "botonesMenores40": [],
+        "fueraHorizontal": [
+          {
+            "c": "",
+            "t": ""
+          },
+          {
+            "c": "page-dots",
+            "t": "Secciones del sitio"
+          },
+          {
+            "c": "page-dot",
+            "t": "Ir a la sección 1"
+          },
+          {
+            "c": "page-dot",
+            "t": "Ir a la sección 2"
+          },
+          {
+            "c": "page-dot active",
+            "t": "Ir a la sección 3"
+          }
+        ],
+        "tabsVis": [
+          {
+            "name": "Tiempo",
+            "r": {
+              "w": 81,
+              "h": 48,
+              "t": 560
+            }
+          },
+          {
+            "name": "Lugares",
+            "r": {
+              "w": 81,
+              "h": 48,
+              "t": 560
+            }
+          },
+          {
+            "name": "Mapa",
+            "r": {
+              "w": 81,
+              "h": 48,
+              "t": 612
+            }
+          },
+          {
+            "name": "Capas",
+            "r": {
+              "w": 81,
+              "h": 48,
+              "t": 612
+            }
+          }
+        ],
+        "panelAbierto": false,
+        "panelTab": null
+      },
+      "conPanel": {
+        "viewport": {
+          "w": 279,
+          "h": 604
+        },
+        "scrollW": 279,
+        "scrollH": 674,
+        "topbar": {
+          "l": 0,
+          "t": 66,
+          "r": 195,
+          "b": 126,
+          "w": 195,
+          "h": 59
+        },
+        "rail": {
+          "l": 9,
+          "t": 554,
+          "r": 186,
+          "b": 666,
+          "w": 177,
+          "h": 112
+        },
+        "deck": {
+          "l": 9,
+          "t": 384,
+          "r": 186,
+          "b": 553,
+          "w": 177,
+          "h": 169
+        },
+        "head": {
+          "l": 9,
+          "t": 132,
+          "r": 186,
+          "b": 226,
+          "w": 177,
+          "h": 94
+        },
+        "toolPos": "absolute",
+        "solape": {
+          "deckHead": false,
+          "deckRail": false,
+          "headRail": false,
+          "deckTopbar": false,
+          "headTopbar": false
+        },
+        "botonesVisibles": 14,
+        "botonesMenores44": [],
+        "botonesMenores40": [],
+        "fueraHorizontal": [
+          {
+            "c": "",
+            "t": ""
+          },
+          {
+            "c": "page-dots",
+            "t": "Secciones del sitio"
+          },
+          {
+            "c": "page-dot",
+            "t": "Ir a la sección 1"
+          },
+          {
+            "c": "page-dot",
+            "t": "Ir a la sección 2"
+          },
+          {
+            "c": "page-dot active",
+            "t": "Ir a la sección 3"
+          }
+        ],
+        "tabsVis": [
+          {
+            "name": "Tiempo",
+            "r": {
+              "w": 81,
+              "h": 48,
+              "t": 560
+            }
+          },
+          {
+            "name": "Lugares",
+            "r": {
+              "w": 81,
+              "h": 48,
+              "t": 560
+            }
+          },
+          {
+            "name": "Mapa",
+            "r": {
+              "w": 81,
+              "h": 48,
+              "t": 612
+            }
+          },
+          {
+            "name": "Capas",
+            "r": {
+              "w": 81,
+              "h": 48,
+              "t": 612
+            }
+          }
+        ],
+        "panelAbierto": true,
+        "panelTab": "Tiempo"
+      }
+    }
+  },
+  "carga1366": {
+    "stageReady": true,
+    "canvas": true,
+    "errorUI": false,
+    "fallback": false,
+    "scrollW": 1366,
+    "vw": 1366,
+    "panel": "Tiempo"
+  },
+  "ax": {
+    "globo": {
+      "role": "image",
+      "name": "Globo terráqueo 3D de Atlas de Luz. Arrastra para girar y usa la rueda o dos dedos para acercar.",
+      "props": {},
+      "ignored": false
+    },
+    "identidad": {
+      "role": "generic",
+      "name": "Atlas de Luz. Siempre es hora dorada en algún lugar",
+      "props": {},
+      "ignored": false
+    },
+    "barra": [
+      {
+        "role": "button",
+        "name": "Tiempo",
+        "props": {
+          "invalid": "false",
+          "focusable": true,
+          "expanded": true,
+          "controls": "atlas-deck"
+        },
+        "ignored": false
+      },
+      {
+        "role": "button",
+        "name": "Lugares",
+        "props": {
+          "invalid": "false",
+          "focusable": true,
+          "expanded": false,
+          "controls": "atlas-deck"
+        },
+        "ignored": false
+      },
+      {
+        "role": "button",
+        "name": "Mapa",
+        "props": {
+          "invalid": "false",
+          "focusable": true,
+          "expanded": false,
+          "controls": "atlas-deck"
+        },
+        "ignored": false
+      },
+      {
+        "role": "button",
+        "name": "Capas",
+        "props": {
+          "invalid": "false",
+          "focusable": true,
+          "expanded": false,
+          "controls": "atlas-deck"
+        },
+        "ignored": false
+      }
+    ],
+    "nivel": {
+      "role": "status",
+      "name": "",
+      "props": {
+        "live": "polite",
+        "atomic": true,
+        "relevant": "additions text"
+      },
+      "ignored": false
+    },
+    "vivo": {
+      "role": "status",
+      "name": "Tiempo en vivo",
+      "props": {
+        "live": "polite",
+        "atomic": true,
+        "relevant": "additions text"
+      },
+      "ignored": false
+    },
+    "panel": {
+      "role": "region",
+      "name": "Panel de Tiempo",
+      "props": {},
+      "ignored": false
+    },
+    "tituloPanel": {
+      "role": "heading",
+      "name": "TIEMPO",
+      "props": {
+        "level": 2
+      },
+      "ignored": false
+    },
+    "cerrar": {
+      "role": "button",
+      "name": "Cerrar panel de controles",
+      "props": {
+        "invalid": "false",
+        "focusable": true
+      },
+      "ignored": false
+    },
+    "modos": [
+      {
+        "role": "button",
+        "name": "En vivo",
+        "props": {
+          "invalid": "false",
+          "focusable": true,
+          "pressed": "true"
+        },
+        "ignored": false
+      },
+      {
+        "role": "button",
+        "name": "Simulado",
+        "props": {
+          "invalid": "false",
+          "focusable": true,
+          "pressed": "false"
+        },
+        "ignored": false
+      }
+    ],
+    "slider": {
+      "role": "slider",
+      "name": "Hora UTC simulada",
+      "props": {
+        "disabled": true,
+        "invalid": "false",
+        "orientation": "horizontal",
+        "valuemin": 0,
+        "valuemax": 1439,
+        "valuetext": "102"
+      },
+      "ignored": false
+    },
+    "fecha": {
+      "role": "Date",
+      "name": "Fecha UTC simulada",
+      "props": {
+        "disabled": true,
+        "invalid": "false"
+      },
+      "ignored": false
+    },
+    "ahora": {
+      "role": "button",
+      "name": "AHORA",
+      "props": {
+        "invalid": "false",
+        "focusable": true
+      },
+      "ignored": false
+    },
+    "topbarBotonesAX": [
+      {
+        "role": "button",
+        "name": "Reducir tamaño de texto",
+        "props": {
+          "disabled": true,
+          "invalid": "false"
+        },
+        "ignored": false
+      },
+      {
+        "role": "button",
+        "name": "Aumentar tamaño de texto",
+        "props": {
+          "invalid": "false",
+          "focusable": true
+        },
+        "ignored": false
+      },
+      {
+        "role": "button",
+        "name": "Accesibilidad",
+        "props": {
+          "invalid": "false",
+          "focusable": true,
+          "hasPopup": "menu",
+          "expanded": false
+        },
+        "ignored": false
+      }
+    ]
+  },
+  "teclado": {
+    "recorrido": [
+      {
+        "tag": "A",
+        "cls": "skip-link",
+        "label": "Saltar al contenido principal",
+        "outline": "solid 2px",
+        "visible": true
+      },
+      {
+        "tag": "A",
+        "cls": "logo",
+        "label": "Prácticas D. Félix — inicio",
+        "outline": "solid 2px",
+        "visible": true
+      },
+      {
+        "tag": "A",
+        "cls": "nav-link",
+        "label": "01Liceo SanchaLiceo",
+        "outline": "solid 2px",
+        "visible": true
+      },
+      {
+        "tag": "A",
+        "cls": "nav-link",
+        "label": "02TecnoDigitalTecno",
+        "outline": "solid 2px",
+        "visible": true
+      },
+      {
+        "tag": "A",
+        "cls": "nav-link active",
+        "label": "03Atlas de LuzAtlas",
+        "outline": "solid 2px",
+        "visible": true
+      },
+      {
+        "tag": "BUTTON",
+        "cls": "page-dot",
+        "label": "Ir a la sección 1",
+        "outline": "solid 2px",
+        "visible": true
+      },
+      {
+        "tag": "BUTTON",
+        "cls": "page-dot",
+        "label": "Ir a la sección 2",
+        "outline": "solid 2px",
+        "visible": true
+      },
+      {
+        "tag": "BUTTON",
+        "cls": "page-dot active",
+        "label": "Ir a la sección 3",
+        "outline": "solid 2px",
+        "visible": true
+      },
+      {
+        "tag": "BUTTON",
+        "cls": "atlas-iconbtn atlas-textsize-b",
+        "label": "Aumentar tamaño de texto",
+        "outline": "solid 2px",
+        "visible": true
+      },
+      {
+        "tag": "BUTTON",
+        "cls": "atlas-iconbtn atlas-a11y-btn",
+        "label": "Accesibilidad",
+        "outline": "solid 2px",
+        "visible": true
+      },
+      {
+        "tag": "BUTTON",
+        "cls": "rail-btn decktab rail-btn--on",
+        "label": "Tiempo",
+        "outline": "solid 2px",
+        "visible": true
+      },
+      {
+        "tag": "BUTTON",
+        "cls": "rail-btn decktab",
+        "label": "Lugares",
+        "outline": "solid 2px",
+        "visible": true
+      },
+      {
+        "tag": "BUTTON",
+        "cls": "rail-btn decktab",
+        "label": "Mapa",
+        "outline": "solid 2px",
+        "visible": true
+      },
+      {
+        "tag": "BUTTON",
+        "cls": "rail-btn decktab",
+        "label": "Capas",
+        "outline": "solid 2px",
+        "visible": true
+      },
+      {
+        "tag": "BUTTON",
+        "cls": "navcrumb-btn navcrumb-btn--on",
+        "label": "Mundo",
+        "outline": "solid 2px",
+        "visible": true
+      },
+      {
+        "tag": "BUTTON",
+        "cls": "deck-close",
+        "label": "Cerrar panel de controles",
+        "outline": "solid 2px",
+        "visible": true
+      },
+      {
+        "tag": "BUTTON",
+        "cls": "timemode timemode--on",
+        "label": "En vivo",
+        "outline": "solid 2px",
+        "visible": true
+      },
+      {
+        "tag": "BUTTON",
+        "cls": "timemode",
+        "label": "Simulado",
+        "outline": "solid 2px",
+        "visible": true
+      },
+      {
+        "tag": "BUTTON",
+        "cls": "now",
+        "label": "Ahora",
+        "outline": "solid 2px",
+        "visible": true
+      },
+      {
+        "tag": "BODY",
+        "cls": "",
+        "label": "Saltar al contenido principal PD.Fél",
+        "outline": "none 3px",
+        "visible": false
+      },
+      {
+        "tag": "A",
+        "cls": "skip-link",
+        "label": "Saltar al contenido principal",
+        "outline": "solid 2px",
+        "visible": true
+      },
+      {
+        "tag": "A",
+        "cls": "logo",
+        "label": "Prácticas D. Félix — inicio",
+        "outline": "solid 2px",
+        "visible": true
+      }
+    ],
+    "todosVisibles": true
+  },
+  "alternativa2d": {
+    "visible": true,
+    "destinos": 50,
+    "botonesVideo": 50,
+    "regiones": [
+      "América del Norte",
+      "América Central y el Caribe",
+      "América del Sur",
+      "Europa",
+      "África",
+      "Asia",
+      "Oceanía"
+    ],
+    "aviso": "La vista 3D no está disponible en este navegador. Puedes seguir explorando la sección.",
+    "lead": "Vista 3D no disponible. Esta lista tiene la misma información: elige un destino para ver su vídeo."
+  },
+  "videoRed": []
+}

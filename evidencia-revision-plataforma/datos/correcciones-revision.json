@@ -1,0 +1,3454 @@
+{
+  "fecha": "2026-12-17T01:38:15.183Z",
+  "app": "http://127.0.0.1:4200/seccion3",
+  "resultados": {
+    "H-01-selector-muestra-valor-real": {
+      "ok": true,
+      "datos": {
+        "inicial": {
+          "select": {
+            "value": "30",
+            "texto": "30°"
+          },
+          "estado": 30
+        },
+        "cambio15": {
+          "select": {
+            "value": "15",
+            "texto": "15°"
+          },
+          "estado": 15
+        },
+        "cambio45": {
+          "select": {
+            "value": "45",
+            "texto": "45°"
+          },
+          "estado": 45
+        },
+        "cambio90": {
+          "select": {
+            "value": "90",
+            "texto": "90°"
+          },
+          "estado": 90
+        },
+        "cambio30": {
+          "select": {
+            "value": "30",
+            "texto": "30°"
+          },
+          "estado": 30
+        },
+        "exploracion": {
+          "select": {
+            "value": "30",
+            "texto": "30°"
+          },
+          "estado": 30
+        }
+      }
+    },
+    "H-02-texto-cambia-de-verdad-con-limites-y-sesion": {
+      "ok": true,
+      "datos": {
+        "ax": {
+          "botones": [
+            {
+              "role": "button",
+              "name": "Reducir tamaño de texto",
+              "props": {
+                "disabled": true,
+                "invalid": "false"
+              },
+              "ignored": false
+            },
+            {
+              "role": "button",
+              "name": "Aumentar tamaño de texto",
+              "props": {
+                "invalid": "false",
+                "focusable": true
+              },
+              "ignored": false
+            },
+            {
+              "role": "button",
+              "name": "Accesibilidad",
+              "props": {
+                "invalid": "false",
+                "focusable": true,
+                "hasPopup": "menu",
+                "expanded": true,
+                "controls": "atlas-a11y-panel"
+              },
+              "ignored": false
+            },
+            {
+              "role": "switch",
+              "name": "Movimiento reducido",
+              "props": {
+                "invalid": "false",
+                "focusable": true,
+                "checked": "false"
+              },
+              "ignored": false
+            }
+          ],
+          "panel": {
+            "role": "group",
+            "name": "Ajustes de accesibilidad",
+            "props": {},
+            "ignored": false
+          },
+          "switch": {
+            "role": "switch",
+            "name": "Movimiento reducido",
+            "props": {
+              "invalid": "false",
+              "focusable": true,
+              "checked": "false"
+            },
+            "ignored": false
+          }
+        },
+        "antes": {
+          "vw": 1920,
+          "vh": 1080,
+          "scrollW": 1920,
+          "topbar": {
+            "l": 0,
+            "t": 68,
+            "r": 1920,
+            "b": 131,
+            "w": 1920,
+            "h": 63
+          },
+          "deck": {
+            "l": 14,
+            "t": 138,
+            "r": 350,
+            "b": 525,
+            "w": 336,
+            "h": 387
+          },
+          "head": {
+            "l": 1570,
+            "t": 138,
+            "r": 1906,
+            "b": 200,
+            "w": 336,
+            "h": 62
+          },
+          "rail": {
+            "l": 756,
+            "t": 77,
+            "r": 1164,
+            "b": 132,
+            "w": 408,
+            "h": 55
+          },
+          "kids": [
+            {
+              "c": "atlas-brand",
+              "l": 14,
+              "r": 1591,
+              "t": 83,
+              "b": 115
+            },
+            {
+              "c": "atlas-status",
+              "l": 1603,
+              "r": 1754,
+              "t": 84,
+              "b": 114
+            },
+            {
+              "c": "atlas-tools",
+              "l": 1766,
+              "r": 1906,
+              "t": 77,
+              "b": 121
+            },
+            {
+              "c": "atlas-a11y-panel",
+              "l": 1634,
+              "r": 1906,
+              "t": 135,
+              "b": 281
+            }
+          ],
+          "kidsSolape": false,
+          "solape": {
+            "deckHead": false,
+            "deckRail": false,
+            "headRail": false,
+            "deckTopbar": false,
+            "headTopbar": false
+          },
+          "botones": [
+            {
+              "t": "Reducir tamaño de texto",
+              "w": 44,
+              "h": 44,
+              "dis": true
+            },
+            {
+              "t": "Aumentar tamaño de texto",
+              "w": 44,
+              "h": 44,
+              "dis": false
+            },
+            {
+              "t": "Accesibilidad",
+              "w": 44,
+              "h": 44,
+              "dis": false
+            },
+            {
+              "t": "Desactivado",
+              "w": 98,
+              "h": 44,
+              "dis": false
+            },
+            {
+              "t": "Tiempo",
+              "w": 99,
+              "h": 44,
+              "dis": false
+            },
+            {
+              "t": "Lugares",
+              "w": 103,
+              "h": 44,
+              "dis": false
+            },
+            {
+              "t": "Mapa",
+              "w": 88,
+              "h": 44,
+              "dis": false
+            },
+            {
+              "t": "Capas",
+              "w": 92,
+              "h": 44,
+              "dis": false
+            },
+            {
+              "t": "Mundo",
+              "w": 77,
+              "h": 44,
+              "dis": false
+            },
+            {
+              "t": "Cerrar panel de controles",
+              "w": 44,
+              "h": 44,
+              "dis": false
+            },
+            {
+              "t": "CinemáticoNubes del usuari",
+              "w": 304,
+              "h": 70,
+              "dis": false
+            },
+            {
+              "t": "GeográficoFronteras, línea",
+              "w": 304,
+              "h": 55,
+              "dis": false
+            },
+            {
+              "t": "ExploraciónFronteras, líne",
+              "w": 304,
+              "h": 55,
+              "dis": false
+            },
+            {
+              "t": "Detalle geográfico +",
+              "w": 304,
+              "h": 44,
+              "dis": false
+            }
+          ],
+          "menores44": [],
+          "fueraH": [],
+          "shellH": [
+            "DIV.",
+            "DIV.sc",
+            "svg.[object SVGAnimatedString]",
+            "path.[object SVGAnimatedString]",
+            "DIV.sc",
+            "svg.[object SVGAnimatedString]"
+          ],
+          "rootFontSize": "16px",
+          "brandVis": true,
+          "fontSizeRootInline": ""
+        },
+        "tras1": {
+          "rootFontSize": "18px",
+          "comp": {
+            "geo": {
+              "clouds": true,
+              "borders": true,
+              "labels": true,
+              "lines": true,
+              "equator": true,
+              "tropics": true,
+              "polarCircles": true,
+              "greenwich": true,
+              "antimeridian": true,
+              "poles": true,
+              "grid": true,
+              "gridStep": 30
+            },
+            "tab": "mapa",
+            "collapsed": false,
+            "level": "world",
+            "country": null,
+            "dest": null,
+            "reduced": false,
+            "scaleIdx": 1,
+            "a11y": true,
+            "canGrow": true,
+            "canShrink": true
+          }
+        },
+        "tras2": {
+          "rootFontSize": "20px",
+          "comp": {
+            "geo": {
+              "clouds": true,
+              "borders": true,
+              "labels": true,
+              "lines": true,
+              "equator": true,
+              "tropics": true,
+              "polarCircles": true,
+              "greenwich": true,
+              "antimeridian": true,
+              "poles": true,
+              "grid": true,
+              "gridStep": 30
+            },
+            "tab": "mapa",
+            "collapsed": false,
+            "level": "world",
+            "country": null,
+            "dest": null,
+            "reduced": false,
+            "scaleIdx": 2,
+            "a11y": true,
+            "canGrow": false,
+            "canShrink": true
+          },
+          "layout": {
+            "vw": 1920,
+            "vh": 1080,
+            "scrollW": 1920,
+            "topbar": {
+              "l": 0,
+              "t": 69,
+              "r": 1920,
+              "b": 147,
+              "w": 1920,
+              "h": 78
+            },
+            "deck": {
+              "l": 18,
+              "t": 156,
+              "r": 438,
+              "b": 640,
+              "w": 420,
+              "h": 484
+            },
+            "head": {
+              "l": 1482,
+              "t": 156,
+              "r": 1902,
+              "b": 233,
+              "w": 420,
+              "h": 77
+            },
+            "rail": {
+              "l": 706,
+              "t": 80,
+              "r": 1214,
+              "b": 148,
+              "w": 508,
+              "h": 68
+            },
+            "kids": [
+              {
+                "c": "atlas-brand",
+                "l": 18,
+                "r": 1510,
+                "t": 88,
+                "b": 128
+              },
+              {
+                "c": "atlas-status",
+                "l": 1525,
+                "r": 1712,
+                "t": 89,
+                "b": 127
+              },
+              {
+                "c": "atlas-tools",
+                "l": 1727,
+                "r": 1902,
+                "t": 80,
+                "b": 135
+              },
+              {
+                "c": "atlas-a11y-panel",
+                "l": 1562,
+                "r": 1902,
+                "t": 153,
+                "b": 335
+              }
+            ],
+            "kidsSolape": false,
+            "solape": {
+              "deckHead": false,
+              "deckRail": false,
+              "headRail": false,
+              "deckTopbar": false,
+              "headTopbar": false
+            },
+            "botones": [
+              {
+                "t": "Reducir tamaño de texto",
+                "w": 55,
+                "h": 55,
+                "dis": false
+              },
+              {
+                "t": "Aumentar tamaño de texto",
+                "w": 55,
+                "h": 55,
+                "dis": true
+              },
+              {
+                "t": "Accesibilidad",
+                "w": 55,
+                "h": 55,
+                "dis": false
+              },
+              {
+                "t": "Desactivado",
+                "w": 122,
+                "h": 55,
+                "dis": false
+              },
+              {
+                "t": "Tiempo",
+                "w": 124,
+                "h": 55,
+                "dis": false
+              },
+              {
+                "t": "Lugares",
+                "w": 129,
+                "h": 55,
+                "dis": false
+              },
+              {
+                "t": "Mapa",
+                "w": 110,
+                "h": 55,
+                "dis": false
+              },
+              {
+                "t": "Capas",
+                "w": 114,
+                "h": 55,
+                "dis": false
+              },
+              {
+                "t": "Mundo",
+                "w": 96,
+                "h": 55,
+                "dis": false
+              },
+              {
+                "t": "Cerrar panel de controles",
+                "w": 55,
+                "h": 55,
+                "dis": false
+              },
+              {
+                "t": "CinemáticoNubes del usuari",
+                "w": 380,
+                "h": 88,
+                "dis": false
+              },
+              {
+                "t": "GeográficoFronteras, línea",
+                "w": 380,
+                "h": 68,
+                "dis": false
+              },
+              {
+                "t": "ExploraciónFronteras, líne",
+                "w": 380,
+                "h": 68,
+                "dis": false
+              },
+              {
+                "t": "Detalle geográfico +",
+                "w": 380,
+                "h": 55,
+                "dis": false
+              }
+            ],
+            "menores44": [],
+            "fueraH": [],
+            "shellH": [
+              "DIV.",
+              "DIV.sc",
+              "svg.[object SVGAnimatedString]",
+              "path.[object SVGAnimatedString]",
+              "DIV.sc",
+              "svg.[object SVGAnimatedString]"
+            ],
+            "rootFontSize": "20px",
+            "brandVis": true,
+            "fontSizeRootInline": "20px"
+          },
+          "sesion": "1.25"
+        },
+        "trasRecarga": {
+          "rootFontSize": "20px",
+          "inline": "20px",
+          "comp": {
+            "geo": {
+              "clouds": true,
+              "borders": false,
+              "labels": true,
+              "lines": true,
+              "equator": true,
+              "tropics": true,
+              "polarCircles": true,
+              "greenwich": true,
+              "antimeridian": true,
+              "poles": true,
+              "grid": false,
+              "gridStep": 30
+            },
+            "tab": "tiempo",
+            "collapsed": false,
+            "level": "world",
+            "country": null,
+            "dest": null,
+            "reduced": false,
+            "scaleIdx": 2,
+            "a11y": false,
+            "canGrow": false,
+            "canShrink": true
+          }
+        },
+        "vuelta": {
+          "rootFontSize": "16px",
+          "comp": {
+            "geo": {
+              "clouds": true,
+              "borders": false,
+              "labels": true,
+              "lines": true,
+              "equator": true,
+              "tropics": true,
+              "polarCircles": true,
+              "greenwich": true,
+              "antimeridian": true,
+              "poles": true,
+              "grid": false,
+              "gridStep": 30
+            },
+            "tab": "tiempo",
+            "collapsed": false,
+            "level": "world",
+            "country": null,
+            "dest": null,
+            "reduced": false,
+            "scaleIdx": 0,
+            "a11y": false,
+            "canGrow": true,
+            "canShrink": false
+          },
+          "menosDis": true,
+          "sesion": "1"
+        },
+        "accesibilidad": {
+          "swAntes": {
+            "panel": true,
+            "checked": "false",
+            "texto": "Desactivado",
+            "reduced": false
+          },
+          "swDespues": {
+            "checked": "true",
+            "texto": "Activado",
+            "reduced": true,
+            "sesion": "1",
+            "transicionRail": "0.18s, 0.18s, 0.18s"
+          },
+          "escA11y": {
+            "a11y": false,
+            "panelPrincipal": false
+          },
+          "restaurado": {
+            "geo": {
+              "clouds": true,
+              "borders": false,
+              "labels": true,
+              "lines": true,
+              "equator": true,
+              "tropics": true,
+              "polarCircles": true,
+              "greenwich": true,
+              "antimeridian": true,
+              "poles": true,
+              "grid": false,
+              "gridStep": 30
+            },
+            "tab": "tiempo",
+            "collapsed": false,
+            "level": "world",
+            "country": null,
+            "dest": null,
+            "reduced": false,
+            "scaleIdx": 0,
+            "a11y": true,
+            "canGrow": true,
+            "canShrink": false
+          }
+        }
+      }
+    },
+    "H-02-accesibilidad-panel-y-movimiento-reducido": {
+      "ok": true,
+      "datos": {
+        "swAntes": {
+          "panel": true,
+          "checked": "false",
+          "texto": "Desactivado",
+          "reduced": false
+        },
+        "swDespues": {
+          "checked": "true",
+          "texto": "Activado",
+          "reduced": true,
+          "sesion": "1",
+          "transicionRail": "0.18s, 0.18s, 0.18s"
+        },
+        "escA11y": {
+          "a11y": false,
+          "panelPrincipal": false
+        }
+      }
+    },
+    "H-02-botones-barra-nombres-y-44px": {
+      "ok": true,
+      "datos": {
+        "botones": [
+          {
+            "role": "button",
+            "name": "Reducir tamaño de texto",
+            "props": {
+              "disabled": true,
+              "invalid": "false"
+            },
+            "ignored": false
+          },
+          {
+            "role": "button",
+            "name": "Aumentar tamaño de texto",
+            "props": {
+              "invalid": "false",
+              "focusable": true
+            },
+            "ignored": false
+          },
+          {
+            "role": "button",
+            "name": "Accesibilidad",
+            "props": {
+              "invalid": "false",
+              "focusable": true,
+              "hasPopup": "menu",
+              "expanded": true,
+              "controls": "atlas-a11y-panel"
+            },
+            "ignored": false
+          },
+          {
+            "role": "switch",
+            "name": "Movimiento reducido",
+            "props": {
+              "invalid": "false",
+              "focusable": true,
+              "checked": "false"
+            },
+            "ignored": false
+          }
+        ],
+        "menores44base": [],
+        "menores44_125": []
+      }
+    },
+    "H-03-escape-cierra-panel-luego-vuelve-a-mundo": {
+      "ok": true,
+      "datos": {
+        "inicial": {
+          "level": "country",
+          "country": "Australia",
+          "collapsed": false
+        },
+        "trasEsc1": {
+          "geo": {
+            "clouds": true,
+            "borders": false,
+            "labels": true,
+            "lines": true,
+            "equator": true,
+            "tropics": true,
+            "polarCircles": true,
+            "greenwich": true,
+            "antimeridian": true,
+            "poles": true,
+            "grid": false,
+            "gridStep": 30
+          },
+          "tab": "lugares",
+          "collapsed": true,
+          "level": "country",
+          "country": "Australia",
+          "dest": "Sídney",
+          "reduced": false,
+          "scaleIdx": 0,
+          "a11y": false,
+          "canGrow": true,
+          "canShrink": false,
+          "ui": {
+            "panel": false,
+            "tarjeta": "Sídney · Australia",
+            "migas": "MUNDO › Australia › Sídney"
+          }
+        },
+        "trasEsc2": {
+          "geo": {
+            "clouds": true,
+            "borders": false,
+            "labels": true,
+            "lines": true,
+            "equator": true,
+            "tropics": true,
+            "polarCircles": true,
+            "greenwich": true,
+            "antimeridian": true,
+            "poles": true,
+            "grid": false,
+            "gridStep": 30
+          },
+          "tab": "lugares",
+          "collapsed": true,
+          "level": "world",
+          "country": null,
+          "dest": null,
+          "reduced": false,
+          "scaleIdx": 0,
+          "a11y": false,
+          "canGrow": true,
+          "canShrink": false,
+          "ui": {
+            "panel": false,
+            "migas": "MUNDO Doble clic en un país para entrar",
+            "nivelUI": "Mundo"
+          }
+        }
+      }
+    },
+    "H-02-barra-sin-solapes-ni-scroll-horizontal-en-todos-los-tamanos": {
+      "ok": true,
+      "datos": {
+        "1920x1080": {
+          "scrollW": 1920,
+          "vw": 1920,
+          "kidsSolape": false,
+          "solape": {
+            "deckHead": false,
+            "deckRail": false,
+            "headRail": false,
+            "deckTopbar": false,
+            "headTopbar": false
+          },
+          "menores44": [],
+          "fueraH": [],
+          "shellH": [
+            "DIV.",
+            "DIV.sc",
+            "svg.[object SVGAnimatedString]",
+            "path.[object SVGAnimatedString]",
+            "DIV.sc",
+            "svg.[object SVGAnimatedString]"
+          ],
+          "topbar": {
+            "l": 0,
+            "t": 68,
+            "r": 1920,
+            "b": 131,
+            "w": 1920,
+            "h": 63
+          },
+          "head": {
+            "l": 1570,
+            "t": 138,
+            "r": 1906,
+            "b": 200,
+            "w": 336,
+            "h": 62
+          }
+        },
+        "1366x768": {
+          "scrollW": 1366,
+          "vw": 1366,
+          "kidsSolape": false,
+          "solape": {
+            "deckHead": false,
+            "deckRail": false,
+            "headRail": false,
+            "deckTopbar": false,
+            "headTopbar": false
+          },
+          "menores44": [],
+          "fueraH": [],
+          "shellH": [
+            "DIV.",
+            "DIV.sc",
+            "svg.[object SVGAnimatedString]",
+            "path.[object SVGAnimatedString]",
+            "DIV.sc",
+            "svg.[object SVGAnimatedString]"
+          ],
+          "topbar": {
+            "l": 0,
+            "t": 68,
+            "r": 1366,
+            "b": 131,
+            "w": 1366,
+            "h": 63
+          },
+          "head": {
+            "l": 1016,
+            "t": 138,
+            "r": 1352,
+            "b": 200,
+            "w": 336,
+            "h": 62
+          }
+        },
+        "900x1200": {
+          "scrollW": 900,
+          "vw": 900,
+          "kidsSolape": false,
+          "solape": {
+            "deckHead": null,
+            "deckRail": null,
+            "headRail": false,
+            "deckTopbar": null,
+            "headTopbar": false
+          },
+          "menores44": [],
+          "fueraH": [],
+          "shellH": [
+            "DIV.",
+            "DIV.sc",
+            "svg.[object SVGAnimatedString]",
+            "path.[object SVGAnimatedString]",
+            "DIV.sc",
+            "svg.[object SVGAnimatedString]"
+          ],
+          "topbar": {
+            "l": 0,
+            "t": 68,
+            "r": 900,
+            "b": 127,
+            "w": 900,
+            "h": 59
+          },
+          "head": {
+            "l": 9,
+            "t": 134,
+            "r": 891,
+            "b": 196,
+            "w": 882,
+            "h": 62
+          }
+        },
+        "390x844": {
+          "scrollW": 390,
+          "vw": 390,
+          "kidsSolape": false,
+          "solape": {
+            "deckHead": null,
+            "deckRail": null,
+            "headRail": false,
+            "deckTopbar": null,
+            "headTopbar": false
+          },
+          "menores44": [],
+          "fueraH": [],
+          "shellH": [
+            "DIV.",
+            "DIV.sc",
+            "svg.[object SVGAnimatedString]",
+            "path.[object SVGAnimatedString]",
+            "DIV.sc",
+            "svg.[object SVGAnimatedString]"
+          ],
+          "topbar": {
+            "l": 0,
+            "t": 68,
+            "r": 390,
+            "b": 127,
+            "w": 390,
+            "h": 59
+          },
+          "head": {
+            "l": 9,
+            "t": 134,
+            "r": 381,
+            "b": 196,
+            "w": 372,
+            "h": 62
+          }
+        },
+        "360x800": {
+          "scrollW": 360,
+          "vw": 360,
+          "kidsSolape": false,
+          "solape": {
+            "deckHead": null,
+            "deckRail": null,
+            "headRail": false,
+            "deckTopbar": null,
+            "headTopbar": false
+          },
+          "menores44": [],
+          "fueraH": [],
+          "shellH": [
+            "DIV.",
+            "DIV.sc",
+            "svg.[object SVGAnimatedString]",
+            "path.[object SVGAnimatedString]",
+            "DIV.sc",
+            "svg.[object SVGAnimatedString]"
+          ],
+          "topbar": {
+            "l": 0,
+            "t": 68,
+            "r": 360,
+            "b": 127,
+            "w": 360,
+            "h": 59
+          },
+          "head": {
+            "l": 9,
+            "t": 134,
+            "r": 351,
+            "b": 196,
+            "w": 342,
+            "h": 62
+          }
+        },
+        "zoom200-escritorio-960x540": {
+          "scrollW": 960,
+          "vw": 960,
+          "kidsSolape": false,
+          "solape": {
+            "deckHead": false,
+            "deckRail": false,
+            "headRail": false,
+            "deckTopbar": false,
+            "headTopbar": false
+          },
+          "menores44": [],
+          "fueraH": [],
+          "shellH": [
+            "DIV.",
+            "DIV.sc",
+            "svg.[object SVGAnimatedString]",
+            "path.[object SVGAnimatedString]",
+            "DIV.sc",
+            "svg.[object SVGAnimatedString]"
+          ],
+          "topbar": {
+            "l": 0,
+            "t": 68,
+            "r": 960,
+            "b": 131,
+            "w": 960,
+            "h": 63
+          },
+          "head": {
+            "l": 642,
+            "t": 138,
+            "r": 946,
+            "b": 223,
+            "w": 304,
+            "h": 85
+          }
+        },
+        "zoom200-movil-195x422": {
+          "scrollW": 279,
+          "vw": 279,
+          "kidsSolape": false,
+          "solape": {
+            "deckHead": null,
+            "deckRail": null,
+            "headRail": false,
+            "deckTopbar": null,
+            "headTopbar": false
+          },
+          "menores44": [],
+          "fueraH": [],
+          "shellH": [
+            "DIV.",
+            "DIV.sc",
+            "svg.[object SVGAnimatedString]",
+            "path.[object SVGAnimatedString]",
+            "DIV.sc",
+            "svg.[object SVGAnimatedString]"
+          ],
+          "topbar": {
+            "l": 0,
+            "t": 66,
+            "r": 195,
+            "b": 126,
+            "w": 195,
+            "h": 59
+          },
+          "head": {
+            "l": 9,
+            "t": 132,
+            "r": 186,
+            "b": 226,
+            "w": 177,
+            "h": 94
+          }
+        }
+      }
+    },
+    "H-02-texto-125-sin-scroll-ni-solapes": {
+      "ok": true,
+      "datos": {
+        "390x844": {
+          "root": "20px",
+          "scrollW": 390,
+          "vw": 390,
+          "kidsSolape": false,
+          "solape": {
+            "deckHead": null,
+            "deckRail": null,
+            "headRail": false,
+            "deckTopbar": null,
+            "headTopbar": false
+          },
+          "menores44": []
+        },
+        "360x800": {
+          "root": "20px",
+          "scrollW": 360,
+          "vw": 360,
+          "kidsSolape": false,
+          "solape": {
+            "deckHead": null,
+            "deckRail": null,
+            "headRail": false,
+            "deckTopbar": null,
+            "headTopbar": false
+          },
+          "menores44": []
+        },
+        "1366x768": {
+          "root": "20px",
+          "scrollW": 1366,
+          "vw": 1366,
+          "kidsSolape": false,
+          "solape": {
+            "deckHead": false,
+            "deckRail": false,
+            "headRail": false,
+            "deckTopbar": false,
+            "headTopbar": false
+          },
+          "menores44": []
+        }
+      }
+    },
+    "H-02-arbol-ax-y-enter-en-interruptor": {
+      "ok": true,
+      "datos": {
+        "topbar": [
+          {
+            "role": "button",
+            "name": "Reducir tamaño de texto",
+            "props": {
+              "disabled": true,
+              "invalid": "false"
+            },
+            "ignored": false
+          },
+          {
+            "role": "button",
+            "name": "Aumentar tamaño de texto",
+            "props": {
+              "invalid": "false",
+              "focusable": true
+            },
+            "ignored": false
+          },
+          {
+            "role": "button",
+            "name": "Accesibilidad",
+            "props": {
+              "invalid": "false",
+              "focusable": true,
+              "hasPopup": "menu",
+              "expanded": false
+            },
+            "ignored": false
+          }
+        ],
+        "tools": [
+          {
+            "role": "button",
+            "name": "Reducir tamaño de texto",
+            "props": {
+              "disabled": true,
+              "invalid": "false"
+            },
+            "ignored": false
+          },
+          {
+            "role": "button",
+            "name": "Aumentar tamaño de texto",
+            "props": {
+              "invalid": "false",
+              "focusable": true
+            },
+            "ignored": false
+          },
+          {
+            "role": "button",
+            "name": "Accesibilidad",
+            "props": {
+              "invalid": "false",
+              "focusable": true,
+              "hasPopup": "menu",
+              "expanded": false
+            },
+            "ignored": false
+          }
+        ],
+        "topbarAbierto": [
+          {
+            "role": "button",
+            "name": "Reducir tamaño de texto",
+            "props": {
+              "disabled": true,
+              "invalid": "false"
+            },
+            "ignored": false
+          },
+          {
+            "role": "button",
+            "name": "Aumentar tamaño de texto",
+            "props": {
+              "invalid": "false",
+              "focusable": true
+            },
+            "ignored": false
+          },
+          {
+            "role": "button",
+            "name": "Accesibilidad",
+            "props": {
+              "invalid": "false",
+              "focusable": true,
+              "hasPopup": "menu",
+              "expanded": true,
+              "controls": "atlas-a11y-panel"
+            },
+            "ignored": false
+          },
+          {
+            "role": "switch",
+            "name": "Movimiento reducido",
+            "props": {
+              "invalid": "false",
+              "focusable": true,
+              "checked": "false"
+            },
+            "ignored": false
+          }
+        ],
+        "panel": {
+          "role": "group",
+          "name": "Ajustes de accesibilidad",
+          "props": {},
+          "ignored": false
+        },
+        "switch": {
+          "role": "switch",
+          "name": "Movimiento reducido",
+          "props": {
+            "invalid": "false",
+            "focusable": true,
+            "checked": "false"
+          },
+          "ignored": false
+        },
+        "switchTrasEnter": {
+          "role": "switch",
+          "name": "Movimiento reducido",
+          "props": {
+            "invalid": "false",
+            "focusable": true,
+            "focused": true,
+            "checked": "true"
+          },
+          "ignored": false
+        },
+        "reducedTrasEnter": true
+      }
+    }
+  },
+  "h01": {
+    "inicial": {
+      "select": {
+        "value": "30",
+        "texto": "30°"
+      },
+      "estado": 30
+    },
+    "cambio15": {
+      "select": {
+        "value": "15",
+        "texto": "15°"
+      },
+      "estado": 15
+    },
+    "cambio45": {
+      "select": {
+        "value": "45",
+        "texto": "45°"
+      },
+      "estado": 45
+    },
+    "cambio90": {
+      "select": {
+        "value": "90",
+        "texto": "90°"
+      },
+      "estado": 90
+    },
+    "cambio30": {
+      "select": {
+        "value": "30",
+        "texto": "30°"
+      },
+      "estado": 30
+    },
+    "exploracion": {
+      "select": {
+        "value": "30",
+        "texto": "30°"
+      },
+      "estado": 30
+    }
+  },
+  "h02": {
+    "ax": {
+      "botones": [
+        {
+          "role": "button",
+          "name": "Reducir tamaño de texto",
+          "props": {
+            "disabled": true,
+            "invalid": "false"
+          },
+          "ignored": false
+        },
+        {
+          "role": "button",
+          "name": "Aumentar tamaño de texto",
+          "props": {
+            "invalid": "false",
+            "focusable": true
+          },
+          "ignored": false
+        },
+        {
+          "role": "button",
+          "name": "Accesibilidad",
+          "props": {
+            "invalid": "false",
+            "focusable": true,
+            "hasPopup": "menu",
+            "expanded": true,
+            "controls": "atlas-a11y-panel"
+          },
+          "ignored": false
+        },
+        {
+          "role": "switch",
+          "name": "Movimiento reducido",
+          "props": {
+            "invalid": "false",
+            "focusable": true,
+            "checked": "false"
+          },
+          "ignored": false
+        }
+      ],
+      "panel": {
+        "role": "group",
+        "name": "Ajustes de accesibilidad",
+        "props": {},
+        "ignored": false
+      },
+      "switch": {
+        "role": "switch",
+        "name": "Movimiento reducido",
+        "props": {
+          "invalid": "false",
+          "focusable": true,
+          "checked": "false"
+        },
+        "ignored": false
+      }
+    },
+    "antes": {
+      "vw": 1920,
+      "vh": 1080,
+      "scrollW": 1920,
+      "topbar": {
+        "l": 0,
+        "t": 68,
+        "r": 1920,
+        "b": 131,
+        "w": 1920,
+        "h": 63
+      },
+      "deck": {
+        "l": 14,
+        "t": 138,
+        "r": 350,
+        "b": 525,
+        "w": 336,
+        "h": 387
+      },
+      "head": {
+        "l": 1570,
+        "t": 138,
+        "r": 1906,
+        "b": 200,
+        "w": 336,
+        "h": 62
+      },
+      "rail": {
+        "l": 756,
+        "t": 77,
+        "r": 1164,
+        "b": 132,
+        "w": 408,
+        "h": 55
+      },
+      "kids": [
+        {
+          "c": "atlas-brand",
+          "l": 14,
+          "r": 1591,
+          "t": 83,
+          "b": 115
+        },
+        {
+          "c": "atlas-status",
+          "l": 1603,
+          "r": 1754,
+          "t": 84,
+          "b": 114
+        },
+        {
+          "c": "atlas-tools",
+          "l": 1766,
+          "r": 1906,
+          "t": 77,
+          "b": 121
+        },
+        {
+          "c": "atlas-a11y-panel",
+          "l": 1634,
+          "r": 1906,
+          "t": 135,
+          "b": 281
+        }
+      ],
+      "kidsSolape": false,
+      "solape": {
+        "deckHead": false,
+        "deckRail": false,
+        "headRail": false,
+        "deckTopbar": false,
+        "headTopbar": false
+      },
+      "botones": [
+        {
+          "t": "Reducir tamaño de texto",
+          "w": 44,
+          "h": 44,
+          "dis": true
+        },
+        {
+          "t": "Aumentar tamaño de texto",
+          "w": 44,
+          "h": 44,
+          "dis": false
+        },
+        {
+          "t": "Accesibilidad",
+          "w": 44,
+          "h": 44,
+          "dis": false
+        },
+        {
+          "t": "Desactivado",
+          "w": 98,
+          "h": 44,
+          "dis": false
+        },
+        {
+          "t": "Tiempo",
+          "w": 99,
+          "h": 44,
+          "dis": false
+        },
+        {
+          "t": "Lugares",
+          "w": 103,
+          "h": 44,
+          "dis": false
+        },
+        {
+          "t": "Mapa",
+          "w": 88,
+          "h": 44,
+          "dis": false
+        },
+        {
+          "t": "Capas",
+          "w": 92,
+          "h": 44,
+          "dis": false
+        },
+        {
+          "t": "Mundo",
+          "w": 77,
+          "h": 44,
+          "dis": false
+        },
+        {
+          "t": "Cerrar panel de controles",
+          "w": 44,
+          "h": 44,
+          "dis": false
+        },
+        {
+          "t": "CinemáticoNubes del usuari",
+          "w": 304,
+          "h": 70,
+          "dis": false
+        },
+        {
+          "t": "GeográficoFronteras, línea",
+          "w": 304,
+          "h": 55,
+          "dis": false
+        },
+        {
+          "t": "ExploraciónFronteras, líne",
+          "w": 304,
+          "h": 55,
+          "dis": false
+        },
+        {
+          "t": "Detalle geográfico +",
+          "w": 304,
+          "h": 44,
+          "dis": false
+        }
+      ],
+      "menores44": [],
+      "fueraH": [],
+      "shellH": [
+        "DIV.",
+        "DIV.sc",
+        "svg.[object SVGAnimatedString]",
+        "path.[object SVGAnimatedString]",
+        "DIV.sc",
+        "svg.[object SVGAnimatedString]"
+      ],
+      "rootFontSize": "16px",
+      "brandVis": true,
+      "fontSizeRootInline": ""
+    },
+    "tras1": {
+      "rootFontSize": "18px",
+      "comp": {
+        "geo": {
+          "clouds": true,
+          "borders": true,
+          "labels": true,
+          "lines": true,
+          "equator": true,
+          "tropics": true,
+          "polarCircles": true,
+          "greenwich": true,
+          "antimeridian": true,
+          "poles": true,
+          "grid": true,
+          "gridStep": 30
+        },
+        "tab": "mapa",
+        "collapsed": false,
+        "level": "world",
+        "country": null,
+        "dest": null,
+        "reduced": false,
+        "scaleIdx": 1,
+        "a11y": true,
+        "canGrow": true,
+        "canShrink": true
+      }
+    },
+    "tras2": {
+      "rootFontSize": "20px",
+      "comp": {
+        "geo": {
+          "clouds": true,
+          "borders": true,
+          "labels": true,
+          "lines": true,
+          "equator": true,
+          "tropics": true,
+          "polarCircles": true,
+          "greenwich": true,
+          "antimeridian": true,
+          "poles": true,
+          "grid": true,
+          "gridStep": 30
+        },
+        "tab": "mapa",
+        "collapsed": false,
+        "level": "world",
+        "country": null,
+        "dest": null,
+        "reduced": false,
+        "scaleIdx": 2,
+        "a11y": true,
+        "canGrow": false,
+        "canShrink": true
+      },
+      "layout": {
+        "vw": 1920,
+        "vh": 1080,
+        "scrollW": 1920,
+        "topbar": {
+          "l": 0,
+          "t": 69,
+          "r": 1920,
+          "b": 147,
+          "w": 1920,
+          "h": 78
+        },
+        "deck": {
+          "l": 18,
+          "t": 156,
+          "r": 438,
+          "b": 640,
+          "w": 420,
+          "h": 484
+        },
+        "head": {
+          "l": 1482,
+          "t": 156,
+          "r": 1902,
+          "b": 233,
+          "w": 420,
+          "h": 77
+        },
+        "rail": {
+          "l": 706,
+          "t": 80,
+          "r": 1214,
+          "b": 148,
+          "w": 508,
+          "h": 68
+        },
+        "kids": [
+          {
+            "c": "atlas-brand",
+            "l": 18,
+            "r": 1510,
+            "t": 88,
+            "b": 128
+          },
+          {
+            "c": "atlas-status",
+            "l": 1525,
+            "r": 1712,
+            "t": 89,
+            "b": 127
+          },
+          {
+            "c": "atlas-tools",
+            "l": 1727,
+            "r": 1902,
+            "t": 80,
+            "b": 135
+          },
+          {
+            "c": "atlas-a11y-panel",
+            "l": 1562,
+            "r": 1902,
+            "t": 153,
+            "b": 335
+          }
+        ],
+        "kidsSolape": false,
+        "solape": {
+          "deckHead": false,
+          "deckRail": false,
+          "headRail": false,
+          "deckTopbar": false,
+          "headTopbar": false
+        },
+        "botones": [
+          {
+            "t": "Reducir tamaño de texto",
+            "w": 55,
+            "h": 55,
+            "dis": false
+          },
+          {
+            "t": "Aumentar tamaño de texto",
+            "w": 55,
+            "h": 55,
+            "dis": true
+          },
+          {
+            "t": "Accesibilidad",
+            "w": 55,
+            "h": 55,
+            "dis": false
+          },
+          {
+            "t": "Desactivado",
+            "w": 122,
+            "h": 55,
+            "dis": false
+          },
+          {
+            "t": "Tiempo",
+            "w": 124,
+            "h": 55,
+            "dis": false
+          },
+          {
+            "t": "Lugares",
+            "w": 129,
+            "h": 55,
+            "dis": false
+          },
+          {
+            "t": "Mapa",
+            "w": 110,
+            "h": 55,
+            "dis": false
+          },
+          {
+            "t": "Capas",
+            "w": 114,
+            "h": 55,
+            "dis": false
+          },
+          {
+            "t": "Mundo",
+            "w": 96,
+            "h": 55,
+            "dis": false
+          },
+          {
+            "t": "Cerrar panel de controles",
+            "w": 55,
+            "h": 55,
+            "dis": false
+          },
+          {
+            "t": "CinemáticoNubes del usuari",
+            "w": 380,
+            "h": 88,
+            "dis": false
+          },
+          {
+            "t": "GeográficoFronteras, línea",
+            "w": 380,
+            "h": 68,
+            "dis": false
+          },
+          {
+            "t": "ExploraciónFronteras, líne",
+            "w": 380,
+            "h": 68,
+            "dis": false
+          },
+          {
+            "t": "Detalle geográfico +",
+            "w": 380,
+            "h": 55,
+            "dis": false
+          }
+        ],
+        "menores44": [],
+        "fueraH": [],
+        "shellH": [
+          "DIV.",
+          "DIV.sc",
+          "svg.[object SVGAnimatedString]",
+          "path.[object SVGAnimatedString]",
+          "DIV.sc",
+          "svg.[object SVGAnimatedString]"
+        ],
+        "rootFontSize": "20px",
+        "brandVis": true,
+        "fontSizeRootInline": "20px"
+      },
+      "sesion": "1.25"
+    },
+    "trasRecarga": {
+      "rootFontSize": "20px",
+      "inline": "20px",
+      "comp": {
+        "geo": {
+          "clouds": true,
+          "borders": false,
+          "labels": true,
+          "lines": true,
+          "equator": true,
+          "tropics": true,
+          "polarCircles": true,
+          "greenwich": true,
+          "antimeridian": true,
+          "poles": true,
+          "grid": false,
+          "gridStep": 30
+        },
+        "tab": "tiempo",
+        "collapsed": false,
+        "level": "world",
+        "country": null,
+        "dest": null,
+        "reduced": false,
+        "scaleIdx": 2,
+        "a11y": false,
+        "canGrow": false,
+        "canShrink": true
+      }
+    },
+    "vuelta": {
+      "rootFontSize": "16px",
+      "comp": {
+        "geo": {
+          "clouds": true,
+          "borders": false,
+          "labels": true,
+          "lines": true,
+          "equator": true,
+          "tropics": true,
+          "polarCircles": true,
+          "greenwich": true,
+          "antimeridian": true,
+          "poles": true,
+          "grid": false,
+          "gridStep": 30
+        },
+        "tab": "tiempo",
+        "collapsed": false,
+        "level": "world",
+        "country": null,
+        "dest": null,
+        "reduced": false,
+        "scaleIdx": 0,
+        "a11y": false,
+        "canGrow": true,
+        "canShrink": false
+      },
+      "menosDis": true,
+      "sesion": "1"
+    },
+    "accesibilidad": {
+      "swAntes": {
+        "panel": true,
+        "checked": "false",
+        "texto": "Desactivado",
+        "reduced": false
+      },
+      "swDespues": {
+        "checked": "true",
+        "texto": "Activado",
+        "reduced": true,
+        "sesion": "1",
+        "transicionRail": "0.18s, 0.18s, 0.18s"
+      },
+      "escA11y": {
+        "a11y": false,
+        "panelPrincipal": false
+      },
+      "restaurado": {
+        "geo": {
+          "clouds": true,
+          "borders": false,
+          "labels": true,
+          "lines": true,
+          "equator": true,
+          "tropics": true,
+          "polarCircles": true,
+          "greenwich": true,
+          "antimeridian": true,
+          "poles": true,
+          "grid": false,
+          "gridStep": 30
+        },
+        "tab": "tiempo",
+        "collapsed": false,
+        "level": "world",
+        "country": null,
+        "dest": null,
+        "reduced": false,
+        "scaleIdx": 0,
+        "a11y": true,
+        "canGrow": true,
+        "canShrink": false
+      }
+    }
+  },
+  "h03": {
+    "inicial": {
+      "level": "country",
+      "country": "Australia",
+      "collapsed": false
+    },
+    "trasEsc1": {
+      "geo": {
+        "clouds": true,
+        "borders": false,
+        "labels": true,
+        "lines": true,
+        "equator": true,
+        "tropics": true,
+        "polarCircles": true,
+        "greenwich": true,
+        "antimeridian": true,
+        "poles": true,
+        "grid": false,
+        "gridStep": 30
+      },
+      "tab": "lugares",
+      "collapsed": true,
+      "level": "country",
+      "country": "Australia",
+      "dest": "Sídney",
+      "reduced": false,
+      "scaleIdx": 0,
+      "a11y": false,
+      "canGrow": true,
+      "canShrink": false,
+      "ui": {
+        "panel": false,
+        "tarjeta": "Sídney · Australia",
+        "migas": "MUNDO › Australia › Sídney"
+      }
+    },
+    "trasEsc2": {
+      "geo": {
+        "clouds": true,
+        "borders": false,
+        "labels": true,
+        "lines": true,
+        "equator": true,
+        "tropics": true,
+        "polarCircles": true,
+        "greenwich": true,
+        "antimeridian": true,
+        "poles": true,
+        "grid": false,
+        "gridStep": 30
+      },
+      "tab": "lugares",
+      "collapsed": true,
+      "level": "world",
+      "country": null,
+      "dest": null,
+      "reduced": false,
+      "scaleIdx": 0,
+      "a11y": false,
+      "canGrow": true,
+      "canShrink": false,
+      "ui": {
+        "panel": false,
+        "migas": "MUNDO Doble clic en un país para entrar",
+        "nivelUI": "Mundo"
+      }
+    }
+  },
+  "responsive": {
+    "1920x1080": {
+      "vw": 1920,
+      "vh": 1080,
+      "scrollW": 1920,
+      "topbar": {
+        "l": 0,
+        "t": 68,
+        "r": 1920,
+        "b": 131,
+        "w": 1920,
+        "h": 63
+      },
+      "deck": {
+        "l": 14,
+        "t": 138,
+        "r": 350,
+        "b": 714,
+        "w": 336,
+        "h": 576
+      },
+      "head": {
+        "l": 1570,
+        "t": 138,
+        "r": 1906,
+        "b": 200,
+        "w": 336,
+        "h": 62
+      },
+      "rail": {
+        "l": 756,
+        "t": 77,
+        "r": 1164,
+        "b": 132,
+        "w": 408,
+        "h": 55
+      },
+      "kids": [
+        {
+          "c": "atlas-brand",
+          "l": 14,
+          "r": 1591,
+          "t": 83,
+          "b": 115
+        },
+        {
+          "c": "atlas-status",
+          "l": 1603,
+          "r": 1754,
+          "t": 84,
+          "b": 114
+        },
+        {
+          "c": "atlas-tools",
+          "l": 1766,
+          "r": 1906,
+          "t": 77,
+          "b": 121
+        }
+      ],
+      "kidsSolape": false,
+      "solape": {
+        "deckHead": false,
+        "deckRail": false,
+        "headRail": false,
+        "deckTopbar": false,
+        "headTopbar": false
+      },
+      "botones": [
+        {
+          "t": "Reducir tamaño de texto",
+          "w": 44,
+          "h": 44,
+          "dis": true
+        },
+        {
+          "t": "Aumentar tamaño de texto",
+          "w": 44,
+          "h": 44,
+          "dis": false
+        },
+        {
+          "t": "Accesibilidad",
+          "w": 44,
+          "h": 44,
+          "dis": false
+        },
+        {
+          "t": "Tiempo",
+          "w": 99,
+          "h": 44,
+          "dis": false
+        },
+        {
+          "t": "Lugares",
+          "w": 103,
+          "h": 44,
+          "dis": false
+        },
+        {
+          "t": "Mapa",
+          "w": 88,
+          "h": 44,
+          "dis": false
+        },
+        {
+          "t": "Capas",
+          "w": 92,
+          "h": 44,
+          "dis": false
+        },
+        {
+          "t": "Mundo",
+          "w": 77,
+          "h": 44,
+          "dis": false
+        },
+        {
+          "t": "Cerrar panel de controles",
+          "w": 44,
+          "h": 44,
+          "dis": false
+        },
+        {
+          "t": "En vivo",
+          "w": 145,
+          "h": 44,
+          "dis": false
+        },
+        {
+          "t": "Simulado",
+          "w": 145,
+          "h": 44,
+          "dis": false
+        },
+        {
+          "t": "Hora UTC simulada",
+          "w": 304,
+          "h": 44,
+          "dis": true
+        },
+        {
+          "t": "Fecha UTC simulada",
+          "w": 304,
+          "h": 44,
+          "dis": true
+        },
+        {
+          "t": "Ahora",
+          "w": 304,
+          "h": 44,
+          "dis": false
+        }
+      ],
+      "menores44": [],
+      "fueraH": [],
+      "shellH": [
+        "DIV.",
+        "DIV.sc",
+        "svg.[object SVGAnimatedString]",
+        "path.[object SVGAnimatedString]",
+        "DIV.sc",
+        "svg.[object SVGAnimatedString]"
+      ],
+      "rootFontSize": "16px",
+      "brandVis": true,
+      "fontSizeRootInline": ""
+    },
+    "1366x768": {
+      "vw": 1366,
+      "vh": 768,
+      "scrollW": 1366,
+      "topbar": {
+        "l": 0,
+        "t": 68,
+        "r": 1366,
+        "b": 131,
+        "w": 1366,
+        "h": 63
+      },
+      "deck": {
+        "l": 14,
+        "t": 138,
+        "r": 350,
+        "b": 714,
+        "w": 336,
+        "h": 576
+      },
+      "head": {
+        "l": 1016,
+        "t": 138,
+        "r": 1352,
+        "b": 200,
+        "w": 336,
+        "h": 62
+      },
+      "rail": {
+        "l": 479,
+        "t": 77,
+        "r": 887,
+        "b": 132,
+        "w": 408,
+        "h": 55
+      },
+      "kids": [
+        {
+          "c": "atlas-brand",
+          "l": 14,
+          "r": 1037,
+          "t": 83,
+          "b": 115
+        },
+        {
+          "c": "atlas-status",
+          "l": 1049,
+          "r": 1200,
+          "t": 84,
+          "b": 114
+        },
+        {
+          "c": "atlas-tools",
+          "l": 1212,
+          "r": 1352,
+          "t": 77,
+          "b": 121
+        }
+      ],
+      "kidsSolape": false,
+      "solape": {
+        "deckHead": false,
+        "deckRail": false,
+        "headRail": false,
+        "deckTopbar": false,
+        "headTopbar": false
+      },
+      "botones": [
+        {
+          "t": "Reducir tamaño de texto",
+          "w": 44,
+          "h": 44,
+          "dis": true
+        },
+        {
+          "t": "Aumentar tamaño de texto",
+          "w": 44,
+          "h": 44,
+          "dis": false
+        },
+        {
+          "t": "Accesibilidad",
+          "w": 44,
+          "h": 44,
+          "dis": false
+        },
+        {
+          "t": "Tiempo",
+          "w": 99,
+          "h": 44,
+          "dis": false
+        },
+        {
+          "t": "Lugares",
+          "w": 103,
+          "h": 44,
+          "dis": false
+        },
+        {
+          "t": "Mapa",
+          "w": 88,
+          "h": 44,
+          "dis": false
+        },
+        {
+          "t": "Capas",
+          "w": 92,
+          "h": 44,
+          "dis": false
+        },
+        {
+          "t": "Mundo",
+          "w": 77,
+          "h": 44,
+          "dis": false
+        },
+        {
+          "t": "Cerrar panel de controles",
+          "w": 44,
+          "h": 44,
+          "dis": false
+        },
+        {
+          "t": "En vivo",
+          "w": 145,
+          "h": 44,
+          "dis": false
+        },
+        {
+          "t": "Simulado",
+          "w": 145,
+          "h": 44,
+          "dis": false
+        },
+        {
+          "t": "Hora UTC simulada",
+          "w": 304,
+          "h": 44,
+          "dis": true
+        },
+        {
+          "t": "Fecha UTC simulada",
+          "w": 304,
+          "h": 44,
+          "dis": true
+        },
+        {
+          "t": "Ahora",
+          "w": 304,
+          "h": 44,
+          "dis": false
+        }
+      ],
+      "menores44": [],
+      "fueraH": [],
+      "shellH": [
+        "DIV.",
+        "DIV.sc",
+        "svg.[object SVGAnimatedString]",
+        "path.[object SVGAnimatedString]",
+        "DIV.sc",
+        "svg.[object SVGAnimatedString]"
+      ],
+      "rootFontSize": "16px",
+      "brandVis": true,
+      "fontSizeRootInline": ""
+    },
+    "900x1200": {
+      "vw": 900,
+      "vh": 1200,
+      "scrollW": 900,
+      "topbar": {
+        "l": 0,
+        "t": 68,
+        "r": 900,
+        "b": 127,
+        "w": 900,
+        "h": 59
+      },
+      "deck": null,
+      "head": {
+        "l": 9,
+        "t": 134,
+        "r": 891,
+        "b": 196,
+        "w": 882,
+        "h": 62
+      },
+      "rail": {
+        "l": 9,
+        "t": 1132,
+        "r": 891,
+        "b": 1191,
+        "w": 882,
+        "h": 60
+      },
+      "kids": [
+        {
+          "c": "atlas-brand",
+          "l": 10,
+          "r": 621,
+          "t": 87,
+          "b": 108
+        },
+        {
+          "c": "atlas-status",
+          "l": 627,
+          "r": 747,
+          "t": 84,
+          "b": 110
+        },
+        {
+          "c": "atlas-tools",
+          "l": 753,
+          "r": 890,
+          "t": 75,
+          "b": 119
+        }
+      ],
+      "kidsSolape": false,
+      "solape": {
+        "deckHead": null,
+        "deckRail": null,
+        "headRail": false,
+        "deckTopbar": null,
+        "headTopbar": false
+      },
+      "botones": [
+        {
+          "t": "Reducir tamaño de texto",
+          "w": 44,
+          "h": 44,
+          "dis": true
+        },
+        {
+          "t": "Aumentar tamaño de texto",
+          "w": 44,
+          "h": 44,
+          "dis": false
+        },
+        {
+          "t": "Accesibilidad",
+          "w": 44,
+          "h": 44,
+          "dis": false
+        },
+        {
+          "t": "Tiempo",
+          "w": 215,
+          "h": 48,
+          "dis": false
+        },
+        {
+          "t": "Lugares",
+          "w": 215,
+          "h": 48,
+          "dis": false
+        },
+        {
+          "t": "Mapa",
+          "w": 215,
+          "h": 48,
+          "dis": false
+        },
+        {
+          "t": "Capas",
+          "w": 215,
+          "h": 48,
+          "dis": false
+        },
+        {
+          "t": "Mundo",
+          "w": 77,
+          "h": 44,
+          "dis": false
+        }
+      ],
+      "menores44": [],
+      "fueraH": [],
+      "shellH": [
+        "DIV.",
+        "DIV.sc",
+        "svg.[object SVGAnimatedString]",
+        "path.[object SVGAnimatedString]",
+        "DIV.sc",
+        "svg.[object SVGAnimatedString]"
+      ],
+      "rootFontSize": "16px",
+      "brandVis": true,
+      "fontSizeRootInline": ""
+    },
+    "390x844": {
+      "vw": 390,
+      "vh": 844,
+      "scrollW": 390,
+      "topbar": {
+        "l": 0,
+        "t": 68,
+        "r": 390,
+        "b": 127,
+        "w": 390,
+        "h": 59
+      },
+      "deck": null,
+      "head": {
+        "l": 9,
+        "t": 134,
+        "r": 381,
+        "b": 196,
+        "w": 372,
+        "h": 62
+      },
+      "rail": {
+        "l": 9,
+        "t": 776,
+        "r": 381,
+        "b": 835,
+        "w": 372,
+        "h": 60
+      },
+      "kids": [
+        {
+          "c": "atlas-brand",
+          "l": 10,
+          "r": 111,
+          "t": 87,
+          "b": 108
+        },
+        {
+          "c": "atlas-status",
+          "l": 117,
+          "r": 237,
+          "t": 84,
+          "b": 110
+        },
+        {
+          "c": "atlas-tools",
+          "l": 243,
+          "r": 380,
+          "t": 75,
+          "b": 119
+        }
+      ],
+      "kidsSolape": false,
+      "solape": {
+        "deckHead": null,
+        "deckRail": null,
+        "headRail": false,
+        "deckTopbar": null,
+        "headTopbar": false
+      },
+      "botones": [
+        {
+          "t": "Reducir tamaño de texto",
+          "w": 44,
+          "h": 44,
+          "dis": true
+        },
+        {
+          "t": "Aumentar tamaño de texto",
+          "w": 44,
+          "h": 44,
+          "dis": false
+        },
+        {
+          "t": "Accesibilidad",
+          "w": 44,
+          "h": 44,
+          "dis": false
+        },
+        {
+          "t": "Tiempo",
+          "w": 87,
+          "h": 48,
+          "dis": false
+        },
+        {
+          "t": "Lugares",
+          "w": 87,
+          "h": 48,
+          "dis": false
+        },
+        {
+          "t": "Mapa",
+          "w": 87,
+          "h": 48,
+          "dis": false
+        },
+        {
+          "t": "Capas",
+          "w": 87,
+          "h": 48,
+          "dis": false
+        },
+        {
+          "t": "Mundo",
+          "w": 77,
+          "h": 44,
+          "dis": false
+        }
+      ],
+      "menores44": [],
+      "fueraH": [],
+      "shellH": [
+        "DIV.",
+        "DIV.sc",
+        "svg.[object SVGAnimatedString]",
+        "path.[object SVGAnimatedString]",
+        "DIV.sc",
+        "svg.[object SVGAnimatedString]"
+      ],
+      "rootFontSize": "16px",
+      "brandVis": true,
+      "fontSizeRootInline": ""
+    },
+    "360x800": {
+      "vw": 360,
+      "vh": 800,
+      "scrollW": 360,
+      "topbar": {
+        "l": 0,
+        "t": 68,
+        "r": 360,
+        "b": 127,
+        "w": 360,
+        "h": 59
+      },
+      "deck": null,
+      "head": {
+        "l": 9,
+        "t": 134,
+        "r": 351,
+        "b": 196,
+        "w": 342,
+        "h": 62
+      },
+      "rail": {
+        "l": 9,
+        "t": 732,
+        "r": 351,
+        "b": 791,
+        "w": 342,
+        "h": 60
+      },
+      "kids": [
+        {
+          "c": "atlas-brand",
+          "l": 10,
+          "r": 81,
+          "t": 87,
+          "b": 108
+        },
+        {
+          "c": "atlas-status",
+          "l": 87,
+          "r": 207,
+          "t": 84,
+          "b": 110
+        },
+        {
+          "c": "atlas-tools",
+          "l": 213,
+          "r": 350,
+          "t": 75,
+          "b": 119
+        }
+      ],
+      "kidsSolape": false,
+      "solape": {
+        "deckHead": null,
+        "deckRail": null,
+        "headRail": false,
+        "deckTopbar": null,
+        "headTopbar": false
+      },
+      "botones": [
+        {
+          "t": "Reducir tamaño de texto",
+          "w": 44,
+          "h": 44,
+          "dis": true
+        },
+        {
+          "t": "Aumentar tamaño de texto",
+          "w": 44,
+          "h": 44,
+          "dis": false
+        },
+        {
+          "t": "Accesibilidad",
+          "w": 44,
+          "h": 44,
+          "dis": false
+        },
+        {
+          "t": "Tiempo",
+          "w": 80,
+          "h": 48,
+          "dis": false
+        },
+        {
+          "t": "Lugares",
+          "w": 80,
+          "h": 48,
+          "dis": false
+        },
+        {
+          "t": "Mapa",
+          "w": 80,
+          "h": 48,
+          "dis": false
+        },
+        {
+          "t": "Capas",
+          "w": 80,
+          "h": 48,
+          "dis": false
+        },
+        {
+          "t": "Mundo",
+          "w": 77,
+          "h": 44,
+          "dis": false
+        }
+      ],
+      "menores44": [],
+      "fueraH": [],
+      "shellH": [
+        "DIV.",
+        "DIV.sc",
+        "svg.[object SVGAnimatedString]",
+        "path.[object SVGAnimatedString]",
+        "DIV.sc",
+        "svg.[object SVGAnimatedString]"
+      ],
+      "rootFontSize": "16px",
+      "brandVis": true,
+      "fontSizeRootInline": ""
+    },
+    "zoom200-escritorio-960x540": {
+      "vw": 960,
+      "vh": 540,
+      "scrollW": 960,
+      "topbar": {
+        "l": 0,
+        "t": 68,
+        "r": 960,
+        "b": 131,
+        "w": 960,
+        "h": 63
+      },
+      "deck": {
+        "l": 14,
+        "t": 138,
+        "r": 318,
+        "b": 526,
+        "w": 304,
+        "h": 389
+      },
+      "head": {
+        "l": 642,
+        "t": 138,
+        "r": 946,
+        "b": 223,
+        "w": 304,
+        "h": 85
+      },
+      "rail": {
+        "l": 276,
+        "t": 77,
+        "r": 684,
+        "b": 132,
+        "w": 408,
+        "h": 55
+      },
+      "kids": [
+        {
+          "c": "atlas-brand",
+          "l": 14,
+          "r": 631,
+          "t": 83,
+          "b": 115
+        },
+        {
+          "c": "atlas-status",
+          "l": 643,
+          "r": 794,
+          "t": 84,
+          "b": 114
+        },
+        {
+          "c": "atlas-tools",
+          "l": 806,
+          "r": 946,
+          "t": 77,
+          "b": 121
+        }
+      ],
+      "kidsSolape": false,
+      "solape": {
+        "deckHead": false,
+        "deckRail": false,
+        "headRail": false,
+        "deckTopbar": false,
+        "headTopbar": false
+      },
+      "botones": [
+        {
+          "t": "Reducir tamaño de texto",
+          "w": 44,
+          "h": 44,
+          "dis": true
+        },
+        {
+          "t": "Aumentar tamaño de texto",
+          "w": 44,
+          "h": 44,
+          "dis": false
+        },
+        {
+          "t": "Accesibilidad",
+          "w": 44,
+          "h": 44,
+          "dis": false
+        },
+        {
+          "t": "Tiempo",
+          "w": 99,
+          "h": 44,
+          "dis": false
+        },
+        {
+          "t": "Lugares",
+          "w": 103,
+          "h": 44,
+          "dis": false
+        },
+        {
+          "t": "Mapa",
+          "w": 88,
+          "h": 44,
+          "dis": false
+        },
+        {
+          "t": "Capas",
+          "w": 92,
+          "h": 44,
+          "dis": false
+        },
+        {
+          "t": "Mundo",
+          "w": 77,
+          "h": 44,
+          "dis": false
+        },
+        {
+          "t": "Cerrar panel de controles",
+          "w": 44,
+          "h": 44,
+          "dis": false
+        },
+        {
+          "t": "En vivo",
+          "w": 129,
+          "h": 44,
+          "dis": false
+        },
+        {
+          "t": "Simulado",
+          "w": 129,
+          "h": 44,
+          "dis": false
+        },
+        {
+          "t": "Hora UTC simulada",
+          "w": 272,
+          "h": 44,
+          "dis": true
+        },
+        {
+          "t": "Fecha UTC simulada",
+          "w": 272,
+          "h": 44,
+          "dis": true
+        },
+        {
+          "t": "Ahora",
+          "w": 272,
+          "h": 44,
+          "dis": false
+        }
+      ],
+      "menores44": [],
+      "fueraH": [],
+      "shellH": [
+        "DIV.",
+        "DIV.sc",
+        "svg.[object SVGAnimatedString]",
+        "path.[object SVGAnimatedString]",
+        "DIV.sc",
+        "svg.[object SVGAnimatedString]"
+      ],
+      "rootFontSize": "16px",
+      "brandVis": true,
+      "fontSizeRootInline": ""
+    },
+    "zoom200-movil-195x422": {
+      "vw": 279,
+      "vh": 604,
+      "scrollW": 279,
+      "topbar": {
+        "l": 0,
+        "t": 66,
+        "r": 195,
+        "b": 126,
+        "w": 195,
+        "h": 59
+      },
+      "deck": null,
+      "head": {
+        "l": 9,
+        "t": 132,
+        "r": 186,
+        "b": 226,
+        "w": 177,
+        "h": 94
+      },
+      "rail": {
+        "l": 9,
+        "t": 554,
+        "r": 186,
+        "b": 666,
+        "w": 177,
+        "h": 112
+      },
+      "kids": [
+        {
+          "c": "atlas-status",
+          "l": 16,
+          "r": 136,
+          "t": 83,
+          "b": 108
+        },
+        {
+          "c": "atlas-tools",
+          "l": 142,
+          "r": 279,
+          "t": 74,
+          "b": 118
+        }
+      ],
+      "kidsSolape": false,
+      "solape": {
+        "deckHead": null,
+        "deckRail": null,
+        "headRail": false,
+        "deckTopbar": null,
+        "headTopbar": false
+      },
+      "botones": [
+        {
+          "t": "Reducir tamaño de texto",
+          "w": 44,
+          "h": 44,
+          "dis": true
+        },
+        {
+          "t": "Aumentar tamaño de texto",
+          "w": 44,
+          "h": 44,
+          "dis": false
+        },
+        {
+          "t": "Accesibilidad",
+          "w": 44,
+          "h": 44,
+          "dis": false
+        },
+        {
+          "t": "Tiempo",
+          "w": 81,
+          "h": 48,
+          "dis": false
+        },
+        {
+          "t": "Lugares",
+          "w": 81,
+          "h": 48,
+          "dis": false
+        },
+        {
+          "t": "Mapa",
+          "w": 81,
+          "h": 48,
+          "dis": false
+        },
+        {
+          "t": "Capas",
+          "w": 81,
+          "h": 48,
+          "dis": false
+        },
+        {
+          "t": "Mundo",
+          "w": 69,
+          "h": 44,
+          "dis": false
+        }
+      ],
+      "menores44": [],
+      "fueraH": [],
+      "shellH": [
+        "DIV.",
+        "DIV.sc",
+        "svg.[object SVGAnimatedString]",
+        "path.[object SVGAnimatedString]",
+        "DIV.sc",
+        "svg.[object SVGAnimatedString]"
+      ],
+      "rootFontSize": "16px",
+      "brandVis": false,
+      "fontSizeRootInline": ""
+    }
+  },
+  "texto125": {
+    "390x844": {
+      "vw": 390,
+      "vh": 844,
+      "scrollW": 390,
+      "topbar": {
+        "l": 0,
+        "t": 69,
+        "r": 390,
+        "b": 143,
+        "w": 390,
+        "h": 74
+      },
+      "deck": null,
+      "head": {
+        "l": 11,
+        "t": 151,
+        "r": 379,
+        "b": 257,
+        "w": 368,
+        "h": 106
+      },
+      "rail": {
+        "l": 11,
+        "t": 759,
+        "r": 379,
+        "b": 833,
+        "w": 368,
+        "h": 74
+      },
+      "kids": [
+        {
+          "c": "atlas-brand",
+          "l": 13,
+          "r": 42,
+          "t": 93,
+          "b": 119
+        },
+        {
+          "c": "atlas-status",
+          "l": 49,
+          "r": 199,
+          "t": 90,
+          "b": 122
+        },
+        {
+          "c": "atlas-tools",
+          "l": 206,
+          "r": 377,
+          "t": 78,
+          "b": 133
+        }
+      ],
+      "kidsSolape": false,
+      "solape": {
+        "deckHead": null,
+        "deckRail": null,
+        "headRail": false,
+        "deckTopbar": null,
+        "headTopbar": false
+      },
+      "botones": [
+        {
+          "t": "Reducir tamaño de texto",
+          "w": 55,
+          "h": 55,
+          "dis": false
+        },
+        {
+          "t": "Aumentar tamaño de texto",
+          "w": 55,
+          "h": 55,
+          "dis": true
+        },
+        {
+          "t": "Accesibilidad",
+          "w": 55,
+          "h": 55,
+          "dis": false
+        },
+        {
+          "t": "Tiempo",
+          "w": 85,
+          "h": 60,
+          "dis": false
+        },
+        {
+          "t": "Lugares",
+          "w": 85,
+          "h": 60,
+          "dis": false
+        },
+        {
+          "t": "Mapa",
+          "w": 85,
+          "h": 60,
+          "dis": false
+        },
+        {
+          "t": "Capas",
+          "w": 85,
+          "h": 60,
+          "dis": false
+        },
+        {
+          "t": "Mundo",
+          "w": 96,
+          "h": 55,
+          "dis": false
+        }
+      ],
+      "menores44": [],
+      "fueraH": [],
+      "shellH": [
+        "DIV.",
+        "DIV.sc",
+        "svg.[object SVGAnimatedString]",
+        "path.[object SVGAnimatedString]",
+        "DIV.sc",
+        "svg.[object SVGAnimatedString]"
+      ],
+      "rootFontSize": "20px",
+      "brandVis": false,
+      "fontSizeRootInline": "20px"
+    },
+    "360x800": {
+      "vw": 360,
+      "vh": 800,
+      "scrollW": 360,
+      "topbar": {
+        "l": 0,
+        "t": 69,
+        "r": 360,
+        "b": 143,
+        "w": 360,
+        "h": 74
+      },
+      "deck": null,
+      "head": {
+        "l": 11,
+        "t": 151,
+        "r": 349,
+        "b": 257,
+        "w": 338,
+        "h": 106
+      },
+      "rail": {
+        "l": 11,
+        "t": 715,
+        "r": 349,
+        "b": 789,
+        "w": 338,
+        "h": 74
+      },
+      "kids": [
+        {
+          "c": "atlas-status",
+          "l": 20,
+          "r": 170,
+          "t": 90,
+          "b": 122
+        },
+        {
+          "c": "atlas-tools",
+          "l": 177,
+          "r": 348,
+          "t": 78,
+          "b": 133
+        }
+      ],
+      "kidsSolape": false,
+      "solape": {
+        "deckHead": null,
+        "deckRail": null,
+        "headRail": false,
+        "deckTopbar": null,
+        "headTopbar": false
+      },
+      "botones": [
+        {
+          "t": "Reducir tamaño de texto",
+          "w": 55,
+          "h": 55,
+          "dis": false
+        },
+        {
+          "t": "Aumentar tamaño de texto",
+          "w": 55,
+          "h": 55,
+          "dis": true
+        },
+        {
+          "t": "Accesibilidad",
+          "w": 55,
+          "h": 55,
+          "dis": false
+        },
+        {
+          "t": "Tiempo",
+          "w": 77,
+          "h": 60,
+          "dis": false
+        },
+        {
+          "t": "Lugares",
+          "w": 77,
+          "h": 60,
+          "dis": false
+        },
+        {
+          "t": "Mapa",
+          "w": 77,
+          "h": 60,
+          "dis": false
+        },
+        {
+          "t": "Capas",
+          "w": 77,
+          "h": 60,
+          "dis": false
+        },
+        {
+          "t": "Mundo",
+          "w": 96,
+          "h": 55,
+          "dis": false
+        }
+      ],
+      "menores44": [],
+      "fueraH": [],
+      "shellH": [
+        "DIV.",
+        "DIV.sc",
+        "svg.[object SVGAnimatedString]",
+        "path.[object SVGAnimatedString]",
+        "DIV.sc",
+        "svg.[object SVGAnimatedString]"
+      ],
+      "rootFontSize": "20px",
+      "brandVis": false,
+      "fontSizeRootInline": "20px"
+    },
+    "1366x768": {
+      "vw": 1366,
+      "vh": 768,
+      "scrollW": 1366,
+      "topbar": {
+        "l": 0,
+        "t": 69,
+        "r": 1366,
+        "b": 147,
+        "w": 1366,
+        "h": 78
+      },
+      "deck": {
+        "l": 18,
+        "t": 156,
+        "r": 438,
+        "b": 751,
+        "w": 420,
+        "h": 595
+      },
+      "head": {
+        "l": 928,
+        "t": 156,
+        "r": 1348,
+        "b": 233,
+        "w": 420,
+        "h": 77
+      },
+      "rail": {
+        "l": 429,
+        "t": 80,
+        "r": 937,
+        "b": 148,
+        "w": 507,
+        "h": 68
+      },
+      "kids": [
+        {
+          "c": "atlas-brand",
+          "l": 18,
+          "r": 956,
+          "t": 88,
+          "b": 128
+        },
+        {
+          "c": "atlas-status",
+          "l": 971,
+          "r": 1158,
+          "t": 89,
+          "b": 127
+        },
+        {
+          "c": "atlas-tools",
+          "l": 1173,
+          "r": 1348,
+          "t": 80,
+          "b": 135
+        }
+      ],
+      "kidsSolape": false,
+      "solape": {
+        "deckHead": false,
+        "deckRail": false,
+        "headRail": false,
+        "deckTopbar": false,
+        "headTopbar": false
+      },
+      "botones": [
+        {
+          "t": "Reducir tamaño de texto",
+          "w": 55,
+          "h": 55,
+          "dis": false
+        },
+        {
+          "t": "Aumentar tamaño de texto",
+          "w": 55,
+          "h": 55,
+          "dis": true
+        },
+        {
+          "t": "Accesibilidad",
+          "w": 55,
+          "h": 55,
+          "dis": false
+        },
+        {
+          "t": "Tiempo",
+          "w": 123,
+          "h": 55,
+          "dis": false
+        },
+        {
+          "t": "Lugares",
+          "w": 129,
+          "h": 55,
+          "dis": false
+        },
+        {
+          "t": "Mapa",
+          "w": 110,
+          "h": 55,
+          "dis": false
+        },
+        {
+          "t": "Capas",
+          "w": 114,
+          "h": 55,
+          "dis": false
+        },
+        {
+          "t": "Mundo",
+          "w": 96,
+          "h": 55,
+          "dis": false
+        },
+        {
+          "t": "Cerrar panel de controles",
+          "w": 55,
+          "h": 55,
+          "dis": false
+        },
+        {
+          "t": "En vivo",
+          "w": 182,
+          "h": 55,
+          "dis": false
+        },
+        {
+          "t": "Simulado",
+          "w": 182,
+          "h": 55,
+          "dis": false
+        },
+        {
+          "t": "Hora UTC simulada",
+          "w": 380,
+          "h": 55,
+          "dis": true
+        },
+        {
+          "t": "Fecha UTC simulada",
+          "w": 380,
+          "h": 55,
+          "dis": true
+        },
+        {
+          "t": "Ahora",
+          "w": 380,
+          "h": 55,
+          "dis": false
+        }
+      ],
+      "menores44": [],
+      "fueraH": [],
+      "shellH": [
+        "DIV.",
+        "DIV.sc",
+        "svg.[object SVGAnimatedString]",
+        "path.[object SVGAnimatedString]",
+        "DIV.sc",
+        "svg.[object SVGAnimatedString]"
+      ],
+      "rootFontSize": "20px",
+      "brandVis": true,
+      "fontSizeRootInline": "20px"
+    }
+  },
+  "ax": {
+    "topbar": [
+      {
+        "role": "button",
+        "name": "Reducir tamaño de texto",
+        "props": {
+          "disabled": true,
+          "invalid": "false"
+        },
+        "ignored": false
+      },
+      {
+        "role": "button",
+        "name": "Aumentar tamaño de texto",
+        "props": {
+          "invalid": "false",
+          "focusable": true
+        },
+        "ignored": false
+      },
+      {
+        "role": "button",
+        "name": "Accesibilidad",
+        "props": {
+          "invalid": "false",
+          "focusable": true,
+          "hasPopup": "menu",
+          "expanded": false
+        },
+        "ignored": false
+      }
+    ],
+    "tools": [
+      {
+        "role": "button",
+        "name": "Reducir tamaño de texto",
+        "props": {
+          "disabled": true,
+          "invalid": "false"
+        },
+        "ignored": false
+      },
+      {
+        "role": "button",
+        "name": "Aumentar tamaño de texto",
+        "props": {
+          "invalid": "false",
+          "focusable": true
+        },
+        "ignored": false
+      },
+      {
+        "role": "button",
+        "name": "Accesibilidad",
+        "props": {
+          "invalid": "false",
+          "focusable": true,
+          "hasPopup": "menu",
+          "expanded": false
+        },
+        "ignored": false
+      }
+    ],
+    "topbarAbierto": [
+      {
+        "role": "button",
+        "name": "Reducir tamaño de texto",
+        "props": {
+          "disabled": true,
+          "invalid": "false"
+        },
+        "ignored": false
+      },
+      {
+        "role": "button",
+        "name": "Aumentar tamaño de texto",
+        "props": {
+          "invalid": "false",
+          "focusable": true
+        },
+        "ignored": false
+      },
+      {
+        "role": "button",
+        "name": "Accesibilidad",
+        "props": {
+          "invalid": "false",
+          "focusable": true,
+          "hasPopup": "menu",
+          "expanded": true,
+          "controls": "atlas-a11y-panel"
+        },
+        "ignored": false
+      },
+      {
+        "role": "switch",
+        "name": "Movimiento reducido",
+        "props": {
+          "invalid": "false",
+          "focusable": true,
+          "checked": "false"
+        },
+        "ignored": false
+      }
+    ],
+    "panel": {
+      "role": "group",
+      "name": "Ajustes de accesibilidad",
+      "props": {},
+      "ignored": false
+    },
+    "switch": {
+      "role": "switch",
+      "name": "Movimiento reducido",
+      "props": {
+        "invalid": "false",
+        "focusable": true,
+        "checked": "false"
+      },
+      "ignored": false
+    },
+    "switchTrasEnter": {
+      "role": "switch",
+      "name": "Movimiento reducido",
+      "props": {
+        "invalid": "false",
+        "focusable": true,
+        "focused": true,
+        "checked": "true"
+      },
+      "ignored": false
+    },
+    "reducedTrasEnter": true
+  },
+  "consola": []
+}
