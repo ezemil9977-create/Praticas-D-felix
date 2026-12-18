@@ -1,0 +1,427 @@
+{
+  "steps": [
+    {
+      "name": "1-mundo-sin-marcadores",
+      "breadcrumb": null,
+      "hint": "Doble clic en un país para entrar",
+      "windows": [],
+      "marker": null,
+      "labels": 29
+    },
+    {
+      "name": "2-busqueda-brasil",
+      "opts": [
+        "Río de JaneiroBrasil"
+      ],
+      "focused": "atlas-destsearch",
+      "breadcrumb": "Brasil › Río de Janeiro",
+      "title": "Brasil · 1 destino",
+      "items": [
+        {
+          "text": "Río de Janeiro-22.95°, -43.21°",
+          "on": true,
+          "hasPlay": true
+        }
+      ],
+      "windows": [
+        {
+          "id": "4",
+          "w": 220,
+          "h": 220
+        }
+      ],
+      "card": "Río de Janeiro · Brasil"
+    },
+    {
+      "name": "3-seleccion-sin-video",
+      "card": "Río de Janeiro · Brasil",
+      "immersive": false,
+      "marker": {
+        "exists": true,
+        "w": 34,
+        "h": 34,
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1"
+      },
+      "on": [
+        "Río de Janeiro-22.95°, -43.21°"
+      ]
+    },
+    {
+      "name": "4-regreso-mundo",
+      "breadcrumb": null,
+      "hint": "Doble clic en un país para entrar",
+      "windows": [],
+      "marker": {
+        "exists": true,
+        "w": 0,
+        "h": 0,
+        "display": "none",
+        "visibility": "visible",
+        "opacity": "1"
+      },
+      "markerHidden": true
+    },
+    {
+      "name": "labels-visibles",
+      "n": 29,
+      "texts": [
+        "Ecuador",
+        "Meridiano de Greenwich",
+        "Trópico de Cáncer",
+        "Rep. Dem. del Congo",
+        "Nigeria",
+        "Kenia",
+        "Etiopía",
+        "Egipto",
+        "Arabia Saudita",
+        "Turquía",
+        "Italia",
+        "España",
+        "Irán",
+        "Portugal",
+        "Pakistán",
+        "Rusia",
+        "India",
+        "Brasil",
+        "Ruanda",
+        "Angola",
+        "Zambia",
+        "Sudáfrica",
+        "Guinea",
+        "Namibia",
+        "Costa de Marfil",
+        "Suazilandia",
+        "Uruguay",
+        "Isla Santa Elena",
+        "Bélgica"
+      ]
+    },
+    {
+      "name": "5-doble-clic-territorio",
+      "entered": true,
+      "label": "Rep. Dem. del Congo",
+      "dx": 0,
+      "dy": 0,
+      "breadcrumb": "República Democrática del Congo",
+      "title": "República Democrática del Congo · 0 destinos",
+      "items": [],
+      "pick": {
+        "hits": 1,
+        "lat": -1.2207038391944323,
+        "lng": 22.660993532025646,
+        "found": "República Democrática del Congo"
+      },
+      "tries": [
+        {
+          "label": "Ecuador",
+          "dx": 0,
+          "dy": 0,
+          "breadcrumb": null,
+          "pick": {
+            "hits": 1,
+            "lat": -0.5066166587712879,
+            "lng": -2.127604679395054,
+            "found": null
+          }
+        },
+        {
+          "label": "Ecuador",
+          "dx": 28,
+          "dy": 14,
+          "breadcrumb": null,
+          "pick": {
+            "hits": 1,
+            "lat": -1.9004810890072439,
+            "lng": 4.443058295150904,
+            "found": null
+          }
+        },
+        {
+          "label": "Ecuador",
+          "dx": -28,
+          "dy": 14,
+          "breadcrumb": null,
+          "pick": {
+            "hits": 1,
+            "lat": -2.510465449072246,
+            "lng": -6.079226174169814,
+            "found": null
+          }
+        },
+        {
+          "label": "Ecuador",
+          "dx": 0,
+          "dy": -24,
+          "breadcrumb": null,
+          "pick": {
+            "hits": 1,
+            "lat": 4.3672999908614845,
+            "lng": -0.3430783904463325,
+            "found": null
+          }
+        },
+        {
+          "label": "Meridiano de Greenwich",
+          "dx": 0,
+          "dy": 0,
+          "breadcrumb": null,
+          "pick": {
+            "hits": 1,
+            "lat": 21.08537280760902,
+            "lng": -3.0460782640976194,
+            "found": "Malí"
+          }
+        },
+        {
+          "label": "Meridiano de Greenwich",
+          "dx": 28,
+          "dy": 14,
+          "breadcrumb": null,
+          "pick": {
+            "hits": 1,
+            "lat": 18.629669066546004,
+            "lng": 3.03921719136375,
+            "found": "Malí"
+          }
+        }
+      ]
+    },
+    {
+      "name": "5b-diag-nivel",
+      "shell": {
+        "level": "country",
+        "country": "República Democrática del Congo",
+        "destinoIds": []
+      },
+      "engine": {
+        "level": "country",
+        "country": "República Democrática del Congo",
+        "destinoIds": [],
+        "animating": false
+      }
+    },
+    {
+      "name": "6-repetida-australia",
+      "opts": [
+        "SídneyAustralia"
+      ],
+      "breadcrumb": "Australia › Sídney",
+      "title": "Australia · 3 destinos",
+      "items": [
+        "Sídney-33.86°, 151.22°",
+        "Gran Barrera de Coral-16.05°, 145.85°",
+        "Uluru-25.34°, 131.04°"
+      ],
+      "windows": [
+        {
+          "id": "44",
+          "w": 220,
+          "h": 220
+        },
+        {
+          "id": "40",
+          "w": 220,
+          "h": 220
+        }
+      ],
+      "card": "Sídney · Australia",
+      "immersive": false
+    },
+    {
+      "name": "7-repetida-francia",
+      "opts": [
+        "ParísFrancia"
+      ],
+      "breadcrumb": "Francia › París",
+      "title": "Francia · 1 destino",
+      "items": [
+        "París48.86°, 2.29°"
+      ],
+      "windows": [
+        {
+          "id": "15",
+          "w": 220,
+          "h": 220
+        }
+      ],
+      "card": "París · Francia"
+    },
+    {
+      "name": "8-1366",
+      "sw": 1366,
+      "iw": 1366,
+      "horiz": false
+    },
+    {
+      "name": "9-tableta",
+      "sw": 834,
+      "iw": 834,
+      "horiz": false
+    },
+    {
+      "name": "10-movil-pais",
+      "sw": 745,
+      "iw": 745,
+      "horiz": false,
+      "back": {
+        "w": 162,
+        "h": 44
+      },
+      "pickHeights": [
+        44
+      ]
+    },
+    {
+      "name": "11-movil-mundo",
+      "breadcrumb": null,
+      "windows": [],
+      "marker": {
+        "exists": true,
+        "w": 0,
+        "h": 0,
+        "display": "none",
+        "visibility": "visible",
+        "opacity": "1"
+      },
+      "markerHidden": true
+    },
+    {
+      "name": "12-reducido-mundo",
+      "breadcrumb": null,
+      "windows": [],
+      "reduce": true
+    },
+    {
+      "name": "13-reducido-pais",
+      "opts": [
+        "ParísFrancia"
+      ],
+      "breadcrumb": "Francia › París",
+      "title": "Francia · 1 destino",
+      "items": [
+        "París48.86°, 2.29°"
+      ],
+      "card": "París · Francia",
+      "immersive": false
+    },
+    {
+      "name": "14-reducido-regreso",
+      "breadcrumb": null,
+      "windows": []
+    }
+  ],
+  "errors": {
+    "exceptions": [],
+    "consoleErrors": []
+  },
+  "world": {
+    "windows": [],
+    "marker": null,
+    "hint": "Doble clic en un país para entrar",
+    "labels": 29
+  },
+  "inBrasil": {
+    "breadcrumb": "Brasil › Río de Janeiro",
+    "title": "Brasil · 1 destino",
+    "items": [
+      "Río de Janeiro-22.95°, -43.21°"
+    ]
+  },
+  "selBrasil": {
+    "card": "Río de Janeiro · Brasil",
+    "immersive": false
+  },
+  "backWorld": {
+    "windows": [],
+    "markerHidden": true
+  },
+  "dbl": {
+    "label": "Rep. Dem. del Congo",
+    "dx": 0,
+    "dy": 0,
+    "breadcrumb": "República Democrática del Congo",
+    "title": "República Democrática del Congo · 0 destinos",
+    "items": [],
+    "pick": {
+      "hits": 1,
+      "lat": -1.2207038391944323,
+      "lng": 22.660993532025646,
+      "found": "República Democrática del Congo"
+    }
+  },
+  "dblDiag": {
+    "shell": {
+      "level": "country",
+      "country": "República Democrática del Congo",
+      "destinoIds": []
+    },
+    "engine": {
+      "level": "country",
+      "country": "República Democrática del Congo",
+      "destinoIds": [],
+      "animating": false
+    }
+  },
+  "inAus": {
+    "breadcrumb": "Australia › Sídney",
+    "title": "Australia · 3 destinos",
+    "items": [
+      "Sídney-33.86°, 151.22°",
+      "Gran Barrera de Coral-16.05°, 145.85°",
+      "Uluru-25.34°, 131.04°"
+    ],
+    "windows": [
+      {
+        "id": "44",
+        "w": 220,
+        "h": 220
+      },
+      {
+        "id": "40",
+        "w": 220,
+        "h": 220
+      }
+    ]
+  },
+  "inFra": {
+    "breadcrumb": "Francia › París",
+    "title": "Francia · 1 destino",
+    "items": [
+      "París48.86°, 2.29°"
+    ],
+    "windows": [
+      {
+        "id": "15",
+        "w": 220,
+        "h": 220
+      }
+    ]
+  },
+  "mobileGeo": {
+    "sw": 745,
+    "iw": 745,
+    "horiz": false,
+    "back": {
+      "w": 162,
+      "h": 44
+    },
+    "pickHeights": [
+      44
+    ]
+  },
+  "mobileWorld": {
+    "breadcrumb": null,
+    "windows": [],
+    "markerHidden": true
+  },
+  "reduced": {
+    "world": null,
+    "paris": "Francia › París",
+    "back": null
+  },
+  "exceptions": [],
+  "consoleErrors": [],
+  "ok": true
+}
