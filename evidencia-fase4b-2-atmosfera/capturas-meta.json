@@ -1,0 +1,42 @@
+{
+  "app": "http://localhost:50210/seccion3",
+  "fecha": "2026-12-13T04:48:23.934Z",
+  "sizes": [
+    {
+      "size": "1920x1080",
+      "canvases": 1,
+      "atlasCanvases": 1,
+      "hasCanvas": true,
+      "ready": true
+    },
+    {
+      "size": "1366x768",
+      "canvases": 1,
+      "atlasCanvases": 1,
+      "hasCanvas": true,
+      "ready": true
+    },
+    {
+      "size": "834x1112",
+      "canvases": 1,
+      "atlasCanvases": 1,
+      "hasCanvas": true,
+      "ready": true
+    },
+    {
+      "size": "390x844",
+      "canvases": 1,
+      "atlasCanvases": 1,
+      "hasCanvas": true,
+      "ready": true
+    },
+    {
+      "size": "1366x768-t3",
+      "canvases": 1,
+      "atlasCanvases": 1,
+      "hasCanvas": true,
+      "ready": true
+    }
+  ],
+  "errors": []
+}
