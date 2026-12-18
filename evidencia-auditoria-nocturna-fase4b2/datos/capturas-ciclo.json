@@ -1,0 +1,637 @@
+{
+  "app": "http://127.0.0.1:4311/seccion3",
+  "fechaCaptura": "2026-12-13T05:14:40.438Z",
+  "dateSim": "2026-12-13",
+  "gpu": {
+    "vendor": "Google Inc. (Google)",
+    "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+    "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)"
+  },
+  "casos": [
+    {
+      "id": "ciclo-0000",
+      "archivo": "capturas/ciclo-solar/ciclo-0000.png",
+      "resolucion": "1920x1080",
+      "dpr": 1,
+      "cores": 8,
+      "minutosUtc": 0,
+      "horaUtc": "0000",
+      "estadoSolar": "ciclo-horario",
+      "canvases": 1,
+      "atlasCanvases": 1,
+      "rect": {
+        "x": 96,
+        "y": 195.65625,
+        "w": 1728,
+        "h": 852.34375
+      },
+      "buffer": {
+        "w": 1728,
+        "h": 852
+      },
+      "innerWidth": 1920,
+      "bodyBg": "rgb(5, 5, 5)",
+      "heap": 121532286,
+      "perfil": "T0"
+    },
+    {
+      "id": "ciclo-0100",
+      "archivo": "capturas/ciclo-solar/ciclo-0100.png",
+      "resolucion": "1920x1080",
+      "dpr": 1,
+      "cores": 8,
+      "minutosUtc": 60,
+      "horaUtc": "0100",
+      "estadoSolar": "ciclo-horario",
+      "canvases": 1,
+      "atlasCanvases": 1,
+      "rect": {
+        "x": 96,
+        "y": 199.65625,
+        "w": 1728,
+        "h": 848.34375
+      },
+      "buffer": {
+        "w": 1728,
+        "h": 848
+      },
+      "innerWidth": 1920,
+      "bodyBg": "rgb(5, 5, 5)",
+      "heap": 130609393,
+      "perfil": "T0"
+    },
+    {
+      "id": "ciclo-0200",
+      "archivo": "capturas/ciclo-solar/ciclo-0200.png",
+      "resolucion": "1920x1080",
+      "dpr": 1,
+      "cores": 8,
+      "minutosUtc": 120,
+      "horaUtc": "0200",
+      "estadoSolar": "ciclo-horario",
+      "canvases": 1,
+      "atlasCanvases": 1,
+      "rect": {
+        "x": 96,
+        "y": 199.65625,
+        "w": 1728,
+        "h": 848.34375
+      },
+      "buffer": {
+        "w": 1728,
+        "h": 848
+      },
+      "innerWidth": 1920,
+      "bodyBg": "rgb(5, 5, 5)",
+      "heap": 226190967,
+      "perfil": "T0"
+    },
+    {
+      "id": "ciclo-0300",
+      "archivo": "capturas/ciclo-solar/ciclo-0300.png",
+      "resolucion": "1920x1080",
+      "dpr": 1,
+      "cores": 8,
+      "minutosUtc": 180,
+      "horaUtc": "0300",
+      "estadoSolar": "ciclo-horario",
+      "canvases": 1,
+      "atlasCanvases": 1,
+      "rect": {
+        "x": 96,
+        "y": 199.65625,
+        "w": 1728,
+        "h": 848.34375
+      },
+      "buffer": {
+        "w": 1728,
+        "h": 848
+      },
+      "innerWidth": 1920,
+      "bodyBg": "rgb(5, 5, 5)",
+      "heap": 181245250,
+      "perfil": "T0"
+    },
+    {
+      "id": "ciclo-0400",
+      "archivo": "capturas/ciclo-solar/ciclo-0400.png",
+      "resolucion": "1920x1080",
+      "dpr": 1,
+      "cores": 8,
+      "minutosUtc": 240,
+      "horaUtc": "0400",
+      "estadoSolar": "ciclo-horario",
+      "canvases": 1,
+      "atlasCanvases": 1,
+      "rect": {
+        "x": 96,
+        "y": 199.65625,
+        "w": 1728,
+        "h": 848.34375
+      },
+      "buffer": {
+        "w": 1728,
+        "h": 848
+      },
+      "innerWidth": 1920,
+      "bodyBg": "rgb(5, 5, 5)",
+      "heap": 199500154,
+      "perfil": "T0"
+    },
+    {
+      "id": "ciclo-0500",
+      "archivo": "capturas/ciclo-solar/ciclo-0500.png",
+      "resolucion": "1920x1080",
+      "dpr": 1,
+      "cores": 8,
+      "minutosUtc": 300,
+      "horaUtc": "0500",
+      "estadoSolar": "ciclo-horario",
+      "canvases": 1,
+      "atlasCanvases": 1,
+      "rect": {
+        "x": 96,
+        "y": 199.65625,
+        "w": 1728,
+        "h": 848.34375
+      },
+      "buffer": {
+        "w": 1728,
+        "h": 848
+      },
+      "innerWidth": 1920,
+      "bodyBg": "rgb(5, 5, 5)",
+      "heap": 218108733,
+      "perfil": "T0"
+    },
+    {
+      "id": "ciclo-0600",
+      "archivo": "capturas/ciclo-solar/ciclo-0600.png",
+      "resolucion": "1920x1080",
+      "dpr": 1,
+      "cores": 8,
+      "minutosUtc": 360,
+      "horaUtc": "0600",
+      "estadoSolar": "ciclo-horario",
+      "canvases": 1,
+      "atlasCanvases": 1,
+      "rect": {
+        "x": 96,
+        "y": 199.65625,
+        "w": 1728,
+        "h": 848.34375
+      },
+      "buffer": {
+        "w": 1728,
+        "h": 848
+      },
+      "innerWidth": 1920,
+      "bodyBg": "rgb(5, 5, 5)",
+      "heap": 237081453,
+      "perfil": "T0"
+    },
+    {
+      "id": "ciclo-0700",
+      "archivo": "capturas/ciclo-solar/ciclo-0700.png",
+      "resolucion": "1920x1080",
+      "dpr": 1,
+      "cores": 8,
+      "minutosUtc": 420,
+      "horaUtc": "0700",
+      "estadoSolar": "ciclo-horario",
+      "canvases": 1,
+      "atlasCanvases": 1,
+      "rect": {
+        "x": 96,
+        "y": 199.65625,
+        "w": 1728,
+        "h": 848.34375
+      },
+      "buffer": {
+        "w": 1728,
+        "h": 848
+      },
+      "innerWidth": 1920,
+      "bodyBg": "rgb(5, 5, 5)",
+      "heap": 255609925,
+      "perfil": "T0"
+    },
+    {
+      "id": "ciclo-0800",
+      "archivo": "capturas/ciclo-solar/ciclo-0800.png",
+      "resolucion": "1920x1080",
+      "dpr": 1,
+      "cores": 8,
+      "minutosUtc": 480,
+      "horaUtc": "0800",
+      "estadoSolar": "ciclo-horario",
+      "canvases": 1,
+      "atlasCanvases": 1,
+      "rect": {
+        "x": 96,
+        "y": 199.65625,
+        "w": 1728,
+        "h": 848.34375
+      },
+      "buffer": {
+        "w": 1728,
+        "h": 848
+      },
+      "innerWidth": 1920,
+      "bodyBg": "rgb(5, 5, 5)",
+      "heap": 274589223,
+      "perfil": "T0"
+    },
+    {
+      "id": "ciclo-0900",
+      "archivo": "capturas/ciclo-solar/ciclo-0900.png",
+      "resolucion": "1920x1080",
+      "dpr": 1,
+      "cores": 8,
+      "minutosUtc": 540,
+      "horaUtc": "0900",
+      "estadoSolar": "ciclo-horario",
+      "canvases": 1,
+      "atlasCanvases": 1,
+      "rect": {
+        "x": 96,
+        "y": 199.65625,
+        "w": 1728,
+        "h": 848.34375
+      },
+      "buffer": {
+        "w": 1728,
+        "h": 848
+      },
+      "innerWidth": 1920,
+      "bodyBg": "rgb(5, 5, 5)",
+      "heap": 274308761,
+      "perfil": "T0"
+    },
+    {
+      "id": "ciclo-1000",
+      "archivo": "capturas/ciclo-solar/ciclo-1000.png",
+      "resolucion": "1920x1080",
+      "dpr": 1,
+      "cores": 8,
+      "minutosUtc": 600,
+      "horaUtc": "1000",
+      "estadoSolar": "ciclo-horario",
+      "canvases": 1,
+      "atlasCanvases": 1,
+      "rect": {
+        "x": 96,
+        "y": 199.65625,
+        "w": 1728,
+        "h": 848.34375
+      },
+      "buffer": {
+        "w": 1728,
+        "h": 848
+      },
+      "innerWidth": 1920,
+      "bodyBg": "rgb(5, 5, 5)",
+      "heap": 274002266,
+      "perfil": "T0"
+    },
+    {
+      "id": "ciclo-1100",
+      "archivo": "capturas/ciclo-solar/ciclo-1100.png",
+      "resolucion": "1920x1080",
+      "dpr": 1,
+      "cores": 8,
+      "minutosUtc": 660,
+      "horaUtc": "1100",
+      "estadoSolar": "ciclo-horario",
+      "canvases": 1,
+      "atlasCanvases": 1,
+      "rect": {
+        "x": 96,
+        "y": 199.65625,
+        "w": 1728,
+        "h": 848.34375
+      },
+      "buffer": {
+        "w": 1728,
+        "h": 848
+      },
+      "innerWidth": 1920,
+      "bodyBg": "rgb(5, 5, 5)",
+      "heap": 274387344,
+      "perfil": "T0"
+    },
+    {
+      "id": "ciclo-1200",
+      "archivo": "capturas/ciclo-solar/ciclo-1200.png",
+      "resolucion": "1920x1080",
+      "dpr": 1,
+      "cores": 8,
+      "minutosUtc": 720,
+      "horaUtc": "1200",
+      "estadoSolar": "ciclo-horario",
+      "canvases": 1,
+      "atlasCanvases": 1,
+      "rect": {
+        "x": 96,
+        "y": 199.65625,
+        "w": 1728,
+        "h": 848.34375
+      },
+      "buffer": {
+        "w": 1728,
+        "h": 848
+      },
+      "innerWidth": 1920,
+      "bodyBg": "rgb(5, 5, 5)",
+      "heap": 274848879,
+      "perfil": "T0"
+    },
+    {
+      "id": "ciclo-1300",
+      "archivo": "capturas/ciclo-solar/ciclo-1300.png",
+      "resolucion": "1920x1080",
+      "dpr": 1,
+      "cores": 8,
+      "minutosUtc": 780,
+      "horaUtc": "1300",
+      "estadoSolar": "ciclo-horario",
+      "canvases": 1,
+      "atlasCanvases": 1,
+      "rect": {
+        "x": 96,
+        "y": 199.65625,
+        "w": 1728,
+        "h": 848.34375
+      },
+      "buffer": {
+        "w": 1728,
+        "h": 848
+      },
+      "innerWidth": 1920,
+      "bodyBg": "rgb(5, 5, 5)",
+      "heap": 293310446,
+      "perfil": "T0"
+    },
+    {
+      "id": "ciclo-1400",
+      "archivo": "capturas/ciclo-solar/ciclo-1400.png",
+      "resolucion": "1920x1080",
+      "dpr": 1,
+      "cores": 8,
+      "minutosUtc": 840,
+      "horaUtc": "1400",
+      "estadoSolar": "ciclo-horario",
+      "canvases": 1,
+      "atlasCanvases": 1,
+      "rect": {
+        "x": 96,
+        "y": 199.65625,
+        "w": 1728,
+        "h": 848.34375
+      },
+      "buffer": {
+        "w": 1728,
+        "h": 848
+      },
+      "innerWidth": 1920,
+      "bodyBg": "rgb(5, 5, 5)",
+      "heap": 274310143,
+      "perfil": "T0"
+    },
+    {
+      "id": "ciclo-1500",
+      "archivo": "capturas/ciclo-solar/ciclo-1500.png",
+      "resolucion": "1920x1080",
+      "dpr": 1,
+      "cores": 8,
+      "minutosUtc": 900,
+      "horaUtc": "1500",
+      "estadoSolar": "ciclo-horario",
+      "canvases": 1,
+      "atlasCanvases": 1,
+      "rect": {
+        "x": 96,
+        "y": 199.65625,
+        "w": 1728,
+        "h": 848.34375
+      },
+      "buffer": {
+        "w": 1728,
+        "h": 848
+      },
+      "innerWidth": 1920,
+      "bodyBg": "rgb(5, 5, 5)",
+      "heap": 274875754,
+      "perfil": "T0"
+    },
+    {
+      "id": "ciclo-1600",
+      "archivo": "capturas/ciclo-solar/ciclo-1600.png",
+      "resolucion": "1920x1080",
+      "dpr": 1,
+      "cores": 8,
+      "minutosUtc": 960,
+      "horaUtc": "1600",
+      "estadoSolar": "ciclo-horario",
+      "canvases": 1,
+      "atlasCanvases": 1,
+      "rect": {
+        "x": 96,
+        "y": 199.65625,
+        "w": 1728,
+        "h": 848.34375
+      },
+      "buffer": {
+        "w": 1728,
+        "h": 848
+      },
+      "innerWidth": 1920,
+      "bodyBg": "rgb(5, 5, 5)",
+      "heap": 274716342,
+      "perfil": "T0"
+    },
+    {
+      "id": "ciclo-1700",
+      "archivo": "capturas/ciclo-solar/ciclo-1700.png",
+      "resolucion": "1920x1080",
+      "dpr": 1,
+      "cores": 8,
+      "minutosUtc": 1020,
+      "horaUtc": "1700",
+      "estadoSolar": "ciclo-horario",
+      "canvases": 1,
+      "atlasCanvases": 1,
+      "rect": {
+        "x": 96,
+        "y": 199.65625,
+        "w": 1728,
+        "h": 848.34375
+      },
+      "buffer": {
+        "w": 1728,
+        "h": 848
+      },
+      "innerWidth": 1920,
+      "bodyBg": "rgb(5, 5, 5)",
+      "heap": 274726355,
+      "perfil": "T0"
+    },
+    {
+      "id": "ciclo-1800",
+      "archivo": "capturas/ciclo-solar/ciclo-1800.png",
+      "resolucion": "1920x1080",
+      "dpr": 1,
+      "cores": 8,
+      "minutosUtc": 1080,
+      "horaUtc": "1800",
+      "estadoSolar": "ciclo-horario",
+      "canvases": 1,
+      "atlasCanvases": 1,
+      "rect": {
+        "x": 96,
+        "y": 199.65625,
+        "w": 1728,
+        "h": 848.34375
+      },
+      "buffer": {
+        "w": 1728,
+        "h": 848
+      },
+      "innerWidth": 1920,
+      "bodyBg": "rgb(5, 5, 5)",
+      "heap": 274493094,
+      "perfil": "T0"
+    },
+    {
+      "id": "ciclo-1900",
+      "archivo": "capturas/ciclo-solar/ciclo-1900.png",
+      "resolucion": "1920x1080",
+      "dpr": 1,
+      "cores": 8,
+      "minutosUtc": 1140,
+      "horaUtc": "1900",
+      "estadoSolar": "ciclo-horario",
+      "canvases": 1,
+      "atlasCanvases": 1,
+      "rect": {
+        "x": 96,
+        "y": 199.65625,
+        "w": 1728,
+        "h": 848.34375
+      },
+      "buffer": {
+        "w": 1728,
+        "h": 848
+      },
+      "innerWidth": 1920,
+      "bodyBg": "rgb(5, 5, 5)",
+      "heap": 274633219,
+      "perfil": "T0"
+    },
+    {
+      "id": "ciclo-2000",
+      "archivo": "capturas/ciclo-solar/ciclo-2000.png",
+      "resolucion": "1920x1080",
+      "dpr": 1,
+      "cores": 8,
+      "minutosUtc": 1200,
+      "horaUtc": "2000",
+      "estadoSolar": "ciclo-horario",
+      "canvases": 1,
+      "atlasCanvases": 1,
+      "rect": {
+        "x": 96,
+        "y": 199.65625,
+        "w": 1728,
+        "h": 848.34375
+      },
+      "buffer": {
+        "w": 1728,
+        "h": 848
+      },
+      "innerWidth": 1920,
+      "bodyBg": "rgb(5, 5, 5)",
+      "heap": 274606559,
+      "perfil": "T0"
+    },
+    {
+      "id": "ciclo-2100",
+      "archivo": "capturas/ciclo-solar/ciclo-2100.png",
+      "resolucion": "1920x1080",
+      "dpr": 1,
+      "cores": 8,
+      "minutosUtc": 1260,
+      "horaUtc": "2100",
+      "estadoSolar": "ciclo-horario",
+      "canvases": 1,
+      "atlasCanvases": 1,
+      "rect": {
+        "x": 96,
+        "y": 199.65625,
+        "w": 1728,
+        "h": 848.34375
+      },
+      "buffer": {
+        "w": 1728,
+        "h": 848
+      },
+      "innerWidth": 1920,
+      "bodyBg": "rgb(5, 5, 5)",
+      "heap": 276119930,
+      "perfil": "T0"
+    },
+    {
+      "id": "ciclo-2200",
+      "archivo": "capturas/ciclo-solar/ciclo-2200.png",
+      "resolucion": "1920x1080",
+      "dpr": 1,
+      "cores": 8,
+      "minutosUtc": 1320,
+      "horaUtc": "2200",
+      "estadoSolar": "ciclo-horario",
+      "canvases": 1,
+      "atlasCanvases": 1,
+      "rect": {
+        "x": 96,
+        "y": 199.65625,
+        "w": 1728,
+        "h": 848.34375
+      },
+      "buffer": {
+        "w": 1728,
+        "h": 848
+      },
+      "innerWidth": 1920,
+      "bodyBg": "rgb(5, 5, 5)",
+      "heap": 162535276,
+      "perfil": "T0"
+    },
+    {
+      "id": "ciclo-2300",
+      "archivo": "capturas/ciclo-solar/ciclo-2300.png",
+      "resolucion": "1920x1080",
+      "dpr": 1,
+      "cores": 8,
+      "minutosUtc": 1380,
+      "horaUtc": "2300",
+      "estadoSolar": "ciclo-horario",
+      "canvases": 1,
+      "atlasCanvases": 1,
+      "rect": {
+        "x": 96,
+        "y": 199.65625,
+        "w": 1728,
+        "h": 848.34375
+      },
+      "buffer": {
+        "w": 1728,
+        "h": 848
+      },
+      "innerWidth": 1920,
+      "bodyBg": "rgb(5, 5, 5)",
+      "heap": 180854996,
+      "perfil": "T0"
+    }
+  ],
+  "consolaErrores": []
+}

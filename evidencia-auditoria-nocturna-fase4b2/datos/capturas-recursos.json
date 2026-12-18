@@ -1,0 +1,166 @@
+{
+  "app": "http://127.0.0.1:4311/seccion3",
+  "fechaCaptura": "2026-12-13T05:51:45.821Z",
+  "dateSim": "2026-12-13",
+  "gpu": {
+    "vendor": "Google Inc. (Google)",
+    "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+    "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)"
+  },
+  "casos": [
+    {
+      "id": "recursos-ciclos",
+      "tipo": "montaje-desmontaje",
+      "base": {
+        "canvases": 1,
+        "heap": 47667304,
+        "contexts": null
+      },
+      "ciclos": [
+        {
+          "ciclo": 1,
+          "canvases": 1,
+          "atlasCanvases": 1,
+          "heap": 74962138,
+          "nodes": 285
+        },
+        {
+          "ciclo": 2,
+          "canvases": 1,
+          "atlasCanvases": 1,
+          "heap": 173522458,
+          "nodes": 285
+        },
+        {
+          "ciclo": 3,
+          "canvases": 1,
+          "atlasCanvases": 1,
+          "heap": 115327465,
+          "nodes": 285
+        },
+        {
+          "ciclo": 4,
+          "canvases": 1,
+          "atlasCanvases": 1,
+          "heap": 156951383,
+          "nodes": 285
+        },
+        {
+          "ciclo": 5,
+          "canvases": 1,
+          "atlasCanvases": 1,
+          "heap": 262407780,
+          "nodes": 285
+        }
+      ]
+    },
+    {
+      "id": "recursos-resize",
+      "tipo": "resize",
+      "resizes": [
+        {
+          "w": 1280,
+          "h": 720,
+          "canvases": 1,
+          "rect": {
+            "w": 1152,
+            "h": 525.625
+          },
+          "buffer": {
+            "w": 1152,
+            "h": 526
+          },
+          "heap": 358583384
+        },
+        {
+          "w": 1920,
+          "h": 1080,
+          "canvases": 1,
+          "rect": {
+            "w": 1728,
+            "h": 848.34375
+          },
+          "buffer": {
+            "w": 1728,
+            "h": 848
+          },
+          "heap": 359505003
+        },
+        {
+          "w": 900,
+          "h": 1200,
+          "canvases": 1,
+          "rect": {
+            "w": 810,
+            "h": 1003.40625
+          },
+          "buffer": {
+            "w": 810,
+            "h": 1003
+          },
+          "heap": 360716558
+        },
+        {
+          "w": 1920,
+          "h": 1080,
+          "canvases": 1,
+          "rect": {
+            "w": 1728,
+            "h": 848.34375
+          },
+          "buffer": {
+            "w": 1728,
+            "h": 848
+          },
+          "heap": 361368506
+        }
+      ]
+    },
+    {
+      "id": "recursos-visibilidad",
+      "soportado": false,
+      "error": "'Emulation.setPageVisibilityOverride' wasn't found"
+    },
+    {
+      "id": "fps-T0",
+      "tipo": "fps-swiftshader",
+      "perfil": "T0",
+      "frames": 7,
+      "meanMs": 488.8666666666668,
+      "p95Ms": 500,
+      "minMs": 483.3000000000002,
+      "maxMs": 500
+    },
+    {
+      "id": "fps-T1",
+      "tipo": "fps-swiftshader",
+      "perfil": "T1",
+      "frames": 7,
+      "meanMs": 458.3333333333333,
+      "p95Ms": 466.7000000000007,
+      "minMs": 449.89999999999964,
+      "maxMs": 466.7000000000007
+    },
+    {
+      "id": "fps-T2",
+      "tipo": "fps-swiftshader",
+      "perfil": "T2",
+      "frames": 143,
+      "meanMs": 17.604929577464787,
+      "p95Ms": 16.700000000000728,
+      "minMs": 16.5,
+      "maxMs": 116.60000000000036
+    },
+    {
+      "id": "fps-T3",
+      "tipo": "fps-swiftshader",
+      "perfil": "T3",
+      "frames": 135,
+      "meanMs": 18.531343283582093,
+      "p95Ms": 16.800000000000182,
+      "minMs": 16.599999999999454,
+      "maxMs": 83.40000000000009
+    }
+  ],
+  "consolaErrores": []
+}

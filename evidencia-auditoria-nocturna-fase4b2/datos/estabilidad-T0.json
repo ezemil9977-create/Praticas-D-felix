@@ -1,0 +1,394 @@
+{
+  "perfil": "T0",
+  "cores": 8,
+  "minutos": 60,
+  "inicio": "2026-12-13T07:17:37.082Z",
+  "fin": "2026-12-13T18:24:37.218Z",
+  "muestras": 14,
+  "errores": [
+    {
+      "t": 1797146267880,
+      "texto": "Failed to load resource: net::ERR_NETWORK_CHANGED"
+    }
+  ],
+  "serie": [
+    {
+      "ms": 4,
+      "iso": "2026-12-13T07:17:37.086Z",
+      "perfiles": "T0",
+      "activo": true,
+      "buffer": {
+        "w": 1728,
+        "h": 852
+      },
+      "fps": 194.1,
+      "frameMs": 5.15,
+      "p95Ms": 8.9,
+      "minMs": 1.4,
+      "maxMs": 50.4,
+      "memoria": {
+        "geo": 14,
+        "tex": 6,
+        "prog": 9,
+        "calls": 1,
+        "tris": 2,
+        "frame": 2919
+      },
+      "heapMB": 37.6,
+      "heapTotalMB": 81.8,
+      "nodos": 285,
+      "canvases": 1
+    },
+    {
+      "ms": 30008,
+      "iso": "2026-12-13T07:18:07.090Z",
+      "perfiles": "T0",
+      "activo": true,
+      "buffer": {
+        "w": 1728,
+        "h": 852
+      },
+      "fps": 185.6,
+      "frameMs": 5.39,
+      "p95Ms": 10.2,
+      "minMs": 1.6,
+      "maxMs": 54.8,
+      "memoria": {
+        "geo": 14,
+        "tex": 6,
+        "prog": 9,
+        "calls": 1,
+        "tris": 2,
+        "frame": 40684
+      },
+      "heapMB": 37.8,
+      "heapTotalMB": 39.6,
+      "nodos": 285,
+      "canvases": 1
+    },
+    {
+      "ms": 60021,
+      "iso": "2026-12-13T07:18:37.103Z",
+      "perfiles": "T0",
+      "activo": true,
+      "buffer": {
+        "w": 1728,
+        "h": 852
+      },
+      "fps": 223.3,
+      "frameMs": 4.48,
+      "p95Ms": 8.5,
+      "minMs": 0.9,
+      "maxMs": 54.6,
+      "memoria": {
+        "geo": 14,
+        "tex": 6,
+        "prog": 9,
+        "calls": 1,
+        "tris": 2,
+        "frame": 82509
+      },
+      "heapMB": 37.9,
+      "heapTotalMB": 39.8,
+      "nodos": 285,
+      "canvases": 1
+    },
+    {
+      "ms": 90022,
+      "iso": "2026-12-13T07:19:07.104Z",
+      "perfiles": "T0",
+      "activo": true,
+      "buffer": {
+        "w": 1728,
+        "h": 852
+      },
+      "fps": 188.7,
+      "frameMs": 5.3,
+      "p95Ms": 9.5,
+      "minMs": 1.4,
+      "maxMs": 90.8,
+      "memoria": {
+        "geo": 14,
+        "tex": 6,
+        "prog": 9,
+        "calls": 1,
+        "tris": 2,
+        "frame": 119287
+      },
+      "heapMB": 37.9,
+      "heapTotalMB": 39.3,
+      "nodos": 285,
+      "canvases": 1
+    },
+    {
+      "ms": 120038,
+      "iso": "2026-12-13T07:19:37.120Z",
+      "perfiles": "T0",
+      "activo": true,
+      "buffer": {
+        "w": 1728,
+        "h": 852
+      },
+      "fps": 140.6,
+      "frameMs": 7.11,
+      "p95Ms": 10,
+      "minMs": 2.1,
+      "maxMs": 105.2,
+      "memoria": {
+        "geo": 14,
+        "tex": 6,
+        "prog": 9,
+        "calls": 1,
+        "tris": 2,
+        "frame": 156226
+      },
+      "heapMB": 37.9,
+      "heapTotalMB": 39.3,
+      "nodos": 285,
+      "canvases": 1
+    },
+    {
+      "ms": 150044,
+      "iso": "2026-12-13T07:20:07.126Z",
+      "perfiles": "T0",
+      "activo": true,
+      "buffer": {
+        "w": 1728,
+        "h": 852
+      },
+      "fps": 206.9,
+      "frameMs": 4.83,
+      "p95Ms": 9.2,
+      "minMs": 1,
+      "maxMs": 134.2,
+      "memoria": {
+        "geo": 14,
+        "tex": 6,
+        "prog": 9,
+        "calls": 1,
+        "tris": 2,
+        "frame": 188741
+      },
+      "heapMB": 37.9,
+      "heapTotalMB": 39.6,
+      "nodos": 285,
+      "canvases": 1
+    },
+    {
+      "ms": 180049,
+      "iso": "2026-12-13T07:20:37.131Z",
+      "perfiles": "T0",
+      "activo": true,
+      "buffer": {
+        "w": 1728,
+        "h": 852
+      },
+      "fps": 185.5,
+      "frameMs": 5.39,
+      "p95Ms": 10.5,
+      "minMs": 0.8,
+      "maxMs": 92.1,
+      "memoria": {
+        "geo": 14,
+        "tex": 6,
+        "prog": 9,
+        "calls": 1,
+        "tris": 2,
+        "frame": 230587
+      },
+      "heapMB": 37.9,
+      "heapTotalMB": 39.6,
+      "nodos": 285,
+      "canvases": 1
+    },
+    {
+      "ms": 210058,
+      "iso": "2026-12-13T07:21:07.140Z",
+      "perfiles": "T0",
+      "activo": true,
+      "buffer": {
+        "w": 1728,
+        "h": 852
+      },
+      "fps": 203.1,
+      "frameMs": 4.92,
+      "p95Ms": 8.7,
+      "minMs": 1.2,
+      "maxMs": 107.7,
+      "memoria": {
+        "geo": 14,
+        "tex": 6,
+        "prog": 9,
+        "calls": 1,
+        "tris": 2,
+        "frame": 273595
+      },
+      "heapMB": 38,
+      "heapTotalMB": 39.3,
+      "nodos": 285,
+      "canvases": 1
+    },
+    {
+      "ms": 240072,
+      "iso": "2026-12-13T07:21:37.154Z",
+      "perfiles": "T0",
+      "activo": true,
+      "buffer": {
+        "w": 1728,
+        "h": 852
+      },
+      "fps": 164.5,
+      "frameMs": 6.08,
+      "p95Ms": 9.6,
+      "minMs": 0.3,
+      "maxMs": 52.1,
+      "memoria": {
+        "geo": 14,
+        "tex": 6,
+        "prog": 9,
+        "calls": 1,
+        "tris": 2,
+        "frame": 307930
+      },
+      "heapMB": 38,
+      "heapTotalMB": 40.1,
+      "nodos": 285,
+      "canvases": 1
+    },
+    {
+      "ms": 270079,
+      "iso": "2026-12-13T07:22:07.161Z",
+      "perfiles": "T0",
+      "activo": true,
+      "buffer": {
+        "w": 1728,
+        "h": 852
+      },
+      "fps": 204.9,
+      "frameMs": 4.88,
+      "p95Ms": 8.8,
+      "minMs": 1,
+      "maxMs": 85.8,
+      "memoria": {
+        "geo": 14,
+        "tex": 6,
+        "prog": 9,
+        "calls": 1,
+        "tris": 2,
+        "frame": 345205
+      },
+      "heapMB": 37.6,
+      "heapTotalMB": 39.6,
+      "nodos": 285,
+      "canvases": 1
+    },
+    {
+      "ms": 300081,
+      "iso": "2026-12-13T07:22:37.163Z",
+      "perfiles": "T0",
+      "activo": true,
+      "buffer": {
+        "w": 1728,
+        "h": 852
+      },
+      "fps": 205.1,
+      "frameMs": 4.87,
+      "p95Ms": 7.6,
+      "minMs": 1,
+      "maxMs": 109.7,
+      "memoria": {
+        "geo": 14,
+        "tex": 6,
+        "prog": 9,
+        "calls": 1,
+        "tris": 2,
+        "frame": 387485
+      },
+      "heapMB": 37.6,
+      "heapTotalMB": 39.8,
+      "nodos": 285,
+      "canvases": 1
+    },
+    {
+      "ms": 330086,
+      "iso": "2026-12-13T07:23:07.168Z",
+      "perfiles": "T0",
+      "activo": true,
+      "buffer": {
+        "w": 1728,
+        "h": 852
+      },
+      "fps": 195.6,
+      "frameMs": 5.11,
+      "p95Ms": 8.6,
+      "minMs": 1.6,
+      "maxMs": 90,
+      "memoria": {
+        "geo": 14,
+        "tex": 6,
+        "prog": 9,
+        "calls": 1,
+        "tris": 2,
+        "frame": 426363
+      },
+      "heapMB": 37.6,
+      "heapTotalMB": 39.6,
+      "nodos": 285,
+      "canvases": 1
+    },
+    {
+      "ms": 360096,
+      "iso": "2026-12-13T07:23:37.178Z",
+      "perfiles": "T0",
+      "activo": true,
+      "buffer": {
+        "w": 1728,
+        "h": 852
+      },
+      "fps": 204,
+      "frameMs": 4.9,
+      "p95Ms": 7.6,
+      "minMs": 1.4,
+      "maxMs": 95,
+      "memoria": {
+        "geo": 14,
+        "tex": 6,
+        "prog": 9,
+        "calls": 1,
+        "tris": 2,
+        "frame": 468244
+      },
+      "heapMB": 37.6,
+      "heapTotalMB": 40.1,
+      "nodos": 285,
+      "canvases": 1
+    },
+    {
+      "ms": 390105,
+      "iso": "2026-12-13T07:24:07.187Z",
+      "perfiles": "T0",
+      "activo": true,
+      "buffer": {
+        "w": 1728,
+        "h": 852
+      },
+      "fps": 206.1,
+      "frameMs": 4.85,
+      "p95Ms": 10,
+      "minMs": 0.9,
+      "maxMs": 90.6,
+      "memoria": {
+        "geo": 14,
+        "tex": 6,
+        "prog": 9,
+        "calls": 1,
+        "tris": 2,
+        "frame": 511490
+      },
+      "heapMB": 37.6,
+      "heapTotalMB": 39.8,
+      "nodos": 285,
+      "canvases": 1
+    }
+  ]
+}

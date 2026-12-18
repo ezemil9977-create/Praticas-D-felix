@@ -1,0 +1,228 @@
+{
+  "fecha": "2026-12-13T06:02:28.850Z",
+  "app": "http://127.0.0.1:4311/seccion3",
+  "pruebas": [
+    {
+      "hora": 720,
+      "objetivo": "Brasil",
+      "punto": {
+        "x": 514.198798964165,
+        "y": 716.8872265023572
+      },
+      "pick": {
+        "hits": 1,
+        "lat": -6.587565030346961,
+        "lng": -37.23645432259215,
+        "found": "Brasil"
+      },
+      "nav": {
+        "level": "world",
+        "country": null,
+        "destinoIds": [],
+        "animating": false
+      },
+      "texto": "MundoDoble clic en un país para entrar",
+      "estadoUi": null
+    },
+    {
+      "hora": 720,
+      "objetivo": "Egipto",
+      "punto": {
+        "x": 1061.528156351874,
+        "y": 395.70287486503025
+      },
+      "pick": {
+        "hits": 1,
+        "lat": 26.99999946341148,
+        "lng": 30.000004145058075,
+        "found": "Egipto"
+      },
+      "nav": {
+        "level": "world",
+        "country": null,
+        "destinoIds": [],
+        "animating": false
+      },
+      "texto": "MundoDoble clic en un país para entrar",
+      "estadoUi": null
+    },
+    {
+      "hora": 720,
+      "objetivo": "India",
+      "punto": {
+        "x": 1381.7414484957612,
+        "y": 456.6912327334622
+      },
+      "pick": {
+        "hits": 1,
+        "lat": 22.00000128064221,
+        "lng": 79.0000065517761,
+        "found": "India"
+      },
+      "nav": {
+        "level": "world",
+        "country": null,
+        "destinoIds": [],
+        "animating": false
+      },
+      "texto": "MundoDoble clic en un país para entrar",
+      "estadoUi": null
+    },
+    {
+      "hora": 60,
+      "objetivo": "Brasil",
+      "punto": {
+        "x": 516.2917623493099,
+        "y": 718.4411196282123
+      },
+      "pick": {
+        "hits": 1,
+        "lat": -6.587565899003186,
+        "lng": -37.23645869246732,
+        "found": "Brasil"
+      },
+      "nav": {
+        "level": "world",
+        "country": null,
+        "destinoIds": [],
+        "animating": false
+      },
+      "texto": "MundoDoble clic en un país para entrar",
+      "estadoUi": null
+    },
+    {
+      "hora": 60,
+      "objetivo": "Egipto",
+      "punto": {
+        "x": 1061.528156351874,
+        "y": 395.70287486503025
+      },
+      "pick": {
+        "hits": 1,
+        "lat": 26.99999946341148,
+        "lng": 30.000004145058075,
+        "found": "Egipto"
+      },
+      "nav": {
+        "level": "world",
+        "country": null,
+        "destinoIds": [],
+        "animating": false
+      },
+      "texto": "MundoDoble clic en un país para entrar",
+      "estadoUi": null
+    },
+    {
+      "hora": 60,
+      "objetivo": "India",
+      "punto": {
+        "x": 1381.7414484957612,
+        "y": 456.6912327334622
+      },
+      "pick": {
+        "hits": 1,
+        "lat": 22.00000128064221,
+        "lng": 79.0000065517761,
+        "found": "India"
+      },
+      "nav": {
+        "level": "world",
+        "country": null,
+        "destinoIds": [],
+        "animating": false
+      },
+      "texto": "MundoDoble clic en un país para entrar",
+      "estadoUi": null
+    }
+  ],
+  "dobleClic": {
+    "trasDoble": {
+      "nav": {
+        "level": "world",
+        "country": null,
+        "destinoIds": [],
+        "animating": false
+      },
+      "pick": {
+        "hits": 1,
+        "lat": -6.587565899003186,
+        "lng": -37.23645869246732,
+        "found": "Brasil"
+      },
+      "marcador": {
+        "selectedDestinoId": null,
+        "marker": {
+          "destinoId": null,
+          "visible": false
+        }
+      },
+      "etiquetas": {
+        "candidates": 254,
+        "rendered": 43,
+        "updateMs": 0.7000000029802322
+      },
+      "textoSeleccion": "MundoDoble clic en un país para entrar",
+      "canvas": 1,
+      "totalCanvas": 1
+    },
+    "trasEsc": {
+      "nav": {
+        "level": "world",
+        "country": null,
+        "destinoIds": [],
+        "animating": false
+      },
+      "pick": {
+        "hits": 1,
+        "lat": -6.587565899003186,
+        "lng": -37.23645869246732,
+        "found": "Brasil"
+      },
+      "marcador": {
+        "selectedDestinoId": null,
+        "marker": {
+          "destinoId": null,
+          "visible": false
+        }
+      },
+      "etiquetas": {
+        "candidates": 254,
+        "rendered": 43,
+        "updateMs": 0.7000000029802322
+      },
+      "textoSeleccion": "MundoDoble clic en un país para entrar",
+      "canvas": 1,
+      "totalCanvas": 1
+    }
+  },
+  "limpieza": {
+    "nav": {
+      "level": "world",
+      "country": null,
+      "destinoIds": [],
+      "animating": false
+    },
+    "pick": {
+      "hits": 1,
+      "lat": -6.587565899003186,
+      "lng": -37.23645869246732,
+      "found": "Brasil"
+    },
+    "marcador": {
+      "selectedDestinoId": null,
+      "marker": {
+        "destinoId": null,
+        "visible": false
+      }
+    },
+    "etiquetas": {
+      "candidates": 254,
+      "rendered": 43,
+      "updateMs": 0.7000000029802322
+    },
+    "textoSeleccion": "MundoDoble clic en un país para entrar",
+    "canvas": 1,
+    "totalCanvas": 1
+  },
+  "erroresConsola": []
+}

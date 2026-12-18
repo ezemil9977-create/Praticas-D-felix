@@ -1,0 +1,77 @@
+{
+  "app": "http://127.0.0.1:4311/seccion3",
+  "fechaCaptura": "2026-12-13T05:18:28.375Z",
+  "dateSim": "2026-12-13",
+  "gpu": {
+    "vendor": "Google Inc. (Google)",
+    "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+    "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)"
+  },
+  "casos": [
+    {
+      "id": "tiercheck-T0",
+      "tipo": "deteccion-perfil-dpr2",
+      "cores": 8,
+      "pixelRatioObservado": 2,
+      "buffer": {
+        "w": 3456,
+        "h": 1696
+      },
+      "rect": {
+        "x": 96,
+        "y": 199.65625,
+        "w": 1728,
+        "h": 848.34375
+      }
+    },
+    {
+      "id": "tiercheck-T1",
+      "tipo": "deteccion-perfil-dpr2",
+      "cores": 6,
+      "pixelRatioObservado": 1.75,
+      "buffer": {
+        "w": 3024,
+        "h": 1484
+      },
+      "rect": {
+        "x": 96,
+        "y": 199.65625,
+        "w": 1728,
+        "h": 848.34375
+      }
+    },
+    {
+      "id": "tiercheck-T2",
+      "tipo": "deteccion-perfil-dpr2",
+      "cores": 4,
+      "pixelRatioObservado": 1.25,
+      "buffer": {
+        "w": 2160,
+        "h": 1060
+      },
+      "rect": {
+        "x": 96,
+        "y": 199.65625,
+        "w": 1728,
+        "h": 848.34375
+      }
+    },
+    {
+      "id": "tiercheck-T3",
+      "tipo": "deteccion-perfil-dpr2",
+      "cores": 2,
+      "pixelRatioObservado": 1,
+      "buffer": {
+        "w": 1728,
+        "h": 848
+      },
+      "rect": {
+        "x": 96,
+        "y": 199.65625,
+        "w": 1728,
+        "h": 848.34375
+      }
+    }
+  ],
+  "consolaErrores": []
+}

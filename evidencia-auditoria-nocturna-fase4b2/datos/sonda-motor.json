@@ -1,0 +1,1854 @@
+{
+  "app": "http://127.0.0.1:4311/seccion3",
+  "fecha": "2026-12-13T05:31:14.450Z",
+  "casos": [
+    {
+      "perfilEsperado": "T0",
+      "cores": 8,
+      "minutos": 720,
+      "probe": {
+        "tier": "T0",
+        "qualityId": "T0",
+        "distance": 2.6,
+        "camera": {
+          "fov": 42,
+          "aspect": 2.028169014084507,
+          "near": 0.02,
+          "far": 100,
+          "position": {
+            "x": 0.8851229515885336,
+            "y": 0.31125173895119035,
+            "z": 2.4248050881609147
+          },
+          "matrixWorld": [
+            0.9393727128473789,
+            0,
+            -0.3428978074554514,
+            0,
+            -0.04104905340502296,
+            0.9928086358538663,
+            -0.11245438092193998,
+            0,
+            0.34043190445712834,
+            0.11971220728891939,
+            0.9326173416003518,
+            0,
+            0.8851229515885336,
+            0.31125173895119035,
+            2.4248050881609147,
+            1
+          ]
+        },
+        "canvas": {
+          "w": 1728,
+          "h": 852,
+          "rect": {
+            "x": 96,
+            "y": 195.65625,
+            "w": 1728,
+            "h": 852.34375
+          },
+          "dpr": 1
+        },
+        "atmosphere": {
+          "intensity": 0.6,
+          "power": 6,
+          "sunDir": {
+            "x": -0.02247099181795538,
+            "y": -0.39275123581967136,
+            "z": 0.9193701764190736
+          },
+          "colorDay": {
+            "x": 0.655,
+            "y": 0.863,
+            "z": 0.898
+          },
+          "colorNight": {
+            "x": 0.031,
+            "y": 0.173,
+            "z": 0.263
+          }
+        },
+        "atmosphereMesh": [
+          {
+            "name": "atlas-atmosphere",
+            "visible": true,
+            "type": "SphereGeometry",
+            "count": 2665
+          }
+        ],
+        "glow": {
+          "intensity": 0.05,
+          "power": 4,
+          "sunDir": {
+            "x": -0.02247099181795538,
+            "y": -0.39275123581967136,
+            "z": 0.9193701764190736
+          }
+        },
+        "glowMesh": [
+          {
+            "name": "atlas-glow",
+            "visible": true,
+            "type": "SphereGeometry",
+            "count": 1617
+          }
+        ],
+        "skyStarDensity": 1,
+        "surfaceSun": {
+          "x": -0.02247099181795538,
+          "y": -0.39275123581967136,
+          "z": 0.9193701764190736
+        },
+        "surfaceRelief": 0.55,
+        "cloudVisible": true,
+        "meshes": [
+          {
+            "name": "atlas-sky",
+            "visible": true,
+            "type": "SphereGeometry",
+            "count": 825
+          },
+          {
+            "name": "atlas-planet",
+            "visible": true,
+            "type": "SphereGeometry",
+            "count": 16261
+          },
+          {
+            "name": "atlas-clouds",
+            "visible": true,
+            "type": "SphereGeometry",
+            "count": 4131
+          },
+          {
+            "name": "atlas-atmosphere",
+            "visible": true,
+            "type": "SphereGeometry",
+            "count": 2665
+          },
+          {
+            "name": "atlas-glow",
+            "visible": true,
+            "type": "SphereGeometry",
+            "count": 1617
+          },
+          {
+            "name": "atlas-north-pole",
+            "visible": true,
+            "type": "SphereGeometry",
+            "count": 117
+          },
+          {
+            "name": "atlas-south-pole",
+            "visible": true,
+            "type": "SphereGeometry",
+            "count": 117
+          }
+        ],
+        "rendererInfo": {
+          "memory": {
+            "geometries": 14,
+            "textures": 6
+          },
+          "render": {
+            "frame": 49,
+            "calls": 1,
+            "triangles": 2,
+            "points": 0,
+            "lines": 0
+          },
+          "programs": 9
+        },
+        "pixelRatio": 1,
+        "drawingBuffer": {
+          "w": 1728,
+          "h": 852
+        },
+        "heap": 47454392
+      }
+    },
+    {
+      "perfilEsperado": "T0",
+      "cores": 8,
+      "minutos": 1080,
+      "probe": {
+        "tier": "T0",
+        "qualityId": "T0",
+        "distance": 2.6,
+        "camera": {
+          "fov": 42,
+          "aspect": 2.028169014084507,
+          "near": 0.02,
+          "far": 100,
+          "position": {
+            "x": 0.8851229515885336,
+            "y": 0.31125173895119035,
+            "z": 2.4248050881609147
+          },
+          "matrixWorld": [
+            0.9393727128473789,
+            0,
+            -0.3428978074554514,
+            0,
+            -0.04104905340502296,
+            0.9928086358538663,
+            -0.11245438092193998,
+            0,
+            0.34043190445712834,
+            0.11971220728891939,
+            0.9326173416003518,
+            0,
+            0.8851229515885336,
+            0.31125173895119035,
+            2.4248050881609147,
+            1
+          ]
+        },
+        "canvas": {
+          "w": 1728,
+          "h": 852,
+          "rect": {
+            "x": 96,
+            "y": 195.65625,
+            "w": 1728,
+            "h": 852.34375
+          },
+          "dpr": 1
+        },
+        "atmosphere": {
+          "intensity": 0.6,
+          "power": 6,
+          "sunDir": {
+            "x": -0.919164465791728,
+            "y": -0.3932828828353581,
+            "z": -0.021569860790400224
+          },
+          "colorDay": {
+            "x": 0.655,
+            "y": 0.863,
+            "z": 0.898
+          },
+          "colorNight": {
+            "x": 0.031,
+            "y": 0.173,
+            "z": 0.263
+          }
+        },
+        "atmosphereMesh": [
+          {
+            "name": "atlas-atmosphere",
+            "visible": true,
+            "type": "SphereGeometry",
+            "count": 2665
+          }
+        ],
+        "glow": {
+          "intensity": 0.05,
+          "power": 4,
+          "sunDir": {
+            "x": -0.919164465791728,
+            "y": -0.3932828828353581,
+            "z": -0.021569860790400224
+          }
+        },
+        "glowMesh": [
+          {
+            "name": "atlas-glow",
+            "visible": true,
+            "type": "SphereGeometry",
+            "count": 1617
+          }
+        ],
+        "skyStarDensity": 1,
+        "surfaceSun": {
+          "x": -0.919164465791728,
+          "y": -0.3932828828353581,
+          "z": -0.021569860790400224
+        },
+        "surfaceRelief": 0.55,
+        "cloudVisible": true,
+        "meshes": [
+          {
+            "name": "atlas-sky",
+            "visible": true,
+            "type": "SphereGeometry",
+            "count": 825
+          },
+          {
+            "name": "atlas-planet",
+            "visible": true,
+            "type": "SphereGeometry",
+            "count": 16261
+          },
+          {
+            "name": "atlas-clouds",
+            "visible": true,
+            "type": "SphereGeometry",
+            "count": 4131
+          },
+          {
+            "name": "atlas-atmosphere",
+            "visible": true,
+            "type": "SphereGeometry",
+            "count": 2665
+          },
+          {
+            "name": "atlas-glow",
+            "visible": true,
+            "type": "SphereGeometry",
+            "count": 1617
+          },
+          {
+            "name": "atlas-north-pole",
+            "visible": true,
+            "type": "SphereGeometry",
+            "count": 117
+          },
+          {
+            "name": "atlas-south-pole",
+            "visible": true,
+            "type": "SphereGeometry",
+            "count": 117
+          }
+        ],
+        "rendererInfo": {
+          "memory": {
+            "geometries": 14,
+            "textures": 6
+          },
+          "render": {
+            "frame": 70,
+            "calls": 1,
+            "triangles": 2,
+            "points": 0,
+            "lines": 0
+          },
+          "programs": 9
+        },
+        "pixelRatio": 1,
+        "drawingBuffer": {
+          "w": 1728,
+          "h": 852
+        },
+        "heap": 48177338
+      }
+    },
+    {
+      "perfilEsperado": "T0",
+      "cores": 8,
+      "minutos": 60,
+      "probe": {
+        "tier": "T0",
+        "qualityId": "T0",
+        "distance": 2.6,
+        "camera": {
+          "fov": 42,
+          "aspect": 2.028169014084507,
+          "near": 0.02,
+          "far": 100,
+          "position": {
+            "x": 0.8851229515885336,
+            "y": 0.31125173895119035,
+            "z": 2.4248050881609147
+          },
+          "matrixWorld": [
+            0.9393727128473789,
+            0,
+            -0.3428978074554514,
+            0,
+            -0.04104905340502296,
+            0.9928086358538663,
+            -0.11245438092193998,
+            0,
+            0.34043190445712834,
+            0.11971220728891939,
+            0.9326173416003518,
+            0,
+            0.8851229515885336,
+            0.31125173895119035,
+            2.4248050881609147,
+            1
+          ]
+        },
+        "canvas": {
+          "w": 1728,
+          "h": 852,
+          "rect": {
+            "x": 96,
+            "y": 195.65625,
+            "w": 1728,
+            "h": 852.34375
+          },
+          "dpr": 1
+        },
+        "atmosphere": {
+          "intensity": 0.6,
+          "power": 6,
+          "sunDir": {
+            "x": 0.26134841959477173,
+            "y": -0.3916964957759706,
+            "z": -0.8821966100434415
+          },
+          "colorDay": {
+            "x": 0.655,
+            "y": 0.863,
+            "z": 0.898
+          },
+          "colorNight": {
+            "x": 0.031,
+            "y": 0.173,
+            "z": 0.263
+          }
+        },
+        "atmosphereMesh": [
+          {
+            "name": "atlas-atmosphere",
+            "visible": true,
+            "type": "SphereGeometry",
+            "count": 2665
+          }
+        ],
+        "glow": {
+          "intensity": 0.05,
+          "power": 4,
+          "sunDir": {
+            "x": 0.26134841959477173,
+            "y": -0.3916964957759706,
+            "z": -0.8821966100434415
+          }
+        },
+        "glowMesh": [
+          {
+            "name": "atlas-glow",
+            "visible": true,
+            "type": "SphereGeometry",
+            "count": 1617
+          }
+        ],
+        "skyStarDensity": 1,
+        "surfaceSun": {
+          "x": 0.26134841959477173,
+          "y": -0.3916964957759706,
+          "z": -0.8821966100434415
+        },
+        "surfaceRelief": 0.55,
+        "cloudVisible": true,
+        "meshes": [
+          {
+            "name": "atlas-sky",
+            "visible": true,
+            "type": "SphereGeometry",
+            "count": 825
+          },
+          {
+            "name": "atlas-planet",
+            "visible": true,
+            "type": "SphereGeometry",
+            "count": 16261
+          },
+          {
+            "name": "atlas-clouds",
+            "visible": true,
+            "type": "SphereGeometry",
+            "count": 4131
+          },
+          {
+            "name": "atlas-atmosphere",
+            "visible": true,
+            "type": "SphereGeometry",
+            "count": 2665
+          },
+          {
+            "name": "atlas-glow",
+            "visible": true,
+            "type": "SphereGeometry",
+            "count": 1617
+          },
+          {
+            "name": "atlas-north-pole",
+            "visible": true,
+            "type": "SphereGeometry",
+            "count": 117
+          },
+          {
+            "name": "atlas-south-pole",
+            "visible": true,
+            "type": "SphereGeometry",
+            "count": 117
+          }
+        ],
+        "rendererInfo": {
+          "memory": {
+            "geometries": 14,
+            "textures": 6
+          },
+          "render": {
+            "frame": 84,
+            "calls": 1,
+            "triangles": 2,
+            "points": 0,
+            "lines": 0
+          },
+          "programs": 9
+        },
+        "pixelRatio": 1,
+        "drawingBuffer": {
+          "w": 1728,
+          "h": 852
+        },
+        "heap": 48525556
+      }
+    },
+    {
+      "perfilEsperado": "T1",
+      "cores": 6,
+      "minutos": 720,
+      "probe": {
+        "tier": "T1",
+        "qualityId": "T1",
+        "distance": 2.6,
+        "camera": {
+          "fov": 42,
+          "aspect": 2.028169014084507,
+          "near": 0.02,
+          "far": 100,
+          "position": {
+            "x": 0.8851229515885336,
+            "y": 0.31125173895119035,
+            "z": 2.4248050881609147
+          },
+          "matrixWorld": [
+            0.9393727128473789,
+            0,
+            -0.3428978074554514,
+            0,
+            -0.04104905340502296,
+            0.9928086358538663,
+            -0.11245438092193998,
+            0,
+            0.34043190445712834,
+            0.11971220728891939,
+            0.9326173416003518,
+            0,
+            0.8851229515885336,
+            0.31125173895119035,
+            2.4248050881609147,
+            1
+          ]
+        },
+        "canvas": {
+          "w": 1728,
+          "h": 852,
+          "rect": {
+            "x": 96,
+            "y": 195.65625,
+            "w": 1728,
+            "h": 852.34375
+          },
+          "dpr": 1
+        },
+        "atmosphere": {
+          "intensity": 0.51,
+          "power": 6,
+          "sunDir": {
+            "x": -0.02247099181795538,
+            "y": -0.39275123581967136,
+            "z": 0.9193701764190736
+          },
+          "colorDay": {
+            "x": 0.655,
+            "y": 0.863,
+            "z": 0.898
+          },
+          "colorNight": {
+            "x": 0.031,
+            "y": 0.173,
+            "z": 0.263
+          }
+        },
+        "atmosphereMesh": [
+          {
+            "name": "atlas-atmosphere",
+            "visible": true,
+            "type": "SphereGeometry",
+            "count": 2665
+          }
+        ],
+        "glow": {
+          "intensity": 0.0425,
+          "power": 4,
+          "sunDir": {
+            "x": -0.02247099181795538,
+            "y": -0.39275123581967136,
+            "z": 0.9193701764190736
+          }
+        },
+        "glowMesh": [
+          {
+            "name": "atlas-glow",
+            "visible": true,
+            "type": "SphereGeometry",
+            "count": 1617
+          }
+        ],
+        "skyStarDensity": 0.75,
+        "surfaceSun": {
+          "x": -0.02247099181795538,
+          "y": -0.39275123581967136,
+          "z": 0.9193701764190736
+        },
+        "surfaceRelief": 0.45,
+        "cloudVisible": true,
+        "meshes": [
+          {
+            "name": "atlas-sky",
+            "visible": true,
+            "type": "SphereGeometry",
+            "count": 825
+          },
+          {
+            "name": "atlas-planet",
+            "visible": true,
+            "type": "SphereGeometry",
+            "count": 10449
+          },
+          {
+            "name": "atlas-atmosphere",
+            "visible": true,
+            "type": "SphereGeometry",
+            "count": 2665
+          },
+          {
+            "name": "atlas-glow",
+            "visible": true,
+            "type": "SphereGeometry",
+            "count": 1617
+          },
+          {
+            "name": "atlas-north-pole",
+            "visible": true,
+            "type": "SphereGeometry",
+            "count": 117
+          },
+          {
+            "name": "atlas-south-pole",
+            "visible": true,
+            "type": "SphereGeometry",
+            "count": 117
+          },
+          {
+            "name": "atlas-clouds",
+            "visible": true,
+            "type": "SphereGeometry",
+            "count": 2665
+          }
+        ],
+        "rendererInfo": {
+          "memory": {
+            "geometries": 14,
+            "textures": 6
+          },
+          "render": {
+            "frame": 42,
+            "calls": 1,
+            "triangles": 2,
+            "points": 0,
+            "lines": 0
+          },
+          "programs": 9
+        },
+        "pixelRatio": 1,
+        "drawingBuffer": {
+          "w": 1728,
+          "h": 852
+        },
+        "heap": 49422964
+      }
+    },
+    {
+      "perfilEsperado": "T1",
+      "cores": 6,
+      "minutos": 1080,
+      "probe": {
+        "tier": "T1",
+        "qualityId": "T1",
+        "distance": 2.6,
+        "camera": {
+          "fov": 42,
+          "aspect": 2.028169014084507,
+          "near": 0.02,
+          "far": 100,
+          "position": {
+            "x": 0.8851229515885336,
+            "y": 0.31125173895119035,
+            "z": 2.4248050881609147
+          },
+          "matrixWorld": [
+            0.9393727128473789,
+            0,
+            -0.3428978074554514,
+            0,
+            -0.04104905340502296,
+            0.9928086358538663,
+            -0.11245438092193998,
+            0,
+            0.34043190445712834,
+            0.11971220728891939,
+            0.9326173416003518,
+            0,
+            0.8851229515885336,
+            0.31125173895119035,
+            2.4248050881609147,
+            1
+          ]
+        },
+        "canvas": {
+          "w": 1728,
+          "h": 852,
+          "rect": {
+            "x": 96,
+            "y": 195.65625,
+            "w": 1728,
+            "h": 852.34375
+          },
+          "dpr": 1
+        },
+        "atmosphere": {
+          "intensity": 0.51,
+          "power": 6,
+          "sunDir": {
+            "x": -0.919164465791728,
+            "y": -0.3932828828353581,
+            "z": -0.021569860790400224
+          },
+          "colorDay": {
+            "x": 0.655,
+            "y": 0.863,
+            "z": 0.898
+          },
+          "colorNight": {
+            "x": 0.031,
+            "y": 0.173,
+            "z": 0.263
+          }
+        },
+        "atmosphereMesh": [
+          {
+            "name": "atlas-atmosphere",
+            "visible": true,
+            "type": "SphereGeometry",
+            "count": 2665
+          }
+        ],
+        "glow": {
+          "intensity": 0.0425,
+          "power": 4,
+          "sunDir": {
+            "x": -0.919164465791728,
+            "y": -0.3932828828353581,
+            "z": -0.021569860790400224
+          }
+        },
+        "glowMesh": [
+          {
+            "name": "atlas-glow",
+            "visible": true,
+            "type": "SphereGeometry",
+            "count": 1617
+          }
+        ],
+        "skyStarDensity": 0.75,
+        "surfaceSun": {
+          "x": -0.919164465791728,
+          "y": -0.3932828828353581,
+          "z": -0.021569860790400224
+        },
+        "surfaceRelief": 0.45,
+        "cloudVisible": true,
+        "meshes": [
+          {
+            "name": "atlas-sky",
+            "visible": true,
+            "type": "SphereGeometry",
+            "count": 825
+          },
+          {
+            "name": "atlas-planet",
+            "visible": true,
+            "type": "SphereGeometry",
+            "count": 10449
+          },
+          {
+            "name": "atlas-atmosphere",
+            "visible": true,
+            "type": "SphereGeometry",
+            "count": 2665
+          },
+          {
+            "name": "atlas-glow",
+            "visible": true,
+            "type": "SphereGeometry",
+            "count": 1617
+          },
+          {
+            "name": "atlas-north-pole",
+            "visible": true,
+            "type": "SphereGeometry",
+            "count": 117
+          },
+          {
+            "name": "atlas-south-pole",
+            "visible": true,
+            "type": "SphereGeometry",
+            "count": 117
+          },
+          {
+            "name": "atlas-clouds",
+            "visible": true,
+            "type": "SphereGeometry",
+            "count": 2665
+          }
+        ],
+        "rendererInfo": {
+          "memory": {
+            "geometries": 14,
+            "textures": 6
+          },
+          "render": {
+            "frame": 63,
+            "calls": 1,
+            "triangles": 2,
+            "points": 0,
+            "lines": 0
+          },
+          "programs": 9
+        },
+        "pixelRatio": 1,
+        "drawingBuffer": {
+          "w": 1728,
+          "h": 852
+        },
+        "heap": 49680141
+      }
+    },
+    {
+      "perfilEsperado": "T1",
+      "cores": 6,
+      "minutos": 60,
+      "probe": {
+        "tier": "T1",
+        "qualityId": "T1",
+        "distance": 2.6,
+        "camera": {
+          "fov": 42,
+          "aspect": 2.028169014084507,
+          "near": 0.02,
+          "far": 100,
+          "position": {
+            "x": 0.8851229515885336,
+            "y": 0.31125173895119035,
+            "z": 2.4248050881609147
+          },
+          "matrixWorld": [
+            0.9393727128473789,
+            0,
+            -0.3428978074554514,
+            0,
+            -0.04104905340502296,
+            0.9928086358538663,
+            -0.11245438092193998,
+            0,
+            0.34043190445712834,
+            0.11971220728891939,
+            0.9326173416003518,
+            0,
+            0.8851229515885336,
+            0.31125173895119035,
+            2.4248050881609147,
+            1
+          ]
+        },
+        "canvas": {
+          "w": 1728,
+          "h": 852,
+          "rect": {
+            "x": 96,
+            "y": 195.65625,
+            "w": 1728,
+            "h": 852.34375
+          },
+          "dpr": 1
+        },
+        "atmosphere": {
+          "intensity": 0.51,
+          "power": 6,
+          "sunDir": {
+            "x": 0.26134841959477173,
+            "y": -0.3916964957759706,
+            "z": -0.8821966100434415
+          },
+          "colorDay": {
+            "x": 0.655,
+            "y": 0.863,
+            "z": 0.898
+          },
+          "colorNight": {
+            "x": 0.031,
+            "y": 0.173,
+            "z": 0.263
+          }
+        },
+        "atmosphereMesh": [
+          {
+            "name": "atlas-atmosphere",
+            "visible": true,
+            "type": "SphereGeometry",
+            "count": 2665
+          }
+        ],
+        "glow": {
+          "intensity": 0.0425,
+          "power": 4,
+          "sunDir": {
+            "x": 0.26134841959477173,
+            "y": -0.3916964957759706,
+            "z": -0.8821966100434415
+          }
+        },
+        "glowMesh": [
+          {
+            "name": "atlas-glow",
+            "visible": true,
+            "type": "SphereGeometry",
+            "count": 1617
+          }
+        ],
+        "skyStarDensity": 0.75,
+        "surfaceSun": {
+          "x": 0.26134841959477173,
+          "y": -0.3916964957759706,
+          "z": -0.8821966100434415
+        },
+        "surfaceRelief": 0.45,
+        "cloudVisible": true,
+        "meshes": [
+          {
+            "name": "atlas-sky",
+            "visible": true,
+            "type": "SphereGeometry",
+            "count": 825
+          },
+          {
+            "name": "atlas-planet",
+            "visible": true,
+            "type": "SphereGeometry",
+            "count": 10449
+          },
+          {
+            "name": "atlas-atmosphere",
+            "visible": true,
+            "type": "SphereGeometry",
+            "count": 2665
+          },
+          {
+            "name": "atlas-glow",
+            "visible": true,
+            "type": "SphereGeometry",
+            "count": 1617
+          },
+          {
+            "name": "atlas-north-pole",
+            "visible": true,
+            "type": "SphereGeometry",
+            "count": 117
+          },
+          {
+            "name": "atlas-south-pole",
+            "visible": true,
+            "type": "SphereGeometry",
+            "count": 117
+          },
+          {
+            "name": "atlas-clouds",
+            "visible": true,
+            "type": "SphereGeometry",
+            "count": 2665
+          }
+        ],
+        "rendererInfo": {
+          "memory": {
+            "geometries": 14,
+            "textures": 6
+          },
+          "render": {
+            "frame": 84,
+            "calls": 1,
+            "triangles": 2,
+            "points": 0,
+            "lines": 0
+          },
+          "programs": 9
+        },
+        "pixelRatio": 1,
+        "drawingBuffer": {
+          "w": 1728,
+          "h": 852
+        },
+        "heap": 49944740
+      }
+    },
+    {
+      "perfilEsperado": "T2",
+      "cores": 4,
+      "minutos": 720,
+      "probe": {
+        "tier": "T2",
+        "qualityId": "T2",
+        "distance": 2.6,
+        "camera": {
+          "fov": 42,
+          "aspect": 2.028169014084507,
+          "near": 0.02,
+          "far": 100,
+          "position": {
+            "x": 0.8851229515885336,
+            "y": 0.31125173895119035,
+            "z": 2.4248050881609147
+          },
+          "matrixWorld": [
+            0.9393727128473789,
+            0,
+            -0.3428978074554514,
+            0,
+            -0.04104905340502296,
+            0.9928086358538663,
+            -0.11245438092193998,
+            0,
+            0.34043190445712834,
+            0.11971220728891939,
+            0.9326173416003518,
+            0,
+            0.8851229515885336,
+            0.31125173895119035,
+            2.4248050881609147,
+            1
+          ]
+        },
+        "canvas": {
+          "w": 1728,
+          "h": 852,
+          "rect": {
+            "x": 96,
+            "y": 195.65625,
+            "w": 1728,
+            "h": 852.34375
+          },
+          "dpr": 1
+        },
+        "atmosphere": {
+          "intensity": 0.27,
+          "power": 6,
+          "sunDir": {
+            "x": -0.02247099181795538,
+            "y": -0.39275123581967136,
+            "z": 0.9193701764190736
+          },
+          "colorDay": {
+            "x": 0.655,
+            "y": 0.863,
+            "z": 0.898
+          },
+          "colorNight": {
+            "x": 0.031,
+            "y": 0.173,
+            "z": 0.263
+          }
+        },
+        "atmosphereMesh": [
+          {
+            "name": "atlas-atmosphere",
+            "visible": true,
+            "type": "SphereGeometry",
+            "count": 2665
+          }
+        ],
+        "glow": null,
+        "glowMesh": [],
+        "skyStarDensity": 0.45,
+        "surfaceSun": {
+          "x": -0.02247099181795538,
+          "y": -0.39275123581967136,
+          "z": 0.9193701764190736
+        },
+        "surfaceRelief": 0,
+        "cloudVisible": true,
+        "meshes": [
+          {
+            "name": "atlas-sky",
+            "visible": true,
+            "type": "SphereGeometry",
+            "count": 825
+          },
+          {
+            "name": "atlas-planet",
+            "visible": true,
+            "type": "SphereGeometry",
+            "count": 2665
+          },
+          {
+            "name": "atlas-clouds",
+            "visible": true,
+            "type": "SphereGeometry",
+            "count": 693
+          },
+          {
+            "name": "atlas-atmosphere",
+            "visible": true,
+            "type": "SphereGeometry",
+            "count": 2665
+          },
+          {
+            "name": "atlas-north-pole",
+            "visible": true,
+            "type": "SphereGeometry",
+            "count": 117
+          },
+          {
+            "name": "atlas-south-pole",
+            "visible": true,
+            "type": "SphereGeometry",
+            "count": 117
+          }
+        ],
+        "rendererInfo": {
+          "memory": {
+            "geometries": 13,
+            "textures": 4
+          },
+          "render": {
+            "frame": 8,
+            "calls": 1,
+            "triangles": 2,
+            "points": 0,
+            "lines": 0
+          },
+          "programs": 7
+        },
+        "pixelRatio": 1,
+        "drawingBuffer": {
+          "w": 1728,
+          "h": 852
+        },
+        "heap": 56634483
+      }
+    },
+    {
+      "perfilEsperado": "T2",
+      "cores": 4,
+      "minutos": 1080,
+      "probe": {
+        "tier": "T2",
+        "qualityId": "T2",
+        "distance": 2.6,
+        "camera": {
+          "fov": 42,
+          "aspect": 2.028169014084507,
+          "near": 0.02,
+          "far": 100,
+          "position": {
+            "x": 0.8851229515885336,
+            "y": 0.31125173895119035,
+            "z": 2.4248050881609147
+          },
+          "matrixWorld": [
+            0.9393727128473789,
+            0,
+            -0.3428978074554514,
+            0,
+            -0.04104905340502296,
+            0.9928086358538663,
+            -0.11245438092193998,
+            0,
+            0.34043190445712834,
+            0.11971220728891939,
+            0.9326173416003518,
+            0,
+            0.8851229515885336,
+            0.31125173895119035,
+            2.4248050881609147,
+            1
+          ]
+        },
+        "canvas": {
+          "w": 1728,
+          "h": 852,
+          "rect": {
+            "x": 96,
+            "y": 195.65625,
+            "w": 1728,
+            "h": 852.34375
+          },
+          "dpr": 1
+        },
+        "atmosphere": {
+          "intensity": 0.27,
+          "power": 6,
+          "sunDir": {
+            "x": -0.919164465791728,
+            "y": -0.3932828828353581,
+            "z": -0.021569860790400224
+          },
+          "colorDay": {
+            "x": 0.655,
+            "y": 0.863,
+            "z": 0.898
+          },
+          "colorNight": {
+            "x": 0.031,
+            "y": 0.173,
+            "z": 0.263
+          }
+        },
+        "atmosphereMesh": [
+          {
+            "name": "atlas-atmosphere",
+            "visible": true,
+            "type": "SphereGeometry",
+            "count": 2665
+          }
+        ],
+        "glow": null,
+        "glowMesh": [],
+        "skyStarDensity": 0.45,
+        "surfaceSun": {
+          "x": -0.919164465791728,
+          "y": -0.3932828828353581,
+          "z": -0.021569860790400224
+        },
+        "surfaceRelief": 0,
+        "cloudVisible": true,
+        "meshes": [
+          {
+            "name": "atlas-sky",
+            "visible": true,
+            "type": "SphereGeometry",
+            "count": 825
+          },
+          {
+            "name": "atlas-planet",
+            "visible": true,
+            "type": "SphereGeometry",
+            "count": 2665
+          },
+          {
+            "name": "atlas-clouds",
+            "visible": true,
+            "type": "SphereGeometry",
+            "count": 693
+          },
+          {
+            "name": "atlas-atmosphere",
+            "visible": true,
+            "type": "SphereGeometry",
+            "count": 2665
+          },
+          {
+            "name": "atlas-north-pole",
+            "visible": true,
+            "type": "SphereGeometry",
+            "count": 117
+          },
+          {
+            "name": "atlas-south-pole",
+            "visible": true,
+            "type": "SphereGeometry",
+            "count": 117
+          }
+        ],
+        "rendererInfo": {
+          "memory": {
+            "geometries": 13,
+            "textures": 4
+          },
+          "render": {
+            "frame": 10,
+            "calls": 1,
+            "triangles": 2,
+            "points": 0,
+            "lines": 0
+          },
+          "programs": 7
+        },
+        "pixelRatio": 1,
+        "drawingBuffer": {
+          "w": 1728,
+          "h": 852
+        },
+        "heap": 56714835
+      }
+    },
+    {
+      "perfilEsperado": "T2",
+      "cores": 4,
+      "minutos": 60,
+      "probe": {
+        "tier": "T2",
+        "qualityId": "T2",
+        "distance": 2.6,
+        "camera": {
+          "fov": 42,
+          "aspect": 2.0377358490566038,
+          "near": 0.02,
+          "far": 100,
+          "position": {
+            "x": 0.8851229515885336,
+            "y": 0.31125173895119035,
+            "z": 2.4248050881609147
+          },
+          "matrixWorld": [
+            0.9393727128473789,
+            0,
+            -0.3428978074554514,
+            0,
+            -0.04104905340502296,
+            0.9928086358538663,
+            -0.11245438092193998,
+            0,
+            0.34043190445712834,
+            0.11971220728891939,
+            0.9326173416003518,
+            0,
+            0.8851229515885336,
+            0.31125173895119035,
+            2.4248050881609147,
+            1
+          ]
+        },
+        "canvas": {
+          "w": 1728,
+          "h": 848,
+          "rect": {
+            "x": 96,
+            "y": 199.65625,
+            "w": 1728,
+            "h": 848.34375
+          },
+          "dpr": 1
+        },
+        "atmosphere": {
+          "intensity": 0.27,
+          "power": 6,
+          "sunDir": {
+            "x": 0.26134841959477173,
+            "y": -0.3916964957759706,
+            "z": -0.8821966100434415
+          },
+          "colorDay": {
+            "x": 0.655,
+            "y": 0.863,
+            "z": 0.898
+          },
+          "colorNight": {
+            "x": 0.031,
+            "y": 0.173,
+            "z": 0.263
+          }
+        },
+        "atmosphereMesh": [
+          {
+            "name": "atlas-atmosphere",
+            "visible": true,
+            "type": "SphereGeometry",
+            "count": 2665
+          }
+        ],
+        "glow": null,
+        "glowMesh": [],
+        "skyStarDensity": 0.45,
+        "surfaceSun": {
+          "x": 0.26134841959477173,
+          "y": -0.3916964957759706,
+          "z": -0.8821966100434415
+        },
+        "surfaceRelief": 0,
+        "cloudVisible": true,
+        "meshes": [
+          {
+            "name": "atlas-sky",
+            "visible": true,
+            "type": "SphereGeometry",
+            "count": 825
+          },
+          {
+            "name": "atlas-planet",
+            "visible": true,
+            "type": "SphereGeometry",
+            "count": 2665
+          },
+          {
+            "name": "atlas-clouds",
+            "visible": true,
+            "type": "SphereGeometry",
+            "count": 693
+          },
+          {
+            "name": "atlas-atmosphere",
+            "visible": true,
+            "type": "SphereGeometry",
+            "count": 2665
+          },
+          {
+            "name": "atlas-north-pole",
+            "visible": true,
+            "type": "SphereGeometry",
+            "count": 117
+          },
+          {
+            "name": "atlas-south-pole",
+            "visible": true,
+            "type": "SphereGeometry",
+            "count": 117
+          }
+        ],
+        "rendererInfo": {
+          "memory": {
+            "geometries": 13,
+            "textures": 4
+          },
+          "render": {
+            "frame": 14,
+            "calls": 1,
+            "triangles": 2,
+            "points": 0,
+            "lines": 0
+          },
+          "programs": 7
+        },
+        "pixelRatio": 1,
+        "drawingBuffer": {
+          "w": 1728,
+          "h": 848
+        },
+        "heap": 57168219
+      }
+    },
+    {
+      "perfilEsperado": "T3",
+      "cores": 2,
+      "minutos": 720,
+      "probe": {
+        "tier": "T3",
+        "qualityId": "T3",
+        "distance": 2.6,
+        "camera": {
+          "fov": 42,
+          "aspect": 2.0377358490566038,
+          "near": 0.02,
+          "far": 100,
+          "position": {
+            "x": 0.8851229515885336,
+            "y": 0.31125173895119035,
+            "z": 2.4248050881609147
+          },
+          "matrixWorld": [
+            0.9393727128473789,
+            0,
+            -0.3428978074554514,
+            0,
+            -0.04104905340502296,
+            0.9928086358538663,
+            -0.11245438092193998,
+            0,
+            0.34043190445712834,
+            0.11971220728891939,
+            0.9326173416003518,
+            0,
+            0.8851229515885336,
+            0.31125173895119035,
+            2.4248050881609147,
+            1
+          ]
+        },
+        "canvas": {
+          "w": 1728,
+          "h": 848,
+          "rect": {
+            "x": 96,
+            "y": 199.65625,
+            "w": 1728,
+            "h": 848.34375
+          },
+          "dpr": 1
+        },
+        "atmosphere": {
+          "intensity": 0,
+          "power": 6,
+          "sunDir": {
+            "x": -0.02247099181795538,
+            "y": -0.39275123581967136,
+            "z": 0.9193701764190736
+          },
+          "colorDay": {
+            "x": 0.655,
+            "y": 0.863,
+            "z": 0.898
+          },
+          "colorNight": {
+            "x": 0.031,
+            "y": 0.173,
+            "z": 0.263
+          }
+        },
+        "atmosphereMesh": [
+          {
+            "name": "atlas-atmosphere",
+            "visible": false,
+            "type": "SphereGeometry",
+            "count": 2665
+          }
+        ],
+        "glow": null,
+        "glowMesh": [],
+        "skyStarDensity": 0,
+        "surfaceSun": {
+          "x": -0.02247099181795538,
+          "y": -0.39275123581967136,
+          "z": 0.9193701764190736
+        },
+        "surfaceRelief": 0,
+        "cloudVisible": null,
+        "meshes": [
+          {
+            "name": "atlas-sky",
+            "visible": true,
+            "type": "SphereGeometry",
+            "count": 825
+          },
+          {
+            "name": "atlas-planet",
+            "visible": true,
+            "type": "SphereGeometry",
+            "count": 825
+          },
+          {
+            "name": "atlas-atmosphere",
+            "visible": false,
+            "type": "SphereGeometry",
+            "count": 2665
+          },
+          {
+            "name": "atlas-north-pole",
+            "visible": true,
+            "type": "SphereGeometry",
+            "count": 117
+          },
+          {
+            "name": "atlas-south-pole",
+            "visible": true,
+            "type": "SphereGeometry",
+            "count": 117
+          }
+        ],
+        "rendererInfo": {
+          "memory": {
+            "geometries": 11,
+            "textures": 3
+          },
+          "render": {
+            "frame": 10,
+            "calls": 1,
+            "triangles": 2,
+            "points": 0,
+            "lines": 0
+          },
+          "programs": 5
+        },
+        "pixelRatio": 1,
+        "drawingBuffer": {
+          "w": 1728,
+          "h": 848
+        },
+        "heap": 61099864
+      }
+    },
+    {
+      "perfilEsperado": "T3",
+      "cores": 2,
+      "minutos": 1080,
+      "probe": {
+        "tier": "T3",
+        "qualityId": "T3",
+        "distance": 2.6,
+        "camera": {
+          "fov": 42,
+          "aspect": 2.0377358490566038,
+          "near": 0.02,
+          "far": 100,
+          "position": {
+            "x": 0.8851229515885336,
+            "y": 0.31125173895119035,
+            "z": 2.4248050881609147
+          },
+          "matrixWorld": [
+            0.9393727128473789,
+            0,
+            -0.3428978074554514,
+            0,
+            -0.04104905340502296,
+            0.9928086358538663,
+            -0.11245438092193998,
+            0,
+            0.34043190445712834,
+            0.11971220728891939,
+            0.9326173416003518,
+            0,
+            0.8851229515885336,
+            0.31125173895119035,
+            2.4248050881609147,
+            1
+          ]
+        },
+        "canvas": {
+          "w": 1728,
+          "h": 848,
+          "rect": {
+            "x": 96,
+            "y": 199.65625,
+            "w": 1728,
+            "h": 848.34375
+          },
+          "dpr": 1
+        },
+        "atmosphere": {
+          "intensity": 0,
+          "power": 6,
+          "sunDir": {
+            "x": -0.919164465791728,
+            "y": -0.3932828828353581,
+            "z": -0.021569860790400224
+          },
+          "colorDay": {
+            "x": 0.655,
+            "y": 0.863,
+            "z": 0.898
+          },
+          "colorNight": {
+            "x": 0.031,
+            "y": 0.173,
+            "z": 0.263
+          }
+        },
+        "atmosphereMesh": [
+          {
+            "name": "atlas-atmosphere",
+            "visible": false,
+            "type": "SphereGeometry",
+            "count": 2665
+          }
+        ],
+        "glow": null,
+        "glowMesh": [],
+        "skyStarDensity": 0,
+        "surfaceSun": {
+          "x": -0.919164465791728,
+          "y": -0.3932828828353581,
+          "z": -0.021569860790400224
+        },
+        "surfaceRelief": 0,
+        "cloudVisible": null,
+        "meshes": [
+          {
+            "name": "atlas-sky",
+            "visible": true,
+            "type": "SphereGeometry",
+            "count": 825
+          },
+          {
+            "name": "atlas-planet",
+            "visible": true,
+            "type": "SphereGeometry",
+            "count": 825
+          },
+          {
+            "name": "atlas-atmosphere",
+            "visible": false,
+            "type": "SphereGeometry",
+            "count": 2665
+          },
+          {
+            "name": "atlas-north-pole",
+            "visible": true,
+            "type": "SphereGeometry",
+            "count": 117
+          },
+          {
+            "name": "atlas-south-pole",
+            "visible": true,
+            "type": "SphereGeometry",
+            "count": 117
+          }
+        ],
+        "rendererInfo": {
+          "memory": {
+            "geometries": 11,
+            "textures": 3
+          },
+          "render": {
+            "frame": 12,
+            "calls": 1,
+            "triangles": 2,
+            "points": 0,
+            "lines": 0
+          },
+          "programs": 5
+        },
+        "pixelRatio": 1,
+        "drawingBuffer": {
+          "w": 1728,
+          "h": 848
+        },
+        "heap": 61178064
+      }
+    },
+    {
+      "perfilEsperado": "T3",
+      "cores": 2,
+      "minutos": 60,
+      "probe": {
+        "tier": "T3",
+        "qualityId": "T3",
+        "distance": 2.6,
+        "camera": {
+          "fov": 42,
+          "aspect": 2.0377358490566038,
+          "near": 0.02,
+          "far": 100,
+          "position": {
+            "x": 0.8851229515885336,
+            "y": 0.31125173895119035,
+            "z": 2.4248050881609147
+          },
+          "matrixWorld": [
+            0.9393727128473789,
+            0,
+            -0.3428978074554514,
+            0,
+            -0.04104905340502296,
+            0.9928086358538663,
+            -0.11245438092193998,
+            0,
+            0.34043190445712834,
+            0.11971220728891939,
+            0.9326173416003518,
+            0,
+            0.8851229515885336,
+            0.31125173895119035,
+            2.4248050881609147,
+            1
+          ]
+        },
+        "canvas": {
+          "w": 1728,
+          "h": 848,
+          "rect": {
+            "x": 96,
+            "y": 199.65625,
+            "w": 1728,
+            "h": 848.34375
+          },
+          "dpr": 1
+        },
+        "atmosphere": {
+          "intensity": 0,
+          "power": 6,
+          "sunDir": {
+            "x": 0.26134841959477173,
+            "y": -0.3916964957759706,
+            "z": -0.8821966100434415
+          },
+          "colorDay": {
+            "x": 0.655,
+            "y": 0.863,
+            "z": 0.898
+          },
+          "colorNight": {
+            "x": 0.031,
+            "y": 0.173,
+            "z": 0.263
+          }
+        },
+        "atmosphereMesh": [
+          {
+            "name": "atlas-atmosphere",
+            "visible": false,
+            "type": "SphereGeometry",
+            "count": 2665
+          }
+        ],
+        "glow": null,
+        "glowMesh": [],
+        "skyStarDensity": 0,
+        "surfaceSun": {
+          "x": 0.26134841959477173,
+          "y": -0.3916964957759706,
+          "z": -0.8821966100434415
+        },
+        "surfaceRelief": 0,
+        "cloudVisible": null,
+        "meshes": [
+          {
+            "name": "atlas-sky",
+            "visible": true,
+            "type": "SphereGeometry",
+            "count": 825
+          },
+          {
+            "name": "atlas-planet",
+            "visible": true,
+            "type": "SphereGeometry",
+            "count": 825
+          },
+          {
+            "name": "atlas-atmosphere",
+            "visible": false,
+            "type": "SphereGeometry",
+            "count": 2665
+          },
+          {
+            "name": "atlas-north-pole",
+            "visible": true,
+            "type": "SphereGeometry",
+            "count": 117
+          },
+          {
+            "name": "atlas-south-pole",
+            "visible": true,
+            "type": "SphereGeometry",
+            "count": 117
+          }
+        ],
+        "rendererInfo": {
+          "memory": {
+            "geometries": 11,
+            "textures": 3
+          },
+          "render": {
+            "frame": 14,
+            "calls": 1,
+            "triangles": 2,
+            "points": 0,
+            "lines": 0
+          },
+          "programs": 5
+        },
+        "pixelRatio": 1,
+        "drawingBuffer": {
+          "w": 1728,
+          "h": 848
+        },
+        "heap": 61259730
+      }
+    }
+  ]
+}

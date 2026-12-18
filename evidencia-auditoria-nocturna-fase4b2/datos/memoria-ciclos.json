@@ -1,0 +1,408 @@
+{
+  "fecha": "2026-12-13T06:41:54.233Z",
+  "base": "http://127.0.0.1:4311",
+  "ciclos": [
+    {
+      "ciclo": 1,
+      "tier": "T0",
+      "activo": true,
+      "pausadoInmersivo": false,
+      "memoria": {
+        "geometrias": 14,
+        "texturas": 6
+      },
+      "render": {
+        "frame": 980,
+        "calls": 1,
+        "triangulos": 2
+      },
+      "programas": 9,
+      "canvas": 1,
+      "canvasAtlas": 1,
+      "nodos": 285,
+      "heapMB": 64.5,
+      "gcDisponible": true
+    },
+    {
+      "ciclo": 2,
+      "tier": "T0",
+      "activo": true,
+      "pausadoInmersivo": false,
+      "memoria": {
+        "geometrias": 14,
+        "texturas": 6
+      },
+      "render": {
+        "frame": 1043,
+        "calls": 1,
+        "triangulos": 2
+      },
+      "programas": 9,
+      "canvas": 1,
+      "canvasAtlas": 1,
+      "nodos": 285,
+      "heapMB": 84.1,
+      "gcDisponible": true
+    },
+    {
+      "ciclo": 3,
+      "tier": "T0",
+      "activo": true,
+      "pausadoInmersivo": false,
+      "memoria": {
+        "geometrias": 14,
+        "texturas": 6
+      },
+      "render": {
+        "frame": 1057,
+        "calls": 1,
+        "triangulos": 2
+      },
+      "programas": 9,
+      "canvas": 1,
+      "canvasAtlas": 1,
+      "nodos": 285,
+      "heapMB": 103.6,
+      "gcDisponible": true
+    },
+    {
+      "ciclo": 4,
+      "tier": "T0",
+      "activo": true,
+      "pausadoInmersivo": false,
+      "memoria": {
+        "geometrias": 14,
+        "texturas": 6
+      },
+      "render": {
+        "frame": 1043,
+        "calls": 1,
+        "triangulos": 2
+      },
+      "programas": 9,
+      "canvas": 1,
+      "canvasAtlas": 1,
+      "nodos": 285,
+      "heapMB": 110.7,
+      "gcDisponible": true
+    },
+    {
+      "ciclo": 5,
+      "tier": "T0",
+      "activo": true,
+      "pausadoInmersivo": false,
+      "memoria": {
+        "geometrias": 14,
+        "texturas": 6
+      },
+      "render": {
+        "frame": 1036,
+        "calls": 1,
+        "triangulos": 2
+      },
+      "programas": 9,
+      "canvas": 1,
+      "canvasAtlas": 1,
+      "nodos": 285,
+      "heapMB": 120.4,
+      "gcDisponible": true
+    },
+    {
+      "ciclo": 6,
+      "tier": "T0",
+      "activo": true,
+      "pausadoInmersivo": false,
+      "memoria": {
+        "geometrias": 14,
+        "texturas": 6
+      },
+      "render": {
+        "frame": 1064,
+        "calls": 1,
+        "triangulos": 2
+      },
+      "programas": 9,
+      "canvas": 1,
+      "canvasAtlas": 1,
+      "nodos": 285,
+      "heapMB": 120.5,
+      "gcDisponible": true
+    },
+    {
+      "ciclo": 7,
+      "tier": "T0",
+      "activo": true,
+      "pausadoInmersivo": false,
+      "memoria": {
+        "geometrias": 14,
+        "texturas": 6
+      },
+      "render": {
+        "frame": 1057,
+        "calls": 1,
+        "triangulos": 2
+      },
+      "programas": 9,
+      "canvas": 1,
+      "canvasAtlas": 1,
+      "nodos": 285,
+      "heapMB": 112.1,
+      "gcDisponible": true
+    },
+    {
+      "ciclo": 8,
+      "tier": "T0",
+      "activo": true,
+      "pausadoInmersivo": false,
+      "memoria": {
+        "geometrias": 14,
+        "texturas": 6
+      },
+      "render": {
+        "frame": 952,
+        "calls": 1,
+        "triangulos": 2
+      },
+      "programas": 9,
+      "canvas": 1,
+      "canvasAtlas": 1,
+      "nodos": 285,
+      "heapMB": 104.9,
+      "gcDisponible": true
+    },
+    {
+      "ciclo": 9,
+      "tier": "T0",
+      "activo": true,
+      "pausadoInmersivo": false,
+      "memoria": {
+        "geometrias": 14,
+        "texturas": 6
+      },
+      "render": {
+        "frame": 532,
+        "calls": 1,
+        "triangulos": 2
+      },
+      "programas": 9,
+      "canvas": 1,
+      "canvasAtlas": 1,
+      "nodos": 285,
+      "heapMB": 80.1,
+      "gcDisponible": true
+    },
+    {
+      "ciclo": 10,
+      "tier": "T0",
+      "activo": true,
+      "pausadoInmersivo": false,
+      "memoria": {
+        "geometrias": 14,
+        "texturas": 6
+      },
+      "render": {
+        "frame": 511,
+        "calls": 1,
+        "triangulos": 2
+      },
+      "programas": 9,
+      "canvas": 1,
+      "canvasAtlas": 1,
+      "nodos": 285,
+      "heapMB": 58.8,
+      "gcDisponible": true
+    }
+  ],
+  "perfiles": [
+    {
+      "paso": "remontaje a T3",
+      "cores": 2,
+      "tier": "T3",
+      "activo": true,
+      "pausadoInmersivo": false,
+      "memoria": {
+        "geometrias": 11,
+        "texturas": 3
+      },
+      "render": {
+        "frame": 8,
+        "calls": 1,
+        "triangulos": 2
+      },
+      "programas": 5,
+      "canvas": 1,
+      "canvasAtlas": 1,
+      "nodos": 261,
+      "heapMB": 65.6,
+      "gcDisponible": true
+    },
+    {
+      "paso": "remontaje a T0",
+      "cores": 8,
+      "tier": "T0",
+      "activo": true,
+      "pausadoInmersivo": false,
+      "memoria": {
+        "geometrias": 14,
+        "texturas": 6
+      },
+      "render": {
+        "frame": 511,
+        "calls": 1,
+        "triangulos": 2
+      },
+      "programas": 9,
+      "canvas": 1,
+      "canvasAtlas": 1,
+      "nodos": 285,
+      "heapMB": 91,
+      "gcDisponible": true
+    },
+    {
+      "paso": "vuelta a T0 (final)",
+      "tier": "T0",
+      "activo": true,
+      "pausadoInmersivo": false,
+      "memoria": {
+        "geometrias": 14,
+        "texturas": 6
+      },
+      "render": {
+        "frame": 525,
+        "calls": 1,
+        "triangulos": 2
+      },
+      "programas": 9,
+      "canvas": 1,
+      "canvasAtlas": 1,
+      "nodos": 285,
+      "heapMB": 83.7,
+      "gcDisponible": true
+    }
+  ],
+  "resize": [
+    {
+      "solicitado": "1920x1080",
+      "tierAntesDelResize": "T0",
+      "rect": {
+        "w": 1728,
+        "h": 848
+      },
+      "buffer": {
+        "w": 1728,
+        "h": 848
+      },
+      "tier": "T0",
+      "geos": 14,
+      "tex": 6,
+      "canvas": 1,
+      "heapMB": 83.9
+    },
+    {
+      "solicitado": "1366x768",
+      "tierAntesDelResize": "T0",
+      "rect": {
+        "w": 1229,
+        "h": 571
+      },
+      "buffer": {
+        "w": 1229,
+        "h": 571
+      },
+      "tier": "T0",
+      "geos": 14,
+      "tex": 6,
+      "canvas": 1,
+      "heapMB": 86.1
+    },
+    {
+      "solicitado": "900x1200",
+      "tierAntesDelResize": "T0",
+      "rect": {
+        "w": 810,
+        "h": 1003
+      },
+      "buffer": {
+        "w": 810,
+        "h": 1003
+      },
+      "tier": "T0",
+      "geos": 15,
+      "tex": 6,
+      "canvas": 1,
+      "heapMB": 87
+    },
+    {
+      "solicitado": "390x844",
+      "tierAntesDelResize": "T0",
+      "rect": {
+        "w": 350,
+        "h": 589
+      },
+      "buffer": {
+        "w": 350,
+        "h": 589
+      },
+      "tier": "T0",
+      "geos": 15,
+      "tex": 6,
+      "canvas": 1,
+      "heapMB": 88.2
+    },
+    {
+      "solicitado": "1920x1080",
+      "tierAntesDelResize": "T0",
+      "rect": {
+        "w": 1728,
+        "h": 848
+      },
+      "buffer": {
+        "w": 1728,
+        "h": 848
+      },
+      "tier": "T0",
+      "geos": 15,
+      "tex": 6,
+      "canvas": 1,
+      "heapMB": 88.9
+    }
+  ],
+  "visibilidad": {
+    "ocultar": true,
+    "enOculto": {
+      "pases": 0,
+      "ms": 1501,
+      "activo": false
+    },
+    "mostrar": true,
+    "enVisible": {
+      "pases": 315,
+      "ms": 1512,
+      "activo": true
+    },
+    "estadoVis": {
+      "activo": true,
+      "canvasVisible": ""
+    }
+  },
+  "inicial": {
+    "tier": "T0",
+    "activo": true,
+    "pausadoInmersivo": false,
+    "memoria": {
+      "geometrias": 14,
+      "texturas": 6
+    },
+    "render": {
+      "frame": 742,
+      "calls": 1,
+      "triangulos": 2
+    },
+    "programas": 9,
+    "canvas": 1,
+    "canvasAtlas": 1,
+    "nodos": 285,
+    "heapMB": 37.5,
+    "gcDisponible": true
+  }
+}

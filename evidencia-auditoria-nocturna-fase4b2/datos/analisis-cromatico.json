@@ -1,0 +1,719 @@
+{
+  "halo": [
+    {
+      "id": "perfil-T0-dia-pleno-1920x1080",
+      "perfil": "T0",
+      "estado": "dia-pleno",
+      "direcciones": {
+        "derecha": {
+          "picoRGB": [
+            91,
+            123,
+            129
+          ],
+          "cromaRB": -38,
+          "picoL": 116.63,
+          "base": 30.99
+        },
+        "supizq": {
+          "picoRGB": [
+            26,
+            29,
+            39
+          ],
+          "cromaRB": -13,
+          "picoL": 29.04,
+          "base": 6.48
+        },
+        "izquierda": {
+          "picoRGB": [
+            45,
+            51,
+            62
+          ],
+          "cromaRB": -17,
+          "picoL": 50.45,
+          "base": 15.95
+        },
+        "infder": {
+          "picoRGB": [
+            14,
+            36,
+            53
+          ],
+          "cromaRB": -39,
+          "picoL": 32.35,
+          "base": 6.3
+        }
+      }
+    },
+    {
+      "id": "perfil-T0-terminador-1920x1080",
+      "perfil": "T0",
+      "estado": "terminador",
+      "direcciones": {
+        "derecha": {
+          "picoRGB": [
+            23,
+            77,
+            97
+          ],
+          "cromaRB": -74,
+          "picoL": 66.8,
+          "base": 30.99
+        },
+        "supizq": {
+          "picoRGB": [
+            53,
+            56,
+            64
+          ],
+          "cromaRB": -11,
+          "picoL": 55.6,
+          "base": 6.48
+        },
+        "izquierda": {
+          "picoRGB": [
+            45,
+            51,
+            62
+          ],
+          "cromaRB": -17,
+          "picoL": 50.45,
+          "base": 15.95
+        },
+        "infder": {
+          "picoRGB": [
+            10,
+            34,
+            51
+          ],
+          "cromaRB": -41,
+          "picoL": 30.42,
+          "base": 6.3
+        }
+      }
+    },
+    {
+      "id": "perfil-T0-noche-1920x1080",
+      "perfil": "T0",
+      "estado": "noche",
+      "direcciones": {
+        "derecha": {
+          "picoRGB": [
+            70,
+            87,
+            93
+          ],
+          "cromaRB": -23,
+          "picoL": 83.82,
+          "base": 30.99
+        },
+        "supizq": {
+          "picoRGB": [
+            18,
+            36,
+            48
+          ],
+          "cromaRB": -30,
+          "picoL": 33.05,
+          "base": 6.48
+        },
+        "izquierda": {
+          "picoRGB": [
+            44,
+            52,
+            63
+          ],
+          "cromaRB": -19,
+          "picoL": 51.02,
+          "base": 15.95
+        },
+        "infder": {
+          "picoRGB": [
+            54,
+            66,
+            74
+          ],
+          "cromaRB": -20,
+          "picoL": 63.94,
+          "base": 6.3
+        }
+      }
+    },
+    {
+      "id": "perfil-T1-dia-pleno-1920x1080",
+      "perfil": "T1",
+      "estado": "dia-pleno",
+      "direcciones": {
+        "derecha": {
+          "picoRGB": [
+            84,
+            115,
+            121
+          ],
+          "cromaRB": -37,
+          "picoL": 108.68,
+          "base": 30.99
+        },
+        "supizq": {
+          "picoRGB": [
+            17,
+            25,
+            37
+          ],
+          "cromaRB": -20,
+          "picoL": 24.46,
+          "base": 6.55
+        },
+        "izquierda": {
+          "picoRGB": [
+            44,
+            51,
+            62
+          ],
+          "cromaRB": -18,
+          "picoL": 50.23,
+          "base": 15.95
+        },
+        "infder": {
+          "picoRGB": [
+            12,
+            34,
+            50
+          ],
+          "cromaRB": -38,
+          "picoL": 30.72,
+          "base": 6.3
+        }
+      }
+    },
+    {
+      "id": "perfil-T1-terminador-1920x1080",
+      "perfil": "T1",
+      "estado": "terminador",
+      "direcciones": {
+        "derecha": {
+          "picoRGB": [
+            21,
+            72,
+            92
+          ],
+          "cromaRB": -71,
+          "picoL": 62.6,
+          "base": 30.99
+        },
+        "supizq": {
+          "picoRGB": [
+            18,
+            26,
+            37
+          ],
+          "cromaRB": -19,
+          "picoL": 24.73,
+          "base": 6.55
+        },
+        "izquierda": {
+          "picoRGB": [
+            44,
+            51,
+            62
+          ],
+          "cromaRB": -18,
+          "picoL": 50.23,
+          "base": 15.95
+        },
+        "infder": {
+          "picoRGB": [
+            10,
+            33,
+            50
+          ],
+          "cromaRB": -40,
+          "picoL": 29.6,
+          "base": 6.3
+        }
+      }
+    },
+    {
+      "id": "perfil-T1-noche-1920x1080",
+      "perfil": "T1",
+      "estado": "noche",
+      "direcciones": {
+        "derecha": {
+          "picoRGB": [
+            63,
+            80,
+            87
+          ],
+          "cromaRB": -24,
+          "picoL": 77.06,
+          "base": 30.99
+        },
+        "supizq": {
+          "picoRGB": [
+            16,
+            33,
+            46
+          ],
+          "cromaRB": -30,
+          "picoL": 30.03,
+          "base": 6.55
+        },
+        "izquierda": {
+          "picoRGB": [
+            44,
+            51,
+            62
+          ],
+          "cromaRB": -18,
+          "picoL": 50.23,
+          "base": 15.95
+        },
+        "infder": {
+          "picoRGB": [
+            51,
+            63,
+            72
+          ],
+          "cromaRB": -21,
+          "picoL": 61.44,
+          "base": 6.3
+        }
+      }
+    },
+    {
+      "id": "perfil-T2-dia-pleno-1920x1080",
+      "perfil": "T2",
+      "estado": "dia-pleno",
+      "direcciones": {
+        "derecha": {
+          "picoRGB": [
+            107,
+            110,
+            110
+          ],
+          "cromaRB": -3,
+          "picoL": 109.34,
+          "base": 30.99
+        },
+        "supizq": {
+          "picoRGB": [
+            85,
+            88,
+            97
+          ],
+          "cromaRB": -12,
+          "picoL": 88.39,
+          "base": 6.55
+        },
+        "izquierda": {
+          "picoRGB": [
+            137,
+            140,
+            143
+          ],
+          "cromaRB": -6,
+          "picoL": 139.53,
+          "base": 15.95
+        },
+        "infder": {
+          "picoRGB": [
+            10,
+            29,
+            46
+          ],
+          "cromaRB": -36,
+          "picoL": 26.13,
+          "base": 6.3
+        }
+      }
+    },
+    {
+      "id": "perfil-T2-terminador-1920x1080",
+      "perfil": "T2",
+      "estado": "terminador",
+      "direcciones": {
+        "derecha": {
+          "picoRGB": [
+            15,
+            56,
+            74
+          ],
+          "cromaRB": -59,
+          "picoL": 48.58,
+          "base": 30.99
+        },
+        "supizq": {
+          "picoRGB": [
+            85,
+            88,
+            97
+          ],
+          "cromaRB": -12,
+          "picoL": 88.26,
+          "base": 6.55
+        },
+        "izquierda": {
+          "picoRGB": [
+            137,
+            140,
+            143
+          ],
+          "cromaRB": -6,
+          "picoL": 139.35,
+          "base": 15.95
+        },
+        "infder": {
+          "picoRGB": [
+            8,
+            29,
+            45
+          ],
+          "cromaRB": -37,
+          "picoL": 25.37,
+          "base": 6.3
+        }
+      }
+    },
+    {
+      "id": "perfil-T2-noche-1920x1080",
+      "perfil": "T2",
+      "estado": "noche",
+      "direcciones": {
+        "derecha": {
+          "picoRGB": [
+            193,
+            194,
+            196
+          ],
+          "cromaRB": -3,
+          "picoL": 193.95,
+          "base": 30.99
+        },
+        "supizq": {
+          "picoRGB": [
+            12,
+            25,
+            38
+          ],
+          "cromaRB": -26,
+          "picoL": 22.78,
+          "base": 6.55
+        },
+        "izquierda": {
+          "picoRGB": [
+            43,
+            50,
+            62
+          ],
+          "cromaRB": -19,
+          "picoL": 49.31,
+          "base": 15.95
+        },
+        "infder": {
+          "picoRGB": [
+            36,
+            49,
+            59
+          ],
+          "cromaRB": -23,
+          "picoL": 46.71,
+          "base": 6.3
+        }
+      }
+    },
+    {
+      "id": "perfil-T3-dia-pleno-1920x1080",
+      "perfil": "T3",
+      "estado": "dia-pleno",
+      "direcciones": {
+        "derecha": {
+          "picoRGB": [
+            8,
+            37,
+            52
+          ],
+          "cromaRB": -44,
+          "picoL": 31.76,
+          "base": 30.99
+        },
+        "supizq": {
+          "picoRGB": [
+            2,
+            11,
+            25
+          ],
+          "cromaRB": -23,
+          "picoL": 10.09,
+          "base": 6.55
+        },
+        "izquierda": {
+          "picoRGB": [
+            43,
+            50,
+            61
+          ],
+          "cromaRB": -18,
+          "picoL": 49.23,
+          "base": 15.95
+        },
+        "infder": {
+          "picoRGB": [
+            4,
+            22,
+            37
+          ],
+          "cromaRB": -33,
+          "picoL": 18.96,
+          "base": 6.3
+        }
+      }
+    },
+    {
+      "id": "perfil-T3-terminador-1920x1080",
+      "perfil": "T3",
+      "estado": "terminador",
+      "direcciones": {
+        "derecha": {
+          "picoRGB": [
+            8,
+            37,
+            52
+          ],
+          "cromaRB": -44,
+          "picoL": 31.76,
+          "base": 30.99
+        },
+        "supizq": {
+          "picoRGB": [
+            2,
+            11,
+            25
+          ],
+          "cromaRB": -23,
+          "picoL": 10.09,
+          "base": 6.55
+        },
+        "izquierda": {
+          "picoRGB": [
+            43,
+            50,
+            61
+          ],
+          "cromaRB": -18,
+          "picoL": 49.23,
+          "base": 15.95
+        },
+        "infder": {
+          "picoRGB": [
+            4,
+            22,
+            37
+          ],
+          "cromaRB": -33,
+          "picoL": 18.96,
+          "base": 6.3
+        }
+      }
+    },
+    {
+      "id": "perfil-T3-noche-1920x1080",
+      "perfil": "T3",
+      "estado": "noche",
+      "direcciones": {
+        "derecha": {
+          "picoRGB": [
+            8,
+            37,
+            52
+          ],
+          "cromaRB": -44,
+          "picoL": 31.76,
+          "base": 30.99
+        },
+        "supizq": {
+          "picoRGB": [
+            2,
+            11,
+            25
+          ],
+          "cromaRB": -23,
+          "picoL": 10.09,
+          "base": 6.55
+        },
+        "izquierda": {
+          "picoRGB": [
+            43,
+            50,
+            61
+          ],
+          "cromaRB": -18,
+          "picoL": 49.23,
+          "base": 15.95
+        },
+        "infder": {
+          "picoRGB": [
+            4,
+            22,
+            37
+          ],
+          "cromaRB": -33,
+          "picoL": 18.96,
+          "base": 6.3
+        }
+      }
+    }
+  ],
+  "cielo": {
+    "perfil-T0-dia-pleno-1920x1080": {
+      "muestras": [
+        {
+          "deg": 0,
+          "rgb": [
+            7,
+            36,
+            51
+          ]
+        },
+        {
+          "deg": 30,
+          "rgb": [
+            2,
+            11,
+            26
+          ]
+        },
+        {
+          "deg": 330,
+          "rgb": [
+            3,
+            13,
+            28
+          ]
+        },
+        {
+          "deg": 150,
+          "rgb": [
+            5,
+            11,
+            25
+          ]
+        },
+        {
+          "deg": 210,
+          "rgb": [
+            3,
+            12,
+            26
+          ]
+        }
+      ],
+      "bMediana": 26
+    },
+    "perfil-T3-dia-pleno-1920x1080": {
+      "muestras": [
+        {
+          "deg": 0,
+          "rgb": [
+            7,
+            36,
+            52
+          ]
+        },
+        {
+          "deg": 30,
+          "rgb": [
+            2,
+            10,
+            25
+          ]
+        },
+        {
+          "deg": 330,
+          "rgb": [
+            3,
+            13,
+            28
+          ]
+        },
+        {
+          "deg": 150,
+          "rgb": [
+            2,
+            8,
+            23
+          ]
+        },
+        {
+          "deg": 210,
+          "rgb": [
+            3,
+            12,
+            27
+          ]
+        }
+      ],
+      "bMediana": 27
+    },
+    "perfil-T0-noche-1920x1080": {
+      "muestras": [
+        {
+          "deg": 0,
+          "rgb": [
+            7,
+            36,
+            51
+          ]
+        },
+        {
+          "deg": 30,
+          "rgb": [
+            2,
+            11,
+            26
+          ]
+        },
+        {
+          "deg": 330,
+          "rgb": [
+            3,
+            13,
+            28
+          ]
+        },
+        {
+          "deg": 150,
+          "rgb": [
+            5,
+            11,
+            25
+          ]
+        },
+        {
+          "deg": 210,
+          "rgb": [
+            3,
+            12,
+            26
+          ]
+        }
+      ],
+      "bMediana": 26
+    }
+  },
+  "estrellas": {
+    "perfil-T0-dia-pleno-1920x1080": {
+      "pixelesBrillantesFueraDelDisco": 15316
+    },
+    "perfil-T1-dia-pleno-1920x1080": {
+      "pixelesBrillantesFueraDelDisco": 15059
+    },
+    "perfil-T2-dia-pleno-1920x1080": {
+      "pixelesBrillantesFueraDelDisco": 14932
+    },
+    "perfil-T3-dia-pleno-1920x1080": {
+      "pixelesBrillantesFueraDelDisco": 14763
+    }
+  }
+}

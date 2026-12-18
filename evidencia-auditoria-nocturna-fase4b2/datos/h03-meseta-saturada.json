@@ -1,0 +1,1676 @@
+{
+  "resumen": {
+    "formula": "0.20 + 0.80*(1-daySide) + 0.60*dusk, clamp 0..1.25",
+    "maximoCrudo": 1.35025,
+    "elevacionDelMaximo": -3.567,
+    "ndlDelMaximo": -0.06222,
+    "meseta": {
+      "ndlIzquierda": -0.18399,
+      "ndlDerecha": 0.03816,
+      "elevacionIzquierda": -10.602,
+      "elevacionDerecha": 2.187,
+      "anchoGrados": 12.79,
+      "filasDe1Grado": 13,
+      "primeraFila": {
+        "elev": -10,
+        "ndl": -0.17365,
+        "noche": 0.9378,
+        "terminador": 0.5238,
+        "crudo": 1.2645,
+        "final": 1.25,
+        "saturado": true
+      },
+      "ultimaFila": {
+        "elev": 2,
+        "ndl": 0.0349,
+        "noche": 0.575,
+        "terminador": 0.995,
+        "crudo": 1.257,
+        "final": 1.25,
+        "saturado": true
+      }
+    },
+    "valoresEnLaMeseta": {
+      "noche": {
+        "min": 0.575,
+        "max": 0.9378
+      },
+      "terminador": {
+        "min": 0.5238,
+        "max": 0.9999
+      }
+    },
+    "nota": "Toda la meseta tiene el mismo alpha: el delta de exposición no cambia dentro de 12,7° de elevación."
+  },
+  "filas": [
+    {
+      "elev": -90,
+      "ndl": -1,
+      "noche": 1,
+      "terminador": 0,
+      "crudo": 1,
+      "final": 1,
+      "saturado": false
+    },
+    {
+      "elev": -89,
+      "ndl": -0.99985,
+      "noche": 1,
+      "terminador": 0,
+      "crudo": 1,
+      "final": 1,
+      "saturado": false
+    },
+    {
+      "elev": -88,
+      "ndl": -0.99939,
+      "noche": 1,
+      "terminador": 0,
+      "crudo": 1,
+      "final": 1,
+      "saturado": false
+    },
+    {
+      "elev": -87,
+      "ndl": -0.99863,
+      "noche": 1,
+      "terminador": 0,
+      "crudo": 1,
+      "final": 1,
+      "saturado": false
+    },
+    {
+      "elev": -86,
+      "ndl": -0.99756,
+      "noche": 1,
+      "terminador": 0,
+      "crudo": 1,
+      "final": 1,
+      "saturado": false
+    },
+    {
+      "elev": -85,
+      "ndl": -0.99619,
+      "noche": 1,
+      "terminador": 0,
+      "crudo": 1,
+      "final": 1,
+      "saturado": false
+    },
+    {
+      "elev": -84,
+      "ndl": -0.99452,
+      "noche": 1,
+      "terminador": 0,
+      "crudo": 1,
+      "final": 1,
+      "saturado": false
+    },
+    {
+      "elev": -83,
+      "ndl": -0.99255,
+      "noche": 1,
+      "terminador": 0,
+      "crudo": 1,
+      "final": 1,
+      "saturado": false
+    },
+    {
+      "elev": -82,
+      "ndl": -0.99027,
+      "noche": 1,
+      "terminador": 0,
+      "crudo": 1,
+      "final": 1,
+      "saturado": false
+    },
+    {
+      "elev": -81,
+      "ndl": -0.98769,
+      "noche": 1,
+      "terminador": 0,
+      "crudo": 1,
+      "final": 1,
+      "saturado": false
+    },
+    {
+      "elev": -80,
+      "ndl": -0.98481,
+      "noche": 1,
+      "terminador": 0,
+      "crudo": 1,
+      "final": 1,
+      "saturado": false
+    },
+    {
+      "elev": -79,
+      "ndl": -0.98163,
+      "noche": 1,
+      "terminador": 0,
+      "crudo": 1,
+      "final": 1,
+      "saturado": false
+    },
+    {
+      "elev": -78,
+      "ndl": -0.97815,
+      "noche": 1,
+      "terminador": 0,
+      "crudo": 1,
+      "final": 1,
+      "saturado": false
+    },
+    {
+      "elev": -77,
+      "ndl": -0.97437,
+      "noche": 1,
+      "terminador": 0,
+      "crudo": 1,
+      "final": 1,
+      "saturado": false
+    },
+    {
+      "elev": -76,
+      "ndl": -0.9703,
+      "noche": 1,
+      "terminador": 0,
+      "crudo": 1,
+      "final": 1,
+      "saturado": false
+    },
+    {
+      "elev": -75,
+      "ndl": -0.96593,
+      "noche": 1,
+      "terminador": 0,
+      "crudo": 1,
+      "final": 1,
+      "saturado": false
+    },
+    {
+      "elev": -74,
+      "ndl": -0.96126,
+      "noche": 1,
+      "terminador": 0,
+      "crudo": 1,
+      "final": 1,
+      "saturado": false
+    },
+    {
+      "elev": -73,
+      "ndl": -0.9563,
+      "noche": 1,
+      "terminador": 0,
+      "crudo": 1,
+      "final": 1,
+      "saturado": false
+    },
+    {
+      "elev": -72,
+      "ndl": -0.95106,
+      "noche": 1,
+      "terminador": 0,
+      "crudo": 1,
+      "final": 1,
+      "saturado": false
+    },
+    {
+      "elev": -71,
+      "ndl": -0.94552,
+      "noche": 1,
+      "terminador": 0,
+      "crudo": 1,
+      "final": 1,
+      "saturado": false
+    },
+    {
+      "elev": -70,
+      "ndl": -0.93969,
+      "noche": 1,
+      "terminador": 0,
+      "crudo": 1,
+      "final": 1,
+      "saturado": false
+    },
+    {
+      "elev": -69,
+      "ndl": -0.93358,
+      "noche": 1,
+      "terminador": 0,
+      "crudo": 1,
+      "final": 1,
+      "saturado": false
+    },
+    {
+      "elev": -68,
+      "ndl": -0.92718,
+      "noche": 1,
+      "terminador": 0,
+      "crudo": 1,
+      "final": 1,
+      "saturado": false
+    },
+    {
+      "elev": -67,
+      "ndl": -0.9205,
+      "noche": 1,
+      "terminador": 0,
+      "crudo": 1,
+      "final": 1,
+      "saturado": false
+    },
+    {
+      "elev": -66,
+      "ndl": -0.91355,
+      "noche": 1,
+      "terminador": 0,
+      "crudo": 1,
+      "final": 1,
+      "saturado": false
+    },
+    {
+      "elev": -65,
+      "ndl": -0.90631,
+      "noche": 1,
+      "terminador": 0,
+      "crudo": 1,
+      "final": 1,
+      "saturado": false
+    },
+    {
+      "elev": -64,
+      "ndl": -0.89879,
+      "noche": 1,
+      "terminador": 0,
+      "crudo": 1,
+      "final": 1,
+      "saturado": false
+    },
+    {
+      "elev": -63,
+      "ndl": -0.89101,
+      "noche": 1,
+      "terminador": 0,
+      "crudo": 1,
+      "final": 1,
+      "saturado": false
+    },
+    {
+      "elev": -62,
+      "ndl": -0.88295,
+      "noche": 1,
+      "terminador": 0,
+      "crudo": 1,
+      "final": 1,
+      "saturado": false
+    },
+    {
+      "elev": -61,
+      "ndl": -0.87462,
+      "noche": 1,
+      "terminador": 0,
+      "crudo": 1,
+      "final": 1,
+      "saturado": false
+    },
+    {
+      "elev": -60,
+      "ndl": -0.86603,
+      "noche": 1,
+      "terminador": 0,
+      "crudo": 1,
+      "final": 1,
+      "saturado": false
+    },
+    {
+      "elev": -59,
+      "ndl": -0.85717,
+      "noche": 1,
+      "terminador": 0,
+      "crudo": 1,
+      "final": 1,
+      "saturado": false
+    },
+    {
+      "elev": -58,
+      "ndl": -0.84805,
+      "noche": 1,
+      "terminador": 0,
+      "crudo": 1,
+      "final": 1,
+      "saturado": false
+    },
+    {
+      "elev": -57,
+      "ndl": -0.83867,
+      "noche": 1,
+      "terminador": 0,
+      "crudo": 1,
+      "final": 1,
+      "saturado": false
+    },
+    {
+      "elev": -56,
+      "ndl": -0.82904,
+      "noche": 1,
+      "terminador": 0,
+      "crudo": 1,
+      "final": 1,
+      "saturado": false
+    },
+    {
+      "elev": -55,
+      "ndl": -0.81915,
+      "noche": 1,
+      "terminador": 0,
+      "crudo": 1,
+      "final": 1,
+      "saturado": false
+    },
+    {
+      "elev": -54,
+      "ndl": -0.80902,
+      "noche": 1,
+      "terminador": 0,
+      "crudo": 1,
+      "final": 1,
+      "saturado": false
+    },
+    {
+      "elev": -53,
+      "ndl": -0.79864,
+      "noche": 1,
+      "terminador": 0,
+      "crudo": 1,
+      "final": 1,
+      "saturado": false
+    },
+    {
+      "elev": -52,
+      "ndl": -0.78801,
+      "noche": 1,
+      "terminador": 0,
+      "crudo": 1,
+      "final": 1,
+      "saturado": false
+    },
+    {
+      "elev": -51,
+      "ndl": -0.77715,
+      "noche": 1,
+      "terminador": 0,
+      "crudo": 1,
+      "final": 1,
+      "saturado": false
+    },
+    {
+      "elev": -50,
+      "ndl": -0.76604,
+      "noche": 1,
+      "terminador": 0,
+      "crudo": 1,
+      "final": 1,
+      "saturado": false
+    },
+    {
+      "elev": -49,
+      "ndl": -0.75471,
+      "noche": 1,
+      "terminador": 0,
+      "crudo": 1,
+      "final": 1,
+      "saturado": false
+    },
+    {
+      "elev": -48,
+      "ndl": -0.74314,
+      "noche": 1,
+      "terminador": 0,
+      "crudo": 1,
+      "final": 1,
+      "saturado": false
+    },
+    {
+      "elev": -47,
+      "ndl": -0.73135,
+      "noche": 1,
+      "terminador": 0,
+      "crudo": 1,
+      "final": 1,
+      "saturado": false
+    },
+    {
+      "elev": -46,
+      "ndl": -0.71934,
+      "noche": 1,
+      "terminador": 0,
+      "crudo": 1,
+      "final": 1,
+      "saturado": false
+    },
+    {
+      "elev": -45,
+      "ndl": -0.70711,
+      "noche": 1,
+      "terminador": 0,
+      "crudo": 1,
+      "final": 1,
+      "saturado": false
+    },
+    {
+      "elev": -44,
+      "ndl": -0.69466,
+      "noche": 1,
+      "terminador": 0,
+      "crudo": 1,
+      "final": 1,
+      "saturado": false
+    },
+    {
+      "elev": -43,
+      "ndl": -0.682,
+      "noche": 1,
+      "terminador": 0,
+      "crudo": 1,
+      "final": 1,
+      "saturado": false
+    },
+    {
+      "elev": -42,
+      "ndl": -0.66913,
+      "noche": 1,
+      "terminador": 0,
+      "crudo": 1,
+      "final": 1,
+      "saturado": false
+    },
+    {
+      "elev": -41,
+      "ndl": -0.65606,
+      "noche": 1,
+      "terminador": 0,
+      "crudo": 1,
+      "final": 1,
+      "saturado": false
+    },
+    {
+      "elev": -40,
+      "ndl": -0.64279,
+      "noche": 1,
+      "terminador": 0,
+      "crudo": 1,
+      "final": 1,
+      "saturado": false
+    },
+    {
+      "elev": -39,
+      "ndl": -0.62932,
+      "noche": 1,
+      "terminador": 0,
+      "crudo": 1,
+      "final": 1,
+      "saturado": false
+    },
+    {
+      "elev": -38,
+      "ndl": -0.61566,
+      "noche": 1,
+      "terminador": 0,
+      "crudo": 1,
+      "final": 1,
+      "saturado": false
+    },
+    {
+      "elev": -37,
+      "ndl": -0.60182,
+      "noche": 1,
+      "terminador": 0,
+      "crudo": 1,
+      "final": 1,
+      "saturado": false
+    },
+    {
+      "elev": -36,
+      "ndl": -0.58779,
+      "noche": 1,
+      "terminador": 0,
+      "crudo": 1,
+      "final": 1,
+      "saturado": false
+    },
+    {
+      "elev": -35,
+      "ndl": -0.57358,
+      "noche": 1,
+      "terminador": 0,
+      "crudo": 1,
+      "final": 1,
+      "saturado": false
+    },
+    {
+      "elev": -34,
+      "ndl": -0.55919,
+      "noche": 1,
+      "terminador": 0,
+      "crudo": 1,
+      "final": 1,
+      "saturado": false
+    },
+    {
+      "elev": -33,
+      "ndl": -0.54464,
+      "noche": 1,
+      "terminador": 0,
+      "crudo": 1,
+      "final": 1,
+      "saturado": false
+    },
+    {
+      "elev": -32,
+      "ndl": -0.52992,
+      "noche": 1,
+      "terminador": 0,
+      "crudo": 1,
+      "final": 1,
+      "saturado": false
+    },
+    {
+      "elev": -31,
+      "ndl": -0.51504,
+      "noche": 1,
+      "terminador": 0,
+      "crudo": 1,
+      "final": 1,
+      "saturado": false
+    },
+    {
+      "elev": -30,
+      "ndl": -0.5,
+      "noche": 1,
+      "terminador": 0,
+      "crudo": 1,
+      "final": 1,
+      "saturado": false
+    },
+    {
+      "elev": -29,
+      "ndl": -0.48481,
+      "noche": 1,
+      "terminador": 0,
+      "crudo": 1,
+      "final": 1,
+      "saturado": false
+    },
+    {
+      "elev": -28,
+      "ndl": -0.46947,
+      "noche": 1,
+      "terminador": 0,
+      "crudo": 1,
+      "final": 1,
+      "saturado": false
+    },
+    {
+      "elev": -27,
+      "ndl": -0.45399,
+      "noche": 1,
+      "terminador": 0,
+      "crudo": 1,
+      "final": 1,
+      "saturado": false
+    },
+    {
+      "elev": -26,
+      "ndl": -0.43837,
+      "noche": 1,
+      "terminador": 0,
+      "crudo": 1,
+      "final": 1,
+      "saturado": false
+    },
+    {
+      "elev": -25,
+      "ndl": -0.42262,
+      "noche": 1,
+      "terminador": 0,
+      "crudo": 1,
+      "final": 1,
+      "saturado": false
+    },
+    {
+      "elev": -24,
+      "ndl": -0.40674,
+      "noche": 1,
+      "terminador": 0,
+      "crudo": 1,
+      "final": 1,
+      "saturado": false
+    },
+    {
+      "elev": -23,
+      "ndl": -0.39073,
+      "noche": 1,
+      "terminador": 0,
+      "crudo": 1,
+      "final": 1,
+      "saturado": false
+    },
+    {
+      "elev": -22,
+      "ndl": -0.37461,
+      "noche": 1,
+      "terminador": 0.0005,
+      "crudo": 1.0003,
+      "final": 1.0003,
+      "saturado": false
+    },
+    {
+      "elev": -21,
+      "ndl": -0.35837,
+      "noche": 1,
+      "terminador": 0.0085,
+      "crudo": 1.0051,
+      "final": 1.0051,
+      "saturado": false
+    },
+    {
+      "elev": -20,
+      "ndl": -0.34202,
+      "noche": 1,
+      "terminador": 0.0253,
+      "crudo": 1.0152,
+      "final": 1.0152,
+      "saturado": false
+    },
+    {
+      "elev": -19,
+      "ndl": -0.32557,
+      "noche": 1,
+      "terminador": 0.0505,
+      "crudo": 1.0303,
+      "final": 1.0303,
+      "saturado": false
+    },
+    {
+      "elev": -18,
+      "ndl": -0.30902,
+      "noche": 1,
+      "terminador": 0.0833,
+      "crudo": 1.05,
+      "final": 1.05,
+      "saturado": false
+    },
+    {
+      "elev": -17,
+      "ndl": -0.29237,
+      "noche": 1,
+      "terminador": 0.1229,
+      "crudo": 1.0738,
+      "final": 1.0738,
+      "saturado": false
+    },
+    {
+      "elev": -16,
+      "ndl": -0.27564,
+      "noche": 0.9999,
+      "terminador": 0.1687,
+      "crudo": 1.1011,
+      "final": 1.1011,
+      "saturado": false
+    },
+    {
+      "elev": -15,
+      "ndl": -0.25882,
+      "noche": 0.9973,
+      "terminador": 0.2197,
+      "crudo": 1.1297,
+      "final": 1.1297,
+      "saturado": false
+    },
+    {
+      "elev": -14,
+      "ndl": -0.24192,
+      "noche": 0.9914,
+      "terminador": 0.2752,
+      "crudo": 1.1583,
+      "final": 1.1583,
+      "saturado": false
+    },
+    {
+      "elev": -13,
+      "ndl": -0.22495,
+      "noche": 0.9824,
+      "terminador": 0.3343,
+      "crudo": 1.1865,
+      "final": 1.1865,
+      "saturado": false
+    },
+    {
+      "elev": -12,
+      "ndl": -0.20791,
+      "noche": 0.9704,
+      "terminador": 0.396,
+      "crudo": 1.2139,
+      "final": 1.2139,
+      "saturado": false
+    },
+    {
+      "elev": -11,
+      "ndl": -0.19081,
+      "noche": 0.9554,
+      "terminador": 0.4595,
+      "crudo": 1.24,
+      "final": 1.24,
+      "saturado": false
+    },
+    {
+      "elev": -10,
+      "ndl": -0.17365,
+      "noche": 0.9378,
+      "terminador": 0.5238,
+      "crudo": 1.2645,
+      "final": 1.25,
+      "saturado": true
+    },
+    {
+      "elev": -9,
+      "ndl": -0.15643,
+      "noche": 0.9175,
+      "terminador": 0.588,
+      "crudo": 1.2868,
+      "final": 1.25,
+      "saturado": true
+    },
+    {
+      "elev": -8,
+      "ndl": -0.13917,
+      "noche": 0.8949,
+      "terminador": 0.651,
+      "crudo": 1.3065,
+      "final": 1.25,
+      "saturado": true
+    },
+    {
+      "elev": -7,
+      "ndl": -0.12187,
+      "noche": 0.87,
+      "terminador": 0.7119,
+      "crudo": 1.3231,
+      "final": 1.25,
+      "saturado": true
+    },
+    {
+      "elev": -6,
+      "ndl": -0.10453,
+      "noche": 0.843,
+      "terminador": 0.7696,
+      "crudo": 1.3361,
+      "final": 1.25,
+      "saturado": true
+    },
+    {
+      "elev": -5,
+      "ndl": -0.08716,
+      "noche": 0.8141,
+      "terminador": 0.8232,
+      "crudo": 1.3452,
+      "final": 1.25,
+      "saturado": true
+    },
+    {
+      "elev": -4,
+      "ndl": -0.06976,
+      "noche": 0.7836,
+      "terminador": 0.8715,
+      "crudo": 1.3498,
+      "final": 1.25,
+      "saturado": true
+    },
+    {
+      "elev": -3,
+      "ndl": -0.05234,
+      "noche": 0.7515,
+      "terminador": 0.9137,
+      "crudo": 1.3494,
+      "final": 1.25,
+      "saturado": true
+    },
+    {
+      "elev": -2,
+      "ndl": -0.0349,
+      "noche": 0.7181,
+      "terminador": 0.9487,
+      "crudo": 1.3436,
+      "final": 1.25,
+      "saturado": true
+    },
+    {
+      "elev": -1,
+      "ndl": -0.01745,
+      "noche": 0.6835,
+      "terminador": 0.9753,
+      "crudo": 1.332,
+      "final": 1.25,
+      "saturado": true
+    },
+    {
+      "elev": 0,
+      "ndl": 0,
+      "noche": 0.648,
+      "terminador": 0.9928,
+      "crudo": 1.314,
+      "final": 1.25,
+      "saturado": true
+    },
+    {
+      "elev": 1,
+      "ndl": 0.01745,
+      "noche": 0.6118,
+      "terminador": 0.9999,
+      "crudo": 1.2893,
+      "final": 1.25,
+      "saturado": true
+    },
+    {
+      "elev": 2,
+      "ndl": 0.0349,
+      "noche": 0.575,
+      "terminador": 0.995,
+      "crudo": 1.257,
+      "final": 1.25,
+      "saturado": true
+    },
+    {
+      "elev": 3,
+      "ndl": 0.05234,
+      "noche": 0.5378,
+      "terminador": 0.9772,
+      "crudo": 1.2166,
+      "final": 1.2166,
+      "saturado": false
+    },
+    {
+      "elev": 4,
+      "ndl": 0.06976,
+      "noche": 0.5005,
+      "terminador": 0.948,
+      "crudo": 1.1692,
+      "final": 1.1692,
+      "saturado": false
+    },
+    {
+      "elev": 5,
+      "ndl": 0.08716,
+      "noche": 0.4633,
+      "terminador": 0.9086,
+      "crudo": 1.1158,
+      "final": 1.1158,
+      "saturado": false
+    },
+    {
+      "elev": 6,
+      "ndl": 0.10453,
+      "noche": 0.4263,
+      "terminador": 0.8605,
+      "crudo": 1.0573,
+      "final": 1.0573,
+      "saturado": false
+    },
+    {
+      "elev": 7,
+      "ndl": 0.12187,
+      "noche": 0.3897,
+      "terminador": 0.8051,
+      "crudo": 0.9948,
+      "final": 0.9948,
+      "saturado": false
+    },
+    {
+      "elev": 8,
+      "ndl": 0.13917,
+      "noche": 0.3537,
+      "terminador": 0.7438,
+      "crudo": 0.9292,
+      "final": 0.9292,
+      "saturado": false
+    },
+    {
+      "elev": 9,
+      "ndl": 0.15643,
+      "noche": 0.3185,
+      "terminador": 0.678,
+      "crudo": 0.8616,
+      "final": 0.8616,
+      "saturado": false
+    },
+    {
+      "elev": 10,
+      "ndl": 0.17365,
+      "noche": 0.2844,
+      "terminador": 0.609,
+      "crudo": 0.7929,
+      "final": 0.7929,
+      "saturado": false
+    },
+    {
+      "elev": 11,
+      "ndl": 0.19081,
+      "noche": 0.2514,
+      "terminador": 0.5383,
+      "crudo": 0.7241,
+      "final": 0.7241,
+      "saturado": false
+    },
+    {
+      "elev": 12,
+      "ndl": 0.20791,
+      "noche": 0.2198,
+      "terminador": 0.4671,
+      "crudo": 0.656,
+      "final": 0.656,
+      "saturado": false
+    },
+    {
+      "elev": 13,
+      "ndl": 0.22495,
+      "noche": 0.1897,
+      "terminador": 0.3967,
+      "crudo": 0.5897,
+      "final": 0.5897,
+      "saturado": false
+    },
+    {
+      "elev": 14,
+      "ndl": 0.24192,
+      "noche": 0.1612,
+      "terminador": 0.3285,
+      "crudo": 0.5261,
+      "final": 0.5261,
+      "saturado": false
+    },
+    {
+      "elev": 15,
+      "ndl": 0.25882,
+      "noche": 0.1346,
+      "terminador": 0.2636,
+      "crudo": 0.4659,
+      "final": 0.4659,
+      "saturado": false
+    },
+    {
+      "elev": 16,
+      "ndl": 0.27564,
+      "noche": 0.1101,
+      "terminador": 0.2034,
+      "crudo": 0.4101,
+      "final": 0.4101,
+      "saturado": false
+    },
+    {
+      "elev": 17,
+      "ndl": 0.29237,
+      "noche": 0.0876,
+      "terminador": 0.1489,
+      "crudo": 0.3594,
+      "final": 0.3594,
+      "saturado": false
+    },
+    {
+      "elev": 18,
+      "ndl": 0.30902,
+      "noche": 0.0674,
+      "terminador": 0.1013,
+      "crudo": 0.3147,
+      "final": 0.3147,
+      "saturado": false
+    },
+    {
+      "elev": 19,
+      "ndl": 0.32557,
+      "noche": 0.0497,
+      "terminador": 0.0617,
+      "crudo": 0.2768,
+      "final": 0.2768,
+      "saturado": false
+    },
+    {
+      "elev": 20,
+      "ndl": 0.34202,
+      "noche": 0.0345,
+      "terminador": 0.031,
+      "crudo": 0.2462,
+      "final": 0.2462,
+      "saturado": false
+    },
+    {
+      "elev": 21,
+      "ndl": 0.35837,
+      "noche": 0.0219,
+      "terminador": 0.0104,
+      "crudo": 0.2238,
+      "final": 0.2238,
+      "saturado": false
+    },
+    {
+      "elev": 22,
+      "ndl": 0.37461,
+      "noche": 0.0121,
+      "terminador": 0.0007,
+      "crudo": 0.2101,
+      "final": 0.2101,
+      "saturado": false
+    },
+    {
+      "elev": 23,
+      "ndl": 0.39073,
+      "noche": 0.0051,
+      "terminador": 0,
+      "crudo": 0.2041,
+      "final": 0.2041,
+      "saturado": false
+    },
+    {
+      "elev": 24,
+      "ndl": 0.40674,
+      "noche": 0.0011,
+      "terminador": 0,
+      "crudo": 0.2009,
+      "final": 0.2009,
+      "saturado": false
+    },
+    {
+      "elev": 25,
+      "ndl": 0.42262,
+      "noche": 0,
+      "terminador": 0,
+      "crudo": 0.2,
+      "final": 0.2,
+      "saturado": false
+    },
+    {
+      "elev": 26,
+      "ndl": 0.43837,
+      "noche": 0,
+      "terminador": 0,
+      "crudo": 0.2,
+      "final": 0.2,
+      "saturado": false
+    },
+    {
+      "elev": 27,
+      "ndl": 0.45399,
+      "noche": 0,
+      "terminador": 0,
+      "crudo": 0.2,
+      "final": 0.2,
+      "saturado": false
+    },
+    {
+      "elev": 28,
+      "ndl": 0.46947,
+      "noche": 0,
+      "terminador": 0,
+      "crudo": 0.2,
+      "final": 0.2,
+      "saturado": false
+    },
+    {
+      "elev": 29,
+      "ndl": 0.48481,
+      "noche": 0,
+      "terminador": 0,
+      "crudo": 0.2,
+      "final": 0.2,
+      "saturado": false
+    },
+    {
+      "elev": 30,
+      "ndl": 0.5,
+      "noche": 0,
+      "terminador": 0,
+      "crudo": 0.2,
+      "final": 0.2,
+      "saturado": false
+    },
+    {
+      "elev": 31,
+      "ndl": 0.51504,
+      "noche": 0,
+      "terminador": 0,
+      "crudo": 0.2,
+      "final": 0.2,
+      "saturado": false
+    },
+    {
+      "elev": 32,
+      "ndl": 0.52992,
+      "noche": 0,
+      "terminador": 0,
+      "crudo": 0.2,
+      "final": 0.2,
+      "saturado": false
+    },
+    {
+      "elev": 33,
+      "ndl": 0.54464,
+      "noche": 0,
+      "terminador": 0,
+      "crudo": 0.2,
+      "final": 0.2,
+      "saturado": false
+    },
+    {
+      "elev": 34,
+      "ndl": 0.55919,
+      "noche": 0,
+      "terminador": 0,
+      "crudo": 0.2,
+      "final": 0.2,
+      "saturado": false
+    },
+    {
+      "elev": 35,
+      "ndl": 0.57358,
+      "noche": 0,
+      "terminador": 0,
+      "crudo": 0.2,
+      "final": 0.2,
+      "saturado": false
+    },
+    {
+      "elev": 36,
+      "ndl": 0.58779,
+      "noche": 0,
+      "terminador": 0,
+      "crudo": 0.2,
+      "final": 0.2,
+      "saturado": false
+    },
+    {
+      "elev": 37,
+      "ndl": 0.60182,
+      "noche": 0,
+      "terminador": 0,
+      "crudo": 0.2,
+      "final": 0.2,
+      "saturado": false
+    },
+    {
+      "elev": 38,
+      "ndl": 0.61566,
+      "noche": 0,
+      "terminador": 0,
+      "crudo": 0.2,
+      "final": 0.2,
+      "saturado": false
+    },
+    {
+      "elev": 39,
+      "ndl": 0.62932,
+      "noche": 0,
+      "terminador": 0,
+      "crudo": 0.2,
+      "final": 0.2,
+      "saturado": false
+    },
+    {
+      "elev": 40,
+      "ndl": 0.64279,
+      "noche": 0,
+      "terminador": 0,
+      "crudo": 0.2,
+      "final": 0.2,
+      "saturado": false
+    },
+    {
+      "elev": 41,
+      "ndl": 0.65606,
+      "noche": 0,
+      "terminador": 0,
+      "crudo": 0.2,
+      "final": 0.2,
+      "saturado": false
+    },
+    {
+      "elev": 42,
+      "ndl": 0.66913,
+      "noche": 0,
+      "terminador": 0,
+      "crudo": 0.2,
+      "final": 0.2,
+      "saturado": false
+    },
+    {
+      "elev": 43,
+      "ndl": 0.682,
+      "noche": 0,
+      "terminador": 0,
+      "crudo": 0.2,
+      "final": 0.2,
+      "saturado": false
+    },
+    {
+      "elev": 44,
+      "ndl": 0.69466,
+      "noche": 0,
+      "terminador": 0,
+      "crudo": 0.2,
+      "final": 0.2,
+      "saturado": false
+    },
+    {
+      "elev": 45,
+      "ndl": 0.70711,
+      "noche": 0,
+      "terminador": 0,
+      "crudo": 0.2,
+      "final": 0.2,
+      "saturado": false
+    },
+    {
+      "elev": 46,
+      "ndl": 0.71934,
+      "noche": 0,
+      "terminador": 0,
+      "crudo": 0.2,
+      "final": 0.2,
+      "saturado": false
+    },
+    {
+      "elev": 47,
+      "ndl": 0.73135,
+      "noche": 0,
+      "terminador": 0,
+      "crudo": 0.2,
+      "final": 0.2,
+      "saturado": false
+    },
+    {
+      "elev": 48,
+      "ndl": 0.74314,
+      "noche": 0,
+      "terminador": 0,
+      "crudo": 0.2,
+      "final": 0.2,
+      "saturado": false
+    },
+    {
+      "elev": 49,
+      "ndl": 0.75471,
+      "noche": 0,
+      "terminador": 0,
+      "crudo": 0.2,
+      "final": 0.2,
+      "saturado": false
+    },
+    {
+      "elev": 50,
+      "ndl": 0.76604,
+      "noche": 0,
+      "terminador": 0,
+      "crudo": 0.2,
+      "final": 0.2,
+      "saturado": false
+    },
+    {
+      "elev": 51,
+      "ndl": 0.77715,
+      "noche": 0,
+      "terminador": 0,
+      "crudo": 0.2,
+      "final": 0.2,
+      "saturado": false
+    },
+    {
+      "elev": 52,
+      "ndl": 0.78801,
+      "noche": 0,
+      "terminador": 0,
+      "crudo": 0.2,
+      "final": 0.2,
+      "saturado": false
+    },
+    {
+      "elev": 53,
+      "ndl": 0.79864,
+      "noche": 0,
+      "terminador": 0,
+      "crudo": 0.2,
+      "final": 0.2,
+      "saturado": false
+    },
+    {
+      "elev": 54,
+      "ndl": 0.80902,
+      "noche": 0,
+      "terminador": 0,
+      "crudo": 0.2,
+      "final": 0.2,
+      "saturado": false
+    },
+    {
+      "elev": 55,
+      "ndl": 0.81915,
+      "noche": 0,
+      "terminador": 0,
+      "crudo": 0.2,
+      "final": 0.2,
+      "saturado": false
+    },
+    {
+      "elev": 56,
+      "ndl": 0.82904,
+      "noche": 0,
+      "terminador": 0,
+      "crudo": 0.2,
+      "final": 0.2,
+      "saturado": false
+    },
+    {
+      "elev": 57,
+      "ndl": 0.83867,
+      "noche": 0,
+      "terminador": 0,
+      "crudo": 0.2,
+      "final": 0.2,
+      "saturado": false
+    },
+    {
+      "elev": 58,
+      "ndl": 0.84805,
+      "noche": 0,
+      "terminador": 0,
+      "crudo": 0.2,
+      "final": 0.2,
+      "saturado": false
+    },
+    {
+      "elev": 59,
+      "ndl": 0.85717,
+      "noche": 0,
+      "terminador": 0,
+      "crudo": 0.2,
+      "final": 0.2,
+      "saturado": false
+    },
+    {
+      "elev": 60,
+      "ndl": 0.86603,
+      "noche": 0,
+      "terminador": 0,
+      "crudo": 0.2,
+      "final": 0.2,
+      "saturado": false
+    },
+    {
+      "elev": 61,
+      "ndl": 0.87462,
+      "noche": 0,
+      "terminador": 0,
+      "crudo": 0.2,
+      "final": 0.2,
+      "saturado": false
+    },
+    {
+      "elev": 62,
+      "ndl": 0.88295,
+      "noche": 0,
+      "terminador": 0,
+      "crudo": 0.2,
+      "final": 0.2,
+      "saturado": false
+    },
+    {
+      "elev": 63,
+      "ndl": 0.89101,
+      "noche": 0,
+      "terminador": 0,
+      "crudo": 0.2,
+      "final": 0.2,
+      "saturado": false
+    },
+    {
+      "elev": 64,
+      "ndl": 0.89879,
+      "noche": 0,
+      "terminador": 0,
+      "crudo": 0.2,
+      "final": 0.2,
+      "saturado": false
+    },
+    {
+      "elev": 65,
+      "ndl": 0.90631,
+      "noche": 0,
+      "terminador": 0,
+      "crudo": 0.2,
+      "final": 0.2,
+      "saturado": false
+    },
+    {
+      "elev": 66,
+      "ndl": 0.91355,
+      "noche": 0,
+      "terminador": 0,
+      "crudo": 0.2,
+      "final": 0.2,
+      "saturado": false
+    },
+    {
+      "elev": 67,
+      "ndl": 0.9205,
+      "noche": 0,
+      "terminador": 0,
+      "crudo": 0.2,
+      "final": 0.2,
+      "saturado": false
+    },
+    {
+      "elev": 68,
+      "ndl": 0.92718,
+      "noche": 0,
+      "terminador": 0,
+      "crudo": 0.2,
+      "final": 0.2,
+      "saturado": false
+    },
+    {
+      "elev": 69,
+      "ndl": 0.93358,
+      "noche": 0,
+      "terminador": 0,
+      "crudo": 0.2,
+      "final": 0.2,
+      "saturado": false
+    },
+    {
+      "elev": 70,
+      "ndl": 0.93969,
+      "noche": 0,
+      "terminador": 0,
+      "crudo": 0.2,
+      "final": 0.2,
+      "saturado": false
+    },
+    {
+      "elev": 71,
+      "ndl": 0.94552,
+      "noche": 0,
+      "terminador": 0,
+      "crudo": 0.2,
+      "final": 0.2,
+      "saturado": false
+    },
+    {
+      "elev": 72,
+      "ndl": 0.95106,
+      "noche": 0,
+      "terminador": 0,
+      "crudo": 0.2,
+      "final": 0.2,
+      "saturado": false
+    },
+    {
+      "elev": 73,
+      "ndl": 0.9563,
+      "noche": 0,
+      "terminador": 0,
+      "crudo": 0.2,
+      "final": 0.2,
+      "saturado": false
+    },
+    {
+      "elev": 74,
+      "ndl": 0.96126,
+      "noche": 0,
+      "terminador": 0,
+      "crudo": 0.2,
+      "final": 0.2,
+      "saturado": false
+    },
+    {
+      "elev": 75,
+      "ndl": 0.96593,
+      "noche": 0,
+      "terminador": 0,
+      "crudo": 0.2,
+      "final": 0.2,
+      "saturado": false
+    },
+    {
+      "elev": 76,
+      "ndl": 0.9703,
+      "noche": 0,
+      "terminador": 0,
+      "crudo": 0.2,
+      "final": 0.2,
+      "saturado": false
+    },
+    {
+      "elev": 77,
+      "ndl": 0.97437,
+      "noche": 0,
+      "terminador": 0,
+      "crudo": 0.2,
+      "final": 0.2,
+      "saturado": false
+    },
+    {
+      "elev": 78,
+      "ndl": 0.97815,
+      "noche": 0,
+      "terminador": 0,
+      "crudo": 0.2,
+      "final": 0.2,
+      "saturado": false
+    },
+    {
+      "elev": 79,
+      "ndl": 0.98163,
+      "noche": 0,
+      "terminador": 0,
+      "crudo": 0.2,
+      "final": 0.2,
+      "saturado": false
+    },
+    {
+      "elev": 80,
+      "ndl": 0.98481,
+      "noche": 0,
+      "terminador": 0,
+      "crudo": 0.2,
+      "final": 0.2,
+      "saturado": false
+    },
+    {
+      "elev": 81,
+      "ndl": 0.98769,
+      "noche": 0,
+      "terminador": 0,
+      "crudo": 0.2,
+      "final": 0.2,
+      "saturado": false
+    },
+    {
+      "elev": 82,
+      "ndl": 0.99027,
+      "noche": 0,
+      "terminador": 0,
+      "crudo": 0.2,
+      "final": 0.2,
+      "saturado": false
+    },
+    {
+      "elev": 83,
+      "ndl": 0.99255,
+      "noche": 0,
+      "terminador": 0,
+      "crudo": 0.2,
+      "final": 0.2,
+      "saturado": false
+    },
+    {
+      "elev": 84,
+      "ndl": 0.99452,
+      "noche": 0,
+      "terminador": 0,
+      "crudo": 0.2,
+      "final": 0.2,
+      "saturado": false
+    },
+    {
+      "elev": 85,
+      "ndl": 0.99619,
+      "noche": 0,
+      "terminador": 0,
+      "crudo": 0.2,
+      "final": 0.2,
+      "saturado": false
+    },
+    {
+      "elev": 86,
+      "ndl": 0.99756,
+      "noche": 0,
+      "terminador": 0,
+      "crudo": 0.2,
+      "final": 0.2,
+      "saturado": false
+    },
+    {
+      "elev": 87,
+      "ndl": 0.99863,
+      "noche": 0,
+      "terminador": 0,
+      "crudo": 0.2,
+      "final": 0.2,
+      "saturado": false
+    },
+    {
+      "elev": 88,
+      "ndl": 0.99939,
+      "noche": 0,
+      "terminador": 0,
+      "crudo": 0.2,
+      "final": 0.2,
+      "saturado": false
+    },
+    {
+      "elev": 89,
+      "ndl": 0.99985,
+      "noche": 0,
+      "terminador": 0,
+      "crudo": 0.2,
+      "final": 0.2,
+      "saturado": false
+    },
+    {
+      "elev": 90,
+      "ndl": 1,
+      "noche": 0,
+      "terminador": 0,
+      "crudo": 0.2,
+      "final": 0.2,
+      "saturado": false
+    }
+  ]
+}

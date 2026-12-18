@@ -1,0 +1,257 @@
+{
+  "costuras": [
+    {
+      "id": "perfil-T0-dia-pleno-1920x1080",
+      "R": 460.4,
+      "direcciones": {
+        "derecha": {
+          "valido": true,
+          "escalonMax": -30.5,
+          "enPx": 19,
+          "escalonMedio": 3.1,
+          "muestras": 30
+        },
+        "arriba": {
+          "valido": false,
+          "muestras": 0
+        },
+        "izquierda": {
+          "valido": true,
+          "escalonMax": -18.92,
+          "enPx": 22,
+          "escalonMedio": 1.33,
+          "muestras": 30
+        },
+        "abajo": {
+          "valido": false,
+          "muestras": 0
+        }
+      }
+    },
+    {
+      "id": "perfil-T3-dia-pleno-1920x1080",
+      "R": 460.4,
+      "direcciones": {
+        "derecha": {
+          "valido": true,
+          "escalonMax": -0.54,
+          "enPx": 23,
+          "escalonMedio": 0.18,
+          "muestras": 30
+        },
+        "arriba": {
+          "valido": false,
+          "muestras": 0
+        },
+        "izquierda": {
+          "valido": true,
+          "escalonMax": -19.38,
+          "enPx": 22,
+          "escalonMedio": 1.29,
+          "muestras": 30
+        },
+        "abajo": {
+          "valido": false,
+          "muestras": 0
+        }
+      }
+    },
+    {
+      "id": "resp-1366x768-dia-pleno",
+      "R": 309.6,
+      "direcciones": {
+        "derecha": {
+          "valido": true,
+          "escalonMax": -31.45,
+          "enPx": 14,
+          "escalonMedio": 4.63,
+          "muestras": 16
+        },
+        "arriba": {
+          "valido": false,
+          "muestras": 0
+        },
+        "izquierda": {
+          "valido": true,
+          "escalonMax": -0.45,
+          "enPx": 27,
+          "escalonMedio": 0.03,
+          "muestras": 16
+        },
+        "abajo": {
+          "valido": false,
+          "muestras": 0
+        }
+      }
+    },
+    {
+      "id": "resp-834x1112-dia-pleno",
+      "R": 441.3,
+      "direcciones": {
+        "derecha": {
+          "valido": false,
+          "muestras": 0
+        },
+        "arriba": {
+          "valido": false,
+          "muestras": 8
+        },
+        "izquierda": {
+          "valido": false,
+          "muestras": 0
+        },
+        "abajo": {
+          "valido": false,
+          "muestras": 4
+        }
+      }
+    },
+    {
+      "id": "resp-390x844-dia-pleno",
+      "R": 252.3,
+      "direcciones": {
+        "derecha": {
+          "valido": false,
+          "muestras": 0
+        },
+        "arriba": {
+          "valido": true,
+          "escalonMax": 0.85,
+          "enPx": 12,
+          "escalonMedio": 0.22,
+          "muestras": 11
+        },
+        "izquierda": {
+          "valido": false,
+          "muestras": 0
+        },
+        "abajo": {
+          "valido": true,
+          "escalonMax": -0.66,
+          "enPx": 12,
+          "escalonMedio": 0.09,
+          "muestras": 11
+        }
+      }
+    }
+  ],
+  "estrellas": {
+    "T0": {
+      "maximos": 249,
+      "pixelesBrillantes": 2501
+    },
+    "T1": {
+      "maximos": 221,
+      "pixelesBrillantes": 2709
+    },
+    "T2": {
+      "maximos": 221,
+      "pixelesBrillantes": 2709
+    },
+    "T3": {
+      "maximos": 221,
+      "pixelesBrillantes": 2709
+    }
+  },
+  "portrait": [
+    {
+      "intento": 1,
+      "lecturas": [
+        {
+          "t": 4415,
+          "dist": 2.75,
+          "boost": 0.15,
+          "aspect": 0.8128,
+          "rect": {
+            "w": 751,
+            "h": 924
+          },
+          "esperado": 0.15
+        },
+        {
+          "t": 5117,
+          "dist": 2.75,
+          "boost": 0.15,
+          "aspect": 0.8128,
+          "rect": {
+            "w": 751,
+            "h": 924
+          },
+          "esperado": 0.15
+        },
+        {
+          "t": 6630,
+          "dist": 2.75,
+          "boost": 0.15,
+          "aspect": 0.8128,
+          "rect": {
+            "w": 751,
+            "h": 924
+          },
+          "esperado": 0.15
+        },
+        {
+          "t": 8637,
+          "dist": 2.75,
+          "boost": 0.15,
+          "aspect": 0.8128,
+          "rect": {
+            "w": 751,
+            "h": 924
+          },
+          "esperado": 0.15
+        }
+      ]
+    },
+    {
+      "intento": 2,
+      "lecturas": [
+        {
+          "t": 1486,
+          "dist": 2.75,
+          "boost": 0.15,
+          "aspect": 0.8128,
+          "rect": {
+            "w": 751,
+            "h": 924
+          },
+          "esperado": 0.15
+        },
+        {
+          "t": 2192,
+          "dist": 2.75,
+          "boost": 0.15,
+          "aspect": 0.8128,
+          "rect": {
+            "w": 751,
+            "h": 924
+          },
+          "esperado": 0.15
+        },
+        {
+          "t": 3698,
+          "dist": 2.75,
+          "boost": 0.15,
+          "aspect": 0.8128,
+          "rect": {
+            "w": 751,
+            "h": 924
+          },
+          "esperado": 0.15
+        },
+        {
+          "t": 5712,
+          "dist": 2.75,
+          "boost": 0.15,
+          "aspect": 0.8128,
+          "rect": {
+            "w": 751,
+            "h": 924
+          },
+          "esperado": 0.15
+        }
+      ]
+    }
+  ],
+  "starsLive": "carga en 834 activa"
+}

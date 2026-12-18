@@ -1,0 +1,238 @@
+{
+  "app": "http://127.0.0.1:4311/seccion3",
+  "fechaCaptura": "2026-12-13T05:13:55.331Z",
+  "dateSim": "2026-12-13",
+  "gpu": {
+    "vendor": "Google Inc. (Google)",
+    "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+    "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)"
+  },
+  "casos": [
+    {
+      "id": "resp-1366x768-dia-pleno",
+      "archivo": "capturas/responsive/resp-1366x768-dia-pleno.png",
+      "resolucion": "1366x768",
+      "dpr": 1,
+      "cores": 8,
+      "minutosUtc": 720,
+      "horaUtc": "1200",
+      "estadoSolar": "dia-pleno",
+      "canvases": 1,
+      "atlasCanvases": 1,
+      "rect": {
+        "x": 68.296875,
+        "y": 169.5,
+        "w": 1229.40625,
+        "h": 574.5
+      },
+      "buffer": {
+        "w": 1229,
+        "h": 575
+      },
+      "innerWidth": 1366,
+      "bodyBg": "rgb(5, 5, 5)",
+      "heap": 30638328
+    },
+    {
+      "id": "resp-1366x768-terminador",
+      "archivo": "capturas/responsive/resp-1366x768-terminador.png",
+      "resolucion": "1366x768",
+      "dpr": 1,
+      "cores": 8,
+      "minutosUtc": 1080,
+      "horaUtc": "1800",
+      "estadoSolar": "terminador",
+      "canvases": 1,
+      "atlasCanvases": 1,
+      "rect": {
+        "x": 68.296875,
+        "y": 169.5,
+        "w": 1229.40625,
+        "h": 574.5
+      },
+      "buffer": {
+        "w": 1229,
+        "h": 575
+      },
+      "innerWidth": 1366,
+      "bodyBg": "rgb(5, 5, 5)",
+      "heap": 73482087
+    },
+    {
+      "id": "resp-1366x768-noche",
+      "archivo": "capturas/responsive/resp-1366x768-noche.png",
+      "resolucion": "1366x768",
+      "dpr": 1,
+      "cores": 8,
+      "minutosUtc": 60,
+      "horaUtc": "0100",
+      "estadoSolar": "noche",
+      "canvases": 1,
+      "atlasCanvases": 1,
+      "rect": {
+        "x": 68.296875,
+        "y": 169.5,
+        "w": 1229.40625,
+        "h": 574.5
+      },
+      "buffer": {
+        "w": 1229,
+        "h": 575
+      },
+      "innerWidth": 1366,
+      "bodyBg": "rgb(5, 5, 5)",
+      "heap": 49996896
+    },
+    {
+      "id": "resp-834x1112-dia-pleno",
+      "archivo": "capturas/responsive/resp-834x1112-dia-pleno.png",
+      "resolucion": "834x1112",
+      "dpr": 1,
+      "cores": 8,
+      "minutosUtc": 720,
+      "horaUtc": "1200",
+      "estadoSolar": "dia-pleno",
+      "canvases": 1,
+      "atlasCanvases": 1,
+      "rect": {
+        "x": 41.6875,
+        "y": 156.03125,
+        "w": 750.625,
+        "h": 923.96875
+      },
+      "buffer": {
+        "w": 751,
+        "h": 924
+      },
+      "innerWidth": 834,
+      "bodyBg": "rgb(5, 5, 5)",
+      "heap": 50556705
+    },
+    {
+      "id": "resp-834x1112-terminador",
+      "archivo": "capturas/responsive/resp-834x1112-terminador.png",
+      "resolucion": "834x1112",
+      "dpr": 1,
+      "cores": 8,
+      "minutosUtc": 1080,
+      "horaUtc": "1800",
+      "estadoSolar": "terminador",
+      "canvases": 1,
+      "atlasCanvases": 1,
+      "rect": {
+        "x": 41.6875,
+        "y": 156.03125,
+        "w": 750.625,
+        "h": 923.96875
+      },
+      "buffer": {
+        "w": 751,
+        "h": 924
+      },
+      "innerWidth": 834,
+      "bodyBg": "rgb(5, 5, 5)",
+      "heap": 58598421
+    },
+    {
+      "id": "resp-834x1112-noche",
+      "archivo": "capturas/responsive/resp-834x1112-noche.png",
+      "resolucion": "834x1112",
+      "dpr": 1,
+      "cores": 8,
+      "minutosUtc": 60,
+      "horaUtc": "0100",
+      "estadoSolar": "noche",
+      "canvases": 1,
+      "atlasCanvases": 1,
+      "rect": {
+        "x": 41.6875,
+        "y": 156.03125,
+        "w": 750.625,
+        "h": 923.96875
+      },
+      "buffer": {
+        "w": 751,
+        "h": 924
+      },
+      "innerWidth": 834,
+      "bodyBg": "rgb(5, 5, 5)",
+      "heap": 64692676
+    },
+    {
+      "id": "resp-390x844-dia-pleno",
+      "archivo": "capturas/responsive/resp-390x844-dia-pleno.png",
+      "resolucion": "390x844",
+      "dpr": 1,
+      "cores": 8,
+      "minutosUtc": 720,
+      "horaUtc": "1200",
+      "estadoSolar": "dia-pleno",
+      "canvases": 1,
+      "atlasCanvases": 1,
+      "rect": {
+        "x": 20,
+        "y": 187.1875,
+        "w": 350,
+        "h": 592.8125
+      },
+      "buffer": {
+        "w": 350,
+        "h": 593
+      },
+      "innerWidth": 390,
+      "bodyBg": "rgb(5, 5, 5)",
+      "heap": 71798589
+    },
+    {
+      "id": "resp-390x844-terminador",
+      "archivo": "capturas/responsive/resp-390x844-terminador.png",
+      "resolucion": "390x844",
+      "dpr": 1,
+      "cores": 8,
+      "minutosUtc": 1080,
+      "horaUtc": "1800",
+      "estadoSolar": "terminador",
+      "canvases": 1,
+      "atlasCanvases": 1,
+      "rect": {
+        "x": 20,
+        "y": 191.1875,
+        "w": 350,
+        "h": 588.8125
+      },
+      "buffer": {
+        "w": 350,
+        "h": 589
+      },
+      "innerWidth": 390,
+      "bodyBg": "rgb(5, 5, 5)",
+      "heap": 85883617
+    },
+    {
+      "id": "resp-390x844-noche",
+      "archivo": "capturas/responsive/resp-390x844-noche.png",
+      "resolucion": "390x844",
+      "dpr": 1,
+      "cores": 8,
+      "minutosUtc": 60,
+      "horaUtc": "0100",
+      "estadoSolar": "noche",
+      "canvases": 1,
+      "atlasCanvases": 1,
+      "rect": {
+        "x": 20,
+        "y": 191.1875,
+        "w": 350,
+        "h": 588.8125
+      },
+      "buffer": {
+        "w": 350,
+        "h": 589
+      },
+      "innerWidth": 390,
+      "bodyBg": "rgb(5, 5, 5)",
+      "heap": 88236751
+    }
+  ],
+  "consolaErrores": []
+}

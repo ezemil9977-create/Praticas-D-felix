@@ -1,0 +1,97 @@
+{
+  "fecha": "2026-12-13T06:53:33.937Z",
+  "gpu": "AMD Radeon 780M · ANGLE D3D11",
+  "pruebas": {
+    "portraitAlMontar": [
+      {
+        "t": 10255,
+        "distancia": 2.75,
+        "boost": 0.15,
+        "aspect": 0.8128,
+        "rect": {
+          "w": 751,
+          "h": 924
+        }
+      }
+    ],
+    "dobleClic": {
+      "punto": {
+        "x": 514.198798964165,
+        "y": 716.8872265023572
+      },
+      "trasDoble": {
+        "tier": "T3",
+        "nav": {
+          "level": "country",
+          "country": "Brasil",
+          "destinoIds": [
+            4
+          ],
+          "animating": true
+        },
+        "video": {
+          "activeDecoders": 1,
+          "domElements": 1,
+          "playing": 1
+        },
+        "marcador": {
+          "selectedDestinoId": null,
+          "marker": {
+            "destinoId": null,
+            "visible": false
+          }
+        },
+        "camara": {
+          "yaw": 0,
+          "distancia": 2.411
+        },
+        "faseInmersiva": "idle",
+        "abierto": false,
+        "canvas": 1,
+        "etiquetas": {
+          "candidates": 220,
+          "rendered": 19,
+          "updateMs": 0.6999999955296516
+        }
+      }
+    },
+    "seleccion": {
+      "pais": "Brasil",
+      "primerDestino": null,
+      "api": {
+        "apiDisponible": true
+      },
+      "trasSeleccion": null,
+      "trasPortal": null,
+      "trasCerrar": null
+    },
+    "final": {
+      "nav": {
+        "level": "world",
+        "country": null,
+        "destinoIds": [],
+        "animating": false
+      },
+      "distancia": 2.6,
+      "direccion": {
+        "x": 0.34,
+        "y": 0.12,
+        "z": 0.933
+      },
+      "marcador": {
+        "selectedDestinoId": null,
+        "marker": {
+          "destinoId": null,
+          "visible": false
+        }
+      },
+      "video": {
+        "activeDecoders": 0,
+        "domElements": 0,
+        "playing": 0
+      },
+      "canvas": 1
+    }
+  },
+  "erroresConsola": []
+}
