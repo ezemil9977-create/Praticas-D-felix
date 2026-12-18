@@ -1,0 +1,162 @@
+{
+  "fecha": "2026-12-13T02:36:28.645Z",
+  "url": "http://127.0.0.1:4301/seccion3",
+  "perfiles": [
+    {
+      "label": "1920x1080",
+      "ready": true,
+      "canvases": 1,
+      "atlasCanvases": 1,
+      "dpr": 1,
+      "canvas": {
+        "x": 96,
+        "y": 195.65625,
+        "w": 1728,
+        "h": 852.34375,
+        "bw": 1728,
+        "bh": 852
+      },
+      "stage": {
+        "x": 96,
+        "y": 195.65625,
+        "w": 1728,
+        "h": 852.34375
+      },
+      "sectionBg": "rgb(3, 8, 23)",
+      "scrollW": 1920,
+      "clientW": 1920,
+      "dateV": "2026-12-13",
+      "sliderV": "16"
+    },
+    {
+      "label": "1366x768",
+      "ready": true,
+      "canvases": 1,
+      "atlasCanvases": 1,
+      "dpr": 1,
+      "canvas": {
+        "x": 68.296875,
+        "y": 173.5,
+        "w": 1229.40625,
+        "h": 570.5,
+        "bw": 1229,
+        "bh": 571
+      },
+      "stage": {
+        "x": 68.296875,
+        "y": 173.5,
+        "w": 1229.40625,
+        "h": 570.5
+      },
+      "sectionBg": "rgb(3, 8, 23)",
+      "scrollW": 1366,
+      "clientW": 1366,
+      "dateV": "2026-12-13",
+      "sliderV": "16"
+    },
+    {
+      "label": "834x1112",
+      "ready": true,
+      "canvases": 1,
+      "atlasCanvases": 1,
+      "dpr": 1,
+      "canvas": {
+        "x": 41.6875,
+        "y": 160.03125,
+        "w": 750.625,
+        "h": 919.96875,
+        "bw": 751,
+        "bh": 920
+      },
+      "stage": {
+        "x": 41.6875,
+        "y": 160.03125,
+        "w": 750.625,
+        "h": 919.96875
+      },
+      "sectionBg": "rgb(3, 8, 23)",
+      "scrollW": 834,
+      "clientW": 834,
+      "dateV": "2026-12-13",
+      "sliderV": "16"
+    },
+    {
+      "label": "390x844",
+      "ready": true,
+      "canvases": 1,
+      "atlasCanvases": 1,
+      "dpr": 1,
+      "canvas": {
+        "x": 20,
+        "y": 191.1875,
+        "w": 350,
+        "h": 588.8125,
+        "bw": 350,
+        "bh": 589
+      },
+      "stage": {
+        "x": 20,
+        "y": 191.1875,
+        "w": 350,
+        "h": 588.8125
+      },
+      "sectionBg": "rgb(3, 8, 23)",
+      "scrollW": 390,
+      "clientW": 390
+    }
+  ],
+  "consola": [
+    {
+      "type": "log-error",
+      "text": "Failed to load resource: net::ERR_CONNECTION_CLOSED"
+    },
+    {
+      "type": "debug",
+      "text": "[vite] connecting..."
+    },
+    {
+      "type": "log",
+      "text": "Angular is running in development mode."
+    },
+    {
+      "type": "debug",
+      "text": "[vite] connected."
+    },
+    {
+      "type": "debug",
+      "text": "[vite] connecting..."
+    },
+    {
+      "type": "log",
+      "text": "Angular is running in development mode."
+    },
+    {
+      "type": "debug",
+      "text": "[vite] connected."
+    },
+    {
+      "type": "debug",
+      "text": "[vite] connecting..."
+    },
+    {
+      "type": "debug",
+      "text": "[vite] connected."
+    },
+    {
+      "type": "log",
+      "text": "Angular is running in development mode."
+    },
+    {
+      "type": "debug",
+      "text": "[vite] connecting..."
+    },
+    {
+      "type": "debug",
+      "text": "[vite] connected."
+    },
+    {
+      "type": "log",
+      "text": "Angular is running in development mode."
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+{
+ "tres": {
+  "original-015": {
+   "maxVentanaCampoB": 116,
+   "minVentanaCampoB": 25,
+   "hex1610": [
+    0,
+    53,
+    115
+   ],
+   "hex1810": [
+    2,
+    7,
+    21
+   ]
+  },
+  "003-sin-conversion": {
+   "maxVentanaCampoB": 103,
+   "minVentanaCampoB": 24,
+   "hex1610": [
+    0,
+    29,
+    102
+   ],
+   "hex1810": [
+    2,
+    7,
+    21
+   ]
+  },
+  "Cpp-calibrado-mascara": {
+   "maxVentanaCampoB": 53,
+   "minVentanaCampoB": 22,
+   "hex1610": [
+    7,
+    36,
+    52
+   ],
+   "hex1810": [
+    2,
+    7,
+    21
+   ]
+  },
+  "Cpp-calibrado-sin-mascara": {
+   "maxVentanaCampoB": 53,
+   "minVentanaCampoB": 50,
+   "hex1610": [
+    7,
+    36,
+    52
+   ],
+   "hex1810": [
+    5,
+    28,
+    43
+   ]
+  }
+ },
+ "variantes": {
+  "sin-gradiente (neb intacta)": {
+   "campoB": 39,
+   "puntos": {
+    "1700,540": [
+     6,
+     26,
+     40
+    ],
+    "1810,540": [
+     4,
+     20,
+     34
+    ]
+   },
+   "protocolo": {
+    "picoB": 142,
+    "extensionPx": 294,
+    "r90Px": 222
+   }
+  },
+  "sin-nebulosa (gradiente intacto)": {
+   "campoB": 37,
+   "puntos": {
+    "1700,540": [
+     5,
+     26,
+     40
+    ],
+    "1810,540": [
+     3,
+     19,
+     32
+    ]
+   },
+   "protocolo": {
+    "picoB": 144,
+    "extensionPx": 294,
+    "r90Px": 225
+   }
+  }
+ },
+ "nota": "Variantes temporales en space.ts, capturadas y revertidas; el archivo final es identico a la calibracion."
+}
