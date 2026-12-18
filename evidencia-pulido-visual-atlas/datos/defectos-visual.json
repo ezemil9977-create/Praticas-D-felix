@@ -1,0 +1,52 @@
+{
+  "mision": "Pulido visual y de experiencia - Atlas de Luz",
+  "fecha": "17 de diciembre de 2026",
+  "alcance": "/seccion3 y bloque Atlas en src/styles.scss",
+  "defectosEncontrados": [
+    {
+      "id": "V-01",
+      "estado": "carga inicial movil",
+      "defecto": "Posible desborde horizontal por callouts del globo en pantallas pequenas",
+      "correccion": "overflow-x: hidden en .atlas-page",
+      "archivo": "src/styles.scss"
+    },
+    {
+      "id": "V-02",
+      "estado": "panel accesibilidad",
+      "defecto": "Objetivos tactiles menores a 44 px en iconos y boton de accesibilidad",
+      "correccion": "min-height/min-width 2.75rem en .atlas-bottomnav button, .atlas-iconbtn, .atlas-a11y-btn",
+      "archivo": "src/styles.scss"
+    },
+    {
+      "id": "V-03",
+      "estado": "panel accesibilidad",
+      "defecto": "Scrollbars nativos inconsistentes y poco discretos",
+      "correccion": "scrollbar-width thin + webkit scrollbar en .atlas-a11y-panel y .atlas-panel",
+      "archivo": "src/styles.scss"
+    },
+    {
+      "id": "V-04",
+      "estado": "creditos de audio",
+      "defecto": "Texto de creditos podia desbordar en movil",
+      "correccion": "word-wrap: break-word en .audio-credits p",
+      "archivo": "src/styles.scss"
+    },
+    {
+      "id": "V-05",
+      "estado": "reducido movimiento",
+      "defecto": "Transiciones no anuladas en movimiento reducido",
+      "correccion": "Ya existia regla global @media (prefers-reduced-motion: reduce); se verifico y se mantiene",
+      "archivo": "src/styles.scss"
+    }
+  ],
+  "pruebas": {
+    "build": "npx ng build -> EXIT 0",
+    "unitarias": "npx ng test --watch=false -> 239/239",
+    "chrome": "18/18 PASS, 0 errores de consola no esperados"
+  },
+  "limitaciones": [
+    "No se hizo rediseño; solo ajustes conservadores.",
+    "No se toco el globo, la navbar global ni el motor Three.js.",
+    "Capturas automatizadas en estado inicial; estados interactivos (pestanas, inmersion, panel a11y) se cubren en el informe de audio."
+  ]
+}
