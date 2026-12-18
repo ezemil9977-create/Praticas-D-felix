@@ -1,0 +1,567 @@
+{
+  "fecha": "2026-12-16T22:19:07.609Z",
+  "app": "http://localhost:64512/seccion3",
+  "escenarios": {
+    "mundo": {
+      "globo": {
+        "role": "image",
+        "name": "Globo terráqueo 3D de Atlas de Luz. Arrastra para girar y usa la rueda o dos dedos para acercar.",
+        "props": {},
+        "ignored": false
+      },
+      "barra": [
+        {
+          "role": "button",
+          "name": "Tiempo",
+          "props": {
+            "invalid": "false",
+            "focusable": true,
+            "expanded": true,
+            "controls": "atlas-deck"
+          },
+          "ignored": false
+        },
+        {
+          "role": "button",
+          "name": "Lugares",
+          "props": {
+            "invalid": "false",
+            "focusable": true,
+            "expanded": false,
+            "controls": "atlas-deck"
+          },
+          "ignored": false
+        },
+        {
+          "role": "button",
+          "name": "Mapa",
+          "props": {
+            "invalid": "false",
+            "focusable": true,
+            "expanded": false,
+            "controls": "atlas-deck"
+          },
+          "ignored": false
+        },
+        {
+          "role": "button",
+          "name": "Capas",
+          "props": {
+            "invalid": "false",
+            "focusable": true,
+            "expanded": false,
+            "controls": "atlas-deck"
+          },
+          "ignored": false
+        }
+      ],
+      "identidad": {
+        "role": "generic",
+        "name": "Atlas de Luz. Siempre es hora dorada en algún lugar",
+        "props": {},
+        "ignored": false
+      },
+      "nivel": {
+        "role": "status",
+        "name": "",
+        "props": {
+          "live": "polite",
+          "atomic": true,
+          "relevant": "additions text"
+        },
+        "ignored": false
+      },
+      "estadoVivo": {
+        "role": "status",
+        "name": "Tiempo en vivo",
+        "props": {
+          "live": "polite",
+          "atomic": true,
+          "relevant": "additions text"
+        },
+        "ignored": false
+      },
+      "panel": {
+        "role": "region",
+        "name": "Panel de Tiempo",
+        "props": {},
+        "ignored": false
+      },
+      "tituloPanel": {
+        "role": "heading",
+        "name": "TIEMPO",
+        "props": {
+          "level": 2
+        },
+        "ignored": false
+      },
+      "cerrar": {
+        "role": "button",
+        "name": "Cerrar panel de controles",
+        "props": {
+          "invalid": "false",
+          "focusable": true
+        },
+        "ignored": false
+      },
+      "modosTiempo": [
+        {
+          "role": "button",
+          "name": "En vivo",
+          "props": {
+            "invalid": "false",
+            "focusable": true,
+            "pressed": "true"
+          },
+          "ignored": false
+        },
+        {
+          "role": "button",
+          "name": "Simulado",
+          "props": {
+            "invalid": "false",
+            "focusable": true,
+            "pressed": "false"
+          },
+          "ignored": false
+        }
+      ],
+      "slider": {
+        "role": "slider",
+        "name": "Hora UTC simulada",
+        "props": {
+          "disabled": true,
+          "invalid": "false",
+          "orientation": "horizontal",
+          "valuemin": 0,
+          "valuemax": 1439,
+          "valuetext": "1339"
+        },
+        "ignored": false
+      },
+      "fecha": {
+        "role": "Date",
+        "name": "Fecha UTC simulada",
+        "props": {
+          "disabled": true,
+          "invalid": "false"
+        },
+        "ignored": false
+      },
+      "ahora": {
+        "role": "button",
+        "name": "AHORA",
+        "props": {
+          "invalid": "false",
+          "focusable": true
+        },
+        "ignored": false
+      },
+      "zona": "Zona horariaUTC (referencia)Posición solar (informativa)Punto subsolar: -23.3°, -155.8°",
+      "regionViva": {
+        "role": "paragraph",
+        "name": "",
+        "props": {
+          "live": "polite",
+          "atomic": false,
+          "relevant": "additions text"
+        },
+        "ignored": false
+      }
+    },
+    "sinPresetsSolares": {
+      "amanecer": false,
+      "atardecer": false,
+      "noche": false
+    },
+    "capas": {
+      "panel": {
+        "role": "region",
+        "name": "Panel de Capas",
+        "props": {},
+        "ignored": false
+      },
+      "switches": [
+        {
+          "role": "switch",
+          "name": "Nubes",
+          "props": {
+            "invalid": "false",
+            "focusable": true,
+            "checked": "true"
+          },
+          "ignored": false
+        },
+        {
+          "role": "switch",
+          "name": "Fronteras",
+          "props": {
+            "invalid": "false",
+            "focusable": true,
+            "checked": "false"
+          },
+          "ignored": false
+        },
+        {
+          "role": "switch",
+          "name": "Líneas geográficas",
+          "props": {
+            "invalid": "false",
+            "focusable": true,
+            "checked": "true"
+          },
+          "ignored": false
+        }
+      ],
+      "fijo": {
+        "role": "status",
+        "name": "",
+        "props": {
+          "live": "polite",
+          "atomic": true,
+          "relevant": "additions text"
+        },
+        "ignored": false
+      },
+      "etiquetaNombres": "Nombres de países: siempre activos",
+      "sinCheckbox": 0
+    },
+    "mapa": {
+      "panel": {
+        "role": "region",
+        "name": "Panel de Mapa",
+        "props": {},
+        "ignored": false
+      },
+      "presets": [
+        {
+          "role": "button",
+          "name": "Cinemático Nubes del usuario; sin fronteras, líneas, grilla ni polos",
+          "props": {
+            "invalid": "false",
+            "focusable": true,
+            "pressed": "false"
+          },
+          "ignored": false
+        },
+        {
+          "role": "button",
+          "name": "Geográfico Fronteras, líneas principales y polos; sin grilla",
+          "props": {
+            "invalid": "false",
+            "focusable": true,
+            "pressed": "false"
+          },
+          "ignored": false
+        },
+        {
+          "role": "button",
+          "name": "Exploración Fronteras, líneas, polos y grilla cada 30°",
+          "props": {
+            "invalid": "false",
+            "focusable": true,
+            "pressed": "false"
+          },
+          "ignored": false
+        }
+      ],
+      "toggleDetalle": {
+        "role": "button",
+        "name": "DETALLE GEOGRÁFICO",
+        "props": {
+          "invalid": "false",
+          "focusable": true,
+          "hasPopup": "menu",
+          "expanded": false
+        },
+        "ignored": false
+      },
+      "detalle": {
+        "lineas": {
+          "role": "generic",
+          "name": "Detalle de líneas geográficas",
+          "props": {},
+          "ignored": false
+        },
+        "pais": null,
+        "nota": {
+          "role": "paragraph",
+          "name": "",
+          "props": {},
+          "ignored": false
+        }
+      }
+    },
+    "busqueda": {
+      "campo": {
+        "role": "searchbox",
+        "name": "BUSCAR DESTINO O PAÍS",
+        "props": {
+          "invalid": "false",
+          "focusable": true,
+          "focused": true,
+          "editable": "plaintext",
+          "settable": true,
+          "hasPopup": "listbox",
+          "controls": "atlas-search-results"
+        },
+        "ignored": false
+      },
+      "resultados": [
+        {
+          "role": "button",
+          "name": "Sídney Australia",
+          "props": {
+            "invalid": "false",
+            "focusable": true
+          },
+          "ignored": false
+        }
+      ],
+      "lista": {
+        "role": "listbox",
+        "name": "Resultados de búsqueda",
+        "props": {
+          "multiselectable": false,
+          "orientation": "vertical",
+          "required": false
+        },
+        "ignored": false
+      },
+      "expanded": "true"
+    },
+    "seleccion": {
+      "tarjeta": {
+        "role": "region",
+        "name": "Destino seleccionado",
+        "props": {},
+        "ignored": false
+      },
+      "migas": {
+        "role": "navigation",
+        "name": "Nivel de navegación",
+        "props": {},
+        "ignored": false
+      }
+    },
+    "inmersion": {
+      "dialogo": {
+        "role": "dialog",
+        "name": "Sídney · Australia",
+        "props": {
+          "modal": true
+        },
+        "ignored": false
+      },
+      "cerrar": {
+        "role": "button",
+        "name": "VOLVER AL GLOBO",
+        "props": {
+          "invalid": "false",
+          "focusable": true
+        },
+        "ignored": false
+      }
+    },
+    "alternativa2d": {
+      "visible": true,
+      "destinos": 50,
+      "botonesVideo": 50,
+      "aviso": "La vista 3D no está disponible en este navegador. Puedes seguir explorando la sección."
+    }
+  },
+  "regresion": {
+    "capas": {
+      "nubesAntes": "true",
+      "nubesDespues": "false",
+      "labelsSigueActivo": true,
+      "focoAntesEnter": "capa-fronteras",
+      "fronterasPorTeclado": "true"
+    },
+    "lugares": {
+      "destino": "Sídney · Australia",
+      "tarjeta": "Destino seleccionadoSídney · Australia-33.86°, 151.22° · Australia/SydneyVer en el globoVer vídeoQuitar selección",
+      "inmersionAbierta": false,
+      "migas": "Mundo› Australia › Sídney",
+      "navdestTitulo": "Australia · 3 destinos",
+      "panelSigue": "Lugares"
+    },
+    "cierre": {
+      "panelCerrado": true,
+      "tarjetaVisible": true,
+      "migasVisibles": true,
+      "destinoConservado": "Sídney · Australia",
+      "reabierto": "Lugares",
+      "destinoTrasReabrir": "Sídney · Australia"
+    },
+    "escapeBusqueda": {
+      "antes": true,
+      "despues": false,
+      "nivel": "Mundo"
+    },
+    "tiempo": {
+      "vivoAntes": "En vivo",
+      "sliderDeshabilitadoVivo": true,
+      "simDespues": "Simulado",
+      "sliderHabilitado": true,
+      "hora12": "12:00",
+      "solarTexto": "Punto subsolar: -23.3°, -1.1°",
+      "trasAhora": "En vivo",
+      "sliderDeshabilitadoTrasAhora": true,
+      "fechaDeshabilitadaTrasAhora": true
+    },
+    "escapePais": {
+      "trasEsc1": "Mundo",
+      "trasEsc2": "Mundo"
+    },
+    "inmersion": {
+      "dialogo": {
+        "role": "dialog",
+        "label": "Sídney · Australia",
+        "video": true
+      },
+      "cerrado": true,
+      "nivelTrasCerrar": "Mundo› Australia › Sídney"
+    },
+    "movimientoReducido": {
+      "reducido": true,
+      "transicionRail": "1e-06s",
+      "panelAbierto": true,
+      "opacidadPanel": "1"
+    }
+  },
+  "teclado": {
+    "tab": [
+      {
+        "tag": "A",
+        "label": "Saltar al contenido principal",
+        "outline": "solid 2px",
+        "outlineColor": "rgb(212, 168, 87)",
+        "visible": true
+      },
+      {
+        "tag": "A",
+        "label": "Prácticas D. Félix — inicio",
+        "outline": "solid 2px",
+        "outlineColor": "rgb(212, 168, 87)",
+        "visible": true
+      },
+      {
+        "tag": "A",
+        "label": "01Liceo SanchaLiceo",
+        "outline": "solid 2px",
+        "outlineColor": "rgb(212, 168, 87)",
+        "visible": true
+      },
+      {
+        "tag": "A",
+        "label": "02TecnoDigitalTecno",
+        "outline": "solid 2px",
+        "outlineColor": "rgb(212, 168, 87)",
+        "visible": true
+      },
+      {
+        "tag": "A",
+        "label": "03Atlas de LuzAtlas",
+        "outline": "solid 2px",
+        "outlineColor": "rgb(212, 168, 87)",
+        "visible": true
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Ir a la sección 1",
+        "outline": "solid 2px",
+        "outlineColor": "rgb(212, 168, 87)",
+        "visible": true
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Ir a la sección 2",
+        "outline": "solid 2px",
+        "outlineColor": "rgb(212, 168, 87)",
+        "visible": true
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Ir a la sección 3",
+        "outline": "solid 2px",
+        "outlineColor": "rgb(212, 168, 87)",
+        "visible": true
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Tiempo",
+        "outline": "solid 2px",
+        "outlineColor": "rgb(212, 168, 87)",
+        "visible": true
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Lugares",
+        "outline": "solid 2px",
+        "outlineColor": "rgb(212, 168, 87)",
+        "visible": true
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Mapa",
+        "outline": "solid 2px",
+        "outlineColor": "rgb(212, 168, 87)",
+        "visible": true
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Capas",
+        "outline": "solid 2px",
+        "outlineColor": "rgb(212, 168, 87)",
+        "visible": true
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Mundo",
+        "outline": "solid 2px",
+        "outlineColor": "rgb(212, 168, 87)",
+        "visible": true
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Cerrar panel de controles",
+        "outline": "solid 2px",
+        "outlineColor": "rgb(212, 168, 87)",
+        "visible": true
+      },
+      {
+        "tag": "BUTTON",
+        "label": "En vivo",
+        "outline": "solid 2px",
+        "outlineColor": "rgb(212, 168, 87)",
+        "visible": true
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Simulado",
+        "outline": "solid 2px",
+        "outlineColor": "rgb(212, 168, 87)",
+        "visible": true
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Ahora",
+        "outline": "solid 2px",
+        "outlineColor": "rgb(212, 168, 87)",
+        "visible": true
+      },
+      {
+        "tag": "BODY",
+        "label": "Saltar al contenido principal PD.Félix 0",
+        "outline": "none 3px",
+        "outlineColor": "rgb(255, 255, 255)",
+        "visible": false
+      }
+    ],
+    "todosFocoVisible": true
+  },
+  "errores": [
+    "THREE.WebGLRenderer: THREE.WebGLRenderer: Error creating WebGL context."
+  ]
+}

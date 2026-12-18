@@ -1,0 +1,628 @@
+{
+  "fecha": "2026-12-16T22:13:18.016Z",
+  "app": "http://localhost:64512/seccion3",
+  "capturas": [
+    "1920x1080-tiempo.png",
+    "1920x1080-lugares.png",
+    "1920x1080-mapa.png",
+    "1920x1080-capas.png",
+    "1366x768-tiempo.png",
+    "1366x768-lugares.png",
+    "1366x768-mapa.png",
+    "1366x768-capas.png",
+    "1024x768-tiempo.png",
+    "1024x768-lugares.png",
+    "1024x768-mapa.png",
+    "1024x768-capas.png",
+    "900x1200-tiempo.png",
+    "390x844-tiempo.png",
+    "360x800-tiempo.png",
+    "zoom200-escritorio-960x540.png",
+    "zoom200-movil-195x422.png"
+  ],
+  "medidas": {
+    "1920x1080": {
+      "viewport": {
+        "w": 1920,
+        "h": 1080
+      },
+      "scrollW": 1920,
+      "scrollH": 1080,
+      "topbar": {
+        "l": 0,
+        "t": 68,
+        "r": 1920,
+        "b": 119,
+        "w": 1920,
+        "h": 51
+      },
+      "rail": {
+        "l": 756,
+        "t": 77,
+        "r": 1164,
+        "b": 132,
+        "w": 408,
+        "h": 55
+      },
+      "deck": {
+        "l": 14,
+        "t": 138,
+        "r": 350,
+        "b": 714,
+        "w": 336,
+        "h": 576
+      },
+      "head": {
+        "l": 1570,
+        "t": 138,
+        "r": 1906,
+        "b": 200,
+        "w": 336,
+        "h": 62
+      },
+      "solape": {
+        "deckHead": false,
+        "deckRail": false,
+        "headRail": false,
+        "deckTopbar": false,
+        "headTopbar": false
+      },
+      "botonesVisibles": 14,
+      "botonesPequenos": [],
+      "fueraHorizontal": [
+        {
+          "c": "",
+          "t": ""
+        }
+      ],
+      "texto": {
+        "brand": "Atlas de Luz",
+        "sub": "Siempre es hora dorada en algún lugar",
+        "tabs": [
+          "Tiempo",
+          "Lugares",
+          "Mapa",
+          "Capas"
+        ],
+        "switch": 0
+      },
+      "panelAbierto": true,
+      "panelTab": "Tiempo",
+      "via": "abierto-al-cargar"
+    },
+    "1366x768": {
+      "viewport": {
+        "w": 1366,
+        "h": 768
+      },
+      "scrollW": 1366,
+      "scrollH": 768,
+      "topbar": {
+        "l": 0,
+        "t": 68,
+        "r": 1366,
+        "b": 119,
+        "w": 1366,
+        "h": 51
+      },
+      "rail": {
+        "l": 479,
+        "t": 77,
+        "r": 887,
+        "b": 132,
+        "w": 408,
+        "h": 55
+      },
+      "deck": {
+        "l": 14,
+        "t": 138,
+        "r": 350,
+        "b": 714,
+        "w": 336,
+        "h": 576
+      },
+      "head": {
+        "l": 1016,
+        "t": 138,
+        "r": 1352,
+        "b": 200,
+        "w": 336,
+        "h": 62
+      },
+      "solape": {
+        "deckHead": false,
+        "deckRail": false,
+        "headRail": false,
+        "deckTopbar": false,
+        "headTopbar": false
+      },
+      "botonesVisibles": 14,
+      "botonesPequenos": [],
+      "fueraHorizontal": [
+        {
+          "c": "",
+          "t": ""
+        }
+      ],
+      "texto": {
+        "brand": "Atlas de Luz",
+        "sub": "Siempre es hora dorada en algún lugar",
+        "tabs": [
+          "Tiempo",
+          "Lugares",
+          "Mapa",
+          "Capas"
+        ],
+        "switch": 0
+      },
+      "panelAbierto": true,
+      "panelTab": "Tiempo",
+      "via": "abierto-al-cargar"
+    },
+    "1024x768": {
+      "viewport": {
+        "w": 1024,
+        "h": 768
+      },
+      "scrollW": 1024,
+      "scrollH": 768,
+      "topbar": {
+        "l": 0,
+        "t": 68,
+        "r": 1024,
+        "b": 119,
+        "w": 1024,
+        "h": 51
+      },
+      "rail": {
+        "l": 308,
+        "t": 77,
+        "r": 716,
+        "b": 132,
+        "w": 408,
+        "h": 55
+      },
+      "deck": {
+        "l": 14,
+        "t": 138,
+        "r": 318,
+        "b": 714,
+        "w": 304,
+        "h": 576
+      },
+      "head": {
+        "l": 706,
+        "t": 138,
+        "r": 1010,
+        "b": 223,
+        "w": 304,
+        "h": 85
+      },
+      "solape": {
+        "deckHead": false,
+        "deckRail": false,
+        "headRail": false,
+        "deckTopbar": false,
+        "headTopbar": false
+      },
+      "botonesVisibles": 14,
+      "botonesPequenos": [],
+      "fueraHorizontal": [
+        {
+          "c": "",
+          "t": ""
+        }
+      ],
+      "texto": {
+        "brand": "Atlas de Luz",
+        "sub": "Siempre es hora dorada en algún lugar",
+        "tabs": [
+          "Tiempo",
+          "Lugares",
+          "Mapa",
+          "Capas"
+        ],
+        "switch": 0
+      },
+      "panelAbierto": true,
+      "panelTab": "Tiempo",
+      "via": "abierto-al-cargar"
+    },
+    "900x1200": {
+      "viewport": {
+        "w": 900,
+        "h": 1200
+      },
+      "scrollW": 900,
+      "scrollH": 1200,
+      "topbar": {
+        "l": 0,
+        "t": 68,
+        "r": 900,
+        "b": 110,
+        "w": 900,
+        "h": 42
+      },
+      "rail": {
+        "l": 9,
+        "t": 1132,
+        "r": 891,
+        "b": 1191,
+        "w": 882,
+        "h": 60
+      },
+      "deck": {
+        "l": 9,
+        "t": 743,
+        "r": 891,
+        "b": 1127,
+        "w": 882,
+        "h": 384
+      },
+      "head": {
+        "l": 9,
+        "t": 120,
+        "r": 891,
+        "b": 182,
+        "w": 882,
+        "h": 62
+      },
+      "solape": {
+        "deckHead": false,
+        "deckRail": false,
+        "headRail": false,
+        "deckTopbar": false,
+        "headTopbar": false
+      },
+      "botonesVisibles": 14,
+      "botonesPequenos": [],
+      "fueraHorizontal": [
+        {
+          "c": "",
+          "t": ""
+        }
+      ],
+      "texto": {
+        "brand": "Atlas de Luz",
+        "sub": "Siempre es hora dorada en algún lugar",
+        "tabs": [
+          "Tiempo",
+          "Lugares",
+          "Mapa",
+          "Capas"
+        ],
+        "switch": 0
+      },
+      "panelAbierto": true,
+      "panelTab": "Tiempo",
+      "via": "abierto-por-click"
+    },
+    "390x844": {
+      "viewport": {
+        "w": 390,
+        "h": 844
+      },
+      "scrollW": 390,
+      "scrollH": 844,
+      "topbar": {
+        "l": 0,
+        "t": 68,
+        "r": 390,
+        "b": 110,
+        "w": 390,
+        "h": 42
+      },
+      "rail": {
+        "l": 9,
+        "t": 776,
+        "r": 381,
+        "b": 835,
+        "w": 372,
+        "h": 60
+      },
+      "deck": {
+        "l": 9,
+        "t": 387,
+        "r": 381,
+        "b": 771,
+        "w": 372,
+        "h": 384
+      },
+      "head": {
+        "l": 9,
+        "t": 120,
+        "r": 381,
+        "b": 182,
+        "w": 372,
+        "h": 62
+      },
+      "solape": {
+        "deckHead": false,
+        "deckRail": false,
+        "headRail": false,
+        "deckTopbar": false,
+        "headTopbar": false
+      },
+      "botonesVisibles": 14,
+      "botonesPequenos": [],
+      "fueraHorizontal": [
+        {
+          "c": "",
+          "t": ""
+        },
+        {
+          "c": "page-dots",
+          "t": "Secciones del sitio"
+        },
+        {
+          "c": "page-dot",
+          "t": "Ir a la sección 1"
+        },
+        {
+          "c": "page-dot",
+          "t": "Ir a la sección 2"
+        },
+        {
+          "c": "page-dot active",
+          "t": "Ir a la sección 3"
+        }
+      ],
+      "texto": {
+        "brand": "Atlas de Luz",
+        "sub": "Siempre es hora dorada en algún lugar",
+        "tabs": [
+          "Tiempo",
+          "Lugares",
+          "Mapa",
+          "Capas"
+        ],
+        "switch": 0
+      },
+      "panelAbierto": true,
+      "panelTab": "Tiempo",
+      "via": "abierto-por-click"
+    },
+    "360x800": {
+      "viewport": {
+        "w": 360,
+        "h": 800
+      },
+      "scrollW": 360,
+      "scrollH": 800,
+      "topbar": {
+        "l": 0,
+        "t": 68,
+        "r": 360,
+        "b": 110,
+        "w": 360,
+        "h": 42
+      },
+      "rail": {
+        "l": 9,
+        "t": 732,
+        "r": 351,
+        "b": 791,
+        "w": 342,
+        "h": 60
+      },
+      "deck": {
+        "l": 9,
+        "t": 343,
+        "r": 351,
+        "b": 727,
+        "w": 342,
+        "h": 384
+      },
+      "head": {
+        "l": 9,
+        "t": 120,
+        "r": 351,
+        "b": 182,
+        "w": 342,
+        "h": 62
+      },
+      "solape": {
+        "deckHead": false,
+        "deckRail": false,
+        "headRail": false,
+        "deckTopbar": false,
+        "headTopbar": false
+      },
+      "botonesVisibles": 14,
+      "botonesPequenos": [],
+      "fueraHorizontal": [
+        {
+          "c": "",
+          "t": ""
+        },
+        {
+          "c": "page-dots",
+          "t": "Secciones del sitio"
+        },
+        {
+          "c": "page-dot",
+          "t": "Ir a la sección 1"
+        },
+        {
+          "c": "page-dot",
+          "t": "Ir a la sección 2"
+        },
+        {
+          "c": "page-dot active",
+          "t": "Ir a la sección 3"
+        }
+      ],
+      "texto": {
+        "brand": "Atlas de Luz",
+        "sub": "Siempre es hora dorada en algún lugar",
+        "tabs": [
+          "Tiempo",
+          "Lugares",
+          "Mapa",
+          "Capas"
+        ],
+        "switch": 0
+      },
+      "panelAbierto": true,
+      "panelTab": "Tiempo",
+      "via": "abierto-por-click"
+    },
+    "zoom200-escritorio-960x540": {
+      "viewport": {
+        "w": 960,
+        "h": 540
+      },
+      "scrollW": 960,
+      "scrollH": 540,
+      "topbar": {
+        "l": 0,
+        "t": 68,
+        "r": 960,
+        "b": 119,
+        "w": 960,
+        "h": 51
+      },
+      "rail": {
+        "l": 276,
+        "t": 77,
+        "r": 684,
+        "b": 132,
+        "w": 408,
+        "h": 55
+      },
+      "deck": {
+        "l": 14,
+        "t": 138,
+        "r": 318,
+        "b": 526,
+        "w": 304,
+        "h": 389
+      },
+      "head": {
+        "l": 642,
+        "t": 138,
+        "r": 946,
+        "b": 223,
+        "w": 304,
+        "h": 85
+      },
+      "solape": {
+        "deckHead": false,
+        "deckRail": false,
+        "headRail": false,
+        "deckTopbar": false,
+        "headTopbar": false
+      },
+      "botonesVisibles": 14,
+      "botonesPequenos": [],
+      "fueraHorizontal": [
+        {
+          "c": "",
+          "t": ""
+        }
+      ],
+      "texto": {
+        "brand": "Atlas de Luz",
+        "sub": "Siempre es hora dorada en algún lugar",
+        "tabs": [
+          "Tiempo",
+          "Lugares",
+          "Mapa",
+          "Capas"
+        ],
+        "switch": 0
+      },
+      "panelAbierto": true,
+      "panelTab": "Tiempo"
+    },
+    "zoom200-movil-195x422": {
+      "viewport": {
+        "w": 195,
+        "h": 422
+      },
+      "scrollW": 195,
+      "scrollH": 674,
+      "topbar": {
+        "l": 0,
+        "t": 66,
+        "r": 195,
+        "b": 107,
+        "w": 195,
+        "h": 41
+      },
+      "rail": {
+        "l": 9,
+        "t": 554,
+        "r": 186,
+        "b": 666,
+        "w": 177,
+        "h": 112
+      },
+      "deck": {
+        "l": 9,
+        "t": 384,
+        "r": 186,
+        "b": 553,
+        "w": 177,
+        "h": 169
+      },
+      "head": {
+        "l": 9,
+        "t": 118,
+        "r": 186,
+        "b": 212,
+        "w": 177,
+        "h": 94
+      },
+      "solape": {
+        "deckHead": false,
+        "deckRail": false,
+        "headRail": false,
+        "deckTopbar": false,
+        "headTopbar": false
+      },
+      "botonesVisibles": 14,
+      "botonesPequenos": [],
+      "fueraHorizontal": [
+        {
+          "c": "",
+          "t": ""
+        },
+        {
+          "c": "nav-link active",
+          "t": "03Atlas de LuzAtlas"
+        },
+        {
+          "c": "page-dots",
+          "t": "Secciones del sitio"
+        },
+        {
+          "c": "page-dot",
+          "t": "Ir a la sección 1"
+        },
+        {
+          "c": "page-dot",
+          "t": "Ir a la sección 2"
+        },
+        {
+          "c": "page-dot active",
+          "t": "Ir a la sección 3"
+        }
+      ],
+      "texto": {
+        "brand": "Atlas de Luz",
+        "sub": "Siempre es hora dorada en algún lugar",
+        "tabs": [
+          "Tiempo",
+          "Lugares",
+          "Mapa",
+          "Capas"
+        ],
+        "switch": 0
+      },
+      "panelAbierto": true,
+      "panelTab": "Tiempo"
+    }
+  },
+  "errores": []
+}
