@@ -1,0 +1,137 @@
+{
+  "steps": {
+    "base": {
+      "expanded": "true",
+      "body": true,
+      "switches": [
+        "geo-clouds-label=true",
+        "geo-lines-label=true",
+        "geo-borders-label=false"
+      ],
+      "fixed": "Siempre activos",
+      "detail": true,
+      "canvas": 1,
+      "gridStep": "15"
+    },
+    "07-fronteras-off-lineas-on": {
+      "expanded": "true",
+      "body": true,
+      "switches": [
+        "geo-clouds-label=true",
+        "geo-lines-label=true",
+        "geo-borders-label=false"
+      ],
+      "fixed": "Siempre activos",
+      "detail": true,
+      "canvas": 1,
+      "gridStep": "15"
+    },
+    "08-todas-off": {
+      "expanded": "true",
+      "body": true,
+      "switches": [
+        "geo-clouds-label=false",
+        "geo-lines-label=false",
+        "geo-borders-label=false"
+      ],
+      "fixed": "Siempre activos",
+      "detail": false,
+      "canvas": 1,
+      "gridStep": null
+    },
+    "escape-cierra": {
+      "expanded": "false",
+      "body": false,
+      "switches": [],
+      "detail": false,
+      "canvas": 1,
+      "gridStep": null
+    },
+    "reabierto-tras-escape": {
+      "expanded": "true",
+      "body": true,
+      "switches": [
+        "geo-clouds-label=true",
+        "geo-lines-label=true",
+        "geo-borders-label=false"
+      ],
+      "fixed": "Siempre activos",
+      "detail": true,
+      "canvas": 1,
+      "gridStep": "15"
+    },
+    "clic-fuera-cierra": {
+      "expanded": "false",
+      "body": false,
+      "switches": [],
+      "detail": false,
+      "canvas": 1,
+      "gridStep": null
+    },
+    "09-T3-menu": {
+      "expanded": "true",
+      "body": true,
+      "switches": [
+        "geo-clouds-label=true",
+        "geo-lines-label=true",
+        "geo-borders-label=false"
+      ],
+      "fixed": "Siempre activos",
+      "detail": true,
+      "canvas": 1,
+      "gridStep": "15"
+    },
+    "10-movil-menu": {
+      "expanded": "true",
+      "body": true,
+      "switches": [
+        "geo-clouds-label=true",
+        "geo-lines-label=true",
+        "geo-borders-label=false"
+      ],
+      "fixed": "Siempre activos",
+      "detail": true,
+      "canvas": 1,
+      "gridStep": "15"
+    }
+  },
+  "fps": [
+    {
+      "label": "desktop-1280-inicial",
+      "frames": 116,
+      "avgMs": 25.99,
+      "fps": 38,
+      "p95Ms": 16.8,
+      "memMB": 30.7
+    },
+    {
+      "label": "desktop-1280-todas-off",
+      "frames": 121,
+      "avgMs": 24.87,
+      "fps": 40,
+      "p95Ms": 16.8,
+      "memMB": 26.4
+    },
+    {
+      "label": "T3-600",
+      "frames": 174,
+      "avgMs": 17.25,
+      "fps": 58,
+      "p95Ms": 16.8,
+      "memMB": 33
+    },
+    {
+      "label": "movil-390-T3",
+      "frames": 177,
+      "avgMs": 16.98,
+      "fps": 59,
+      "p95Ms": 16.8,
+      "memMB": 26.2
+    }
+  ],
+  "ready": "{\"canvas\":1,\"w\":1280,\"cores\":16}",
+  "t3ready": "{\"w\":600,\"cores\":16,\"canvas\":1}",
+  "mobileReady": "{\"w\":390,\"h\":844,\"canvas\":1,\"overflowX\":false,\"scrollW\":390}",
+  "consoleErrors": [],
+  "consoleTotal": 9
+}

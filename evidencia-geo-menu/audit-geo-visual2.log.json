@@ -1,0 +1,89 @@
+{
+  "steps": {
+    "01-cerrado": {
+      "expanded": "false",
+      "body": false,
+      "switches": [],
+      "detail": false,
+      "canvas": 1,
+      "gridStep": null
+    },
+    "02-abierto": {
+      "expanded": "true",
+      "body": true,
+      "switches": [
+        "geo-clouds-label=true",
+        "geo-lines-label=true",
+        "geo-borders-label=false"
+      ],
+      "fixed": "Siempre activos",
+      "detail": true,
+      "canvas": 1,
+      "gridStep": "15"
+    },
+    "03-nubes-off": {
+      "expanded": "true",
+      "body": true,
+      "switches": [
+        "geo-clouds-label=false",
+        "geo-lines-label=true",
+        "geo-borders-label=false"
+      ],
+      "fixed": "Siempre activos",
+      "detail": true,
+      "canvas": 1,
+      "gridStep": "15"
+    },
+    "04-lineas-off": {
+      "expanded": "true",
+      "body": true,
+      "switches": [
+        "geo-clouds-label=true",
+        "geo-lines-label=false",
+        "geo-borders-label=false"
+      ],
+      "fixed": "Siempre activos",
+      "detail": false,
+      "canvas": 1,
+      "gridStep": null
+    },
+    "05-fronteras-off-lineas-on": {
+      "expanded": "true",
+      "body": true,
+      "switches": [
+        "geo-clouds-label=true",
+        "geo-lines-label=false",
+        "geo-borders-label=false"
+      ],
+      "fixed": "Siempre activos",
+      "detail": false,
+      "canvas": 1,
+      "gridStep": null
+    },
+    "06-lineas-off-fronteras-on": {
+      "expanded": "true",
+      "body": true,
+      "switches": [
+        "geo-clouds-label=true",
+        "geo-lines-label=false",
+        "geo-borders-label=true"
+      ],
+      "fixed": "Siempre activos",
+      "detail": false,
+      "canvas": 1,
+      "gridStep": null
+    }
+  },
+  "fps": [
+    {
+      "label": "desktop-1280-estado-inicial",
+      "frames": 122,
+      "avgMs": 25.31,
+      "fps": 40,
+      "p95Ms": 16.7,
+      "memMB": 27.7
+    }
+  ],
+  "ready": "{\"canvas\":1,\"btn\":true,\"w\":1280,\"cores\":16}",
+  "error": "Error: no encontrado: #geo-body [aria-labelledby=\"geo-borders-label\"]"
+}

@@ -1,0 +1,4 @@
+{
+  "ready": "{\"canvas\":1,\"btn\":true,\"w\":1280}",
+  "afterOpenClick": "{\"expanded\":\"true\",\"body\":true,\"switches\":3,\"checked\":[\"true\",\"true\",\"false\"],\"fixed\":\"Siempre activos\"}"
+}
