@@ -1,0 +1,1111 @@
+{
+  "fecha": "2026-12-15T22:03:53.771Z",
+  "origen": "http://localhost:56115",
+  "ciclosPerfil": [
+    {
+      "ciclo": 0,
+      "objetivo": "inicial",
+      "motor": true,
+      "tier": "T0",
+      "canvas": 1,
+      "videos": 0,
+      "etiquetas": 43,
+      "nodos": 293,
+      "heapMB": 44.9,
+      "decoders": {
+        "activeDecoders": 0,
+        "domElements": 0,
+        "playing": 0
+      },
+      "geo": 15,
+      "tex": 6,
+      "prog": 9,
+      "objetos": 26,
+      "cam": 2.892,
+      "nav": "world"
+    },
+    {
+      "ciclo": 1,
+      "objetivo": "T3",
+      "motor": true,
+      "tier": "T3",
+      "canvas": 1,
+      "videos": 0,
+      "etiquetas": 43,
+      "nodos": 293,
+      "heapMB": 37.8,
+      "decoders": {
+        "activeDecoders": 0,
+        "domElements": 0,
+        "playing": 0
+      },
+      "geo": 12,
+      "tex": 4,
+      "prog": 5,
+      "objetos": 24,
+      "cam": 2.892,
+      "nav": "world"
+    },
+    {
+      "ciclo": 2,
+      "objetivo": "T0",
+      "motor": true,
+      "tier": "T0",
+      "canvas": 1,
+      "videos": 0,
+      "etiquetas": 43,
+      "nodos": 293,
+      "heapMB": 39.1,
+      "decoders": {
+        "activeDecoders": 0,
+        "domElements": 0,
+        "playing": 0
+      },
+      "geo": 15,
+      "tex": 6,
+      "prog": 9,
+      "objetos": 26,
+      "cam": 2.892,
+      "nav": "world"
+    },
+    {
+      "ciclo": 3,
+      "objetivo": "T3",
+      "motor": true,
+      "tier": "T3",
+      "canvas": 1,
+      "videos": 0,
+      "etiquetas": 43,
+      "nodos": 293,
+      "heapMB": 39,
+      "decoders": {
+        "activeDecoders": 0,
+        "domElements": 0,
+        "playing": 0
+      },
+      "geo": 12,
+      "tex": 4,
+      "prog": 5,
+      "objetos": 24,
+      "cam": 2.892,
+      "nav": "world"
+    },
+    {
+      "ciclo": 4,
+      "objetivo": "T0",
+      "motor": true,
+      "tier": "T0",
+      "canvas": 1,
+      "videos": 0,
+      "etiquetas": 43,
+      "nodos": 293,
+      "heapMB": 39.1,
+      "decoders": {
+        "activeDecoders": 0,
+        "domElements": 0,
+        "playing": 0
+      },
+      "geo": 15,
+      "tex": 6,
+      "prog": 9,
+      "objetos": 26,
+      "cam": 2.892,
+      "nav": "world"
+    },
+    {
+      "ciclo": 5,
+      "objetivo": "T3",
+      "motor": true,
+      "tier": "T3",
+      "canvas": 1,
+      "videos": 0,
+      "etiquetas": 43,
+      "nodos": 293,
+      "heapMB": 38,
+      "decoders": {
+        "activeDecoders": 0,
+        "domElements": 0,
+        "playing": 0
+      },
+      "geo": 12,
+      "tex": 4,
+      "prog": 5,
+      "objetos": 24,
+      "cam": 2.892,
+      "nav": "world"
+    },
+    {
+      "ciclo": 6,
+      "objetivo": "T0",
+      "motor": true,
+      "tier": "T0",
+      "canvas": 1,
+      "videos": 0,
+      "etiquetas": 43,
+      "nodos": 293,
+      "heapMB": 39.2,
+      "decoders": {
+        "activeDecoders": 0,
+        "domElements": 0,
+        "playing": 0
+      },
+      "geo": 15,
+      "tex": 6,
+      "prog": 9,
+      "objetos": 26,
+      "cam": 2.892,
+      "nav": "world"
+    },
+    {
+      "ciclo": 7,
+      "objetivo": "T3",
+      "motor": true,
+      "tier": "T3",
+      "canvas": 1,
+      "videos": 0,
+      "etiquetas": 43,
+      "nodos": 293,
+      "heapMB": 38.1,
+      "decoders": {
+        "activeDecoders": 0,
+        "domElements": 0,
+        "playing": 0
+      },
+      "geo": 12,
+      "tex": 4,
+      "prog": 5,
+      "objetos": 24,
+      "cam": 2.892,
+      "nav": "world"
+    },
+    {
+      "ciclo": 8,
+      "objetivo": "T0",
+      "motor": true,
+      "tier": "T0",
+      "canvas": 1,
+      "videos": 0,
+      "etiquetas": 43,
+      "nodos": 293,
+      "heapMB": 39.3,
+      "decoders": {
+        "activeDecoders": 0,
+        "domElements": 0,
+        "playing": 0
+      },
+      "geo": 15,
+      "tex": 6,
+      "prog": 9,
+      "objetos": 26,
+      "cam": 2.892,
+      "nav": "world"
+    },
+    {
+      "ciclo": 9,
+      "objetivo": "T3",
+      "motor": true,
+      "tier": "T3",
+      "canvas": 1,
+      "videos": 0,
+      "etiquetas": 43,
+      "nodos": 293,
+      "heapMB": 38.2,
+      "decoders": {
+        "activeDecoders": 0,
+        "domElements": 0,
+        "playing": 0
+      },
+      "geo": 12,
+      "tex": 4,
+      "prog": 5,
+      "objetos": 24,
+      "cam": 2.892,
+      "nav": "world"
+    },
+    {
+      "ciclo": 10,
+      "objetivo": "T0",
+      "motor": true,
+      "tier": "T0",
+      "canvas": 1,
+      "videos": 0,
+      "etiquetas": 43,
+      "nodos": 293,
+      "heapMB": 39.3,
+      "decoders": {
+        "activeDecoders": 0,
+        "domElements": 0,
+        "playing": 0
+      },
+      "geo": 15,
+      "tex": 6,
+      "prog": 9,
+      "objetos": 26,
+      "cam": 2.892,
+      "nav": "world"
+    },
+    {
+      "ciclo": 11,
+      "objetivo": "T3",
+      "motor": true,
+      "tier": "T3",
+      "canvas": 1,
+      "videos": 0,
+      "etiquetas": 43,
+      "nodos": 293,
+      "heapMB": 38.1,
+      "decoders": {
+        "activeDecoders": 0,
+        "domElements": 0,
+        "playing": 0
+      },
+      "geo": 12,
+      "tex": 4,
+      "prog": 5,
+      "objetos": 24,
+      "cam": 2.892,
+      "nav": "world"
+    },
+    {
+      "ciclo": 12,
+      "objetivo": "T0",
+      "motor": true,
+      "tier": "T0",
+      "canvas": 1,
+      "videos": 0,
+      "etiquetas": 43,
+      "nodos": 293,
+      "heapMB": 39.3,
+      "decoders": {
+        "activeDecoders": 0,
+        "domElements": 0,
+        "playing": 0
+      },
+      "geo": 15,
+      "tex": 6,
+      "prog": 9,
+      "objetos": 26,
+      "cam": 2.892,
+      "nav": "world"
+    },
+    {
+      "ciclo": 13,
+      "objetivo": "T3",
+      "motor": true,
+      "tier": "T3",
+      "canvas": 1,
+      "videos": 0,
+      "etiquetas": 43,
+      "nodos": 293,
+      "heapMB": 38.2,
+      "decoders": {
+        "activeDecoders": 0,
+        "domElements": 0,
+        "playing": 0
+      },
+      "geo": 12,
+      "tex": 4,
+      "prog": 5,
+      "objetos": 24,
+      "cam": 2.892,
+      "nav": "world"
+    },
+    {
+      "ciclo": 14,
+      "objetivo": "T0",
+      "motor": true,
+      "tier": "T0",
+      "canvas": 1,
+      "videos": 0,
+      "etiquetas": 43,
+      "nodos": 293,
+      "heapMB": 39.4,
+      "decoders": {
+        "activeDecoders": 0,
+        "domElements": 0,
+        "playing": 0
+      },
+      "geo": 15,
+      "tex": 6,
+      "prog": 9,
+      "objetos": 26,
+      "cam": 2.892,
+      "nav": "world"
+    },
+    {
+      "ciclo": 15,
+      "objetivo": "T3",
+      "motor": true,
+      "tier": "T3",
+      "canvas": 1,
+      "videos": 0,
+      "etiquetas": 43,
+      "nodos": 293,
+      "heapMB": 39.3,
+      "decoders": {
+        "activeDecoders": 0,
+        "domElements": 0,
+        "playing": 0
+      },
+      "geo": 12,
+      "tex": 4,
+      "prog": 5,
+      "objetos": 24,
+      "cam": 2.892,
+      "nav": "world"
+    },
+    {
+      "ciclo": 16,
+      "objetivo": "T0",
+      "motor": true,
+      "tier": "T0",
+      "canvas": 1,
+      "videos": 0,
+      "etiquetas": 43,
+      "nodos": 293,
+      "heapMB": 39.4,
+      "decoders": {
+        "activeDecoders": 0,
+        "domElements": 0,
+        "playing": 0
+      },
+      "geo": 15,
+      "tex": 6,
+      "prog": 9,
+      "objetos": 26,
+      "cam": 2.892,
+      "nav": "world"
+    },
+    {
+      "ciclo": 17,
+      "objetivo": "T3",
+      "motor": true,
+      "tier": "T3",
+      "canvas": 1,
+      "videos": 0,
+      "etiquetas": 43,
+      "nodos": 293,
+      "heapMB": 39.3,
+      "decoders": {
+        "activeDecoders": 0,
+        "domElements": 0,
+        "playing": 0
+      },
+      "geo": 12,
+      "tex": 4,
+      "prog": 5,
+      "objetos": 24,
+      "cam": 2.892,
+      "nav": "world"
+    },
+    {
+      "ciclo": 18,
+      "objetivo": "T0",
+      "motor": true,
+      "tier": "T0",
+      "canvas": 1,
+      "videos": 0,
+      "etiquetas": 43,
+      "nodos": 293,
+      "heapMB": 39.4,
+      "decoders": {
+        "activeDecoders": 0,
+        "domElements": 0,
+        "playing": 0
+      },
+      "geo": 15,
+      "tex": 6,
+      "prog": 9,
+      "objetos": 26,
+      "cam": 2.892,
+      "nav": "world"
+    },
+    {
+      "ciclo": 19,
+      "objetivo": "T3",
+      "motor": true,
+      "tier": "T3",
+      "canvas": 1,
+      "videos": 0,
+      "etiquetas": 43,
+      "nodos": 293,
+      "heapMB": 38.3,
+      "decoders": {
+        "activeDecoders": 0,
+        "domElements": 0,
+        "playing": 0
+      },
+      "geo": 12,
+      "tex": 4,
+      "prog": 5,
+      "objetos": 24,
+      "cam": 2.892,
+      "nav": "world"
+    },
+    {
+      "ciclo": 20,
+      "objetivo": "T0",
+      "motor": true,
+      "tier": "T0",
+      "canvas": 1,
+      "videos": 0,
+      "etiquetas": 43,
+      "nodos": 293,
+      "heapMB": 39.4,
+      "decoders": {
+        "activeDecoders": 0,
+        "domElements": 0,
+        "playing": 0
+      },
+      "geo": 15,
+      "tex": 6,
+      "prog": 9,
+      "objetos": 26,
+      "cam": 2.892,
+      "nav": "world"
+    }
+  ],
+  "resizes": [
+    {
+      "tamano": "1366x768",
+      "enPais": {
+        "motor": true,
+        "tier": "T0",
+        "canvas": 1,
+        "videos": 2,
+        "etiquetas": 81,
+        "nodos": 350,
+        "heapMB": 39.5,
+        "decoders": {
+          "activeDecoders": 2,
+          "domElements": 2,
+          "playing": 2
+        },
+        "geo": 16,
+        "tex": 6,
+        "prog": 9,
+        "objetos": 27,
+        "cam": 2.8,
+        "nav": "country"
+      },
+      "enMundo": {
+        "motor": true,
+        "tier": "T0",
+        "canvas": 1,
+        "videos": 0,
+        "etiquetas": 101,
+        "nodos": 345,
+        "heapMB": 39.6,
+        "decoders": {
+          "activeDecoders": 0,
+          "domElements": 0,
+          "playing": 0
+        },
+        "geo": 16,
+        "tex": 6,
+        "prog": 9,
+        "objetos": 27,
+        "cam": 2.892,
+        "nav": "world"
+      }
+    },
+    {
+      "tamano": "1920x1080",
+      "enPais": {
+        "motor": true,
+        "tier": "T0",
+        "canvas": 1,
+        "videos": 2,
+        "etiquetas": 115,
+        "nodos": 384,
+        "heapMB": 39.9,
+        "decoders": {
+          "activeDecoders": 2,
+          "domElements": 2,
+          "playing": 2
+        },
+        "geo": 16,
+        "tex": 6,
+        "prog": 9,
+        "objetos": 27,
+        "cam": 2.8,
+        "nav": "country"
+      },
+      "enMundo": {
+        "motor": true,
+        "tier": "T0",
+        "canvas": 1,
+        "videos": 0,
+        "etiquetas": 117,
+        "nodos": 361,
+        "heapMB": 39.8,
+        "decoders": {
+          "activeDecoders": 0,
+          "domElements": 0,
+          "playing": 0
+        },
+        "geo": 16,
+        "tex": 6,
+        "prog": 9,
+        "objetos": 27,
+        "cam": 2.892,
+        "nav": "world"
+      }
+    },
+    {
+      "tamano": "900x1200",
+      "enPais": {
+        "motor": true,
+        "tier": "T0",
+        "canvas": 1,
+        "videos": 2,
+        "etiquetas": 122,
+        "nodos": 391,
+        "heapMB": 40,
+        "decoders": {
+          "activeDecoders": 2,
+          "domElements": 2,
+          "playing": 2
+        },
+        "geo": 16,
+        "tex": 6,
+        "prog": 9,
+        "objetos": 27,
+        "cam": 2.8,
+        "nav": "country"
+      },
+      "enMundo": {
+        "motor": true,
+        "tier": "T0",
+        "canvas": 1,
+        "videos": 0,
+        "etiquetas": 130,
+        "nodos": 374,
+        "heapMB": 40,
+        "decoders": {
+          "activeDecoders": 0,
+          "domElements": 0,
+          "playing": 0
+        },
+        "geo": 16,
+        "tex": 6,
+        "prog": 9,
+        "objetos": 27,
+        "cam": 3.506,
+        "nav": "world"
+      }
+    },
+    {
+      "tamano": "1920x1080",
+      "enPais": {
+        "motor": true,
+        "tier": "T0",
+        "canvas": 1,
+        "videos": 2,
+        "etiquetas": 131,
+        "nodos": 400,
+        "heapMB": 40.4,
+        "decoders": {
+          "activeDecoders": 2,
+          "domElements": 2,
+          "playing": 2
+        },
+        "geo": 16,
+        "tex": 6,
+        "prog": 9,
+        "objetos": 27,
+        "cam": 2.8,
+        "nav": "country"
+      },
+      "enMundo": {
+        "motor": true,
+        "tier": "T0",
+        "canvas": 1,
+        "videos": 0,
+        "etiquetas": 131,
+        "nodos": 375,
+        "heapMB": 40.2,
+        "decoders": {
+          "activeDecoders": 0,
+          "domElements": 0,
+          "playing": 0
+        },
+        "geo": 16,
+        "tex": 6,
+        "prog": 9,
+        "objetos": 27,
+        "cam": 2.892,
+        "nav": "world"
+      }
+    },
+    {
+      "tamano": "834x1112",
+      "enPais": {
+        "motor": true,
+        "tier": "T0",
+        "canvas": 1,
+        "videos": 2,
+        "etiquetas": 132,
+        "nodos": 401,
+        "heapMB": 40.6,
+        "decoders": {
+          "activeDecoders": 2,
+          "domElements": 2,
+          "playing": 2
+        },
+        "geo": 16,
+        "tex": 6,
+        "prog": 9,
+        "objetos": 27,
+        "cam": 2.8,
+        "nav": "country"
+      },
+      "enMundo": {
+        "motor": true,
+        "tier": "T0",
+        "canvas": 1,
+        "videos": 0,
+        "etiquetas": 134,
+        "nodos": 378,
+        "heapMB": 40.4,
+        "decoders": {
+          "activeDecoders": 0,
+          "domElements": 0,
+          "playing": 0
+        },
+        "geo": 16,
+        "tex": 6,
+        "prog": 9,
+        "objetos": 27,
+        "cam": 3.471,
+        "nav": "world"
+      }
+    },
+    {
+      "tamano": "1024x768",
+      "enPais": {
+        "motor": true,
+        "tier": "T0",
+        "canvas": 1,
+        "videos": 2,
+        "etiquetas": 134,
+        "nodos": 403,
+        "heapMB": 40.8,
+        "decoders": {
+          "activeDecoders": 2,
+          "domElements": 2,
+          "playing": 2
+        },
+        "geo": 16,
+        "tex": 6,
+        "prog": 9,
+        "objetos": 27,
+        "cam": 2.8,
+        "nav": "country"
+      },
+      "enMundo": {
+        "motor": true,
+        "tier": "T0",
+        "canvas": 1,
+        "videos": 0,
+        "etiquetas": 135,
+        "nodos": 379,
+        "heapMB": 40.6,
+        "decoders": {
+          "activeDecoders": 0,
+          "domElements": 0,
+          "playing": 0
+        },
+        "geo": 16,
+        "tex": 6,
+        "prog": 9,
+        "objetos": 27,
+        "cam": 2.892,
+        "nav": "world"
+      }
+    },
+    {
+      "tamano": "1920x1080",
+      "enPais": {
+        "motor": true,
+        "tier": "T0",
+        "canvas": 1,
+        "videos": 2,
+        "etiquetas": 135,
+        "nodos": 404,
+        "heapMB": 40.8,
+        "decoders": {
+          "activeDecoders": 2,
+          "domElements": 2,
+          "playing": 2
+        },
+        "geo": 16,
+        "tex": 6,
+        "prog": 9,
+        "objetos": 27,
+        "cam": 2.8,
+        "nav": "country"
+      },
+      "enMundo": {
+        "motor": true,
+        "tier": "T0",
+        "canvas": 1,
+        "videos": 0,
+        "etiquetas": 135,
+        "nodos": 379,
+        "heapMB": 40.8,
+        "decoders": {
+          "activeDecoders": 0,
+          "domElements": 0,
+          "playing": 0
+        },
+        "geo": 16,
+        "tex": 6,
+        "prog": 9,
+        "objetos": 27,
+        "cam": 2.892,
+        "nav": "world"
+      }
+    },
+    {
+      "tamano": "390x844",
+      "enPais": {
+        "motor": true,
+        "tier": "T0",
+        "canvas": 1,
+        "videos": 2,
+        "etiquetas": 137,
+        "nodos": 406,
+        "heapMB": 41,
+        "decoders": {
+          "activeDecoders": 2,
+          "domElements": 2,
+          "playing": 2
+        },
+        "geo": 16,
+        "tex": 6,
+        "prog": 9,
+        "objetos": 27,
+        "cam": 2.8,
+        "nav": "country"
+      },
+      "enMundo": {
+        "motor": true,
+        "tier": "T0",
+        "canvas": 1,
+        "videos": 0,
+        "etiquetas": 140,
+        "nodos": 384,
+        "heapMB": 41,
+        "decoders": {
+          "activeDecoders": 0,
+          "domElements": 0,
+          "playing": 0
+        },
+        "geo": 16,
+        "tex": 6,
+        "prog": 9,
+        "objetos": 27,
+        "cam": 4.675,
+        "nav": "world"
+      }
+    },
+    {
+      "tamano": "1920x1080",
+      "enPais": {
+        "motor": true,
+        "tier": "T0",
+        "canvas": 1,
+        "videos": 2,
+        "etiquetas": 140,
+        "nodos": 409,
+        "heapMB": 41.2,
+        "decoders": {
+          "activeDecoders": 2,
+          "domElements": 2,
+          "playing": 2
+        },
+        "geo": 16,
+        "tex": 6,
+        "prog": 9,
+        "objetos": 27,
+        "cam": 2.8,
+        "nav": "country"
+      },
+      "enMundo": {
+        "motor": true,
+        "tier": "T0",
+        "canvas": 1,
+        "videos": 0,
+        "etiquetas": 140,
+        "nodos": 384,
+        "heapMB": 41.2,
+        "decoders": {
+          "activeDecoders": 0,
+          "domElements": 0,
+          "playing": 0
+        },
+        "geo": 16,
+        "tex": 6,
+        "prog": 9,
+        "objetos": 27,
+        "cam": 2.892,
+        "nav": "world"
+      }
+    },
+    {
+      "tamano": "1440x900",
+      "enPais": {
+        "motor": true,
+        "tier": "T0",
+        "canvas": 1,
+        "videos": 2,
+        "etiquetas": 141,
+        "nodos": 410,
+        "heapMB": 41.5,
+        "decoders": {
+          "activeDecoders": 2,
+          "domElements": 2,
+          "playing": 2
+        },
+        "geo": 16,
+        "tex": 6,
+        "prog": 9,
+        "objetos": 27,
+        "cam": 2.8,
+        "nav": "country"
+      },
+      "enMundo": {
+        "motor": true,
+        "tier": "T0",
+        "canvas": 1,
+        "videos": 0,
+        "etiquetas": 146,
+        "nodos": 390,
+        "heapMB": 41.4,
+        "decoders": {
+          "activeDecoders": 0,
+          "domElements": 0,
+          "playing": 0
+        },
+        "geo": 16,
+        "tex": 6,
+        "prog": 9,
+        "objetos": 27,
+        "cam": 2.892,
+        "nav": "world"
+      }
+    }
+  ],
+  "visibilidad": [],
+  "rutas": [
+    {
+      "vuelta": 1,
+      "fuera": {
+        "canvas": 0,
+        "atlas": false
+      },
+      "dentro": {
+        "motor": true,
+        "tier": "T0",
+        "canvas": 1,
+        "videos": 0,
+        "etiquetas": 43,
+        "nodos": 293,
+        "heapMB": 68.6,
+        "decoders": {
+          "activeDecoders": 0,
+          "domElements": 0,
+          "playing": 0
+        },
+        "geo": 15,
+        "tex": 6,
+        "prog": 9,
+        "objetos": 26,
+        "cam": 2.892,
+        "nav": "world"
+      }
+    },
+    {
+      "vuelta": 2,
+      "fuera": {
+        "canvas": 0,
+        "atlas": false
+      },
+      "dentro": {
+        "motor": true,
+        "tier": "T0",
+        "canvas": 1,
+        "videos": 0,
+        "etiquetas": 43,
+        "nodos": 293,
+        "heapMB": 81,
+        "decoders": {
+          "activeDecoders": 0,
+          "domElements": 0,
+          "playing": 0
+        },
+        "geo": 15,
+        "tex": 6,
+        "prog": 9,
+        "objetos": 26,
+        "cam": 2.892,
+        "nav": "world"
+      }
+    },
+    {
+      "vuelta": 3,
+      "fuera": {
+        "canvas": 0,
+        "atlas": false
+      },
+      "dentro": {
+        "motor": true,
+        "tier": "T0",
+        "canvas": 1,
+        "videos": 0,
+        "etiquetas": 43,
+        "nodos": 293,
+        "heapMB": 108.1,
+        "decoders": {
+          "activeDecoders": 0,
+          "domElements": 0,
+          "playing": 0
+        },
+        "geo": 15,
+        "tex": 7,
+        "prog": 9,
+        "objetos": 26,
+        "cam": 2.892,
+        "nav": "world"
+      }
+    },
+    {
+      "vuelta": 4,
+      "fuera": {
+        "canvas": 0,
+        "atlas": false
+      },
+      "dentro": {
+        "motor": true,
+        "tier": "T0",
+        "canvas": 1,
+        "videos": 0,
+        "etiquetas": 43,
+        "nodos": 293,
+        "heapMB": 127.9,
+        "decoders": {
+          "activeDecoders": 0,
+          "domElements": 0,
+          "playing": 0
+        },
+        "geo": 15,
+        "tex": 7,
+        "prog": 9,
+        "objetos": 26,
+        "cam": 2.892,
+        "nav": "world"
+      }
+    },
+    {
+      "vuelta": 5,
+      "fuera": {
+        "canvas": 0,
+        "atlas": false
+      },
+      "dentro": {
+        "motor": true,
+        "tier": "T0",
+        "canvas": 1,
+        "videos": 0,
+        "etiquetas": 43,
+        "nodos": 293,
+        "heapMB": 135.8,
+        "decoders": {
+          "activeDecoders": 0,
+          "domElements": 0,
+          "playing": 0
+        },
+        "geo": 15,
+        "tex": 6,
+        "prog": 9,
+        "objetos": 26,
+        "cam": 2.892,
+        "nav": "world"
+      }
+    }
+  ],
+  "errores": [],
+  "portal": {
+    "ciclos": [
+      {
+        "vuelta": 1,
+        "abierto": {
+          "fase": "immersive",
+          "abierto": true,
+          "estado": "playing",
+          "videos": 1,
+          "portal": true,
+          "decoders": {
+            "activeDecoders": 0,
+            "domElements": 0,
+            "playing": 0
+          },
+          "titulo": "Sídney · Australia"
+        },
+        "cerrado": {
+          "fase": "idle",
+          "abierto": false,
+          "estado": "idle",
+          "videos": 2,
+          "portal": false,
+          "decoders": {
+            "activeDecoders": 2,
+            "domElements": 2,
+            "playing": 2
+          },
+          "titulo": ""
+        }
+      },
+      {
+        "vuelta": 2,
+        "abierto": {
+          "fase": "immersive",
+          "abierto": true,
+          "estado": "playing",
+          "videos": 1,
+          "portal": true,
+          "decoders": {
+            "activeDecoders": 0,
+            "domElements": 0,
+            "playing": 0
+          },
+          "titulo": "Sídney · Australia"
+        },
+        "cerrado": {
+          "fase": "idle",
+          "abierto": false,
+          "estado": "idle",
+          "videos": 2,
+          "portal": false,
+          "decoders": {
+            "activeDecoders": 2,
+            "domElements": 2,
+            "playing": 2
+          },
+          "titulo": ""
+        }
+      }
+    ],
+    "previewsAntes": {
+      "activeDecoders": 2,
+      "domElements": 2,
+      "playing": 2
+    },
+    "previewsDespues": {
+      "activeDecoders": 2,
+      "domElements": 2,
+      "playing": 2
+    }
+  }
+}

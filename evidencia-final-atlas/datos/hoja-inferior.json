@@ -1,0 +1,518 @@
+{
+  "fecha": "2026-12-15T23:02:00.677Z",
+  "tablet": {
+    "cerrada": {
+      "motor": true,
+      "tier": "T1",
+      "d": 3.5059,
+      "R": 388.8,
+      "centro": {
+        "x": 450,
+        "y": 666.1
+      },
+      "disco": {
+        "top": 277.3,
+        "bottom": 1054.9,
+        "left": 61.2,
+        "right": 838.8
+      },
+      "canvas": {
+        "top": 164.6,
+        "bottom": 1168,
+        "w": 810,
+        "h": 1003
+      },
+      "deck": null,
+      "frame": {
+        "bottomInset": 0,
+        "fitDistance": 3.50586006093807,
+        "viewOffset": false
+      },
+      "inset": 0,
+      "dentroHoja": 0,
+      "etiquetas": 35,
+      "debajoDeHoja": 0
+    },
+    "capturaCerrada": "capturas/hoja-tablet-cerrada.png",
+    "transicion": [
+      {
+        "ms": 60,
+        "y": 666.1,
+        "R": 388.8,
+        "d": 3.5059,
+        "inset": 450
+      },
+      {
+        "ms": 120,
+        "y": 666.1,
+        "R": 388.8,
+        "d": 3.5059,
+        "inset": 450
+      },
+      {
+        "ms": 180,
+        "y": 524.5,
+        "R": 291.66,
+        "d": 5.8303,
+        "inset": 450
+      },
+      {
+        "ms": 240,
+        "y": 478.8,
+        "R": 275.87,
+        "d": 6.5806,
+        "inset": 450
+      },
+      {
+        "ms": 300,
+        "y": 455.1,
+        "R": 269.08,
+        "d": 6.9703,
+        "inset": 450
+      },
+      {
+        "ms": 360,
+        "y": 447.4,
+        "R": 267.06,
+        "d": 7.096,
+        "inset": 450
+      },
+      {
+        "ms": 420,
+        "y": 444,
+        "R": 266.16,
+        "d": 7.1529,
+        "inset": 450
+      },
+      {
+        "ms": 480,
+        "y": 442.4,
+        "R": 265.77,
+        "d": 7.1786,
+        "inset": 450
+      },
+      {
+        "ms": 540,
+        "y": 441.7,
+        "R": 265.59,
+        "d": 7.1902,
+        "inset": 450
+      },
+      {
+        "ms": 600,
+        "y": 441.4,
+        "R": 265.51,
+        "d": 7.1955,
+        "inset": 450
+      },
+      {
+        "ms": 660,
+        "y": 441.1,
+        "R": 265.51,
+        "d": 7.1979,
+        "inset": 450
+      },
+      {
+        "ms": 720,
+        "y": 441.1,
+        "R": 265.47,
+        "d": 7.1989,
+        "inset": 450
+      },
+      {
+        "ms": 780,
+        "y": 441.1,
+        "R": 265.46,
+        "d": 7.1994,
+        "inset": 450
+      },
+      {
+        "ms": 840,
+        "y": 441.1,
+        "R": 265.45,
+        "d": 7.1996,
+        "inset": 450
+      }
+    ],
+    "abierta": {
+      "motor": true,
+      "tier": "T1",
+      "d": 7.1997,
+      "R": 265.44,
+      "centro": {
+        "x": 450,
+        "y": 441.1
+      },
+      "disco": {
+        "top": 175.6,
+        "bottom": 706.5,
+        "left": 184.6,
+        "right": 715.4
+      },
+      "canvas": {
+        "top": 164.6,
+        "bottom": 1168,
+        "w": 810,
+        "h": 1003
+      },
+      "deck": {
+        "top": 718.5,
+        "bottom": 1091.2,
+        "height": 372.7,
+        "left": 57,
+        "right": 843
+      },
+      "frame": {
+        "bottomInset": 450,
+        "fitDistance": 7.1998220476698345,
+        "viewOffset": true
+      },
+      "inset": 450,
+      "dentroHoja": 0,
+      "etiquetas": 58,
+      "debajoDeHoja": 0
+    },
+    "capturaAbierta": "capturas/hoja-tablet-abierta.png",
+    "lugares": {
+      "motor": true,
+      "tier": "T1",
+      "d": 4.7104,
+      "R": 357.11,
+      "centro": {
+        "x": 450,
+        "y": 536.6
+      },
+      "disco": {
+        "top": 179.5,
+        "bottom": 893.7,
+        "left": 92.9,
+        "right": 807.1
+      },
+      "canvas": {
+        "top": 164.6,
+        "bottom": 1168,
+        "w": 810,
+        "h": 1003
+      },
+      "deck": {
+        "top": 909.4,
+        "bottom": 1091.2,
+        "height": 181.8,
+        "left": 57,
+        "right": 843
+      },
+      "frame": {
+        "bottomInset": 259,
+        "fitDistance": 4.710339216087906,
+        "viewOffset": true
+      },
+      "inset": 259,
+      "dentroHoja": 0,
+      "etiquetas": 68,
+      "debajoDeHoja": 0
+    },
+    "vueltaTiempo": {
+      "motor": true,
+      "tier": "T1",
+      "d": 7.1997,
+      "R": 265.44,
+      "centro": {
+        "x": 450,
+        "y": 441.1
+      },
+      "disco": {
+        "top": 175.7,
+        "bottom": 706.5,
+        "left": 184.6,
+        "right": 715.4
+      },
+      "canvas": {
+        "top": 164.6,
+        "bottom": 1168,
+        "w": 810,
+        "h": 1003
+      },
+      "deck": {
+        "top": 718.5,
+        "bottom": 1091.2,
+        "height": 372.7,
+        "left": 57,
+        "right": 843
+      },
+      "frame": {
+        "bottomInset": 450,
+        "fitDistance": 7.1998220476698345,
+        "viewOffset": true
+      },
+      "inset": 450,
+      "dentroHoja": 0,
+      "etiquetas": 69,
+      "debajoDeHoja": 0
+    },
+    "horizontal": {
+      "motor": true,
+      "tier": "T1",
+      "d": 2.8921,
+      "R": 328.31,
+      "centro": {
+        "x": 600,
+        "y": 525.8
+      },
+      "disco": {
+        "top": 197.5,
+        "bottom": 854.1,
+        "left": 271.7,
+        "right": 928.3
+      },
+      "canvas": {
+        "top": 183.8,
+        "bottom": 868,
+        "w": 1080,
+        "h": 684
+      },
+      "deck": {
+        "top": 345.1,
+        "bottom": 706.6,
+        "height": 361.5,
+        "left": 138.4,
+        "right": 458.4
+      },
+      "frame": {
+        "bottomInset": 0,
+        "fitDistance": 2.8920255681653138,
+        "viewOffset": false
+      },
+      "inset": 0,
+      "dentroHoja": 0.187,
+      "etiquetas": 77,
+      "debajoDeHoja": 0
+    },
+    "deVueltaVertical": {
+      "motor": true,
+      "tier": "T1",
+      "d": 7.1997,
+      "R": 265.44,
+      "centro": {
+        "x": 450,
+        "y": 441.1
+      },
+      "disco": {
+        "top": 175.6,
+        "bottom": 706.5,
+        "left": 184.6,
+        "right": 715.4
+      },
+      "canvas": {
+        "top": 164.6,
+        "bottom": 1168,
+        "w": 810,
+        "h": 1003
+      },
+      "deck": {
+        "top": 718.5,
+        "bottom": 1091.2,
+        "height": 372.7,
+        "left": 57,
+        "right": 843
+      },
+      "frame": {
+        "bottomInset": 450,
+        "fitDistance": 7.1998220476698345,
+        "viewOffset": true
+      },
+      "inset": 450,
+      "dentroHoja": 0,
+      "etiquetas": 79,
+      "debajoDeHoja": 0
+    },
+    "trasArrastreCorto": {
+      "motor": true,
+      "tier": "T1",
+      "d": 7.1997,
+      "R": 265.44,
+      "centro": {
+        "x": 450,
+        "y": 441.1
+      },
+      "disco": {
+        "top": 175.6,
+        "bottom": 706.5,
+        "left": 184.6,
+        "right": 715.4
+      },
+      "canvas": {
+        "top": 164.6,
+        "bottom": 1168,
+        "w": 810,
+        "h": 1003
+      },
+      "deck": {
+        "top": 718.5,
+        "bottom": 1091.2,
+        "height": 372.7,
+        "left": 57,
+        "right": 843
+      },
+      "frame": {
+        "bottomInset": 450,
+        "fitDistance": 7.1998220476698345,
+        "viewOffset": true
+      },
+      "inset": 450,
+      "dentroHoja": 0,
+      "etiquetas": 79,
+      "debajoDeHoja": 0
+    },
+    "trasArrastreLargo": {
+      "motor": true,
+      "tier": "T1",
+      "d": 3.506,
+      "R": 388.79,
+      "centro": {
+        "x": 450,
+        "y": 666.1
+      },
+      "disco": {
+        "top": 277.3,
+        "bottom": 1054.9,
+        "left": 61.2,
+        "right": 838.8
+      },
+      "canvas": {
+        "top": 164.6,
+        "bottom": 1168,
+        "w": 810,
+        "h": 1003
+      },
+      "deck": null,
+      "frame": {
+        "bottomInset": 0,
+        "fitDistance": 3.50586006093807,
+        "viewOffset": false
+      },
+      "inset": 0,
+      "dentroHoja": 0,
+      "etiquetas": 81,
+      "debajoDeHoja": 0
+    },
+    "capturaRestaurada": "capturas/hoja-tablet-restaurada.png",
+    "restauracion": {
+      "deltaCentroY": 0,
+      "deltaR": -0.01,
+      "deltaD": 0.0001,
+      "viewOffsetAlCerrar": false,
+      "insetAlCerrar": 0
+    }
+  },
+  "movil": {
+    "cerrada": {
+      "motor": true,
+      "tier": "T3",
+      "d": 4.6749,
+      "R": 168,
+      "centro": {
+        "x": 195,
+        "y": 485.7
+      },
+      "disco": {
+        "top": 317.7,
+        "bottom": 653.7,
+        "left": 27,
+        "right": 363
+      },
+      "canvas": {
+        "top": 191.2,
+        "bottom": 780,
+        "w": 350,
+        "h": 589
+      },
+      "deck": null,
+      "frame": {
+        "bottomInset": 0,
+        "fitDistance": 4.67486634851874,
+        "viewOffset": false
+      },
+      "inset": 0,
+      "dentroHoja": 0,
+      "etiquetas": 14,
+      "debajoDeHoja": 0
+    },
+    "capasAbierta": {
+      "motor": true,
+      "tier": "T3",
+      "d": 8.1837,
+      "R": 141.6,
+      "centro": {
+        "x": 195,
+        "y": 338.7
+      },
+      "disco": {
+        "top": 197.1,
+        "bottom": 480.3,
+        "left": 53.4,
+        "right": 336.6
+      },
+      "canvas": {
+        "top": 191.2,
+        "bottom": 780,
+        "w": 350,
+        "h": 589
+      },
+      "deck": {
+        "top": 486.3,
+        "bottom": 712.8,
+        "height": 226.6,
+        "left": 28,
+        "right": 362
+      },
+      "frame": {
+        "bottomInset": 294,
+        "fitDistance": 8.183831655207985,
+        "viewOffset": true
+      },
+      "inset": 294,
+      "dentroHoja": 0,
+      "etiquetas": 23,
+      "debajoDeHoja": 0
+    },
+    "captura": "capturas/hoja-movil-capas.png",
+    "cerradaOtraVez": {
+      "motor": true,
+      "tier": "T3",
+      "d": 4.675,
+      "R": 168,
+      "centro": {
+        "x": 195,
+        "y": 485.7
+      },
+      "disco": {
+        "top": 317.7,
+        "bottom": 653.7,
+        "left": 27,
+        "right": 363
+      },
+      "canvas": {
+        "top": 191.2,
+        "bottom": 780,
+        "w": 350,
+        "h": 589
+      },
+      "deck": null,
+      "frame": {
+        "bottomInset": 0,
+        "fitDistance": 4.67486634851874,
+        "viewOffset": false
+      },
+      "inset": 0,
+      "dentroHoja": 0,
+      "etiquetas": 28,
+      "debajoDeHoja": 0
+    },
+    "restauracion": {
+      "deltaCentroY": 0,
+      "deltaR": 0,
+      "deltaD": 0.0001
+    }
+  },
+  "errores": []
+}

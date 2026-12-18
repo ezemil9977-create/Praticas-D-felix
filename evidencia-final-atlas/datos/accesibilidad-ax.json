@@ -1,0 +1,2030 @@
+{
+  "fecha": "2026-12-16T00:05:36.736Z",
+  "escenarios": {
+    "mundo": {
+      "globo": {
+        "role": "image",
+        "name": "Globo terráqueo 3D de Atlas de Luz. Arrastra para girar y usa la rueda o dos dedos para acercar.",
+        "props": {},
+        "ignored": false
+      },
+      "rail": [
+        {
+          "role": "button",
+          "name": "Tiempo",
+          "props": {
+            "invalid": "false",
+            "focusable": true,
+            "expanded": true,
+            "controls": "atlas-deck"
+          },
+          "ignored": false
+        },
+        {
+          "role": "button",
+          "name": "Lugares",
+          "props": {
+            "invalid": "false",
+            "focusable": true,
+            "expanded": false,
+            "controls": "atlas-deck"
+          },
+          "ignored": false
+        },
+        {
+          "role": "button",
+          "name": "Mapa",
+          "props": {
+            "invalid": "false",
+            "focusable": true,
+            "expanded": false,
+            "controls": "atlas-deck"
+          },
+          "ignored": false
+        },
+        {
+          "role": "none",
+          "name": "",
+          "props": {},
+          "ignored": true
+        }
+      ],
+      "interruptores": [
+        {
+          "role": "switch",
+          "name": "Nubes",
+          "props": {
+            "invalid": "false",
+            "focusable": true,
+            "checked": "true"
+          },
+          "ignored": false
+        },
+        {
+          "role": "switch",
+          "name": "Divisiones entre países",
+          "props": {
+            "invalid": "false",
+            "focusable": true,
+            "checked": "false"
+          },
+          "ignored": false
+        },
+        {
+          "role": "switch",
+          "name": "Líneas geográficas",
+          "props": {
+            "invalid": "false",
+            "focusable": true,
+            "checked": "true"
+          },
+          "ignored": false
+        }
+      ],
+      "hoja": {
+        "role": "region",
+        "name": "Controles del globo",
+        "props": {},
+        "ignored": false
+      },
+      "tituloHoja": {
+        "role": "heading",
+        "name": "TIEMPO",
+        "props": {
+          "level": 3
+        },
+        "ignored": false
+      },
+      "cerrarHoja": {
+        "role": "button",
+        "name": "Cerrar controles del globo",
+        "props": {
+          "invalid": "false",
+          "focusable": true
+        },
+        "ignored": false
+      },
+      "modos": [
+        {
+          "role": "button",
+          "name": "EN VIVO",
+          "props": {
+            "invalid": "false",
+            "focusable": true,
+            "pressed": "true"
+          },
+          "ignored": false
+        },
+        {
+          "role": "button",
+          "name": "AMANECER",
+          "props": {
+            "invalid": "false",
+            "focusable": true,
+            "pressed": "false"
+          },
+          "ignored": false
+        },
+        {
+          "role": "button",
+          "name": "ATARDECER",
+          "props": {
+            "invalid": "false",
+            "focusable": true,
+            "pressed": "false"
+          },
+          "ignored": false
+        },
+        {
+          "role": "button",
+          "name": "NOCHE",
+          "props": {
+            "invalid": "false",
+            "focusable": true,
+            "pressed": "false"
+          },
+          "ignored": false
+        }
+      ],
+      "slider": {
+        "role": "slider",
+        "name": "Hora UTC simulada",
+        "props": {
+          "invalid": "false",
+          "focusable": true,
+          "settable": true,
+          "orientation": "horizontal",
+          "valuemin": 0,
+          "valuemax": 1439,
+          "valuetext": "5"
+        },
+        "ignored": false
+      },
+      "fecha": {
+        "role": "Date",
+        "name": "Fecha UTC simulada",
+        "props": {
+          "invalid": "false",
+          "focusable": true,
+          "settable": true
+        },
+        "ignored": false
+      },
+      "ahora": {
+        "role": "button",
+        "name": "AHORA",
+        "props": {
+          "invalid": "false",
+          "focusable": true
+        },
+        "ignored": false
+      },
+      "regionViva": {
+        "role": "paragraph",
+        "name": "",
+        "props": {
+          "live": "polite",
+          "atomic": false,
+          "relevant": "additions text"
+        },
+        "ignored": false
+      }
+    },
+    "busqueda": {
+      "campo": {
+        "role": "searchbox",
+        "name": "BUSCAR DESTINO O PAÍS",
+        "props": {
+          "invalid": "false",
+          "focusable": true,
+          "editable": "plaintext",
+          "settable": true,
+          "hasPopup": "listbox"
+        },
+        "ignored": false
+      },
+      "etiqueta": {
+        "role": "LabelText",
+        "name": "",
+        "props": {},
+        "ignored": false
+      },
+      "resultados": [
+        {
+          "role": "button",
+          "name": "Sídney Australia",
+          "props": {
+            "invalid": "false",
+            "focusable": true
+          },
+          "ignored": false
+        }
+      ],
+      "lista": {
+        "role": "listbox",
+        "name": "Resultados de búsqueda",
+        "props": {
+          "multiselectable": false,
+          "orientation": "vertical",
+          "required": false
+        },
+        "ignored": false
+      },
+      "activoDescendiente": {
+        "expanded": "true",
+        "activedescendant": "atlas-search-opt-0",
+        "seleccionada": "atlas-search-opt-0"
+      }
+    },
+    "pais": {
+      "migas": {
+        "role": "navigation",
+        "name": "Nivel de navegación",
+        "props": {},
+        "ignored": false
+      },
+      "paisActual": {
+        "role": "generic",
+        "name": "",
+        "props": {},
+        "ignored": false
+      },
+      "regionDestinos": {
+        "role": "region",
+        "name": "Destinos del país",
+        "props": {},
+        "ignored": false
+      },
+      "tituloDestinos": {
+        "role": "heading",
+        "name": "Australia · 3 destinos",
+        "props": {
+          "level": 3
+        },
+        "ignored": false
+      },
+      "volver": {
+        "role": "button",
+        "name": "← VOLVER AL MUNDO",
+        "props": {
+          "invalid": "false",
+          "focusable": true
+        },
+        "ignored": false
+      },
+      "destinos": [
+        {
+          "role": "button",
+          "name": "Sídney -33.86°, 151.22°",
+          "props": {
+            "invalid": "false",
+            "focusable": true,
+            "pressed": "true"
+          },
+          "ignored": false
+        },
+        {
+          "role": "button",
+          "name": "Gran Barrera de Coral -16.05°, 145.85°",
+          "props": {
+            "invalid": "false",
+            "focusable": true,
+            "pressed": "false"
+          },
+          "ignored": false
+        },
+        {
+          "role": "button",
+          "name": "Uluru -25.34°, 131.04°",
+          "props": {
+            "invalid": "false",
+            "focusable": true,
+            "pressed": "false"
+          },
+          "ignored": false
+        }
+      ],
+      "jugar": [
+        {
+          "role": "button",
+          "name": "VER VÍDEO",
+          "props": {
+            "invalid": "false",
+            "focusable": true
+          },
+          "ignored": false
+        },
+        {
+          "role": "button",
+          "name": "VER VÍDEO",
+          "props": {
+            "invalid": "false",
+            "focusable": true
+          },
+          "ignored": false
+        },
+        {
+          "role": "button",
+          "name": "VER VÍDEO",
+          "props": {
+            "invalid": "false",
+            "focusable": true
+          },
+          "ignored": false
+        }
+      ],
+      "seleccionado": {
+        "role": "region",
+        "name": "Destino seleccionado",
+        "props": {},
+        "ignored": false
+      },
+      "acciones": [
+        {
+          "role": "button",
+          "name": "VER EN EL GLOBO",
+          "props": {
+            "invalid": "false",
+            "focusable": true
+          },
+          "ignored": false
+        },
+        {
+          "role": "button",
+          "name": "VER VÍDEO",
+          "props": {
+            "invalid": "false",
+            "focusable": true
+          },
+          "ignored": false
+        },
+        {
+          "role": "button",
+          "name": "QUITAR SELECCIÓN",
+          "props": {
+            "invalid": "false",
+            "focusable": true
+          },
+          "ignored": false
+        }
+      ]
+    },
+    "capas": {
+      "antes": [
+        {
+          "role": "switch",
+          "name": "Nubes",
+          "props": {
+            "invalid": "false",
+            "focusable": true,
+            "checked": "true"
+          },
+          "ignored": false
+        },
+        {
+          "role": "switch",
+          "name": "Fronteras",
+          "props": {
+            "invalid": "false",
+            "focusable": true,
+            "checked": "false"
+          },
+          "ignored": false
+        },
+        {
+          "role": "switch",
+          "name": "Líneas geográficas",
+          "props": {
+            "invalid": "false",
+            "focusable": true,
+            "checked": "true"
+          },
+          "ignored": false
+        }
+      ],
+      "despues": [
+        {
+          "role": "switch",
+          "name": "Nubes",
+          "props": {
+            "invalid": "false",
+            "focusable": true,
+            "checked": "false"
+          },
+          "ignored": false
+        },
+        {
+          "role": "switch",
+          "name": "Fronteras",
+          "props": {
+            "invalid": "false",
+            "focusable": true,
+            "checked": "false"
+          },
+          "ignored": false
+        },
+        {
+          "role": "switch",
+          "name": "Líneas geográficas",
+          "props": {
+            "invalid": "false",
+            "focusable": true,
+            "checked": "true"
+          },
+          "ignored": false
+        }
+      ],
+      "titulo": {
+        "role": "region",
+        "name": "Capas del globo",
+        "props": {},
+        "ignored": false
+      }
+    },
+    "inmersivo": {
+      "dialogo": {
+        "role": "dialog",
+        "name": "Sídney · Australia",
+        "props": {
+          "modal": true
+        },
+        "ignored": false
+      },
+      "titulo": {
+        "role": "heading",
+        "name": "Sídney · Australia",
+        "props": {
+          "level": 3
+        },
+        "ignored": false
+      },
+      "cerrar": {
+        "role": "button",
+        "name": "VOLVER AL GLOBO",
+        "props": {
+          "invalid": "false",
+          "focusable": true
+        },
+        "ignored": false
+      },
+      "estado": {
+        "role": "status",
+        "name": "",
+        "props": {
+          "live": "polite",
+          "atomic": true,
+          "relevant": "additions text"
+        },
+        "ignored": false
+      },
+      "play": {
+        "role": "button",
+        "name": "Pausar",
+        "props": {
+          "invalid": "false",
+          "focusable": true
+        },
+        "ignored": false
+      },
+      "progreso": {
+        "role": "slider",
+        "name": "Progreso del vídeo",
+        "props": {
+          "invalid": "false",
+          "focusable": true,
+          "settable": true,
+          "orientation": "horizontal",
+          "valuemin": 0,
+          "valuemax": 1000,
+          "valuetext": "236"
+        },
+        "ignored": false
+      },
+      "sonido": {
+        "role": "button",
+        "name": "Silenciar",
+        "props": {
+          "invalid": "false",
+          "focusable": true
+        },
+        "ignored": false
+      },
+      "ambiente": {
+        "role": "button",
+        "name": "Desactivar iluminación ambiental",
+        "props": {
+          "invalid": "false",
+          "focusable": true,
+          "pressed": "true"
+        },
+        "ignored": false
+      },
+      "video": {
+        "role": "Video",
+        "name": "Vídeo de Sídney · Australia",
+        "props": {},
+        "ignored": false
+      },
+      "playTrasPausar": {
+        "role": "button",
+        "name": "Reproducir",
+        "props": {
+          "invalid": "false",
+          "focusable": true
+        },
+        "ignored": false
+      },
+      "sonidoTrasClic": {
+        "role": "button",
+        "name": "Activar sonido",
+        "props": {
+          "invalid": "false",
+          "focusable": true
+        },
+        "ignored": false
+      },
+      "ambienteTrasClic": {
+        "role": "button",
+        "name": "Activar iluminación ambiental",
+        "props": {
+          "invalid": "false",
+          "focusable": true,
+          "pressed": "false"
+        },
+        "ignored": false
+      }
+    },
+    "teclado": [
+      {
+        "role": "generic",
+        "name": "",
+        "props": {},
+        "clase": "BODY"
+      },
+      {
+        "role": "link",
+        "name": "Saltar al contenido principal",
+        "props": {
+          "focusable": true,
+          "focused": true,
+          "url": "http://localhost:61142/#app-main"
+        },
+        "clase": "skip-link"
+      },
+      {
+        "role": "link",
+        "name": "Prácticas D. Félix — inicio",
+        "props": {
+          "focusable": true,
+          "focused": true,
+          "url": "http://localhost:61142/seccion1"
+        },
+        "clase": "logo"
+      },
+      {
+        "role": "link",
+        "name": "LICEO SANCHA",
+        "props": {
+          "focusable": true,
+          "focused": true,
+          "url": "http://localhost:61142/seccion1"
+        },
+        "clase": "nav-link"
+      },
+      {
+        "role": "link",
+        "name": "TECNODIGITAL",
+        "props": {
+          "focusable": true,
+          "focused": true,
+          "url": "http://localhost:61142/seccion2"
+        },
+        "clase": "nav-link"
+      },
+      {
+        "role": "link",
+        "name": "ATLAS DE LUZ",
+        "props": {
+          "focusable": true,
+          "focused": true,
+          "url": "http://localhost:61142/seccion3"
+        },
+        "clase": "nav-link active"
+      },
+      {
+        "role": "button",
+        "name": "Ir a la sección 1",
+        "props": {
+          "invalid": "false",
+          "focusable": true,
+          "focused": true
+        },
+        "clase": "page-dot"
+      },
+      {
+        "role": "button",
+        "name": "Ir a la sección 2",
+        "props": {
+          "invalid": "false",
+          "focusable": true,
+          "focused": true
+        },
+        "clase": "page-dot"
+      },
+      {
+        "role": "button",
+        "name": "Ir a la sección 3",
+        "props": {
+          "invalid": "false",
+          "focusable": true,
+          "focused": true
+        },
+        "clase": "page-dot active"
+      },
+      {
+        "role": "button",
+        "name": "Sídney, Australia",
+        "props": {
+          "focusable": true,
+          "focused": true
+        },
+        "clase": "VIDEO"
+      },
+      {
+        "role": "button",
+        "name": "Gran Barrera de Coral, Australia",
+        "props": {
+          "focusable": true,
+          "focused": true
+        },
+        "clase": "VIDEO"
+      },
+      {
+        "role": "button",
+        "name": "MUNDO",
+        "props": {
+          "invalid": "false",
+          "focusable": true,
+          "focused": true
+        },
+        "clase": "navcrumb-btn"
+      },
+      {
+        "role": "button",
+        "name": "← VOLVER AL MUNDO",
+        "props": {
+          "invalid": "false",
+          "focusable": true,
+          "focused": true
+        },
+        "clase": "navdest-back"
+      },
+      {
+        "role": "button",
+        "name": "Sídney -33.86°, 151.22°",
+        "props": {
+          "invalid": "false",
+          "focusable": true,
+          "focused": true,
+          "pressed": "true"
+        },
+        "clase": "navdest-pick"
+      },
+      {
+        "role": "button",
+        "name": "VER VÍDEO",
+        "props": {
+          "invalid": "false",
+          "focusable": true,
+          "focused": true
+        },
+        "clase": "navdest-play"
+      },
+      {
+        "role": "button",
+        "name": "Gran Barrera de Coral -16.05°, 145.85°",
+        "props": {
+          "invalid": "false",
+          "focusable": true,
+          "focused": true,
+          "pressed": "false"
+        },
+        "clase": "navdest-pick"
+      },
+      {
+        "role": "button",
+        "name": "VER VÍDEO",
+        "props": {
+          "invalid": "false",
+          "focusable": true,
+          "focused": true
+        },
+        "clase": "navdest-play"
+      },
+      {
+        "role": "button",
+        "name": "Uluru -25.34°, 131.04°",
+        "props": {
+          "invalid": "false",
+          "focusable": true,
+          "focused": true,
+          "pressed": "false"
+        },
+        "clase": "navdest-pick"
+      },
+      {
+        "role": "button",
+        "name": "VER VÍDEO",
+        "props": {
+          "invalid": "false",
+          "focusable": true,
+          "focused": true
+        },
+        "clase": "navdest-play"
+      },
+      {
+        "role": "button",
+        "name": "VER EN EL GLOBO",
+        "props": {
+          "invalid": "false",
+          "focusable": true,
+          "focused": true
+        },
+        "clase": "selecteddest-btn"
+      },
+      {
+        "role": "button",
+        "name": "VER VÍDEO",
+        "props": {
+          "invalid": "false",
+          "focusable": true,
+          "focused": true
+        },
+        "clase": "selecteddest-btn selecteddest-btn--play"
+      },
+      {
+        "role": "button",
+        "name": "QUITAR SELECCIÓN",
+        "props": {
+          "invalid": "false",
+          "focusable": true,
+          "focused": true
+        },
+        "clase": "selecteddest-btn"
+      },
+      {
+        "role": "button",
+        "name": "Tiempo",
+        "props": {
+          "invalid": "false",
+          "focusable": true,
+          "focused": true,
+          "expanded": false,
+          "controls": "atlas-deck"
+        },
+        "clase": "rail-btn decktab"
+      },
+      {
+        "role": "button",
+        "name": "Lugares",
+        "props": {
+          "invalid": "false",
+          "focusable": true,
+          "focused": true,
+          "expanded": false,
+          "controls": "atlas-deck"
+        },
+        "clase": "rail-btn decktab"
+      },
+      {
+        "role": "button",
+        "name": "Mapa",
+        "props": {
+          "invalid": "false",
+          "focusable": true,
+          "focused": true,
+          "expanded": false,
+          "controls": "atlas-deck"
+        },
+        "clase": "rail-btn decktab"
+      },
+      {
+        "role": "switch",
+        "name": "Nubes",
+        "props": {
+          "invalid": "false",
+          "focusable": true,
+          "focused": true,
+          "checked": "false"
+        },
+        "clase": "rail-btn rail-layer"
+      },
+      {
+        "role": "switch",
+        "name": "Divisiones entre países",
+        "props": {
+          "invalid": "false",
+          "focusable": true,
+          "focused": true,
+          "checked": "false"
+        },
+        "clase": "rail-btn rail-layer"
+      },
+      {
+        "role": "switch",
+        "name": "Líneas geográficas",
+        "props": {
+          "invalid": "false",
+          "focusable": true,
+          "focused": true,
+          "checked": "true"
+        },
+        "clase": "rail-btn rail-layer rail-btn--on"
+      },
+      {
+        "role": "button",
+        "name": "Cerrar controles del globo",
+        "props": {
+          "invalid": "false",
+          "focusable": true,
+          "focused": true
+        },
+        "clase": "deck-close"
+      },
+      {
+        "role": "switch",
+        "name": "Nubes",
+        "props": {
+          "invalid": "false",
+          "focusable": true,
+          "focused": true,
+          "checked": "false"
+        },
+        "clase": "geo-switch"
+      },
+      {
+        "role": "switch",
+        "name": "Fronteras",
+        "props": {
+          "invalid": "false",
+          "focusable": true,
+          "focused": true,
+          "checked": "false"
+        },
+        "clase": "geo-switch"
+      },
+      {
+        "role": "switch",
+        "name": "Líneas geográficas",
+        "props": {
+          "invalid": "false",
+          "focusable": true,
+          "focused": true,
+          "checked": "true"
+        },
+        "clase": "geo-switch geo-switch--on"
+      },
+      {
+        "role": "link",
+        "name": "Saltar al contenido principal",
+        "props": {
+          "focusable": true,
+          "focused": true,
+          "url": "http://localhost:61142/#app-main"
+        },
+        "clase": "skip-link"
+      },
+      {
+        "role": "link",
+        "name": "Prácticas D. Félix — inicio",
+        "props": {
+          "focusable": true,
+          "focused": true,
+          "url": "http://localhost:61142/seccion1"
+        },
+        "clase": "logo"
+      },
+      {
+        "role": "link",
+        "name": "LICEO SANCHA",
+        "props": {
+          "focusable": true,
+          "focused": true,
+          "url": "http://localhost:61142/seccion1"
+        },
+        "clase": "nav-link"
+      },
+      {
+        "role": "link",
+        "name": "TECNODIGITAL",
+        "props": {
+          "focusable": true,
+          "focused": true,
+          "url": "http://localhost:61142/seccion2"
+        },
+        "clase": "nav-link"
+      },
+      {
+        "role": "link",
+        "name": "ATLAS DE LUZ",
+        "props": {
+          "focusable": true,
+          "focused": true,
+          "url": "http://localhost:61142/seccion3"
+        },
+        "clase": "nav-link active"
+      },
+      {
+        "role": "button",
+        "name": "Ir a la sección 1",
+        "props": {
+          "invalid": "false",
+          "focusable": true,
+          "focused": true
+        },
+        "clase": "page-dot"
+      }
+    ],
+    "fallback2d": {
+      "activo": true,
+      "region": {
+        "role": "region",
+        "name": "Atlas en modo de lista (sin 3D)",
+        "props": {},
+        "ignored": false
+      },
+      "titulos": [
+        {
+          "role": "heading",
+          "name": "AMÉRICA DEL NORTE",
+          "props": {
+            "level": 2
+          },
+          "ignored": false
+        },
+        {
+          "role": "heading",
+          "name": "AMÉRICA CENTRAL Y EL CARIBE",
+          "props": {
+            "level": 2
+          },
+          "ignored": false
+        },
+        {
+          "role": "heading",
+          "name": "AMÉRICA DEL SUR",
+          "props": {
+            "level": 2
+          },
+          "ignored": false
+        },
+        {
+          "role": "heading",
+          "name": "EUROPA",
+          "props": {
+            "level": 2
+          },
+          "ignored": false
+        },
+        {
+          "role": "heading",
+          "name": "ÁFRICA",
+          "props": {
+            "level": 2
+          },
+          "ignored": false
+        },
+        {
+          "role": "heading",
+          "name": "ASIA",
+          "props": {
+            "level": 2
+          },
+          "ignored": false
+        },
+        {
+          "role": "heading",
+          "name": "OCEANÍA",
+          "props": {
+            "level": 2
+          },
+          "ignored": false
+        }
+      ],
+      "destinos": [
+        {
+          "role": "button",
+          "name": "Nueva York Estados Unidos",
+          "props": {
+            "invalid": "false",
+            "focusable": true
+          },
+          "ignored": false
+        },
+        {
+          "role": "button",
+          "name": "Banff Canadá",
+          "props": {
+            "invalid": "false",
+            "focusable": true
+          },
+          "ignored": false
+        },
+        {
+          "role": "button",
+          "name": "Parque Nacional de Yosemite Estados Unidos",
+          "props": {
+            "invalid": "false",
+            "focusable": true
+          },
+          "ignored": false
+        },
+        {
+          "role": "button",
+          "name": "Punta Cana República Dominicana",
+          "props": {
+            "invalid": "false",
+            "focusable": true
+          },
+          "ignored": false
+        },
+        {
+          "role": "button",
+          "name": "Santo Domingo República Dominicana",
+          "props": {
+            "invalid": "false",
+            "focusable": true
+          },
+          "ignored": false
+        },
+        {
+          "role": "button",
+          "name": "Samaná República Dominicana",
+          "props": {
+            "invalid": "false",
+            "focusable": true
+          },
+          "ignored": false
+        },
+        {
+          "role": "button",
+          "name": "Río de Janeiro Brasil",
+          "props": {
+            "invalid": "false",
+            "focusable": true
+          },
+          "ignored": false
+        },
+        {
+          "role": "button",
+          "name": "Machu Picchu Perú",
+          "props": {
+            "invalid": "false",
+            "focusable": true
+          },
+          "ignored": false
+        },
+        {
+          "role": "button",
+          "name": "Patagonia Argentina",
+          "props": {
+            "invalid": "false",
+            "focusable": true
+          },
+          "ignored": false
+        },
+        {
+          "role": "button",
+          "name": "Cataratas del Iguazú Argentina",
+          "props": {
+            "invalid": "false",
+            "focusable": true
+          },
+          "ignored": false
+        },
+        {
+          "role": "button",
+          "name": "Desierto de Atacama Chile",
+          "props": {
+            "invalid": "false",
+            "focusable": true
+          },
+          "ignored": false
+        },
+        {
+          "role": "button",
+          "name": "Salar de Uyuni Bolivia",
+          "props": {
+            "invalid": "false",
+            "focusable": true
+          },
+          "ignored": false
+        },
+        {
+          "role": "button",
+          "name": "Torres del Paine Chile",
+          "props": {
+            "invalid": "false",
+            "focusable": true
+          },
+          "ignored": false
+        },
+        {
+          "role": "button",
+          "name": "Roma Italia",
+          "props": {
+            "invalid": "false",
+            "focusable": true
+          },
+          "ignored": false
+        },
+        {
+          "role": "button",
+          "name": "Santorini Grecia",
+          "props": {
+            "invalid": "false",
+            "focusable": true
+          },
+          "ignored": false
+        },
+        {
+          "role": "button",
+          "name": "París Francia",
+          "props": {
+            "invalid": "false",
+            "focusable": true
+          },
+          "ignored": false
+        },
+        {
+          "role": "button",
+          "name": "Alpes suizos Suiza",
+          "props": {
+            "invalid": "false",
+            "focusable": true
+          },
+          "ignored": false
+        },
+        {
+          "role": "button",
+          "name": "Venecia Italia",
+          "props": {
+            "invalid": "false",
+            "focusable": true
+          },
+          "ignored": false
+        },
+        {
+          "role": "button",
+          "name": "Skógafoss Islandia",
+          "props": {
+            "invalid": "false",
+            "focusable": true
+          },
+          "ignored": false
+        },
+        {
+          "role": "button",
+          "name": "Barcelona España",
+          "props": {
+            "invalid": "false",
+            "focusable": true
+          },
+          "ignored": false
+        },
+        {
+          "role": "button",
+          "name": "Costa Amalfitana Italia",
+          "props": {
+            "invalid": "false",
+            "focusable": true
+          },
+          "ignored": false
+        },
+        {
+          "role": "button",
+          "name": "Islandia – Diamond Beach Islandia",
+          "props": {
+            "invalid": "false",
+            "focusable": true
+          },
+          "ignored": false
+        },
+        {
+          "role": "button",
+          "name": "Capadocia Turquía",
+          "props": {
+            "invalid": "false",
+            "focusable": true
+          },
+          "ignored": false
+        },
+        {
+          "role": "button",
+          "name": "Estambul Turquía",
+          "props": {
+            "invalid": "false",
+            "focusable": true
+          },
+          "ignored": false
+        },
+        {
+          "role": "button",
+          "name": "Islas Lofoten Noruega",
+          "props": {
+            "invalid": "false",
+            "focusable": true
+          },
+          "ignored": false
+        },
+        {
+          "role": "button",
+          "name": "Sossusvlei Namibia",
+          "props": {
+            "invalid": "false",
+            "focusable": true
+          },
+          "ignored": false
+        },
+        {
+          "role": "button",
+          "name": "Ciudad del Cabo Sudáfrica",
+          "props": {
+            "invalid": "false",
+            "focusable": true
+          },
+          "ignored": false
+        },
+        {
+          "role": "button",
+          "name": "Marrakech Marruecos",
+          "props": {
+            "invalid": "false",
+            "focusable": true
+          },
+          "ignored": false
+        },
+        {
+          "role": "button",
+          "name": "Serengeti Tanzania",
+          "props": {
+            "invalid": "false",
+            "focusable": true
+          },
+          "ignored": false
+        },
+        {
+          "role": "button",
+          "name": "Cataratas Victoria Zimbabue",
+          "props": {
+            "invalid": "false",
+            "focusable": true
+          },
+          "ignored": false
+        },
+        {
+          "role": "button",
+          "name": "Guiza Egipto",
+          "props": {
+            "invalid": "false",
+            "focusable": true
+          },
+          "ignored": false
+        },
+        {
+          "role": "button",
+          "name": "Zanzíbar Tanzania",
+          "props": {
+            "invalid": "false",
+            "focusable": true
+          },
+          "ignored": false
+        },
+        {
+          "role": "button",
+          "name": "Avenida de los Baobabs Madagascar",
+          "props": {
+            "invalid": "false",
+            "focusable": true
+          },
+          "ignored": false
+        },
+        {
+          "role": "button",
+          "name": "Kioto Japón",
+          "props": {
+            "invalid": "false",
+            "focusable": true
+          },
+          "ignored": false
+        },
+        {
+          "role": "button",
+          "name": "Bali Indonesia",
+          "props": {
+            "invalid": "false",
+            "focusable": true
+          },
+          "ignored": false
+        },
+        {
+          "role": "button",
+          "name": "Dubái Emiratos Árabes Unidos",
+          "props": {
+            "invalid": "false",
+            "focusable": true
+          },
+          "ignored": false
+        },
+        {
+          "role": "button",
+          "name": "Taj Mahal India",
+          "props": {
+            "invalid": "false",
+            "focusable": true
+          },
+          "ignored": false
+        },
+        {
+          "role": "button",
+          "name": "Bahía de Ha Long Vietnam",
+          "props": {
+            "invalid": "false",
+            "focusable": true
+          },
+          "ignored": false
+        },
+        {
+          "role": "button",
+          "name": "Petra Jordania",
+          "props": {
+            "invalid": "false",
+            "focusable": true
+          },
+          "ignored": false
+        },
+        {
+          "role": "button",
+          "name": "Tokio Japón",
+          "props": {
+            "invalid": "false",
+            "focusable": true
+          },
+          "ignored": false
+        },
+        {
+          "role": "button",
+          "name": "Monte Fuji Japón",
+          "props": {
+            "invalid": "false",
+            "focusable": true
+          },
+          "ignored": false
+        },
+        {
+          "role": "button",
+          "name": "Gran Muralla China China",
+          "props": {
+            "invalid": "false",
+            "focusable": true
+          },
+          "ignored": false
+        },
+        {
+          "role": "button",
+          "name": "Wadi Rum Jordania",
+          "props": {
+            "invalid": "false",
+            "focusable": true
+          },
+          "ignored": false
+        },
+        {
+          "role": "button",
+          "name": "Angkor Wat Camboya",
+          "props": {
+            "invalid": "false",
+            "focusable": true
+          },
+          "ignored": false
+        },
+        {
+          "role": "button",
+          "name": "Maldivas Maldivas",
+          "props": {
+            "invalid": "false",
+            "focusable": true
+          },
+          "ignored": false
+        },
+        {
+          "role": "button",
+          "name": "Sídney Australia",
+          "props": {
+            "invalid": "false",
+            "focusable": true
+          },
+          "ignored": false
+        },
+        {
+          "role": "button",
+          "name": "Milford Sound Nueva Zelanda",
+          "props": {
+            "invalid": "false",
+            "focusable": true
+          },
+          "ignored": false
+        },
+        {
+          "role": "button",
+          "name": "Bora Bora Polinesia Francesa",
+          "props": {
+            "invalid": "false",
+            "focusable": true
+          },
+          "ignored": false
+        },
+        {
+          "role": "button",
+          "name": "Gran Barrera de Coral Australia",
+          "props": {
+            "invalid": "false",
+            "focusable": true
+          },
+          "ignored": false
+        },
+        {
+          "role": "button",
+          "name": "Uluru Australia",
+          "props": {
+            "invalid": "false",
+            "focusable": true
+          },
+          "ignored": false
+        }
+      ],
+      "videos": [
+        {
+          "role": "button",
+          "name": "VER VÍDEO",
+          "props": {
+            "invalid": "false",
+            "focusable": true
+          },
+          "ignored": false
+        },
+        {
+          "role": "button",
+          "name": "VER VÍDEO",
+          "props": {
+            "invalid": "false",
+            "focusable": true
+          },
+          "ignored": false
+        },
+        {
+          "role": "button",
+          "name": "VER VÍDEO",
+          "props": {
+            "invalid": "false",
+            "focusable": true
+          },
+          "ignored": false
+        },
+        {
+          "role": "button",
+          "name": "VER VÍDEO",
+          "props": {
+            "invalid": "false",
+            "focusable": true
+          },
+          "ignored": false
+        },
+        {
+          "role": "button",
+          "name": "VER VÍDEO",
+          "props": {
+            "invalid": "false",
+            "focusable": true
+          },
+          "ignored": false
+        },
+        {
+          "role": "button",
+          "name": "VER VÍDEO",
+          "props": {
+            "invalid": "false",
+            "focusable": true
+          },
+          "ignored": false
+        },
+        {
+          "role": "button",
+          "name": "VER VÍDEO",
+          "props": {
+            "invalid": "false",
+            "focusable": true
+          },
+          "ignored": false
+        },
+        {
+          "role": "button",
+          "name": "VER VÍDEO",
+          "props": {
+            "invalid": "false",
+            "focusable": true
+          },
+          "ignored": false
+        },
+        {
+          "role": "button",
+          "name": "VER VÍDEO",
+          "props": {
+            "invalid": "false",
+            "focusable": true
+          },
+          "ignored": false
+        },
+        {
+          "role": "button",
+          "name": "VER VÍDEO",
+          "props": {
+            "invalid": "false",
+            "focusable": true
+          },
+          "ignored": false
+        },
+        {
+          "role": "button",
+          "name": "VER VÍDEO",
+          "props": {
+            "invalid": "false",
+            "focusable": true
+          },
+          "ignored": false
+        },
+        {
+          "role": "button",
+          "name": "VER VÍDEO",
+          "props": {
+            "invalid": "false",
+            "focusable": true
+          },
+          "ignored": false
+        },
+        {
+          "role": "button",
+          "name": "VER VÍDEO",
+          "props": {
+            "invalid": "false",
+            "focusable": true
+          },
+          "ignored": false
+        },
+        {
+          "role": "button",
+          "name": "VER VÍDEO",
+          "props": {
+            "invalid": "false",
+            "focusable": true
+          },
+          "ignored": false
+        },
+        {
+          "role": "button",
+          "name": "VER VÍDEO",
+          "props": {
+            "invalid": "false",
+            "focusable": true
+          },
+          "ignored": false
+        },
+        {
+          "role": "button",
+          "name": "VER VÍDEO",
+          "props": {
+            "invalid": "false",
+            "focusable": true
+          },
+          "ignored": false
+        },
+        {
+          "role": "button",
+          "name": "VER VÍDEO",
+          "props": {
+            "invalid": "false",
+            "focusable": true
+          },
+          "ignored": false
+        },
+        {
+          "role": "button",
+          "name": "VER VÍDEO",
+          "props": {
+            "invalid": "false",
+            "focusable": true
+          },
+          "ignored": false
+        },
+        {
+          "role": "button",
+          "name": "VER VÍDEO",
+          "props": {
+            "invalid": "false",
+            "focusable": true
+          },
+          "ignored": false
+        },
+        {
+          "role": "button",
+          "name": "VER VÍDEO",
+          "props": {
+            "invalid": "false",
+            "focusable": true
+          },
+          "ignored": false
+        },
+        {
+          "role": "button",
+          "name": "VER VÍDEO",
+          "props": {
+            "invalid": "false",
+            "focusable": true
+          },
+          "ignored": false
+        },
+        {
+          "role": "button",
+          "name": "VER VÍDEO",
+          "props": {
+            "invalid": "false",
+            "focusable": true
+          },
+          "ignored": false
+        },
+        {
+          "role": "button",
+          "name": "VER VÍDEO",
+          "props": {
+            "invalid": "false",
+            "focusable": true
+          },
+          "ignored": false
+        },
+        {
+          "role": "button",
+          "name": "VER VÍDEO",
+          "props": {
+            "invalid": "false",
+            "focusable": true
+          },
+          "ignored": false
+        },
+        {
+          "role": "button",
+          "name": "VER VÍDEO",
+          "props": {
+            "invalid": "false",
+            "focusable": true
+          },
+          "ignored": false
+        },
+        {
+          "role": "button",
+          "name": "VER VÍDEO",
+          "props": {
+            "invalid": "false",
+            "focusable": true
+          },
+          "ignored": false
+        },
+        {
+          "role": "button",
+          "name": "VER VÍDEO",
+          "props": {
+            "invalid": "false",
+            "focusable": true
+          },
+          "ignored": false
+        },
+        {
+          "role": "button",
+          "name": "VER VÍDEO",
+          "props": {
+            "invalid": "false",
+            "focusable": true
+          },
+          "ignored": false
+        },
+        {
+          "role": "button",
+          "name": "VER VÍDEO",
+          "props": {
+            "invalid": "false",
+            "focusable": true
+          },
+          "ignored": false
+        },
+        {
+          "role": "button",
+          "name": "VER VÍDEO",
+          "props": {
+            "invalid": "false",
+            "focusable": true
+          },
+          "ignored": false
+        },
+        {
+          "role": "button",
+          "name": "VER VÍDEO",
+          "props": {
+            "invalid": "false",
+            "focusable": true
+          },
+          "ignored": false
+        },
+        {
+          "role": "button",
+          "name": "VER VÍDEO",
+          "props": {
+            "invalid": "false",
+            "focusable": true
+          },
+          "ignored": false
+        },
+        {
+          "role": "button",
+          "name": "VER VÍDEO",
+          "props": {
+            "invalid": "false",
+            "focusable": true
+          },
+          "ignored": false
+        },
+        {
+          "role": "button",
+          "name": "VER VÍDEO",
+          "props": {
+            "invalid": "false",
+            "focusable": true
+          },
+          "ignored": false
+        },
+        {
+          "role": "button",
+          "name": "VER VÍDEO",
+          "props": {
+            "invalid": "false",
+            "focusable": true
+          },
+          "ignored": false
+        },
+        {
+          "role": "button",
+          "name": "VER VÍDEO",
+          "props": {
+            "invalid": "false",
+            "focusable": true
+          },
+          "ignored": false
+        },
+        {
+          "role": "button",
+          "name": "VER VÍDEO",
+          "props": {
+            "invalid": "false",
+            "focusable": true
+          },
+          "ignored": false
+        },
+        {
+          "role": "button",
+          "name": "VER VÍDEO",
+          "props": {
+            "invalid": "false",
+            "focusable": true
+          },
+          "ignored": false
+        },
+        {
+          "role": "button",
+          "name": "VER VÍDEO",
+          "props": {
+            "invalid": "false",
+            "focusable": true
+          },
+          "ignored": false
+        },
+        {
+          "role": "button",
+          "name": "VER VÍDEO",
+          "props": {
+            "invalid": "false",
+            "focusable": true
+          },
+          "ignored": false
+        },
+        {
+          "role": "button",
+          "name": "VER VÍDEO",
+          "props": {
+            "invalid": "false",
+            "focusable": true
+          },
+          "ignored": false
+        },
+        {
+          "role": "button",
+          "name": "VER VÍDEO",
+          "props": {
+            "invalid": "false",
+            "focusable": true
+          },
+          "ignored": false
+        },
+        {
+          "role": "button",
+          "name": "VER VÍDEO",
+          "props": {
+            "invalid": "false",
+            "focusable": true
+          },
+          "ignored": false
+        },
+        {
+          "role": "button",
+          "name": "VER VÍDEO",
+          "props": {
+            "invalid": "false",
+            "focusable": true
+          },
+          "ignored": false
+        },
+        {
+          "role": "button",
+          "name": "VER VÍDEO",
+          "props": {
+            "invalid": "false",
+            "focusable": true
+          },
+          "ignored": false
+        },
+        {
+          "role": "button",
+          "name": "VER VÍDEO",
+          "props": {
+            "invalid": "false",
+            "focusable": true
+          },
+          "ignored": false
+        },
+        {
+          "role": "button",
+          "name": "VER VÍDEO",
+          "props": {
+            "invalid": "false",
+            "focusable": true
+          },
+          "ignored": false
+        },
+        {
+          "role": "button",
+          "name": "VER VÍDEO",
+          "props": {
+            "invalid": "false",
+            "focusable": true
+          },
+          "ignored": false
+        },
+        {
+          "role": "button",
+          "name": "VER VÍDEO",
+          "props": {
+            "invalid": "false",
+            "focusable": true
+          },
+          "ignored": false
+        },
+        {
+          "role": "button",
+          "name": "VER VÍDEO",
+          "props": {
+            "invalid": "false",
+            "focusable": true
+          },
+          "ignored": false
+        }
+      ]
+    },
+    "movil": {
+      "rail": [
+        {
+          "role": "button",
+          "name": "Tiempo",
+          "props": {
+            "invalid": "false",
+            "focusable": true,
+            "expanded": false,
+            "controls": "atlas-deck"
+          },
+          "ignored": false
+        },
+        {
+          "role": "button",
+          "name": "Lugares",
+          "props": {
+            "invalid": "false",
+            "focusable": true,
+            "expanded": false,
+            "controls": "atlas-deck"
+          },
+          "ignored": false
+        },
+        {
+          "role": "button",
+          "name": "Mapa",
+          "props": {
+            "invalid": "false",
+            "focusable": true,
+            "expanded": false,
+            "controls": "atlas-deck"
+          },
+          "ignored": false
+        },
+        {
+          "role": "button",
+          "name": "Capas",
+          "props": {
+            "invalid": "false",
+            "focusable": true,
+            "expanded": true,
+            "controls": "atlas-deck"
+          },
+          "ignored": false
+        }
+      ],
+      "hoja": {
+        "role": "region",
+        "name": "Controles del globo",
+        "props": {},
+        "ignored": false
+      },
+      "tituloHoja": {
+        "role": "heading",
+        "name": "CAPAS",
+        "props": {
+          "level": 3
+        },
+        "ignored": false
+      },
+      "cerrarHoja": {
+        "role": "button",
+        "name": "Cerrar controles del globo",
+        "props": {
+          "invalid": "false",
+          "focusable": true
+        },
+        "ignored": false
+      },
+      "asa": {
+        "role": "none",
+        "name": "",
+        "props": {},
+        "ignored": true
+      },
+      "capas": [
+        {
+          "role": "switch",
+          "name": "Nubes",
+          "props": {
+            "invalid": "false",
+            "focusable": true,
+            "checked": "true"
+          },
+          "ignored": false
+        },
+        {
+          "role": "switch",
+          "name": "Fronteras",
+          "props": {
+            "invalid": "false",
+            "focusable": true,
+            "checked": "false"
+          },
+          "ignored": false
+        },
+        {
+          "role": "switch",
+          "name": "Líneas geográficas",
+          "props": {
+            "invalid": "false",
+            "focusable": true,
+            "checked": "true"
+          },
+          "ignored": false
+        }
+      ]
+    }
+  },
+  "errores": []
+}

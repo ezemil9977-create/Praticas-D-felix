@@ -1,0 +1,577 @@
+{
+  "fecha": "2026-12-15T23:14:39.985Z",
+  "pasos": {
+    "mismoNivel": {
+      "antes": {
+        "tier": "T0",
+        "tierAnfitrion": "T0",
+        "escena": 1,
+        "d": 2.1,
+        "yaw": 2.63911,
+        "pitch": -0.59088,
+        "targetYaw": 2.6392,
+        "targetPitch": -0.59091,
+        "targetDistance": 2.1,
+        "encuadre": {
+          "bottomInset": 0,
+          "fitDistance": 2.8920255681653138,
+          "viewOffset": false
+        },
+        "nav": {
+          "nivel": "country",
+          "pais": "Australia",
+          "destino": 40
+        },
+        "buffer": {
+          "w": 1728,
+          "h": 848,
+          "cssW": 1728,
+          "cssH": 848
+        },
+        "memoria": {
+          "geo": 16,
+          "tex": 6,
+          "prog": 9
+        },
+        "nodos": 362,
+        "canvases": 1
+      },
+      "despues": {
+        "tier": "T0",
+        "tierAnfitrion": "T0",
+        "escena": 1,
+        "d": 2.1,
+        "yaw": 2.63911,
+        "pitch": -0.59088,
+        "targetYaw": 2.6392,
+        "targetPitch": -0.59091,
+        "targetDistance": 2.1,
+        "encuadre": {
+          "bottomInset": 0,
+          "fitDistance": 2.8920255681653138,
+          "viewOffset": false
+        },
+        "nav": {
+          "nivel": "country",
+          "pais": "Australia",
+          "destino": 40
+        },
+        "buffer": {
+          "w": 1530,
+          "h": 848,
+          "cssW": 1530,
+          "cssH": 848
+        },
+        "memoria": {
+          "geo": 16,
+          "tex": 6,
+          "prog": 9
+        },
+        "nodos": 362,
+        "canvases": 1
+      }
+    },
+    "aT1": {
+      "aplicado": true,
+      "ms": 644,
+      "estado": {
+        "tier": "T1",
+        "tierAnfitrion": "T1",
+        "escena": 2,
+        "d": 2.1,
+        "yaw": 2.63911,
+        "pitch": -0.59088,
+        "targetYaw": 2.6392,
+        "targetPitch": -0.59091,
+        "targetDistance": 2.1,
+        "encuadre": {
+          "bottomInset": 0,
+          "fitDistance": 2.8920255681653138,
+          "viewOffset": false
+        },
+        "nav": {
+          "nivel": "country",
+          "pais": "Australia",
+          "destino": 40
+        },
+        "buffer": {
+          "w": 1080,
+          "h": 864,
+          "cssW": 1080,
+          "cssH": 864
+        },
+        "memoria": {
+          "geo": 16,
+          "tex": 6,
+          "prog": 9
+        },
+        "nodos": 362,
+        "canvases": 1
+      },
+      "sereno": {
+        "tier": "T1",
+        "tierAnfitrion": "T1",
+        "escena": 2,
+        "d": 2.1,
+        "yaw": 2.63911,
+        "pitch": -0.59088,
+        "targetYaw": 2.6392,
+        "targetPitch": -0.59091,
+        "targetDistance": 2.1,
+        "encuadre": {
+          "bottomInset": 0,
+          "fitDistance": 2.8920255681653138,
+          "viewOffset": false
+        },
+        "nav": {
+          "nivel": "country",
+          "pais": "Australia",
+          "destino": 40
+        },
+        "buffer": {
+          "w": 1080,
+          "h": 864,
+          "cssW": 1080,
+          "cssH": 864
+        },
+        "memoria": {
+          "geo": 16,
+          "tex": 6,
+          "prog": 9
+        },
+        "nodos": 362,
+        "canvases": 1
+      }
+    },
+    "duranteCooldownT2": {
+      "tier": "T1",
+      "tierAnfitrion": "T1",
+      "escena": 2,
+      "d": 2.7046,
+      "yaw": 2.63911,
+      "pitch": -0.59088,
+      "targetYaw": 2.6392,
+      "targetPitch": -0.59091,
+      "targetDistance": 2.7046,
+      "encuadre": {
+        "bottomInset": 0,
+        "fitDistance": 3.496629542898428,
+        "viewOffset": false
+      },
+      "nav": {
+        "nivel": "country",
+        "pais": "Australia",
+        "destino": 40
+      },
+      "buffer": {
+        "w": 720,
+        "h": 889,
+        "cssW": 720,
+        "cssH": 889
+      },
+      "memoria": {
+        "geo": 16,
+        "tex": 6,
+        "prog": 9
+      },
+      "nodos": 362,
+      "canvases": 1
+    },
+    "aT2": {
+      "aplicado": true,
+      "ms": 56197,
+      "estado": {
+        "tier": "T2",
+        "tierAnfitrion": "T2",
+        "escena": 3,
+        "d": 2.7046,
+        "yaw": 2.63911,
+        "pitch": -0.59088,
+        "targetYaw": 2.6392,
+        "targetPitch": -0.59091,
+        "targetDistance": 2.7046,
+        "encuadre": {
+          "bottomInset": 0,
+          "fitDistance": 3.496629542898428,
+          "viewOffset": false
+        },
+        "nav": {
+          "nivel": "country",
+          "pais": "Australia",
+          "destino": 40
+        },
+        "buffer": {
+          "w": 720,
+          "h": 889,
+          "cssW": 720,
+          "cssH": 889
+        },
+        "memoria": {
+          "geo": 15,
+          "tex": 4,
+          "prog": 7
+        },
+        "nodos": 362,
+        "canvases": 1
+      },
+      "sereno": {
+        "tier": "T2",
+        "tierAnfitrion": "T2",
+        "escena": 3,
+        "d": 2.7046,
+        "yaw": 2.63911,
+        "pitch": -0.59088,
+        "targetYaw": 2.6392,
+        "targetPitch": -0.59091,
+        "targetDistance": 2.7046,
+        "encuadre": {
+          "bottomInset": 0,
+          "fitDistance": 3.496629542898428,
+          "viewOffset": false
+        },
+        "nav": {
+          "nivel": "country",
+          "pais": "Australia",
+          "destino": 40
+        },
+        "buffer": {
+          "w": 720,
+          "h": 889,
+          "cssW": 720,
+          "cssH": 889
+        },
+        "memoria": {
+          "geo": 15,
+          "tex": 4,
+          "prog": 7
+        },
+        "nodos": 362,
+        "canvases": 1
+      }
+    },
+    "aT3": {
+      "aplicado": true,
+      "ms": 58949,
+      "estado": {
+        "tier": "T3",
+        "tierAnfitrion": "T3",
+        "escena": 4,
+        "d": 3.9781,
+        "yaw": 2.63911,
+        "pitch": -0.59088,
+        "targetYaw": 2.6392,
+        "targetPitch": -0.59091,
+        "targetDistance": 3.978,
+        "encuadre": {
+          "bottomInset": 0,
+          "fitDistance": 4.770057463082816,
+          "viewOffset": false
+        },
+        "nav": {
+          "nivel": "country",
+          "pais": "Australia",
+          "destino": 40
+        },
+        "buffer": {
+          "w": 480,
+          "h": 825,
+          "cssW": 480,
+          "cssH": 825
+        },
+        "memoria": {
+          "geo": 13,
+          "tex": 4,
+          "prog": 5
+        },
+        "nodos": 364,
+        "canvases": 1
+      },
+      "sereno": {
+        "tier": "T3",
+        "tierAnfitrion": "T3",
+        "escena": 4,
+        "d": 3.9781,
+        "yaw": 2.63911,
+        "pitch": -0.59088,
+        "targetYaw": 2.6392,
+        "targetPitch": -0.59091,
+        "targetDistance": 3.978,
+        "encuadre": {
+          "bottomInset": 0,
+          "fitDistance": 4.770057463082816,
+          "viewOffset": false
+        },
+        "nav": {
+          "nivel": "country",
+          "pais": "Australia",
+          "destino": 40
+        },
+        "buffer": {
+          "w": 480,
+          "h": 825,
+          "cssW": 480,
+          "cssH": 825
+        },
+        "memoria": {
+          "geo": 13,
+          "tex": 4,
+          "prog": 5
+        },
+        "nodos": 364,
+        "canvases": 1
+      }
+    },
+    "orientacion": {
+      "aplicado": true,
+      "ms": 59032,
+      "estado": {
+        "tier": "T1",
+        "tierAnfitrion": "T1",
+        "escena": 5,
+        "d": 2.1,
+        "yaw": 2.63911,
+        "pitch": -0.59088,
+        "targetYaw": 2.6392,
+        "targetPitch": -0.59091,
+        "targetDistance": 2.1,
+        "encuadre": {
+          "bottomInset": 0,
+          "fitDistance": 2.8920255681653138,
+          "viewOffset": false
+        },
+        "nav": {
+          "nivel": "country",
+          "pais": "Australia",
+          "destino": 40
+        },
+        "buffer": {
+          "w": 972,
+          "h": 337,
+          "cssW": 972,
+          "cssH": 337
+        },
+        "memoria": {
+          "geo": 16,
+          "tex": 6,
+          "prog": 9
+        },
+        "nodos": 364,
+        "canvases": 1
+      },
+      "sereno": {
+        "tier": "T1",
+        "tierAnfitrion": "T1",
+        "escena": 5,
+        "d": 2.1,
+        "yaw": 2.63911,
+        "pitch": -0.59088,
+        "targetYaw": 2.6392,
+        "targetPitch": -0.59091,
+        "targetDistance": 2.1,
+        "encuadre": {
+          "bottomInset": 0,
+          "fitDistance": 2.8920255681653138,
+          "viewOffset": false
+        },
+        "nav": {
+          "nivel": "country",
+          "pais": "Australia",
+          "destino": 40
+        },
+        "buffer": {
+          "w": 972,
+          "h": 337,
+          "cssW": 972,
+          "cssH": 337
+        },
+        "memoria": {
+          "geo": 16,
+          "tex": 6,
+          "prog": 9
+        },
+        "nodos": 364,
+        "canvases": 1
+      }
+    },
+    "capacidad2": {
+      "aplicado": true,
+      "ms": 59038,
+      "estado": {
+        "tier": "T3",
+        "tierAnfitrion": "T3",
+        "escena": 6,
+        "d": 2.1,
+        "yaw": 2.63911,
+        "pitch": -0.59088,
+        "targetYaw": 2.6392,
+        "targetPitch": -0.59091,
+        "targetDistance": 2.1,
+        "encuadre": {
+          "bottomInset": 0,
+          "fitDistance": 2.8920255681653138,
+          "viewOffset": false
+        },
+        "nav": {
+          "nivel": "country",
+          "pais": "Australia",
+          "destino": 40
+        },
+        "buffer": {
+          "w": 972,
+          "h": 337,
+          "cssW": 972,
+          "cssH": 337
+        },
+        "memoria": {
+          "geo": 13,
+          "tex": 4,
+          "prog": 5
+        },
+        "nodos": 364,
+        "canvases": 1
+      },
+      "sereno": {
+        "tier": "T3",
+        "tierAnfitrion": "T3",
+        "escena": 6,
+        "d": 2.1,
+        "yaw": 2.63911,
+        "pitch": -0.59088,
+        "targetYaw": 2.6392,
+        "targetPitch": -0.59091,
+        "targetDistance": 2.1,
+        "encuadre": {
+          "bottomInset": 0,
+          "fitDistance": 2.8920255681653138,
+          "viewOffset": false
+        },
+        "nav": {
+          "nivel": "country",
+          "pais": "Australia",
+          "destino": 40
+        },
+        "buffer": {
+          "w": 972,
+          "h": 337,
+          "cssW": 972,
+          "cssH": 337
+        },
+        "memoria": {
+          "geo": 13,
+          "tex": 4,
+          "prog": 5
+        },
+        "nodos": 364,
+        "canvases": 1
+      }
+    },
+    "capacidad8": {
+      "aplicado": true,
+      "ms": 59009,
+      "estado": {
+        "tier": "T1",
+        "tierAnfitrion": "T1",
+        "escena": 7,
+        "d": 2.1,
+        "yaw": 2.63911,
+        "pitch": -0.59088,
+        "targetYaw": 2.6392,
+        "targetPitch": -0.59091,
+        "targetDistance": 2.1,
+        "encuadre": {
+          "bottomInset": 0,
+          "fitDistance": 2.8920255681653138,
+          "viewOffset": false
+        },
+        "nav": {
+          "nivel": "country",
+          "pais": "Australia",
+          "destino": 40
+        },
+        "buffer": {
+          "w": 972,
+          "h": 337,
+          "cssW": 972,
+          "cssH": 337
+        },
+        "memoria": {
+          "geo": 16,
+          "tex": 6,
+          "prog": 9
+        },
+        "nodos": 364,
+        "canvases": 1
+      },
+      "sereno": {
+        "tier": "T1",
+        "tierAnfitrion": "T1",
+        "escena": 7,
+        "d": 2.1,
+        "yaw": 2.63911,
+        "pitch": -0.59088,
+        "targetYaw": 2.6392,
+        "targetPitch": -0.59091,
+        "targetDistance": 2.1,
+        "encuadre": {
+          "bottomInset": 0,
+          "fitDistance": 2.8920255681653138,
+          "viewOffset": false
+        },
+        "nav": {
+          "nivel": "country",
+          "pais": "Australia",
+          "destino": 40
+        },
+        "buffer": {
+          "w": 972,
+          "h": 337,
+          "cssW": 972,
+          "cssH": 337
+        },
+        "memoria": {
+          "geo": 16,
+          "tex": 6,
+          "prog": 9
+        },
+        "nodos": 364,
+        "canvases": 1
+      }
+    }
+  },
+  "errores": [],
+  "contexto": {
+    "tier": "T0",
+    "tierAnfitrion": "T0",
+    "escena": 1,
+    "d": 2.1,
+    "yaw": 2.63911,
+    "pitch": -0.59088,
+    "targetYaw": 2.6392,
+    "targetPitch": -0.59091,
+    "targetDistance": 2.1,
+    "encuadre": {
+      "bottomInset": 0,
+      "fitDistance": 2.8920255681653138,
+      "viewOffset": false
+    },
+    "nav": {
+      "nivel": "country",
+      "pais": "Australia",
+      "destino": 40
+    },
+    "buffer": {
+      "w": 1728,
+      "h": 848,
+      "cssW": 1728,
+      "cssH": 848
+    },
+    "memoria": {
+      "geo": 16,
+      "tex": 6,
+      "prog": 9
+    },
+    "nodos": 376,
+    "canvases": 1
+  },
+  "contextoPick": 3
+}

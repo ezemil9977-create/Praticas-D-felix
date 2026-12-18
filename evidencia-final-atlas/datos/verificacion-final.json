@@ -1,0 +1,1403 @@
+{
+  "fecha": "2026-12-16T00:09:36.776Z",
+  "app": "http://localhost:61142/seccion3",
+  "encuadre": [
+    {
+      "resolucion": "1920x1080",
+      "listo": true,
+      "captura": "capturas/final-1920x1080.png",
+      "tier": "T0",
+      "quality": "T0",
+      "pr": 1,
+      "dpr": 1,
+      "etiquetas": 43,
+      "deck": {
+        "x": 174.4,
+        "y": 439.1,
+        "w": 320,
+        "h": 369.5,
+        "top": 439.1,
+        "bottom": 808.6,
+        "right": 494.4
+      },
+      "rail": {
+        "x": 106.4,
+        "y": 351.8,
+        "w": 62.4,
+        "h": 544,
+        "top": 351.8,
+        "bottom": 895.8,
+        "right": 168.8
+      },
+      "navcrumb": {
+        "x": 1336,
+        "y": 207.7,
+        "w": 480,
+        "h": 63.6,
+        "top": 207.7,
+        "bottom": 271.3,
+        "right": 1816
+      },
+      "fallback": false,
+      "vw": 1920,
+      "vh": 1080,
+      "scroll": {
+        "w": 1920,
+        "h": 1080
+      },
+      "motor": true,
+      "navLevel": "world",
+      "canvasCss": {
+        "w": 1728,
+        "h": 848
+      },
+      "buffer": {
+        "w": 1728,
+        "h": 848
+      },
+      "cameraDistance": 2.892,
+      "radioPx": 407.04,
+      "centro": {
+        "x": 960,
+        "y": 623.828125
+      },
+      "disco": {
+        "left": 553,
+        "right": 1367,
+        "top": 216.8,
+        "bottom": 1030.9
+      },
+      "desbordePx": -16.96,
+      "diametroPctCorto": 96,
+      "geo": 15,
+      "tex": 6,
+      "programas": 9,
+      "objetosEscena": 26,
+      "canvasCount": 1,
+      "heapMB": 37.7
+    },
+    {
+      "resolucion": "1366x768",
+      "listo": true,
+      "captura": "capturas/final-1366x768.png",
+      "tier": "T1",
+      "quality": "T1",
+      "pr": 1,
+      "dpr": 1,
+      "etiquetas": 33,
+      "deck": {
+        "x": 146.7,
+        "y": 278,
+        "w": 320,
+        "h": 361.5,
+        "top": 278,
+        "bottom": 639.5,
+        "right": 466.7
+      },
+      "rail": {
+        "x": 78.7,
+        "y": 193.5,
+        "w": 62.4,
+        "h": 530.5,
+        "top": 193.5,
+        "bottom": 724,
+        "right": 141.1
+      },
+      "navcrumb": {
+        "x": 809.7,
+        "y": 181.5,
+        "w": 480,
+        "h": 63.6,
+        "top": 181.5,
+        "bottom": 245.1,
+        "right": 1289.7
+      },
+      "fallback": false,
+      "vw": 1366,
+      "vh": 768,
+      "scroll": {
+        "w": 1366,
+        "h": 768
+      },
+      "motor": true,
+      "navLevel": "world",
+      "canvasCss": {
+        "w": 1229,
+        "h": 571
+      },
+      "buffer": {
+        "w": 1229,
+        "h": 571
+      },
+      "cameraDistance": 2.892,
+      "radioPx": 274.08,
+      "centro": {
+        "x": 683,
+        "y": 458.75
+      },
+      "disco": {
+        "left": 408.9,
+        "right": 957.1,
+        "top": 184.7,
+        "bottom": 732.8
+      },
+      "desbordePx": -11.42,
+      "diametroPctCorto": 96,
+      "geo": 15,
+      "tex": 6,
+      "programas": 9,
+      "objetosEscena": 26,
+      "canvasCount": 1,
+      "heapMB": 45.4
+    },
+    {
+      "resolucion": "1024x768",
+      "listo": true,
+      "captura": "capturas/final-1024x768.png",
+      "tier": "T1",
+      "quality": "T1",
+      "pr": 1,
+      "dpr": 1,
+      "etiquetas": 25,
+      "deck": {
+        "x": 129.6,
+        "y": 268.8,
+        "w": 288,
+        "h": 361.5,
+        "top": 268.8,
+        "bottom": 630.3,
+        "right": 417.6
+      },
+      "rail": {
+        "x": 61.6,
+        "y": 177.5,
+        "w": 62.4,
+        "h": 544,
+        "top": 177.5,
+        "bottom": 721.5,
+        "right": 124
+      },
+      "navcrumb": {
+        "x": 484.8,
+        "y": 163.1,
+        "w": 480,
+        "h": 63.6,
+        "top": 163.1,
+        "bottom": 226.7,
+        "right": 964.8
+      },
+      "fallback": false,
+      "vw": 1024,
+      "vh": 768,
+      "scroll": {
+        "w": 1024,
+        "h": 768
+      },
+      "motor": true,
+      "navLevel": "world",
+      "canvasCss": {
+        "w": 922,
+        "h": 589
+      },
+      "buffer": {
+        "w": 922,
+        "h": 589
+      },
+      "cameraDistance": 2.892,
+      "radioPx": 282.72,
+      "centro": {
+        "x": 512,
+        "y": 449.546875
+      },
+      "disco": {
+        "left": 229.3,
+        "right": 794.7,
+        "top": 166.8,
+        "bottom": 732.3
+      },
+      "desbordePx": -11.78,
+      "diametroPctCorto": 96,
+      "geo": 15,
+      "tex": 6,
+      "programas": 9,
+      "objetosEscena": 26,
+      "canvasCount": 1,
+      "heapMB": 53
+    },
+    {
+      "resolucion": "900x1200",
+      "listo": true,
+      "captura": "capturas/final-900x1200.png",
+      "tier": "T2",
+      "quality": "T2",
+      "pr": 1,
+      "dpr": 1,
+      "etiquetas": 35,
+      "deck": null,
+      "rail": {
+        "x": 57,
+        "y": 1094.8,
+        "w": 480,
+        "h": 61.2,
+        "top": 1094.8,
+        "bottom": 1156,
+        "right": 537
+      },
+      "navcrumb": {
+        "x": 516.7,
+        "y": 183.8,
+        "w": 318.3,
+        "h": 63.6,
+        "top": 183.8,
+        "bottom": 247.4,
+        "right": 835
+      },
+      "fallback": false,
+      "vw": 900,
+      "vh": 1200,
+      "scroll": {
+        "w": 900,
+        "h": 1200
+      },
+      "motor": true,
+      "navLevel": "world",
+      "canvasCss": {
+        "w": 810,
+        "h": 1003
+      },
+      "buffer": {
+        "w": 810,
+        "h": 1003
+      },
+      "cameraDistance": 3.5059,
+      "radioPx": 388.8,
+      "centro": {
+        "x": 450,
+        "y": 666.296875
+      },
+      "disco": {
+        "left": 61.2,
+        "right": 838.8,
+        "top": 277.5,
+        "bottom": 1055.1
+      },
+      "desbordePx": -16.2,
+      "diametroPctCorto": 96,
+      "geo": 14,
+      "tex": 4,
+      "programas": 7,
+      "objetosEscena": 25,
+      "canvasCount": 1,
+      "heapMB": 60.8
+    },
+    {
+      "resolucion": "834x1112",
+      "listo": true,
+      "captura": "capturas/final-834x1112.png",
+      "tier": "T2",
+      "quality": "T2",
+      "pr": 1,
+      "dpr": 1,
+      "etiquetas": 27,
+      "deck": null,
+      "rail": {
+        "x": 53.7,
+        "y": 1006.8,
+        "w": 480,
+        "h": 61.2,
+        "top": 1006.8,
+        "bottom": 1068,
+        "right": 533.7
+      },
+      "navcrumb": {
+        "x": 454,
+        "y": 179.2,
+        "w": 318.3,
+        "h": 63.6,
+        "top": 179.2,
+        "bottom": 242.8,
+        "right": 772.3
+      },
+      "fallback": false,
+      "vw": 834,
+      "vh": 1112,
+      "scroll": {
+        "w": 834,
+        "h": 1112
+      },
+      "motor": true,
+      "navLevel": "world",
+      "canvasCss": {
+        "w": 751,
+        "h": 920
+      },
+      "buffer": {
+        "w": 751,
+        "h": 920
+      },
+      "cameraDistance": 3.4714,
+      "radioPx": 360.48,
+      "centro": {
+        "x": 417,
+        "y": 620.015625
+      },
+      "disco": {
+        "left": 56.5,
+        "right": 777.5,
+        "top": 259.5,
+        "bottom": 980.5
+      },
+      "desbordePx": -15.02,
+      "diametroPctCorto": 96,
+      "geo": 14,
+      "tex": 4,
+      "programas": 7,
+      "objetosEscena": 25,
+      "canvasCount": 1,
+      "heapMB": 67.7
+    },
+    {
+      "resolucion": "390x844",
+      "listo": true,
+      "captura": "capturas/final-390x844.png",
+      "tier": "T3",
+      "quality": "T3",
+      "pr": 1,
+      "dpr": 1,
+      "etiquetas": 15,
+      "deck": null,
+      "rail": {
+        "x": 28,
+        "y": 716.4,
+        "w": 334,
+        "h": 55.6,
+        "top": 716.4,
+        "bottom": 772,
+        "right": 362
+      },
+      "navcrumb": {
+        "x": 28,
+        "y": 199.2,
+        "w": 334,
+        "h": 63.6,
+        "top": 199.2,
+        "bottom": 262.8,
+        "right": 362
+      },
+      "fallback": false,
+      "vw": 390,
+      "vh": 844,
+      "scroll": {
+        "w": 390,
+        "h": 844
+      },
+      "motor": true,
+      "navLevel": "world",
+      "canvasCss": {
+        "w": 350,
+        "h": 589
+      },
+      "buffer": {
+        "w": 350,
+        "h": 589
+      },
+      "cameraDistance": 4.6749,
+      "radioPx": 168,
+      "centro": {
+        "x": 195,
+        "y": 485.59375
+      },
+      "disco": {
+        "left": 27,
+        "right": 363,
+        "top": 317.6,
+        "bottom": 653.6
+      },
+      "desbordePx": -7,
+      "diametroPctCorto": 96,
+      "geo": 12,
+      "tex": 3,
+      "programas": 5,
+      "objetosEscena": 24,
+      "canvasCount": 1,
+      "heapMB": 74.5
+    }
+  ],
+  "tablet": {
+    "inicial": {
+      "tier": "T2",
+      "quality": "T2",
+      "pr": 1,
+      "dpr": 1,
+      "etiquetas": 35,
+      "deck": null,
+      "rail": {
+        "x": 57,
+        "y": 1094.8,
+        "w": 480,
+        "h": 61.2,
+        "top": 1094.8,
+        "bottom": 1156,
+        "right": 537
+      },
+      "navcrumb": {
+        "x": 516.7,
+        "y": 183.8,
+        "w": 318.3,
+        "h": 63.6,
+        "top": 183.8,
+        "bottom": 247.4,
+        "right": 835
+      },
+      "fallback": false,
+      "vw": 900,
+      "vh": 1200,
+      "scroll": {
+        "w": 900,
+        "h": 1200
+      },
+      "motor": true,
+      "navLevel": "world",
+      "canvasCss": {
+        "w": 810,
+        "h": 1003
+      },
+      "buffer": {
+        "w": 810,
+        "h": 1003
+      },
+      "cameraDistance": 3.5059,
+      "radioPx": 388.8,
+      "centro": {
+        "x": 450,
+        "y": 666.296875
+      },
+      "disco": {
+        "left": 61.2,
+        "right": 838.8,
+        "top": 277.5,
+        "bottom": 1055.1
+      },
+      "desbordePx": -16.2,
+      "diametroPctCorto": 96,
+      "geo": 14,
+      "tex": 4,
+      "programas": 7,
+      "objetosEscena": 25,
+      "canvasCount": 1,
+      "heapMB": 82.3
+    },
+    "abierto": {
+      "tier": "T2",
+      "quality": "T2",
+      "pr": 1,
+      "dpr": 1,
+      "etiquetas": 57,
+      "deck": {
+        "x": 57,
+        "y": 718.5,
+        "w": 786,
+        "h": 372.7,
+        "top": 718.5,
+        "bottom": 1091.2,
+        "right": 843
+      },
+      "rail": {
+        "x": 57,
+        "y": 1094.8,
+        "w": 480,
+        "h": 61.2,
+        "top": 1094.8,
+        "bottom": 1156,
+        "right": 537
+      },
+      "navcrumb": {
+        "x": 516.7,
+        "y": 183.8,
+        "w": 318.3,
+        "h": 63.6,
+        "top": 183.8,
+        "bottom": 247.4,
+        "right": 835
+      },
+      "fallback": false,
+      "vw": 900,
+      "vh": 1200,
+      "scroll": {
+        "w": 900,
+        "h": 1200
+      },
+      "motor": true,
+      "navLevel": "world",
+      "canvasCss": {
+        "w": 810,
+        "h": 1003
+      },
+      "buffer": {
+        "w": 810,
+        "h": 1003
+      },
+      "cameraDistance": 7.1979,
+      "radioPx": 183.28,
+      "centro": {
+        "x": 450,
+        "y": 666.296875
+      },
+      "disco": {
+        "left": 266.7,
+        "right": 633.3,
+        "top": 483,
+        "bottom": 849.6
+      },
+      "desbordePx": -221.72,
+      "diametroPctCorto": 45.3,
+      "geo": 14,
+      "tex": 4,
+      "programas": 7,
+      "objetosEscena": 25,
+      "canvasCount": 1,
+      "heapMB": 82.4
+    },
+    "abiertoCaptura": "capturas/tablet-vertical-hoja-abierta.png",
+    "solapeDisco": {
+      "areaDiscoMuestras": 1264,
+      "areaTapadaMuestras": 396,
+      "fraccionTapada": 0.313
+    },
+    "pestanaMapa": "Mapa",
+    "trasCambioPestana": {
+      "tier": "T2",
+      "quality": "T2",
+      "pr": 1,
+      "dpr": 1,
+      "etiquetas": 60,
+      "deck": {
+        "x": 57,
+        "y": 796.7,
+        "w": 786,
+        "h": 294.5,
+        "top": 796.7,
+        "bottom": 1091.2,
+        "right": 843
+      },
+      "rail": {
+        "x": 57,
+        "y": 1094.8,
+        "w": 480,
+        "h": 61.2,
+        "top": 1094.8,
+        "bottom": 1156,
+        "right": 537
+      },
+      "navcrumb": {
+        "x": 516.7,
+        "y": 183.8,
+        "w": 318.3,
+        "h": 63.6,
+        "top": 183.8,
+        "bottom": 247.4,
+        "right": 835
+      },
+      "fallback": false,
+      "vw": 900,
+      "vh": 1200,
+      "scroll": {
+        "w": 900,
+        "h": 1200
+      },
+      "motor": true,
+      "navLevel": "world",
+      "canvasCss": {
+        "w": 810,
+        "h": 1003
+      },
+      "buffer": {
+        "w": 810,
+        "h": 1003
+      },
+      "cameraDistance": 6.001,
+      "radioPx": 220.79,
+      "centro": {
+        "x": 450,
+        "y": 666.296875
+      },
+      "disco": {
+        "left": 229.2,
+        "right": 670.8,
+        "top": 445.5,
+        "bottom": 887.1
+      },
+      "desbordePx": -184.21,
+      "diametroPctCorto": 54.5,
+      "geo": 14,
+      "tex": 4,
+      "programas": 7,
+      "objetosEscena": 25,
+      "canvasCount": 1,
+      "heapMB": 82.5
+    },
+    "cerrado": {
+      "tier": "T2",
+      "quality": "T2",
+      "pr": 1,
+      "dpr": 1,
+      "etiquetas": 63,
+      "deck": null,
+      "rail": {
+        "x": 57,
+        "y": 1094.8,
+        "w": 480,
+        "h": 61.2,
+        "top": 1094.8,
+        "bottom": 1156,
+        "right": 537
+      },
+      "navcrumb": {
+        "x": 516.7,
+        "y": 183.8,
+        "w": 318.3,
+        "h": 63.6,
+        "top": 183.8,
+        "bottom": 247.4,
+        "right": 835
+      },
+      "fallback": false,
+      "vw": 900,
+      "vh": 1200,
+      "scroll": {
+        "w": 900,
+        "h": 1200
+      },
+      "motor": true,
+      "navLevel": "world",
+      "canvasCss": {
+        "w": 810,
+        "h": 1003
+      },
+      "buffer": {
+        "w": 810,
+        "h": 1003
+      },
+      "cameraDistance": 3.5094,
+      "radioPx": 388.37,
+      "centro": {
+        "x": 450,
+        "y": 666.296875
+      },
+      "disco": {
+        "left": 61.6,
+        "right": 838.4,
+        "top": 277.9,
+        "bottom": 1054.7
+      },
+      "desbordePx": -16.63,
+      "diametroPctCorto": 95.9,
+      "geo": 14,
+      "tex": 4,
+      "programas": 7,
+      "objetosEscena": 25,
+      "canvasCount": 1,
+      "heapMB": 82.5
+    },
+    "cerradoCaptura": "capturas/tablet-vertical-hoja-cerrada.png",
+    "escape": {
+      "reabierto": true,
+      "panelTrasEscape": false
+    },
+    "arrastre": {
+      "asa": {
+        "x": 178,
+        "y": 746,
+        "h": 373
+      },
+      "trasArrastreCortoAbierta": true,
+      "trasArrastreLargoAbierta": false
+    }
+  },
+  "teclado": {
+    "orden": [
+      {
+        "tag": "a",
+        "cls": "skip-link",
+        "label": "Saltar al contenido principal",
+        "focusVisible": true,
+        "outline": "2px solid",
+        "inViewport": true
+      },
+      {
+        "tag": "a",
+        "cls": "logo",
+        "label": "Prácticas D. Félix — inicio",
+        "focusVisible": true,
+        "outline": "2px solid",
+        "inViewport": true
+      },
+      {
+        "tag": "a",
+        "cls": "nav-link",
+        "label": "01Liceo SanchaLiceo",
+        "focusVisible": true,
+        "outline": "2px solid",
+        "inViewport": true
+      },
+      {
+        "tag": "a",
+        "cls": "nav-link",
+        "label": "02TecnoDigitalTecno",
+        "focusVisible": true,
+        "outline": "2px solid",
+        "inViewport": true
+      },
+      {
+        "tag": "a",
+        "cls": "nav-link active",
+        "label": "03Atlas de LuzAtlas",
+        "focusVisible": true,
+        "outline": "2px solid",
+        "inViewport": true
+      },
+      {
+        "tag": "button",
+        "cls": "page-dot",
+        "label": "Ir a la sección 1",
+        "focusVisible": true,
+        "outline": "2px solid",
+        "inViewport": false
+      },
+      {
+        "tag": "button",
+        "cls": "page-dot",
+        "label": "Ir a la sección 2",
+        "focusVisible": true,
+        "outline": "2px solid",
+        "inViewport": false
+      },
+      {
+        "tag": "button",
+        "cls": "page-dot active",
+        "label": "Ir a la sección 3",
+        "focusVisible": true,
+        "outline": "2px solid",
+        "inViewport": false
+      },
+      {
+        "tag": "button",
+        "cls": "navcrumb-btn navcrumb-btn--on",
+        "label": "Mundo",
+        "focusVisible": true,
+        "outline": "2px solid",
+        "inViewport": true
+      },
+      {
+        "tag": "button",
+        "cls": "rail-btn decktab",
+        "label": "Tiempo",
+        "focusVisible": true,
+        "outline": "2px solid",
+        "inViewport": true
+      },
+      {
+        "tag": "button",
+        "cls": "rail-btn decktab",
+        "label": "Lugares",
+        "focusVisible": true,
+        "outline": "2px solid",
+        "inViewport": true
+      },
+      {
+        "tag": "button",
+        "cls": "rail-btn decktab",
+        "label": "Mapa",
+        "focusVisible": true,
+        "outline": "2px solid",
+        "inViewport": true
+      },
+      {
+        "tag": "button",
+        "cls": "rail-btn decktab decktab--capas",
+        "label": "Capas",
+        "focusVisible": true,
+        "outline": "2px solid",
+        "inViewport": true
+      }
+    ],
+    "retroceso": "BODY",
+    "enterAbrePanel": true,
+    "focoVisible": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "captura": "capturas/teclado-foco.png"
+  },
+  "reducedMotion": {
+    "mediaMatches": true,
+    "componenteReduced": true,
+    "dampingCamara": false,
+    "railBtn": {
+      "prop": "none",
+      "dur": "1e-06s",
+      "anim": "none"
+    },
+    "modo": null,
+    "navcrumbBtn": {
+      "prop": "none",
+      "dur": "1e-06s",
+      "anim": "none"
+    },
+    "navAnimTrasPais": 0,
+    "portal": {
+      "destino": "Sídney"
+    },
+    "portalRig": {
+      "existe": true,
+      "display": "block",
+      "visible": true
+    },
+    "portalFase": "immersive",
+    "videoEstado": {
+      "fase": "immersive",
+      "estado": "playing"
+    },
+    "capturaVideo": "capturas/reduced-motion-video.png",
+    "captura": "capturas/reduced-motion.png"
+  },
+  "fallback2d": {
+    "antes": {
+      "tier": "T3",
+      "quality": "T3",
+      "pr": 1,
+      "dpr": 1,
+      "etiquetas": 15,
+      "deck": null,
+      "rail": {
+        "x": 28,
+        "y": 716.4,
+        "w": 334,
+        "h": 55.6,
+        "top": 716.4,
+        "bottom": 772,
+        "right": 362
+      },
+      "navcrumb": {
+        "x": 28,
+        "y": 199.2,
+        "w": 334,
+        "h": 63.6,
+        "top": 199.2,
+        "bottom": 262.8,
+        "right": 362
+      },
+      "fallback": false,
+      "vw": 390,
+      "vh": 844,
+      "scroll": {
+        "w": 390,
+        "h": 844
+      },
+      "motor": true,
+      "navLevel": "world",
+      "canvasCss": {
+        "w": 350,
+        "h": 589
+      },
+      "buffer": {
+        "w": 350,
+        "h": 589
+      },
+      "cameraDistance": 4.6749,
+      "radioPx": 168,
+      "centro": {
+        "x": 195,
+        "y": 485.59375
+      },
+      "disco": {
+        "left": 27,
+        "right": 363,
+        "top": 317.6,
+        "bottom": 653.6
+      },
+      "desbordePx": -7,
+      "diametroPctCorto": 96,
+      "geo": 12,
+      "tex": 3,
+      "programas": 5,
+      "objetosEscena": 24,
+      "canvasCount": 1,
+      "heapMB": 69.5
+    },
+    "perdida": {
+      "tier": "T3",
+      "quality": "T3",
+      "pr": 1,
+      "dpr": 1,
+      "etiquetas": 15,
+      "deck": null,
+      "rail": {
+        "x": 28,
+        "y": 716.4,
+        "w": 334,
+        "h": 55.6,
+        "top": 716.4,
+        "bottom": 772,
+        "right": 362
+      },
+      "navcrumb": {
+        "x": 28,
+        "y": 199.2,
+        "w": 334,
+        "h": 63.6,
+        "top": 199.2,
+        "bottom": 262.8,
+        "right": 362
+      },
+      "fallback": true,
+      "vw": 390,
+      "vh": 844,
+      "scroll": {
+        "w": 390,
+        "h": 844
+      },
+      "motor": true,
+      "navLevel": "world",
+      "canvasCss": {
+        "w": 350,
+        "h": 589
+      },
+      "buffer": {
+        "w": 350,
+        "h": 589
+      },
+      "cameraDistance": 4.6749,
+      "radioPx": 168,
+      "centro": {
+        "x": 195,
+        "y": 485.59375
+      },
+      "disco": {
+        "left": 27,
+        "right": 363,
+        "top": 317.6,
+        "bottom": 653.6
+      },
+      "desbordePx": -7,
+      "diametroPctCorto": 96,
+      "geo": 12,
+      "tex": 3,
+      "programas": 5,
+      "objetosEscena": 24,
+      "canvasCount": 1,
+      "heapMB": 69.8
+    },
+    "destinosEnLista": 50,
+    "regiones": 7,
+    "conVideo": 50,
+    "aviso": "Se interrumpió la vista 3D. Puedes seguir explorando la lista.",
+    "captura": "capturas/fallback-2d.png",
+    "etiquetasVisibles": {
+      "labelVisibility": "hidden",
+      "stageVisibility": "hidden"
+    },
+    "recuperado": true,
+    "trasRecuperar": {
+      "tier": "T3",
+      "quality": "T3",
+      "pr": 1,
+      "dpr": 1,
+      "etiquetas": 15,
+      "deck": null,
+      "rail": {
+        "x": 29,
+        "y": 715.4,
+        "w": 332,
+        "h": 55.6,
+        "top": 715.4,
+        "bottom": 771,
+        "right": 361
+      },
+      "navcrumb": {
+        "x": 29,
+        "y": 200.2,
+        "w": 332,
+        "h": 63.6,
+        "top": 200.2,
+        "bottom": 263.8,
+        "right": 361
+      },
+      "fallback": false,
+      "vw": 390,
+      "vh": 844,
+      "scroll": {
+        "w": 390,
+        "h": 844
+      },
+      "motor": true,
+      "navLevel": "world",
+      "canvasCss": {
+        "w": 348,
+        "h": 587
+      },
+      "buffer": {
+        "w": 348,
+        "h": 587
+      },
+      "cameraDistance": 4.6853,
+      "radioPx": 167.04,
+      "centro": {
+        "x": 195,
+        "y": 485.59375
+      },
+      "disco": {
+        "left": 28,
+        "right": 362,
+        "top": 318.6,
+        "bottom": 652.6
+      },
+      "desbordePx": -6.96,
+      "diametroPctCorto": 96,
+      "geo": 12,
+      "tex": 3,
+      "programas": 5,
+      "objetosEscena": 24,
+      "canvasCount": 1,
+      "heapMB": 69.9
+    },
+    "capturaRecuperado": "capturas/fallback-recuperado.png"
+  },
+  "navegacion": {
+    "mundo": {
+      "tier": "T3",
+      "quality": "T3",
+      "pr": 1,
+      "dpr": 1,
+      "etiquetas": 15,
+      "deck": null,
+      "rail": {
+        "x": 28,
+        "y": 716.4,
+        "w": 334,
+        "h": 55.6,
+        "top": 716.4,
+        "bottom": 772,
+        "right": 362
+      },
+      "navcrumb": {
+        "x": 28,
+        "y": 199.2,
+        "w": 334,
+        "h": 63.6,
+        "top": 199.2,
+        "bottom": 262.8,
+        "right": 362
+      },
+      "fallback": false,
+      "vw": 390,
+      "vh": 844,
+      "scroll": {
+        "w": 390,
+        "h": 844
+      },
+      "motor": true,
+      "navLevel": "world",
+      "canvasCss": {
+        "w": 350,
+        "h": 589
+      },
+      "buffer": {
+        "w": 350,
+        "h": 589
+      },
+      "cameraDistance": 4.6749,
+      "radioPx": 168,
+      "centro": {
+        "x": 195,
+        "y": 485.59375
+      },
+      "disco": {
+        "left": 27,
+        "right": 363,
+        "top": 317.6,
+        "bottom": 653.6
+      },
+      "desbordePx": -7,
+      "diametroPctCorto": 96,
+      "geo": 12,
+      "tex": 3,
+      "programas": 5,
+      "objetosEscena": 24,
+      "canvasCount": 1,
+      "heapMB": 69.8
+    },
+    "trasBusqueda": {
+      "tier": "T3",
+      "quality": "T3",
+      "pr": 1,
+      "dpr": 1,
+      "etiquetas": 21,
+      "deck": {
+        "x": 28,
+        "y": 530.2,
+        "w": 334,
+        "h": 182.6,
+        "top": 530.2,
+        "bottom": 712.8,
+        "right": 362
+      },
+      "rail": {
+        "x": 28,
+        "y": 716.4,
+        "w": 334,
+        "h": 55.6,
+        "top": 716.4,
+        "bottom": 772,
+        "right": 362
+      },
+      "navcrumb": {
+        "x": 28,
+        "y": 199.2,
+        "w": 334,
+        "h": 63.6,
+        "top": 199.2,
+        "bottom": 262.8,
+        "right": 362
+      },
+      "fallback": false,
+      "vw": 390,
+      "vh": 844,
+      "scroll": {
+        "w": 390,
+        "h": 844
+      },
+      "motor": true,
+      "navLevel": "country",
+      "canvasCss": {
+        "w": 350,
+        "h": 589
+      },
+      "buffer": {
+        "w": 350,
+        "h": 589
+      },
+      "cameraDistance": 2.1001,
+      "radioPx": 415.44,
+      "centro": {
+        "x": 195,
+        "y": 485.59375
+      },
+      "disco": {
+        "left": -220.4,
+        "right": 610.4,
+        "top": 70.2,
+        "bottom": 901
+      },
+      "desbordePx": 240.44,
+      "diametroPctCorto": 237.4,
+      "geo": 13,
+      "tex": 3,
+      "programas": 5,
+      "objetosEscena": 25,
+      "canvasCount": 1,
+      "heapMB": 70.3
+    },
+    "migas": "Mundo› Australia › Sídney",
+    "portal": {
+      "fase": "opening",
+      "rig": true,
+      "nucleo": true,
+      "apertura": true,
+      "sello": true,
+      "rayos": true,
+      "nodos": 0,
+      "particulas": 26
+    },
+    "portalCaptura": "capturas/nav-3-portal.png",
+    "inmersivo": {
+      "fase": "immersive",
+      "estado": "playing",
+      "titulo": "Sídney · Australia",
+      "video": true,
+      "src": "immersive/index.m3u8",
+      "lista": 4,
+      "decoders": {
+        "activeDecoders": 0,
+        "domElements": 0,
+        "playing": 0
+      },
+      "videosDom": 1
+    },
+    "inmersivoCaptura": "capturas/nav-4-inmersivo.png",
+    "trasPrimerEsc": {
+      "tier": "T3",
+      "quality": "T3",
+      "pr": 1,
+      "dpr": 1,
+      "etiquetas": 21,
+      "deck": {
+        "x": 28,
+        "y": 530.2,
+        "w": 334,
+        "h": 182.6,
+        "top": 530.2,
+        "bottom": 712.8,
+        "right": 362
+      },
+      "rail": {
+        "x": 28,
+        "y": 716.4,
+        "w": 334,
+        "h": 55.6,
+        "top": 716.4,
+        "bottom": 772,
+        "right": 362
+      },
+      "navcrumb": {
+        "x": 28,
+        "y": 199.2,
+        "w": 334,
+        "h": 63.6,
+        "top": 199.2,
+        "bottom": 262.8,
+        "right": 362
+      },
+      "fallback": false,
+      "vw": 390,
+      "vh": 844,
+      "scroll": {
+        "w": 390,
+        "h": 844
+      },
+      "motor": true,
+      "navLevel": "country",
+      "canvasCss": {
+        "w": 350,
+        "h": 589
+      },
+      "buffer": {
+        "w": 350,
+        "h": 589
+      },
+      "cameraDistance": 2.1001,
+      "radioPx": 415.44,
+      "centro": {
+        "x": 195,
+        "y": 485.59375
+      },
+      "disco": {
+        "left": -220.4,
+        "right": 610.4,
+        "top": 70.2,
+        "bottom": 901
+      },
+      "desbordePx": 240.44,
+      "diametroPctCorto": 237.4,
+      "geo": 13,
+      "tex": 3,
+      "programas": 5,
+      "objetosEscena": 25,
+      "canvasCount": 1,
+      "heapMB": 70.5
+    },
+    "trasSegundoEsc": {
+      "tier": "T3",
+      "quality": "T3",
+      "pr": 1,
+      "dpr": 1,
+      "etiquetas": 37,
+      "deck": {
+        "x": 28,
+        "y": 530.2,
+        "w": 334,
+        "h": 182.6,
+        "top": 530.2,
+        "bottom": 712.8,
+        "right": 362
+      },
+      "rail": {
+        "x": 28,
+        "y": 716.4,
+        "w": 334,
+        "h": 55.6,
+        "top": 716.4,
+        "bottom": 772,
+        "right": 362
+      },
+      "navcrumb": {
+        "x": 28,
+        "y": 199.2,
+        "w": 334,
+        "h": 63.6,
+        "top": 199.2,
+        "bottom": 262.8,
+        "right": 362
+      },
+      "fallback": false,
+      "vw": 390,
+      "vh": 844,
+      "scroll": {
+        "w": 390,
+        "h": 844
+      },
+      "motor": true,
+      "navLevel": "world",
+      "canvasCss": {
+        "w": 350,
+        "h": 589
+      },
+      "buffer": {
+        "w": 350,
+        "h": 589
+      },
+      "cameraDistance": 6.79,
+      "radioPx": 114.24,
+      "centro": {
+        "x": 195,
+        "y": 485.59375
+      },
+      "disco": {
+        "left": 80.8,
+        "right": 309.2,
+        "top": 371.4,
+        "bottom": 599.8
+      },
+      "desbordePx": -60.76,
+      "diametroPctCorto": 65.3,
+      "geo": 13,
+      "tex": 3,
+      "programas": 5,
+      "objetosEscena": 25,
+      "canvasCount": 1,
+      "heapMB": 70.5
+    },
+    "panelTrasPrimerEsc": false,
+    "migasFinal": "MundoDoble clic en un país para entrar",
+    "capturaFinal": "capturas/nav-5-regreso-mundo.png"
+  },
+  "erroresConsola": [],
+  "movil": {
+    "pestanas": [
+      "Tiempo",
+      "Lugares",
+      "Mapa",
+      "Capas"
+    ],
+    "capasAbiertas": 3,
+    "tituloCapas": "Capas",
+    "nubes": {
+      "antes": true,
+      "despues": false,
+      "ariaChecked": "false"
+    },
+    "capturaCapas": "capturas/movil-capas.png",
+    "panelTrasEscape": false
+  }
+}

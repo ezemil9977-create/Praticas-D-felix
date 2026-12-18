@@ -1,0 +1,60 @@
+Inventario de solo lectura: /c/Users/Magnaurys J/Downloads/todos los audios ordenados/todos los audios ordenados
+Fecha: 2026-12-15T19:10:48-04:00
+
+Carpetas de primer nivel:
+- A_Naturaleza/
+- B_Urbano/
+- C_Ambientes_especiales/
+- D_Capas_complementarias/
+
+Archivos de audio por carpeta (extensión · bytes · ruta):
+wav · 23849798 · A_Naturaleza/Aves_y_fauna/mixkit-birds-chirping-near-the-river-2473.wav
+wav · 31776686 · A_Naturaleza/Aves_y_fauna/mixkit-morning-birds-singing-2467.wav
+wav · 23850596 · A_Naturaleza/Aves_y_fauna/mixkit-owl-in-a-forest-2466.wav
+wav · 16095170 · A_Naturaleza/Bosques_y_selvas/mixkit-birds-in-the-jungle-2434.wav
+wav · 14570358 · A_Naturaleza/Bosques_y_selvas/mixkit-birds-in-the-spring-forest-1234.wav
+wav · 20449494 · A_Naturaleza/Bosques_y_selvas/mixkit-european-spring-forest-ambience-1219.wav
+wav · 17287710 · A_Naturaleza/Bosques_y_selvas/mixkit-forest-with-birds-singing-1235.wav
+wav · 16758046 · A_Naturaleza/Cascadas_y_rios/mixkit-river-in-the-forest-with-birds-1216.wav
+wav · 15898304 · A_Naturaleza/Cascadas_y_rios/mixkit-sounds-of-the-river-and-birds-2453.wav
+wav · 34607044 · A_Naturaleza/Desiertos_y_dunas/146993__felixblume__wind-blowing-in-an-iron-wire-on-the-ground-in-the-desert-of-chile.wav
+wav · 33304454 · A_Naturaleza/Hielo_nieve_y_polar/260634__lwdickens__outdoor-winter-ambience-birds-light-wind-trees.wav
+wav · 19288628 · A_Naturaleza/Lluvia_y_tormentas/mixkit-light-rain-atmosphere-2474.wav
+wav · 16968222 · A_Naturaleza/Lluvia_y_tormentas/mixkit-light-rain-looping-1249.wav
+wav · 11117296 · A_Naturaleza/Lluvia_y_tormentas/mixkit-rain-ambien-and-thunder-1256.wav
+wav · 20076650 · A_Naturaleza/Noche_natural/mixkit-forest-ambience-with-croaking-frogs-1241.wav
+wav · 14819334 · A_Naturaleza/Noche_natural/mixkit-night-forest-with-insects-2414.wav
+wav · 12495710 · A_Naturaleza/Oceano_y_olas/mixkit-rough-sea-waves-loop-1194.wav
+wav · 31790978 · A_Naturaleza/Oceano_y_olas/mixkit-sea-coast-breaking-waves-1206.wav
+wav · 20600780 · A_Naturaleza/Oceano_y_olas/mixkit-small-waves-harbor-rocks-1208.wav
+wav · 40783604 · A_Naturaleza/Playas_y_costas/193785__jhumbucker__ocean-waves-from-the-sand.wav
+wav · 10909084 · A_Naturaleza/Viento_en_montanas/mixkit-wind-blowing-ambience-2658.wav
+wav · 20001808 · A_Naturaleza/Viento_entre_arboles/563152__chris_dagorne__uk-deciduous-woodland-in-late-winter-with-wind-through-trees.wav
+wav · 11853176 · B_Urbano/Calles_y_avenidas/mixkit-city-traffic-background-ambience-2930.wav
+wav · 17516864 · B_Urbano/Calles_y_avenidas/mixkit-road-traffic-sound-2463.wav
+wav · 28600124 · B_Urbano/Ciudades_costeras/636556__lfinck__harbor-ambiance.wav
+wav · 20635834 · B_Urbano/Estaciones_y_transporte/189164__aiwha__departure-of-a-rer-train.wav
+mp3 · 3257991 · B_Urbano/Grandes_ciudades/464316__kevp888__ls_34205_ph_manilawalk.mp3
+wav · 34560080 · B_Urbano/Mercados/819223__sounds_from_palestine__evening-bazaar-ambience-at-souq-al-bashorah-ramallah-palestine.wav
+m4a · 2915308 · B_Urbano/Noche_urbana/869857__mainqnd__city-midnight-ambiance.m4a
+wav · 26445690 · B_Urbano/Noche_urbana/871591__brunoboselli__medium-night-city-traffic-1.wav
+wav · 34561022 · B_Urbano/Plazas_y_espacios_publicos/874806__kvv_audio__ambcele_public-square-crowded-dialogue-chatter-01_kvv-audio_free.wav
+mp3 · 4253921 · B_Urbano/Trafico_a_distancia/distant-city-traffic-ambience-loop-352498e1.mp3
+wav · 21282598 · C_Ambientes_especiales/Amanecer/626193__klankbeeld__backbird-morning-city-0654pm-210418_0279.wav
+wav · 30526124 · C_Ambientes_especiales/Atardecer_y_hora_dorada/624369__klankbeeld__city-pasture-nl-may-943pm-210519_0282.wav
+wav · 17424736 · C_Ambientes_especiales/Hora_azul/352867__potatokingxii__twilight-ambience.wav
+m4a · 828650 · C_Ambientes_especiales/Lugares_remotos/520816__jonastisell__wilderness-ambience.m4a
+wav · 10581310 · C_Ambientes_especiales/Madrugada/758868__alex_hears_things__suburban-morning-with-dog-bark-and-birdsong-brisbane-australia.wav
+wav · 27434576 · C_Ambientes_especiales/Noche/403489__lamamakesmusic__atmo_quiet_street_night.wav
+wav · 20146380 · C_Ambientes_especiales/Transicion_dia_noche/360628__pfannkuchn__single-cricket-chirping-during-a-summer-evening-in-the-city-with-traffic-noise.wav
+wav · 17506572 · D_Capas_complementarias/Agua_en_movimiento/697496__geoff-bremner-audio__gentle-relaxing-stream-2.wav
+mp3 · 3387559 · D_Capas_complementarias/Ambiente_urbano_lejano/494966__mrsorbias__near-city.mp3
+flac · 3600717 · D_Capas_complementarias/Aves_lejanas/853112__hoshisato__birdsong-with-blackcap-nightingale-robin-chaffinch-and-woodland-birds-ambience.flac
+wav · 40843336 · D_Capas_complementarias/Brisa_suave/181255__mario1298__a-gentle-breeze-wind-6.wav
+wav · 40093428 · D_Capas_complementarias/Hojas/195174__javetakami__wind-rustling-01.wav
+aiff · 12015094 · D_Capas_complementarias/Hojas/570759__ericnorcross81__leaves-rustling (1).aiff
+wav · 26684378 · D_Capas_complementarias/Insectos_nocturnos/536930__moulaythami__cricket-ambience-remix-a.wav
+wav · 22845370 · D_Capas_complementarias/Olas_suaves/835313__george_papargyris__gentle-waves-with-pebbles-moving.wav
+flac · 5219116 · D_Capas_complementarias/Viento_distante/454374__kyles__wind-synthetic-good-distant-variable-gusty.flac
+
+Total audio: 48 archivos; .gitkeep: 34

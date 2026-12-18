@@ -1,0 +1,239 @@
+{
+  "fecha": "2026-12-15T23:24:24.721Z",
+  "pasos": {
+    "inicio": {
+      "renders": 840,
+      "rendersPorS": 418,
+      "llamadas": 0,
+      "activo": true,
+      "tier": "T0",
+      "visibilidad": "visible",
+      "videos": {
+        "activeDecoders": 0,
+        "domElements": 0,
+        "playing": 0
+      },
+      "videoInmersivo": null,
+      "fase": "idle",
+      "portal": false,
+      "etiquetas": 43
+    },
+    "paisVisible": {
+      "renders": 420,
+      "rendersPorS": 208.8,
+      "llamadas": 0,
+      "activo": true,
+      "tier": "T0",
+      "visibilidad": "visible",
+      "videos": {
+        "activeDecoders": 2,
+        "domElements": 2,
+        "playing": 2
+      },
+      "videoInmersivo": null,
+      "fase": "idle",
+      "portal": false,
+      "etiquetas": 98
+    },
+    "alOcultar": {
+      "renders": 0,
+      "rendersPorS": 0,
+      "llamadas": 0,
+      "activo": false,
+      "tier": "T0",
+      "visibilidad": "hidden",
+      "videos": {
+        "activeDecoders": 0,
+        "domElements": 0,
+        "playing": 0
+      },
+      "videoInmersivo": null,
+      "fase": "idle",
+      "portal": false,
+      "etiquetas": 98
+    },
+    "oculta5s": {
+      "renders": 0,
+      "rendersPorS": 0,
+      "llamadas": 0,
+      "activo": false,
+      "tier": "T0",
+      "visibilidad": "hidden",
+      "videos": {
+        "activeDecoders": 0,
+        "domElements": 0,
+        "playing": 0
+      },
+      "videoInmersivo": null,
+      "fase": "idle",
+      "portal": false,
+      "etiquetas": 98
+    },
+    "oculta10s": {
+      "renders": 0,
+      "rendersPorS": 0,
+      "llamadas": 0,
+      "activo": false,
+      "tier": "T0",
+      "visibilidad": "hidden",
+      "videos": {
+        "activeDecoders": 0,
+        "domElements": 0,
+        "playing": 0
+      },
+      "videoInmersivo": null,
+      "fase": "idle",
+      "portal": false,
+      "etiquetas": 98
+    },
+    "alMostrar": {
+      "renders": 420,
+      "rendersPorS": 208.6,
+      "llamadas": 0,
+      "activo": true,
+      "tier": "T0",
+      "visibilidad": "visible",
+      "videos": {
+        "activeDecoders": 2,
+        "domElements": 2,
+        "playing": 2
+      },
+      "videoInmersivo": null,
+      "fase": "idle",
+      "portal": false,
+      "etiquetas": 98
+    },
+    "mostrada3s": {
+      "renders": 441,
+      "rendersPorS": 220.5,
+      "llamadas": 0,
+      "activo": true,
+      "tier": "T0",
+      "visibilidad": "visible",
+      "videos": {
+        "activeDecoders": 2,
+        "domElements": 2,
+        "playing": 2
+      },
+      "videoInmersivo": null,
+      "fase": "idle",
+      "portal": false,
+      "etiquetas": 98
+    },
+    "eventos": [
+      {
+        "estado": "hidden",
+        "t": 18102
+      },
+      {
+        "estado": "visible",
+        "t": 33334
+      }
+    ],
+    "inmersivoVisible": {
+      "renders": 360,
+      "rendersPorS": 239.4,
+      "llamadas": 0,
+      "activo": true,
+      "tier": "T0",
+      "visibilidad": "visible",
+      "videos": {
+        "activeDecoders": 0,
+        "domElements": 0,
+        "playing": 0
+      },
+      "videoInmersivo": {
+        "paused": false,
+        "t": 4.95,
+        "readyState": 4
+      },
+      "fase": "immersive",
+      "portal": true,
+      "etiquetas": 98
+    },
+    "inmersivoOculto": {
+      "renders": 0,
+      "rendersPorS": 0,
+      "llamadas": 0,
+      "activo": false,
+      "tier": "T0",
+      "visibilidad": "hidden",
+      "videos": {
+        "activeDecoders": 0,
+        "domElements": 0,
+        "playing": 0
+      },
+      "videoInmersivo": {
+        "paused": true,
+        "t": 4.97,
+        "readyState": 4
+      },
+      "fase": "immersive",
+      "portal": true,
+      "etiquetas": 98
+    },
+    "inmersivoMostrado": {
+      "renders": 0,
+      "rendersPorS": 0,
+      "llamadas": 0,
+      "activo": true,
+      "tier": "T0",
+      "visibilidad": "visible",
+      "videos": {
+        "activeDecoders": 0,
+        "domElements": 0,
+        "playing": 0
+      },
+      "videoInmersivo": {
+        "paused": true,
+        "t": 4.97,
+        "readyState": 4
+      },
+      "fase": "immersive",
+      "portal": true,
+      "etiquetas": 98
+    },
+    "inmersivoReanudado": {
+      "renders": 360,
+      "rendersPorS": 239.8,
+      "llamadas": 0,
+      "activo": true,
+      "tier": "T0",
+      "visibilidad": "visible",
+      "videos": {
+        "activeDecoders": 0,
+        "domElements": 0,
+        "playing": 0
+      },
+      "videoInmersivo": {
+        "paused": false,
+        "t": 7.97,
+        "readyState": 4
+      },
+      "fase": "immersive",
+      "portal": true,
+      "etiquetas": 98
+    },
+    "botonReanudar": "Reproducir",
+    "eventosFinal": [
+      {
+        "estado": "hidden",
+        "t": 18102
+      },
+      {
+        "estado": "visible",
+        "t": 33334
+      },
+      {
+        "estado": "hidden",
+        "t": 46541
+      },
+      {
+        "estado": "visible",
+        "t": 50349
+      }
+    ]
+  },
+  "errores": [],
+  "metodoOcultar": "Target.activateTarget (segunda pestaña real)"
+}

@@ -1,0 +1,1098 @@
+{
+  "fecha": "2026-12-16T00:04:35.856Z",
+  "casos": {
+    "escritorio-1920": {
+      "inicio": {
+        "vw": 960,
+        "vh": 540,
+        "dpr": 2,
+        "scrollW": 960,
+        "docH": 540,
+        "desbordaX": false,
+        "fueraDePantalla": [
+          {
+            "clase": "",
+            "texto": "",
+            "r": {
+              "l": -5,
+              "r": 5
+            }
+          }
+        ],
+        "fueraHorizontal": [
+          {
+            "clase": "",
+            "texto": "",
+            "r": {
+              "l": -5,
+              "r": 5
+            }
+          }
+        ],
+        "fueraVertical": [],
+        "bajoDemanda": 0,
+        "enScrollInterno": 9,
+        "controlesVisibles": 18,
+        "pequenos": [
+          {
+            "texto": "Hora UTC simulada",
+            "w": 258,
+            "h": 3
+          }
+        ],
+        "recortados": [],
+        "solapes": [],
+        "minFont": 9.28,
+        "tiny": [
+          {
+            "t": "01",
+            "fs": 9.28
+          },
+          {
+            "t": "02",
+            "fs": 9.28
+          },
+          {
+            "t": "03",
+            "fs": 9.28
+          }
+        ],
+        "hoja": {
+          "top": 153,
+          "bottom": 515,
+          "left": 126,
+          "right": 414,
+          "dentro": true,
+          "enDocumento": true
+        },
+        "pestañas": true,
+        "fallback2d": false,
+        "tier": "T1",
+        "canvas": {
+          "w": 864,
+          "h": 364
+        }
+      },
+      "capturaInicio": "capturas/zoom-escritorio-1920-inicio.png",
+      "lugaresAbierto": {
+        "vw": 960,
+        "vh": 540,
+        "dpr": 2,
+        "scrollW": 960,
+        "docH": 540,
+        "desbordaX": false,
+        "fueraDePantalla": [
+          {
+            "clase": "",
+            "texto": "",
+            "r": {
+              "l": -5,
+              "r": 5
+            }
+          }
+        ],
+        "fueraHorizontal": [
+          {
+            "clase": "",
+            "texto": "",
+            "r": {
+              "l": -5,
+              "r": 5
+            }
+          }
+        ],
+        "fueraVertical": [],
+        "bajoDemanda": 0,
+        "enScrollInterno": 4,
+        "controlesVisibles": 13,
+        "pequenos": [],
+        "recortados": [],
+        "solapes": [],
+        "minFont": 9.28,
+        "tiny": [
+          {
+            "t": "01",
+            "fs": 9.28
+          },
+          {
+            "t": "02",
+            "fs": 9.28
+          },
+          {
+            "t": "03",
+            "fs": 9.28
+          }
+        ],
+        "hoja": {
+          "top": 244,
+          "bottom": 423,
+          "left": 126,
+          "right": 414,
+          "dentro": true,
+          "enDocumento": true
+        },
+        "pestañas": true,
+        "fallback2d": false,
+        "tier": "T1",
+        "canvas": {
+          "w": 864,
+          "h": 364
+        }
+      },
+      "resultados": 1,
+      "pais": {
+        "pais": "Australia",
+        "nivel": "country",
+        "migas": "Mundo› Australia › Sídney",
+        "seleccionado": "Sídney · Australia"
+      },
+      "scrollAtlas": 0,
+      "enPais": {
+        "vw": 960,
+        "vh": 540,
+        "dpr": 2,
+        "scrollW": 960,
+        "docH": 540,
+        "desbordaX": false,
+        "fueraDePantalla": [
+          {
+            "clase": "",
+            "texto": "",
+            "r": {
+              "l": -5,
+              "r": 5
+            }
+          }
+        ],
+        "fueraHorizontal": [
+          {
+            "clase": "",
+            "texto": "",
+            "r": {
+              "l": -5,
+              "r": 5
+            }
+          }
+        ],
+        "fueraVertical": [
+          {
+            "texto": "Ver en el globo"
+          },
+          {
+            "texto": "Ver vídeo"
+          },
+          {
+            "texto": "Quitar selección"
+          }
+        ],
+        "bajoDemanda": 0,
+        "enScrollInterno": 14,
+        "controlesVisibles": 23,
+        "pequenos": [],
+        "recortados": [],
+        "solapes": [],
+        "minFont": 9.28,
+        "tiny": [
+          {
+            "t": "01",
+            "fs": 9.28
+          },
+          {
+            "t": "02",
+            "fs": 9.28
+          },
+          {
+            "t": "03",
+            "fs": 9.28
+          }
+        ],
+        "hoja": {
+          "top": 244,
+          "bottom": 423,
+          "left": 126,
+          "right": 414,
+          "dentro": true,
+          "enDocumento": true
+        },
+        "pestañas": true,
+        "fallback2d": false,
+        "tier": "T1",
+        "canvas": {
+          "w": 864,
+          "h": 364
+        }
+      },
+      "capturaPais": "capturas/zoom-escritorio-1920-pais.png",
+      "inmersivo": {
+        "abierto": true,
+        "dialog": {
+          "l": 0,
+          "t": 0,
+          "r": 960,
+          "b": 540
+        },
+        "video": {
+          "w": 960,
+          "h": 540
+        },
+        "ctrls": [
+          {
+            "n": "Pausar",
+            "dentro": true,
+            "w": 70,
+            "h": 38
+          },
+          {
+            "n": "Progreso del vídeo",
+            "dentro": true,
+            "w": 561,
+            "h": 4
+          },
+          {
+            "n": "Silenciar",
+            "dentro": true,
+            "w": 95,
+            "h": 38
+          },
+          {
+            "n": "Desactivar iluminación",
+            "dentro": true,
+            "w": 93,
+            "h": 38
+          }
+        ],
+        "fase": "immersive"
+      },
+      "capturaInmersivo": "capturas/zoom-escritorio-1920-inmersivo.png",
+      "abrirLugares": true
+    },
+    "escritorio-1366": {
+      "inicio": {
+        "vw": 683,
+        "vh": 384,
+        "dpr": 2,
+        "scrollW": 683,
+        "docH": 516,
+        "desbordaX": false,
+        "fueraDePantalla": [
+          {
+            "clase": "",
+            "texto": "",
+            "r": {
+              "l": -5,
+              "r": 5
+            }
+          }
+        ],
+        "fueraHorizontal": [
+          {
+            "clase": "",
+            "texto": "",
+            "r": {
+              "l": -5,
+              "r": 5
+            }
+          }
+        ],
+        "fueraVertical": [
+          {
+            "texto": "Hora UTC simulada"
+          },
+          {
+            "texto": "Fecha UTC simulada"
+          },
+          {
+            "texto": "Ahora"
+          }
+        ],
+        "bajoDemanda": 6,
+        "enScrollInterno": 9,
+        "controlesVisibles": 18,
+        "pequenos": [
+          {
+            "texto": "Hora UTC simulada",
+            "w": 597,
+            "h": 3
+          }
+        ],
+        "recortados": [],
+        "solapes": [],
+        "minFont": 8.64,
+        "tiny": [
+          {
+            "t": "01",
+            "fs": 8.64
+          },
+          {
+            "t": "02",
+            "fs": 8.64
+          },
+          {
+            "t": "03",
+            "fs": 8.64
+          }
+        ],
+        "hoja": {
+          "top": 237,
+          "bottom": 437,
+          "left": 28,
+          "right": 655,
+          "dentro": false,
+          "enDocumento": true
+        },
+        "pestañas": true,
+        "fallback2d": false,
+        "tier": "T2",
+        "canvas": {
+          "w": 643,
+          "h": 352
+        }
+      },
+      "capturaInicio": "capturas/zoom-escritorio-1366-inicio.png",
+      "lugaresAbierto": {
+        "vw": 683,
+        "vh": 384,
+        "dpr": 2,
+        "scrollW": 683,
+        "docH": 516,
+        "desbordaX": false,
+        "fueraDePantalla": [
+          {
+            "clase": "",
+            "texto": "",
+            "r": {
+              "l": -5,
+              "r": 5
+            }
+          }
+        ],
+        "fueraHorizontal": [
+          {
+            "clase": "",
+            "texto": "",
+            "r": {
+              "l": -5,
+              "r": 5
+            }
+          }
+        ],
+        "fueraVertical": [],
+        "bajoDemanda": 6,
+        "enScrollInterno": 4,
+        "controlesVisibles": 13,
+        "pequenos": [],
+        "recortados": [],
+        "solapes": [],
+        "minFont": 8.64,
+        "tiny": [
+          {
+            "t": "01",
+            "fs": 8.64
+          },
+          {
+            "t": "02",
+            "fs": 8.64
+          },
+          {
+            "t": "03",
+            "fs": 8.64
+          }
+        ],
+        "hoja": {
+          "top": 259,
+          "bottom": 437,
+          "left": 28,
+          "right": 655,
+          "dentro": false,
+          "enDocumento": true
+        },
+        "pestañas": true,
+        "fallback2d": false,
+        "tier": "T2",
+        "canvas": {
+          "w": 643,
+          "h": 352
+        }
+      },
+      "resultados": 1,
+      "pais": {
+        "pais": "Australia",
+        "nivel": "country",
+        "migas": "Mundo› Australia › Sídney",
+        "seleccionado": "Sídney · Australia"
+      },
+      "scrollAtlas": 132,
+      "enPais": {
+        "vw": 683,
+        "vh": 384,
+        "dpr": 2,
+        "scrollW": 683,
+        "docH": 516,
+        "desbordaX": false,
+        "fueraDePantalla": [
+          {
+            "clase": "",
+            "texto": "",
+            "r": {
+              "l": -5,
+              "r": 5
+            }
+          }
+        ],
+        "fueraHorizontal": [
+          {
+            "clase": "",
+            "texto": "",
+            "r": {
+              "l": -5,
+              "r": 5
+            }
+          }
+        ],
+        "fueraVertical": [
+          {
+            "texto": "Ver en el globo"
+          },
+          {
+            "texto": "Ver vídeo"
+          },
+          {
+            "texto": "Quitar selección"
+          }
+        ],
+        "bajoDemanda": 0,
+        "enScrollInterno": 14,
+        "controlesVisibles": 23,
+        "pequenos": [],
+        "recortados": [],
+        "solapes": [
+          {
+            "a": "← Volver al mundo",
+            "b": "Cerrar controles del glo",
+            "frac": 0.55
+          },
+          {
+            "a": "Gran Barrera de Coral-16",
+            "b": "",
+            "frac": 0.82
+          },
+          {
+            "a": "Ver vídeo",
+            "b": "",
+            "frac": 0.82
+          }
+        ],
+        "minFont": 8.64,
+        "tiny": [
+          {
+            "t": "01",
+            "fs": 8.64
+          },
+          {
+            "t": "02",
+            "fs": 8.64
+          },
+          {
+            "t": "03",
+            "fs": 8.64
+          }
+        ],
+        "hoja": {
+          "top": 127,
+          "bottom": 305,
+          "left": 28,
+          "right": 655,
+          "dentro": true,
+          "enDocumento": true
+        },
+        "pestañas": true,
+        "fallback2d": false,
+        "tier": "T2",
+        "canvas": {
+          "w": 643,
+          "h": 352
+        }
+      },
+      "capturaPais": "capturas/zoom-escritorio-1366-pais.png",
+      "inmersivo": {
+        "abierto": true,
+        "dialog": {
+          "l": 0,
+          "t": 0,
+          "r": 683,
+          "b": 384
+        },
+        "video": {
+          "w": 683,
+          "h": 384
+        },
+        "ctrls": [
+          {
+            "n": "Pausar",
+            "dentro": true,
+            "w": 70,
+            "h": 38
+          },
+          {
+            "n": "Progreso del vídeo",
+            "dentro": true,
+            "w": 284,
+            "h": 4
+          },
+          {
+            "n": "Silenciar",
+            "dentro": true,
+            "w": 95,
+            "h": 38
+          },
+          {
+            "n": "Desactivar iluminación",
+            "dentro": true,
+            "w": 93,
+            "h": 38
+          }
+        ],
+        "fase": "immersive"
+      },
+      "capturaInmersivo": "capturas/zoom-escritorio-1366-inmersivo.png",
+      "abrirLugares": true
+    },
+    "movil-390": {
+      "inicio": {
+        "vw": 195,
+        "vh": 422,
+        "dpr": 2,
+        "scrollW": 195,
+        "docH": 759,
+        "desbordaX": false,
+        "fueraDePantalla": [
+          {
+            "clase": "",
+            "texto": "",
+            "r": {
+              "l": -5,
+              "r": 5
+            }
+          },
+          {
+            "clase": "nav-link active",
+            "texto": "03Atlas de LuzAtlas",
+            "r": {
+              "l": 158,
+              "r": 197
+            }
+          },
+          {
+            "clase": "page-dots",
+            "texto": "Secciones del sitio",
+            "r": {
+              "l": 157,
+              "r": 201
+            }
+          },
+          {
+            "clase": "page-dot",
+            "texto": "Ir a la sección 1",
+            "r": {
+              "l": 157,
+              "r": 201
+            }
+          },
+          {
+            "clase": "page-dot",
+            "texto": "Ir a la sección 2",
+            "r": {
+              "l": 157,
+              "r": 201
+            }
+          },
+          {
+            "clase": "page-dot active",
+            "texto": "Ir a la sección 3",
+            "r": {
+              "l": 157,
+              "r": 201
+            }
+          }
+        ],
+        "fueraHorizontal": [
+          {
+            "clase": "",
+            "texto": "",
+            "r": {
+              "l": -5,
+              "r": 5
+            }
+          },
+          {
+            "clase": "nav-link active",
+            "texto": "03Atlas de LuzAtlas",
+            "r": {
+              "l": 158,
+              "r": 197
+            }
+          },
+          {
+            "clase": "page-dots",
+            "texto": "Secciones del sitio",
+            "r": {
+              "l": 157,
+              "r": 201
+            }
+          },
+          {
+            "clase": "page-dot",
+            "texto": "Ir a la sección 1",
+            "r": {
+              "l": 157,
+              "r": 201
+            }
+          },
+          {
+            "clase": "page-dot",
+            "texto": "Ir a la sección 2",
+            "r": {
+              "l": 157,
+              "r": 201
+            }
+          },
+          {
+            "clase": "page-dot active",
+            "texto": "Ir a la sección 3",
+            "r": {
+              "l": 157,
+              "r": 201
+            }
+          }
+        ],
+        "fueraVertical": [],
+        "bajoDemanda": 4,
+        "enScrollInterno": 1,
+        "controlesVisibles": 8,
+        "pequenos": [],
+        "recortados": [
+          "Ir a la sección 1",
+          "Ir a la sección 2",
+          "Ir a la sección 3"
+        ],
+        "solapes": [],
+        "minFont": 8.8,
+        "tiny": [
+          {
+            "t": "Liceo",
+            "fs": 9.6
+          },
+          {
+            "t": "Tecno",
+            "fs": 9.6
+          },
+          {
+            "t": "Atlas",
+            "fs": 9.6
+          },
+          {
+            "t": "Tiempo",
+            "fs": 8.8
+          },
+          {
+            "t": "Lugares",
+            "fs": 8.8
+          },
+          {
+            "t": "Mapa",
+            "fs": 8.8
+          },
+          {
+            "t": "Capas",
+            "fs": 8.8
+          }
+        ],
+        "hoja": null,
+        "pestañas": true,
+        "fallback2d": false,
+        "tier": "T3",
+        "canvas": {
+          "w": 176,
+          "h": 576
+        }
+      },
+      "capturaInicio": "capturas/zoom-movil-390-inicio.png",
+      "lugaresAbierto": {
+        "vw": 195,
+        "vh": 422,
+        "dpr": 2,
+        "scrollW": 195,
+        "docH": 759,
+        "desbordaX": false,
+        "fueraDePantalla": [
+          {
+            "clase": "",
+            "texto": "",
+            "r": {
+              "l": -5,
+              "r": 5
+            }
+          },
+          {
+            "clase": "nav-link active",
+            "texto": "03Atlas de LuzAtlas",
+            "r": {
+              "l": 158,
+              "r": 197
+            }
+          },
+          {
+            "clase": "page-dots",
+            "texto": "Secciones del sitio",
+            "r": {
+              "l": 157,
+              "r": 201
+            }
+          },
+          {
+            "clase": "page-dot",
+            "texto": "Ir a la sección 1",
+            "r": {
+              "l": 157,
+              "r": 201
+            }
+          },
+          {
+            "clase": "page-dot",
+            "texto": "Ir a la sección 2",
+            "r": {
+              "l": 157,
+              "r": 201
+            }
+          },
+          {
+            "clase": "page-dot active",
+            "texto": "Ir a la sección 3",
+            "r": {
+              "l": 157,
+              "r": 201
+            }
+          }
+        ],
+        "fueraHorizontal": [
+          {
+            "clase": "",
+            "texto": "",
+            "r": {
+              "l": -5,
+              "r": 5
+            }
+          },
+          {
+            "clase": "nav-link active",
+            "texto": "03Atlas de LuzAtlas",
+            "r": {
+              "l": 158,
+              "r": 197
+            }
+          },
+          {
+            "clase": "page-dots",
+            "texto": "Secciones del sitio",
+            "r": {
+              "l": 157,
+              "r": 201
+            }
+          },
+          {
+            "clase": "page-dot",
+            "texto": "Ir a la sección 1",
+            "r": {
+              "l": 157,
+              "r": 201
+            }
+          },
+          {
+            "clase": "page-dot",
+            "texto": "Ir a la sección 2",
+            "r": {
+              "l": 157,
+              "r": 201
+            }
+          },
+          {
+            "clase": "page-dot active",
+            "texto": "Ir a la sección 3",
+            "r": {
+              "l": 157,
+              "r": 201
+            }
+          }
+        ],
+        "fueraVertical": [],
+        "bajoDemanda": 4,
+        "enScrollInterno": 4,
+        "controlesVisibles": 11,
+        "pequenos": [],
+        "recortados": [
+          "Ir a la sección 1",
+          "Ir a la sección 2",
+          "Ir a la sección 3"
+        ],
+        "solapes": [],
+        "minFont": 8.8,
+        "tiny": [
+          {
+            "t": "Liceo",
+            "fs": 9.6
+          },
+          {
+            "t": "Tecno",
+            "fs": 9.6
+          },
+          {
+            "t": "Atlas",
+            "fs": 9.6
+          },
+          {
+            "t": "Tiempo",
+            "fs": 8.8
+          },
+          {
+            "t": "Lugares",
+            "fs": 8.8
+          },
+          {
+            "t": "Mapa",
+            "fs": 8.8
+          },
+          {
+            "t": "Capas",
+            "fs": 8.8
+          }
+        ],
+        "hoja": {
+          "top": 460,
+          "bottom": 629,
+          "left": 18,
+          "right": 177,
+          "dentro": false,
+          "enDocumento": true
+        },
+        "pestañas": true,
+        "fallback2d": false,
+        "tier": "T3",
+        "canvas": {
+          "w": 176,
+          "h": 576
+        }
+      },
+      "resultados": 1,
+      "pais": {
+        "pais": "Australia",
+        "nivel": "country",
+        "migas": "Mundo› Australia › Sídney",
+        "seleccionado": "Sídney · Australia"
+      },
+      "scrollAtlas": 95,
+      "enPais": {
+        "vw": 231,
+        "vh": 498,
+        "dpr": 2,
+        "scrollW": 231,
+        "docH": 759,
+        "desbordaX": false,
+        "fueraDePantalla": [
+          {
+            "clase": "",
+            "texto": "",
+            "r": {
+              "l": -5,
+              "r": 5
+            }
+          },
+          {
+            "clase": "page-dots",
+            "texto": "Secciones del sitio",
+            "r": {
+              "l": 193,
+              "r": 237
+            }
+          },
+          {
+            "clase": "page-dot",
+            "texto": "Ir a la sección 1",
+            "r": {
+              "l": 193,
+              "r": 237
+            }
+          },
+          {
+            "clase": "page-dot",
+            "texto": "Ir a la sección 2",
+            "r": {
+              "l": 193,
+              "r": 237
+            }
+          },
+          {
+            "clase": "page-dot active",
+            "texto": "Ir a la sección 3",
+            "r": {
+              "l": 193,
+              "r": 237
+            }
+          }
+        ],
+        "fueraHorizontal": [
+          {
+            "clase": "",
+            "texto": "",
+            "r": {
+              "l": -5,
+              "r": 5
+            }
+          },
+          {
+            "clase": "page-dots",
+            "texto": "Secciones del sitio",
+            "r": {
+              "l": 193,
+              "r": 237
+            }
+          },
+          {
+            "clase": "page-dot",
+            "texto": "Ir a la sección 1",
+            "r": {
+              "l": 193,
+              "r": 237
+            }
+          },
+          {
+            "clase": "page-dot",
+            "texto": "Ir a la sección 2",
+            "r": {
+              "l": 193,
+              "r": 237
+            }
+          },
+          {
+            "clase": "page-dot active",
+            "texto": "Ir a la sección 3",
+            "r": {
+              "l": 193,
+              "r": 237
+            }
+          }
+        ],
+        "fueraVertical": [
+          {
+            "texto": "Quitar selección"
+          }
+        ],
+        "bajoDemanda": 4,
+        "enScrollInterno": 14,
+        "controlesVisibles": 21,
+        "pequenos": [],
+        "recortados": [
+          "Ir a la sección 1",
+          "Ir a la sección 2",
+          "Ir a la sección 3"
+        ],
+        "solapes": [
+          {
+            "a": "Ver vídeo",
+            "b": "Cerrar controles del glo",
+            "frac": 0.36
+          }
+        ],
+        "minFont": 8.8,
+        "tiny": [
+          {
+            "t": "Liceo",
+            "fs": 9.6
+          },
+          {
+            "t": "Tecno",
+            "fs": 9.6
+          },
+          {
+            "t": "Atlas",
+            "fs": 9.6
+          },
+          {
+            "t": "Tiempo",
+            "fs": 8.8
+          },
+          {
+            "t": "Lugares",
+            "fs": 8.8
+          },
+          {
+            "t": "Mapa",
+            "fs": 8.8
+          },
+          {
+            "t": "Capas",
+            "fs": 8.8
+          }
+        ],
+        "hoja": {
+          "top": 365,
+          "bottom": 534,
+          "left": 18,
+          "right": 177,
+          "dentro": false,
+          "enDocumento": true
+        },
+        "pestañas": true,
+        "fallback2d": false,
+        "tier": "T3",
+        "canvas": {
+          "w": 176,
+          "h": 576
+        }
+      },
+      "capturaPais": "capturas/zoom-movil-390-pais.png",
+      "inmersivo": {
+        "abierto": true,
+        "dialog": {
+          "l": 0,
+          "t": 0,
+          "r": 195,
+          "b": 422
+        },
+        "video": {
+          "w": 195,
+          "h": 422
+        },
+        "ctrls": [
+          {
+            "n": "Pausar",
+            "dentro": true,
+            "w": 70,
+            "h": 38
+          },
+          {
+            "n": "Progreso del vídeo",
+            "dentro": true,
+            "w": 176,
+            "h": 4
+          },
+          {
+            "n": "Silenciar",
+            "dentro": true,
+            "w": 95,
+            "h": 38
+          },
+          {
+            "n": "Desactivar iluminación",
+            "dentro": true,
+            "w": 93,
+            "h": 38
+          }
+        ],
+        "fase": "immersive"
+      },
+      "capturaInmersivo": "capturas/zoom-movil-390-inmersivo.png",
+      "abrirLugares": true
+    }
+  },
+  "errores": []
+}
