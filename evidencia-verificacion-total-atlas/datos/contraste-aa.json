@@ -1,0 +1,569 @@
+{
+  "fecha": "2026-12-17T04:28:14.404Z",
+  "estados": [
+    {
+      "estado": "Tiempo (inicial)",
+      "paresInsuficientes": [
+        {
+          "selector": "span.rail-name",
+          "text": "Tiempo",
+          "color": "rgb(11, 13, 20)",
+          "bg": "rgb(10,16,30)",
+          "fontSize": "12.8px",
+          "fontWeight": "700",
+          "large": false,
+          "ratio": 1.02,
+          "threshold": 4.5
+        },
+        {
+          "selector": "button.navcrumb-btn navcrumb-btn--on",
+          "text": "Mundo",
+          "color": "rgb(11, 13, 20)",
+          "bg": "rgb(10,16,30)",
+          "fontSize": "11.52px",
+          "fontWeight": "700",
+          "large": false,
+          "ratio": 1.02,
+          "threshold": 4.5
+        },
+        {
+          "selector": "button.timemode",
+          "text": "Simulado",
+          "color": "rgba(255, 248, 238, 0.76)",
+          "bg": "rgb(255,255,255)",
+          "fontSize": "12.48px",
+          "fontWeight": "400",
+          "large": false,
+          "ratio": 1.05,
+          "threshold": 4.5
+        },
+        {
+          "selector": "button.now",
+          "text": "Ahora",
+          "color": "rgb(11, 13, 20)",
+          "bg": "rgb(10,16,30)",
+          "fontSize": "11.84px",
+          "fontWeight": "700",
+          "large": false,
+          "ratio": 1.02,
+          "threshold": 4.5
+        }
+      ],
+      "cantidad": 4
+    },
+    {
+      "estado": "Lugares",
+      "paresInsuficientes": [
+        {
+          "selector": "span.rail-name",
+          "text": "Lugares",
+          "color": "rgb(11, 13, 20)",
+          "bg": "rgb(10,16,30)",
+          "fontSize": "12.8px",
+          "fontWeight": "700",
+          "large": false,
+          "ratio": 1.02,
+          "threshold": 4.5
+        },
+        {
+          "selector": "button.navcrumb-btn navcrumb-btn--on",
+          "text": "Mundo",
+          "color": "rgb(11, 13, 20)",
+          "bg": "rgb(10,16,30)",
+          "fontSize": "11.52px",
+          "fontWeight": "700",
+          "large": false,
+          "ratio": 1.02,
+          "threshold": 4.5
+        }
+      ],
+      "cantidad": 2
+    },
+    {
+      "estado": "Mapa",
+      "paresInsuficientes": [
+        {
+          "selector": "span.rail-name",
+          "text": "Mapa",
+          "color": "rgb(11, 13, 20)",
+          "bg": "rgb(10,16,30)",
+          "fontSize": "12.8px",
+          "fontWeight": "700",
+          "large": false,
+          "ratio": 1.02,
+          "threshold": 4.5
+        },
+        {
+          "selector": "button.navcrumb-btn navcrumb-btn--on",
+          "text": "Mundo",
+          "color": "rgb(11, 13, 20)",
+          "bg": "rgb(10,16,30)",
+          "fontSize": "11.52px",
+          "fontWeight": "700",
+          "large": false,
+          "ratio": 1.02,
+          "threshold": 4.5
+        },
+        {
+          "selector": "span.pre.et-name",
+          "text": "Cinemático",
+          "color": "rgba(255, 255, 255, 0.84)",
+          "bg": "rgb(255,255,255)",
+          "fontSize": "13.44px",
+          "fontWeight": "600",
+          "large": false,
+          "ratio": 1,
+          "threshold": 4.5
+        },
+        {
+          "selector": "span.pre.et-de.c",
+          "text": "Nubes del usuario; sin fronteras, líneas, grilla ni polos",
+          "color": "rgba(255, 255, 255, 0.62)",
+          "bg": "rgb(255,255,255)",
+          "fontSize": "11.52px",
+          "fontWeight": "400",
+          "large": false,
+          "ratio": 1,
+          "threshold": 4.5
+        },
+        {
+          "selector": "span.pre.et-name",
+          "text": "Geográfico",
+          "color": "rgba(255, 255, 255, 0.84)",
+          "bg": "rgb(255,255,255)",
+          "fontSize": "13.44px",
+          "fontWeight": "600",
+          "large": false,
+          "ratio": 1,
+          "threshold": 4.5
+        },
+        {
+          "selector": "span.pre.et-de.c",
+          "text": "Fronteras, líneas principales y polos; sin grilla",
+          "color": "rgba(255, 255, 255, 0.62)",
+          "bg": "rgb(255,255,255)",
+          "fontSize": "11.52px",
+          "fontWeight": "400",
+          "large": false,
+          "ratio": 1,
+          "threshold": 4.5
+        },
+        {
+          "selector": "span.pre.et-name",
+          "text": "Exploración",
+          "color": "rgba(255, 255, 255, 0.84)",
+          "bg": "rgb(255,255,255)",
+          "fontSize": "13.44px",
+          "fontWeight": "600",
+          "large": false,
+          "ratio": 1,
+          "threshold": 4.5
+        },
+        {
+          "selector": "span.pre.et-de.c",
+          "text": "Fronteras, líneas, polos y grilla cada 30°",
+          "color": "rgba(255, 255, 255, 0.62)",
+          "bg": "rgb(255,255,255)",
+          "fontSize": "11.52px",
+          "fontWeight": "400",
+          "large": false,
+          "ratio": 1,
+          "threshold": 4.5
+        }
+      ],
+      "cantidad": 8
+    },
+    {
+      "estado": "Panel accesibilidad",
+      "paresInsuficientes": [
+        {
+          "selector": "button.a11y-.witch audio-.witch a11y-.witch--on",
+          "text": "Activado",
+          "color": "rgb(11, 13, 20)",
+          "bg": "rgb(8,12,24)",
+          "fontSize": "11.84px",
+          "fontWeight": "700",
+          "large": false,
+          "ratio": 1.01,
+          "threshold": 4.5
+        },
+        {
+          "selector": "span.rail-name",
+          "text": "Mapa",
+          "color": "rgb(11, 13, 20)",
+          "bg": "rgb(10,16,30)",
+          "fontSize": "12.8px",
+          "fontWeight": "700",
+          "large": false,
+          "ratio": 1.02,
+          "threshold": 4.5
+        },
+        {
+          "selector": "button.navcrumb-btn navcrumb-btn--on",
+          "text": "Mundo",
+          "color": "rgb(11, 13, 20)",
+          "bg": "rgb(10,16,30)",
+          "fontSize": "11.52px",
+          "fontWeight": "700",
+          "large": false,
+          "ratio": 1.02,
+          "threshold": 4.5
+        },
+        {
+          "selector": "span.pre.et-name",
+          "text": "Cinemático",
+          "color": "rgba(255, 255, 255, 0.84)",
+          "bg": "rgb(255,255,255)",
+          "fontSize": "13.44px",
+          "fontWeight": "600",
+          "large": false,
+          "ratio": 1,
+          "threshold": 4.5
+        },
+        {
+          "selector": "span.pre.et-de.c",
+          "text": "Nubes del usuario; sin fronteras, líneas, grilla ni polos",
+          "color": "rgba(255, 255, 255, 0.62)",
+          "bg": "rgb(255,255,255)",
+          "fontSize": "11.52px",
+          "fontWeight": "400",
+          "large": false,
+          "ratio": 1,
+          "threshold": 4.5
+        },
+        {
+          "selector": "span.pre.et-name",
+          "text": "Geográfico",
+          "color": "rgba(255, 255, 255, 0.84)",
+          "bg": "rgb(255,255,255)",
+          "fontSize": "13.44px",
+          "fontWeight": "600",
+          "large": false,
+          "ratio": 1,
+          "threshold": 4.5
+        },
+        {
+          "selector": "span.pre.et-de.c",
+          "text": "Fronteras, líneas principales y polos; sin grilla",
+          "color": "rgba(255, 255, 255, 0.62)",
+          "bg": "rgb(255,255,255)",
+          "fontSize": "11.52px",
+          "fontWeight": "400",
+          "large": false,
+          "ratio": 1,
+          "threshold": 4.5
+        },
+        {
+          "selector": "span.pre.et-name",
+          "text": "Exploración",
+          "color": "rgba(255, 255, 255, 0.84)",
+          "bg": "rgb(255,255,255)",
+          "fontSize": "13.44px",
+          "fontWeight": "600",
+          "large": false,
+          "ratio": 1,
+          "threshold": 4.5
+        },
+        {
+          "selector": "span.pre.et-de.c",
+          "text": "Fronteras, líneas, polos y grilla cada 30°",
+          "color": "rgba(255, 255, 255, 0.62)",
+          "bg": "rgb(255,255,255)",
+          "fontSize": "11.52px",
+          "fontWeight": "400",
+          "large": false,
+          "ratio": 1,
+          "threshold": 4.5
+        }
+      ],
+      "cantidad": 9
+    },
+    {
+      "estado": "Destino seleccionado",
+      "paresInsuficientes": [
+        {
+          "selector": "button.a11y-.witch audio-.witch a11y-.witch--on",
+          "text": "Activado",
+          "color": "rgb(11, 13, 20)",
+          "bg": "rgb(8,12,24)",
+          "fontSize": "11.84px",
+          "fontWeight": "700",
+          "large": false,
+          "ratio": 1.01,
+          "threshold": 4.5
+        },
+        {
+          "selector": "span.rail-name",
+          "text": "Mapa",
+          "color": "rgb(11, 13, 20)",
+          "bg": "rgb(10,16,30)",
+          "fontSize": "12.8px",
+          "fontWeight": "700",
+          "large": false,
+          "ratio": 1.02,
+          "threshold": 4.5
+        },
+        {
+          "selector": "span.navde.t-name",
+          "text": "Desierto de Atacama",
+          "color": "rgba(255, 255, 255, 0.9)",
+          "bg": "rgb(212,168,87)",
+          "fontSize": "14.08px",
+          "fontWeight": "400",
+          "large": false,
+          "ratio": 2.2,
+          "threshold": 4.5
+        },
+        {
+          "selector": "span.navde.t-coord",
+          "text": "-22.91°, -68.20°",
+          "color": "rgba(255, 255, 255, 0.6)",
+          "bg": "rgb(212,168,87)",
+          "fontSize": "11.52px",
+          "fontWeight": "400",
+          "large": false,
+          "ratio": 2.2,
+          "threshold": 4.5
+        },
+        {
+          "selector": "button.navde.t-play",
+          "text": "Ver vídeo",
+          "color": "rgb(11, 13, 20)",
+          "bg": "rgb(10,16,30)",
+          "fontSize": "11.2px",
+          "fontWeight": "700",
+          "large": false,
+          "ratio": 1.02,
+          "threshold": 4.5
+        },
+        {
+          "selector": "span.navde.t-name",
+          "text": "Torres del Paine",
+          "color": "rgba(255, 255, 255, 0.9)",
+          "bg": "rgb(255,255,255)",
+          "fontSize": "14.08px",
+          "fontWeight": "400",
+          "large": false,
+          "ratio": 1,
+          "threshold": 4.5
+        },
+        {
+          "selector": "span.navde.t-coord",
+          "text": "-50.94°, -72.99°",
+          "color": "rgba(255, 255, 255, 0.6)",
+          "bg": "rgb(255,255,255)",
+          "fontSize": "11.52px",
+          "fontWeight": "400",
+          "large": false,
+          "ratio": 1,
+          "threshold": 4.5
+        },
+        {
+          "selector": "span.pre.et-name",
+          "text": "Cinemático",
+          "color": "rgba(255, 255, 255, 0.84)",
+          "bg": "rgb(255,255,255)",
+          "fontSize": "13.44px",
+          "fontWeight": "600",
+          "large": false,
+          "ratio": 1,
+          "threshold": 4.5
+        },
+        {
+          "selector": "span.pre.et-de.c",
+          "text": "Nubes del usuario; sin fronteras, líneas, grilla ni polos",
+          "color": "rgba(255, 255, 255, 0.62)",
+          "bg": "rgb(255,255,255)",
+          "fontSize": "11.52px",
+          "fontWeight": "400",
+          "large": false,
+          "ratio": 1,
+          "threshold": 4.5
+        },
+        {
+          "selector": "span.pre.et-name",
+          "text": "Geográfico",
+          "color": "rgba(255, 255, 255, 0.84)",
+          "bg": "rgb(255,255,255)",
+          "fontSize": "13.44px",
+          "fontWeight": "600",
+          "large": false,
+          "ratio": 1,
+          "threshold": 4.5
+        },
+        {
+          "selector": "span.pre.et-de.c",
+          "text": "Fronteras, líneas principales y polos; sin grilla",
+          "color": "rgba(255, 255, 255, 0.62)",
+          "bg": "rgb(255,255,255)",
+          "fontSize": "11.52px",
+          "fontWeight": "400",
+          "large": false,
+          "ratio": 1,
+          "threshold": 4.5
+        },
+        {
+          "selector": "span.pre.et-name",
+          "text": "Exploración",
+          "color": "rgba(255, 255, 255, 0.84)",
+          "bg": "rgb(255,255,255)",
+          "fontSize": "13.44px",
+          "fontWeight": "600",
+          "large": false,
+          "ratio": 1,
+          "threshold": 4.5
+        },
+        {
+          "selector": "span.pre.et-de.c",
+          "text": "Fronteras, líneas, polos y grilla cada 30°",
+          "color": "rgba(255, 255, 255, 0.62)",
+          "bg": "rgb(255,255,255)",
+          "fontSize": "11.52px",
+          "fontWeight": "400",
+          "large": false,
+          "ratio": 1,
+          "threshold": 4.5
+        }
+      ],
+      "cantidad": 13
+    },
+    {
+      "estado": "Sonido deshabilitado",
+      "paresInsuficientes": [
+        {
+          "selector": "span.rail-name",
+          "text": "Mapa",
+          "color": "rgb(11, 13, 20)",
+          "bg": "rgb(10,16,30)",
+          "fontSize": "12.8px",
+          "fontWeight": "700",
+          "large": false,
+          "ratio": 1.02,
+          "threshold": 4.5
+        },
+        {
+          "selector": "span.navde.t-name",
+          "text": "Desierto de Atacama",
+          "color": "rgba(255, 255, 255, 0.9)",
+          "bg": "rgb(212,168,87)",
+          "fontSize": "14.08px",
+          "fontWeight": "400",
+          "large": false,
+          "ratio": 2.2,
+          "threshold": 4.5
+        },
+        {
+          "selector": "span.navde.t-coord",
+          "text": "-22.91°, -68.20°",
+          "color": "rgba(255, 255, 255, 0.6)",
+          "bg": "rgb(212,168,87)",
+          "fontSize": "11.52px",
+          "fontWeight": "400",
+          "large": false,
+          "ratio": 2.2,
+          "threshold": 4.5
+        },
+        {
+          "selector": "button.navde.t-play",
+          "text": "Ver vídeo",
+          "color": "rgb(11, 13, 20)",
+          "bg": "rgb(10,16,30)",
+          "fontSize": "11.2px",
+          "fontWeight": "700",
+          "large": false,
+          "ratio": 1.02,
+          "threshold": 4.5
+        },
+        {
+          "selector": "span.navde.t-name",
+          "text": "Torres del Paine",
+          "color": "rgba(255, 255, 255, 0.9)",
+          "bg": "rgb(255,255,255)",
+          "fontSize": "14.08px",
+          "fontWeight": "400",
+          "large": false,
+          "ratio": 1,
+          "threshold": 4.5
+        },
+        {
+          "selector": "span.navde.t-coord",
+          "text": "-50.94°, -72.99°",
+          "color": "rgba(255, 255, 255, 0.6)",
+          "bg": "rgb(255,255,255)",
+          "fontSize": "11.52px",
+          "fontWeight": "400",
+          "large": false,
+          "ratio": 1,
+          "threshold": 4.5
+        },
+        {
+          "selector": "span.pre.et-name",
+          "text": "Cinemático",
+          "color": "rgba(255, 255, 255, 0.84)",
+          "bg": "rgb(255,255,255)",
+          "fontSize": "13.44px",
+          "fontWeight": "600",
+          "large": false,
+          "ratio": 1,
+          "threshold": 4.5
+        },
+        {
+          "selector": "span.pre.et-de.c",
+          "text": "Nubes del usuario; sin fronteras, líneas, grilla ni polos",
+          "color": "rgba(255, 255, 255, 0.62)",
+          "bg": "rgb(255,255,255)",
+          "fontSize": "11.52px",
+          "fontWeight": "400",
+          "large": false,
+          "ratio": 1,
+          "threshold": 4.5
+        },
+        {
+          "selector": "span.pre.et-name",
+          "text": "Geográfico",
+          "color": "rgba(255, 255, 255, 0.84)",
+          "bg": "rgb(255,255,255)",
+          "fontSize": "13.44px",
+          "fontWeight": "600",
+          "large": false,
+          "ratio": 1,
+          "threshold": 4.5
+        },
+        {
+          "selector": "span.pre.et-de.c",
+          "text": "Fronteras, líneas principales y polos; sin grilla",
+          "color": "rgba(255, 255, 255, 0.62)",
+          "bg": "rgb(255,255,255)",
+          "fontSize": "11.52px",
+          "fontWeight": "400",
+          "large": false,
+          "ratio": 1,
+          "threshold": 4.5
+        },
+        {
+          "selector": "span.pre.et-name",
+          "text": "Exploración",
+          "color": "rgba(255, 255, 255, 0.84)",
+          "bg": "rgb(255,255,255)",
+          "fontSize": "13.44px",
+          "fontWeight": "600",
+          "large": false,
+          "ratio": 1,
+          "threshold": 4.5
+        },
+        {
+          "selector": "span.pre.et-de.c",
+          "text": "Fronteras, líneas, polos y grilla cada 30°",
+          "color": "rgba(255, 255, 255, 0.62)",
+          "bg": "rgb(255,255,255)",
+          "fontSize": "11.52px",
+          "fontWeight": "400",
+          "large": false,
+          "ratio": 1,
+          "threshold": 4.5
+        }
+      ],
+      "cantidad": 12
+    }
+  ]
+}
